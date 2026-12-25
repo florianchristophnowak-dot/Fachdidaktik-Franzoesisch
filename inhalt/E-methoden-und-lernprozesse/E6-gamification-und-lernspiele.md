@@ -15,7 +15,7 @@ Spielen gehört seit langem zum Fremdsprachenunterricht. Sprachspiele wie *Jacqu
 - **Begriffe:** jeu, jeu de rôle, jeu de société, jeu de langue, jeu pédagogique, ludification, apprentissage par le jeu, apprentissage ludique, jeu sérieux, escape game, jeu d'évasion pédagogique, quiz interactif, mission, points, badges, classement, niveau (frz.); gamification, game-based learning, playful learning, serious games, game design elements, educational escape room, breakout, quest, leaderboard, badge (engl.)
 - **Abgrenzung:** Motivation siehe A5, Wortschatz siehe C1, kooperative Formen siehe E4, Üben und Wiederholen siehe E8, Rollenspiel und Theater siehe E9, digitale Werkzeuge und Datenschutz siehe G1.
 - **Tags:** #FKK #Anfangsunterricht #SekI #SekII #empirischGut #kontrovers
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
 
 ## Haltung
 
@@ -40,6 +40,10 @@ Spielen gehört seit langem zum Fremdsprachenunterricht. Sprachspiele wie *Jacqu
 - **Lernende als Spielentwickler:** Gruppen entwerfen eigene Brett-, Karten- oder Quizspiele zu einer Lektion oder Lektüre und schreiben die *règle du jeu* auf Französisch, mit Imperativ und *il faut*. Andere Gruppen testen das Spiel und geben Rückmeldung.
 - **Sichern und übertragen:** Nachbesprechung (*Qu'est-ce qui nous a aidés ?*), korrigierte Beispieläußerungen und ein kurzer individueller Transfer in eine neue Situation, etwa als Exit-Ticket. Spielpunkte und App-Ergebnisse sind keine Noten (siehe F1).
 - **Sek II: Simulationen mit Zielkonflikten:** Rollen mit unterschiedlichen Informationen und Interessen verlangen Kompromisse, etwa in einem Jugendrat oder bei der Planung einer Ausstellung zur Frankophonie. Materialien aus verschiedenen frankophonen Regionen statt Klischees nutzen, Quellen prüfen und deutschsprachige Informationen adressatengerecht mitteln. Ausgewertet werden Argumente, Gesprächsstrategien und Quellenbezüge, nicht der Spielerfolg.
+
+**Was passiert nach dem Ende der Rangliste?**
+
+Nach einem schnellen Spiel zu Wegbeschreibungen kann die Klasse freiwillig eine neue Route erproben. Die Lehrkraft beobachtet, wer nach einem Fehler noch einmal ansetzt, wer sich zurückzieht und wer beim nächsten Stadtplan ohne Auswahloptionen verständlich zum Ziel führt. In einer weiteren Runde bleibt die Aufgabe vergleichbar, jede Person sieht nur die eigene Entwicklung. Im Fachseminar die Beteiligung vor und nach dem ersten Fehler vergleichen. Die Zahlen aus zwei Durchgängen dienen der Anpassung des Spiels. Übungseffekte und unterschiedliche Routen erlauben keinen eindeutigen Kausalschluss.
 
 ## Best Practice Französisch
 
@@ -122,6 +126,8 @@ Spielen gehört seit langem zum Fremdsprachenunterricht. Sprachspiele wie *Jacqu
 - **Französisch:** In einer norwegischen Französischklasse der Oberstufe zeigte eine Videoanalyse beim Arbeiten mit einer eigens entwickelten gamifizierten Anwendung spielerisches Verhalten und Autonomie; die Lernenden bearbeiteten freiwillig zusätzliche Aufgaben (Cruaud 2018). Die qualitative Studie zeigt Engagement, ist aber kein Nachweis für Lernzuwachs.
 - **Quiz und Escape Room:** Ein Review von 93 Studien zu Kahoot! fand überwiegend positive Wirkungen auf Leistung, Klassenklima und Einstellungen und weniger Angst, nannte aber Zeitdruck, Raten und Technikprobleme (Wang & Tahir 2020). Bei Escape Rooms klaffen erlebtes und tatsächliches Lernen von Inhalten auseinander; empfohlen wird, Spielmechanik und Didaktik enger aufeinander abzustimmen (Veldkamp et al. 2020). Eine Meta-Analyse von 22 Studien fand für Escape Rooms einen großen Effekt auf den Wissenszuwachs (0,86) und einen mittleren auf Einstellungen (0,63), ohne signifikante Unterschiede nach Fach, Art des Escape Rooms oder Alter (Kim et al. 2024).
 - **Offen:** Viele Daten stammen aus Hochschulkursen und dem Englischlernen, viele Studien messen direkt nach kurzen Interventionen. Zum schulischen Französischunterricht gibt es wenig. Ungeklärt ist, welche Spielmechaniken das spontane Sprechen in Französisch als zweiter Fremdsprache dauerhaft stärker fördern als gut gestaltete Aufgaben ohne Spiel, wie die Wirkung nach Lernjahr, Sprechangst und Vorerfahrung mit Spielen variiert, ob kooperative und erzählende Formate langfristig günstiger wirken als Ranglisten und Zeitquiz, was Einzelne in einem erfolgreichen Escape Room tatsächlich lernen und was bleibt, wenn der Neuheitseffekt nachlässt.
+
+**Freiwilliges Weiterüben.** In einer [längsschnittlichen quasi-experimentellen Untersuchung von Do et al. (2024)](https://doi.org/10.1016/j.lindif.2024.102572) erhöhte die Rangliste die Teilnahme an freiwilligen Übungen nicht. Die Prüfungsleistungen fielen ungünstiger aus. Der Befund betrifft eine konkrete Gestaltung im untersuchten Kurs. Er gibt Anlass, die Wirkung von Platzierungen getrennt von der Wirkung der Übungsaufgabe selbst zu untersuchen.
 
 ## Querverweise
 

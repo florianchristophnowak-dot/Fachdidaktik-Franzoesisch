@@ -18,7 +18,7 @@ Eine Typologie aus der frankophonen Forschung unterscheidet drei Typen. Für Typ
 - **Begriffe:** capsule vidéo, vidéo explicative, tutoriel, classe inversée, pédagogie inversée, apprentissage inversé, présentiel, à distance, travail préparatoire (frz.); explainer video, instructional video, educational video, flipped classroom, flipped learning, inverted classroom, pre-class activity, in-class activity, learning by explaining, multimedia learning, cognitive load, segmenting, signaling (engl.)
 - **Abgrenzung:** Digitale Medien allgemein, Werkzeuge und Plattformen siehe G1, KI-Werkzeuge siehe G2, Quellenkritik im Netz siehe G4, Filme und authentische Videos siehe D3, Hör-Sehverstehen siehe B1, Grammatikvermittlung siehe C2, Üben und Hausaufgaben siehe E8, Lernen durch Lehren siehe E10. Ein authentischer Clip, etwa eine Nachrichtensendung, ist ein Hör-Seh-Text und kein Erklärvideo. Flipped Classroom ist ein Aufbau von Unterricht, kein Medium; er funktioniert auch mit Texten oder Aufgaben statt Videos.
 - **Tags:** #SekI #SekII #Planung #Unterrichtsbesuch #FKK #TMK #SLK #empirischGut #kontrovers
-- **Stand:** Entwurf Claude mit eigener Recherche (November 2026)
+- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
 
 ## Haltung
 
@@ -85,6 +85,10 @@ Eine Typologie aus der frankophonen Forschung unterscheidet drei Typen. Für Typ
 - **Typ 2 für Themen und Prüfungsformate:** Gruppen bereiten Aspekte eines Themenfelds mit französischsprachigen Videos und Texten vor; die Stunde gehört der Diskussion. Methodenvideos der Lehrkraft, etwa zum Aufbau eines *commentaire* oder einer *prise de position*, schaffen Zeit für Schreibwerkstätten (siehe B4 und F4).
 - **Erklärvideos analysieren:** Lernende bewerten Erklärvideos nach Kriterien und reflektieren, warum beliebte Videos nicht immer gut erklären. Das verbindet Sprachreflexion mit Medienkritik (siehe G4).
 
+**Die erste Frage kommt vor dem Video**
+
+Vor einem kurzen Clip über [depuis]{fr} und [pendant]{fr} entscheiden die Lernenden, welche Person noch in Lyon wohnt. [J’habite à Lyon depuis deux ans.]{fr} steht neben [J’ai habité à Lyon pendant deux ans.]{fr} Sie markieren ihre erste Vermutung auf einem Zeitstrahl. Nach dem Clip ergänzen sie den Hinweis, der ihre Zuordnung stützt oder ändert. In der Präsenzphase formulieren sie zu einer neuen Biografie eine Rückfrage. Die erste Vermutung wird nicht benotet. An ihr erkennt die Lehrkraft, ob Dauer, Fortbestehen oder Zusammenspiel mit der Verbzeit noch unklar ist.
+
 ## Best Practice Französisch
 
 **Klassenstufe 7 (2. Lernjahr): "Ils sont allés où ?".** Flipped Classroom vom Typ 1 über zwei Stunden. Die Lehrkraft nimmt ein Video von vier Minuten auf: Bewegungsverben und *rester* mit *être*, die Angleichung farbig hervorgehoben (*elle est allée*, *ils sont restés*), sechs Beispielsätze aus dem Lektionstext. Auftrag für zu Hause über die Lernplattform: das Video ansehen, drei eigene Sätze über das Wochenende einer Figur aus dem Lehrwerk notieren und eine Frage aufschreiben. Die Stunde beginnt mit fünf Minuten Check: Paare korrigieren vier Tafelsätze mit Fehlern bei der Angleichung, offene Fragen werden geklärt. Wer das Video nicht gesehen hat, holt es in einer Ecke mit Kopfhörern nach. Danach interviewen sich die Lernenden zum eigenen Wochenende (*Tu es allé(e) où ? Tu es resté(e) à la maison ?*) und erzählen der Klasse von ihrem Partner oder ihrer Partnerin. Die Lehrkraft geht herum und notiert Fehler für eine kurze Besprechung am Ende.
@@ -150,6 +154,8 @@ Eine Typologie aus der frankophonen Forschung unterscheidet drei Typen. Für Typ
 - **Frankophone Praxisforschung:** In einer Fragebogenstudie zur *classe inversée* ließen sich die drei Typen unterscheiden; dass Videos erstellt wurden, kennzeichnete vor allem die Typen 2 und 3 (Lebrun, Gilson & Goffinet 2016). Mehr Motivation, mehr Interaktion mit den Lernenden und mehr Verfügbarkeit der Lehrkraft berichteten die Befragten vor allem bei den Typen 2 und 3 (Lebrun 2017).
 - **Kontrovers:** ob Flipped Classroom mehr ist als eine Hausaufgabe mit Video. Kritisch gesehen wird, dass Instruktion in die Freizeit wandert, dass Videos oft nur lehrerzentrierte Erklärungen aufzeichnen, wie im Typ 1 bei Lebrun, Gilson und Goffinet (2016), und dass die Vorbereitung zu Hause Lernende ohne Gerät oder ohne Unterstützung benachteiligen kann (Lo & Hew 2017). Uneinig sind die Befunde zu Quizzen in der Vorbereitung (van Alten et al. 2019; Wagner, Gegenfurtner & Urhahne 2021). Die großen Effekte im Fremdsprachenbereich gehen nach Korrektur für Publikationsverzerrung deutlich zurück (Vitta & Al-Hoorie 2023).
 - **Offen:** Wie gut Erklärvideos zu französischer Grammatik und Aussprache erklären, wie Lernende sie auswählen und welche sprachlichen Fortschritte ein Flipped Classroom im Französischen als zweiter Fremdsprache bringt, ist kaum untersucht. Offen ist auch, wie KI-generierte Erklärvideos und Avatare die Auswahl und die Prüfung von Videos verändern (siehe G2).
+
+**Vorfragen als Aufmerksamkeitslenkung.** In [zwei Experimenten mit einer 26-minütigen Onlinevorlesung](https://doi.org/10.1016/j.jarmac.2020.07.004) bearbeitete eine Gruppe vorab Fragen zum noch unbekannten Inhalt, die Vergleichsgruppe Algebraaufgaben. Mit Vorfragen berichteten die Teilnehmenden seltener abschweifende Gedanken und schnitten im anschließenden Test besser ab. Die Befunde liefern einen Anlass, Vorfragen zu erproben. Sie bestimmen weder eine ideale Länge für schulische Kurzvideos noch die Wirkung bei fremdsprachlichem Ton.
 
 ## Querverweise
 

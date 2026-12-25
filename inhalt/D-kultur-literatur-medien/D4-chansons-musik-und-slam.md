@@ -15,7 +15,7 @@ Lieder, Musikvideos, Rap und Slam sind kurze, authentische und emotional wirksam
 - **Begriffe:** chanson, refrain, couplet, paroles, clip, rap, slam, scène ouverte, mise en voix, rime, comptine (frz.); song-based learning, lyrics, music video, spoken word (engl.)
 - **Abgrenzung:** Hör-Sehverstehen siehe B1, Gedichte als Literatur siehe D2, Musikvideos und Filmsprache siehe D3, Aussprache siehe C3, Frankophonie und Varietäten siehe D5, abwertende Sprache in Raptexten siehe D9.
 - **Tags:** #TMK #IKK #FKK #SekI #SekII #Praxiswissen
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
 
 ## Haltung
 
@@ -42,6 +42,10 @@ Lieder, Musikvideos, Rap und Slam sind kurze, authentische und emotional wirksam
 - **Kreativ schreiben mit Gerüst:** Vor dem eigenen Rap oder Slam ein Muster untersuchen, Redemittel und Satzanfänge bereitstellen und Zeit für die Überarbeitung einplanen; der Auftrag "Schreibt einen Rap" allein überfordert. Ein Mini-Slam gelingt schon im 3. oder 4. Lernjahr: ungewöhnliche Fragen sammeln (*Est-ce que le silence peut faire du bruit ?*), Frageformen, Anaphern und Gegensätze üben, sechs bis zehn Zeilen schreiben, Pausen, Betonung und Tempo erproben und freiwillig vortragen oder aufnehmen.
 - **Frankophonie:** Lieder aus Belgien, Québec, der Schweiz oder afrikanischen Ländern nutzen, um Varietäten, Themen und Lebenswelten zu entdecken (siehe D5). Akzente, *français familier* und regionale Wörter sind Gegenstand des Verstehens, keine Fehler. Ein Lied zeigt eine Perspektive, kein Abbild eines Landes; Leitfrage: *Qu'est-ce que cette chanson nous apprend sur un point de vue particulier, et qu'est-ce qu'elle ne permet pas de généraliser ?*
 - **Rechte beachten:** Vorführen im Unterricht, Kopieren, Bereitstellen auf einer geschlossenen Lernplattform und Veröffentlichen sind rechtlich getrennte Vorgänge (§ 60a UrhG). Für Liedtexte und Noten gilt der Pauschalvertrag der Länder mit der VG Musikedition: Für den Unterricht dürfen Werke von höchstens sechs Seiten vollständig kopiert werden, von größeren Werken bis zu 15 Prozent und höchstens 20 Seiten, jeweils unverändert und mit Quellenangabe; Kopien für Chor oder Ensemble deckt der Vertrag nicht ([VG Musikedition](https://vg-musikedition.de/nutzer/vervielfaeltigungen/schulen)). Schülerproduktionen mit fremder Musik auf der Schulwebsite oder in sozialen Medien zu zeigen, deckt die Unterrichtserlaubnis nicht; bei Aufführungen in Schulveranstaltungen gegebenenfalls GEMA beachten. Im Zweifel bei Schulleitung oder Medienzentrum nachfragen.
+
+**Vom Wiedererkennen zur eigenen Äußerung**
+
+Zu einem für die Klasse verfügbaren Chanson wählt die Lehrkraft zwei wiederkehrende Wendungen. Die Lernenden markieren zunächst, wann sie eine Wendung hören, und wählen anschließend eine zum Kontext passende Paraphrase. Am Folgetag sprechen sie eine kurze Antwort an die erzählende Figur ein. Eine neue Situation, etwa ein verschobener Abschied, gibt Anlass, die Wendung mit verändertem Personenbezug zu verwenden. Die Rückmeldung trennt gehörte Form, verstandene Bedeutung und selbstständige Verwendung. Aus flüssigem Mitsingen allein lässt sich keiner dieser drei Schritte sicher ableiten.
 
 ## Best Practice Französisch
 
@@ -122,6 +126,8 @@ Lieder, Musikvideos, Rap und Slam sind kurze, authentische und emotional wirksam
 - **Entwicklung der Chanson-Didaktik:** Ein Forschungsüberblick zum FLE beschreibt den Weg vom Lied als sprachlichem und spielerischem Hilfsmittel und Zugang zu kulturellen Fakten hin zum Lied als Textsorte, die Lernende in einem handlungsorientierten Projekt selbst produzieren (Ben Boudjema 2021, mit Bezug auf Gourvennec 2017).
 - **Französisch:** Die Wirksamkeitsstudien stammen überwiegend aus Labor und Englischunterricht; mit Französisch als Zielsprache gibt es etwa die Laborstudie von Baills et al. (2021) und die Klassenstudie von Dolean (2016). Für den Französischunterricht liegen vor allem fachdidaktische Vorschläge vor, darunter ein Analyseraster, das Text, Musik und Klang sowie die visuelle Performance unterscheidet und aufeinander bezieht (Dufays 2022).
 - **Offen:** ob der Vorteil gesungener Wendungen auf Melodie, Rhythmus, häufige Wiederholung oder Aufmerksamkeit zurückgeht, wie stark Lieder über das Behalten von Wendungen hinaus das freie Sprechen fördern, ob Effekte über kurze Interventionen hinaus anhalten, ob Freude an Musik mit messbarem Kompetenzerwerb einhergeht und wie sich Slam-Projekte auf Schreibkompetenz und Sprechangst auswirken. Dafür fehlen robust angelegte Interventionsstudien (Hamilton et al. 2024), für Französisch als zweite Fremdsprache an deutschen Schulen insbesondere Vergleichsstudien.
+
+**Was lernt man beim wiederholten Hören?** [Pavia, Webb und Faez](https://eric.ed.gov/?id=EJ1228203) untersuchten beim Hören zweier englischsprachiger Lieder getrennt, ob Lernende Lautformen wiedererkennen, sie einer Bedeutung zuordnen und Wortverbindungen wiedererkennen. Dazu variierten sie die Zahl der Hördurchgänge. Alle drei Messungen lassen offen, welche Wendung Lernende Tage später in einer eigenen Äußerung einsetzen. Wer dieses Lernziel verfolgt, braucht eine zusätzliche produktive Probe.
 
 ## Querverweise
 

@@ -8,8 +8,10 @@ Diese Enzyklopädie bündelt für die Französisch-Fachleitung zentrale Themen d
 
 - **Aufbau:** Diese Datei erklärt Vorlage, Systematik und Tags. Jeder Bereich (A bis H) hat einen eigenen Ordner mit einer Datei je Eintrag.
 - **Kommunikationskonstellationen im Wandel.** Wie verändern sich die sprachlichen Anforderungen, wenn eine Gruppe zeitversetzt antwortet, vom Sprechen zum Schreiben wechselt oder ein neues Publikum hinzukommt? Der Eintrag zum Vergleich aller kommunikativen Kompetenzen enthält eine Lernaufgabe in drei Varianten und einen Beobachtungsbogen (siehe B6).
+- **Vertiefung mit Quellenprüfung, Dezember 2026.** Für alle 52 Artikel wurde je eine fachliche Frage nachrecherchiert. Die Rubrik „Forschungslage“ ordnet den Befund oder die fachliche Empfehlung ein. Unter „Handlungshinweise“ steht eine Anwendung für Unterricht, Fachseminar oder Beratung. Die Beispiele sind didaktische Vorschläge. Sie wurden für die Enzyklopädie formuliert und sind keine Wirksamkeitsnachweise.
 - **Bundesland:** Landesbezüge gelten für **Thüringen**: Lehrplan für das Gymnasium Französisch 2026 in der Erprobungsfassung, Thüringer Schulordnung und Vorbereitungsdienst nach ThürAZStPLVO. Sie stehen in jedem Eintrag unter Bezüge. Der Lehrplan tritt gestaffelt in Kraft (2026/27 für die Klassenstufen 6, 7, 11 und 12, danach jährlich für 8, 9 und 10 bis 2029/30); die Enzyklopädie legt ihn schon jetzt für alle Bereiche und Klassenstufen zugrunde. Abschnittsangaben beziehen sich, wo nicht anders vermerkt, auf Französisch als zweite Fremdsprache (Kapitel 3); die Kapitel zum bilingualen Zug und zur Oberstufe sind parallel aufgebaut. Was sich nicht am Originaltext prüfen ließ, etwa Abiturformate oder die neueste Lesefassung der ThürSchulO, ist mit *prüfen* gekennzeichnet.
 - **Bibliografie:** Quellen aus den Deep-Research-Berichten werden vor der Übernahme per Websuche geprüft. Was sich nicht bestätigen ließ, steht mit dem Vermerk "nicht verifiziert" da. Bei Entwürfen ist die Quellenprüfung im jeweiligen Eintrag ausgewiesen, sofern sie bereits erfolgt ist. Einträge mit dem Stand „Entwurf Claude mit eigener Recherche“ hat Claude ohne Deep-Research-Bericht selbst recherchiert; am Ende jedes dieser Einträge steht, welche Quellen einzeln geprüft wurden.
+- **Reichweite der Prüfung.** Ein bibliografischer Nachweis bestätigt die Angaben zum Werk. Für die inhaltliche Übertragbarkeit zählen auch Lernalter, Zielsprache, Aufgabenformat und die tatsächlich erhobene Leistung. Hinweise auf noch ungeklärte Quellen und auf die Thüringer Erprobungsfassung bleiben erhalten.
 - **Deep Research:** Ergebnisse aus ChatGPT werden pro Eintrag eingearbeitet. Der Status in der Systematik zeigt, wo das schon geschehen ist.
 - **Eigene Ergänzungen:** Direkt in der Datei auf GitHub ändern (auf der Website über „Auf GitHub bearbeiten“) oder Claude damit beauftragen. Gute Beispiele aus Unterrichtsbesuchen lassen sich unter "Best Practice" anhängen.
 
@@ -33,7 +35,7 @@ Jeder Eintrag hat dieselben elf Rubriken. Leere Rubriken bleiben stehen, damit L
 
 ## Systematik
 
-52 Einträge in acht Bereichen. Das Kürzel dient als Querverweis, der Status zeigt den Bearbeitungsstand.
+52 Einträge in acht Bereichen. Das Kürzel dient als Querverweis, der Status kennzeichnet die bisherige Einarbeitung von Rechercheberichten. Die Vertiefung vom Dezember 2026 ist zusätzlich im Stand jedes Artikels vermerkt.
 
 | Kürzel | Eintrag | Bereich | Status |
 | --- | --- | --- | --- |

@@ -18,7 +18,7 @@ Die Zweitspracherwerbsforschung untersucht, wie Menschen eine weitere Sprache le
 - **Begriffe:** acquisition d'une langue étrangère, interlangue, apprenant, input, interaction, négociation du sens, production, saisie, séquence développementale, stade de développement, transfert, interférence, fossilisation, connaissances implicites et explicites, procéduralisation, automatisation, séquences préfabriquées, aptitude aux langues, mémoire de travail, langue tierce (frz.); second language acquisition (SLA), instructed SLA, interlanguage, comprehensible input, negotiation of meaning, pushed output, noticing, developmental sequences, processability, teachability, skill acquisition, usage-based approaches, sociocultural theory, implicit and explicit knowledge, interface, crosslinguistic influence, L3 acquisition, formulaic sequences, language aptitude, working memory, age of onset (engl.)
 - **Abgrenzung:** Grammatikvermittlung siehe C2, Fehler und Korrektur siehe E2, Üben siehe E8, Interaktion im Unterrichtsgespräch siehe E4, Transfer und Sprachvergleich im Unterricht siehe A3, Unterrichtssprache siehe A4, Motivation siehe A5, Wortschatz siehe C1, Aussprache siehe C3, Rechtschreibung und schriftliche Kongruenz siehe C4, Diagnose siehe F2, Bewertung nach Bandbreite, Korrektheit und Flüssigkeit siehe F1 und F4.
 - **Tags:** #SekI #SekII #Planung #Beratung #Unterrichtsbesuch #FKK #SB #SLK #empirischGut #kontrovers
-- **Stand:** Entwurf Claude mit eigener Recherche (November 2026)
+- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
 
 ## Haltung
 
@@ -42,6 +42,18 @@ Die Zweitspracherwerbsforschung untersucht, wie Menschen eine weitere Sprache le
 - **Korrektheit realistisch erwarten und getrennt bewerten:** Bandbreite, Korrektheit und Flüssigkeit getrennt betrachten (Lehrplan, Abschnitt 7.1; siehe F1 und F4). Wer Neues wagt, macht oft mehr Fehler. Beim Überarbeiten schriftlicher Texte kann mehr Korrektheit erwartet werden als im spontanen Gespräch, weil dort Zeit bleibt, Regelwissen zu nutzen (siehe C2).
 - **Unterschiede zwischen Lernenden berücksichtigen:** Sprachlerneignung und Arbeitsgedächtnis hängen mit dem Lernerfolg zusammen (Li 2016; Linck et al. 2014), sind aber kein Urteil über Begabung. Das Arbeitsgedächtnis entlasten: kurze, gestufte Anweisungen, Wortspeicher, visuelle Stützen, Zeit zum Planen; mehr Beispiele und Wiederholungen für die, die sie brauchen (siehe E1).
 - **Alter und Vorerfahrung nutzen:** Ältere Lernende kommen beim expliziten Lernen schneller voran als jüngere; das ist ein Vorteil in der Oberstufe und bei neu einsetzendem Französisch (Muñoz 2006; siehe F4). Lernende, die Französisch aus der Grundschule, aus einem Austausch oder aus der Familie kennen, bringen anderes Wissen mit, oft mehr Verstehen und feste Wendungen als Regelwissen.
+
+**Ist eine Form schon produktiv verfügbar?**
+
+Eine Lernerin schreibt [Je ne sais pas.]{fr}, sagt im improvisierten Gespräch [Je sais pas.]{fr} und setzt in einer neuen Aussage die Negation falsch. Aus diesen drei Belegen lässt sich noch nicht erkennen, wie frei sie die Struktur bildet. Drei kurze Anlässe unterscheiden die Hypothesen.
+
+| Anlass | Was der Vergleich klären kann |
+| --- | --- |
+| Ein Freund fragt, ob sie den Weg kennt. | Ist die vertraute Wendung ohne Planung abrufbar? |
+| Sie erklärt, dass ihre Schwester heute nicht kommt. | Kann sie Subjekt und Verb austauschen und die Verneinung selbst bilden? |
+| Sie überarbeitet dieselbe Auskunft für das Schulbüro. | Kann sie die schriftliche Form an den Anlass anpassen und den Unterschied erklären? |
+
+Erst weitere Äußerungen mit einem neuen Verb zeigen, ob die Form über die feste Wendung hinaus stabil ist. Der Wegfall von [ne]{fr} allein erlaubt keine Diagnose eines Erwerbsrückstands.
 
 ## Best Practice Französisch
 
@@ -105,6 +117,8 @@ Die Zweitspracherwerbsforschung untersucht, wie Menschen eine weitere Sprache le
 - **Individuelle Unterschiede:** Eine Meta-Analyse über 66 Studien mit 13 035 Lernenden fand vollständige Sprachlerneignungstests als starken Prädiktor allgemeiner Sprachkompetenz, für Wortschatzlernen und Schreiben dagegen nur als schwachen; Eignung unterscheidet sich von Motivation, hängt negativ mit Angst zusammen und überschneidet sich teilweise mit Intelligenz (Li 2016). Das Arbeitsgedächtnis hängt mit Verarbeitung und Kompetenz in der Fremdsprache zusammen (ρ = 0,255 über 79 Stichproben mit 3 707 Personen), am stärksten bei Maßen der exekutiven Kontrolle (Linck et al. 2014).
 - **Transfer beim Erwerb einer dritten Sprache:** Bei Lernenden des Schwedischen oder Niederländischen als dritter Sprache wurde die Stellung der Verneinung eher aus der zweiten als aus der Erstsprache übertragen (Bardel & Falk 2007). Nach dem Modell typologischer Vorrangigkeit überträgt sich zu Beginn vor allem die Sprache, die der neuen typologisch am nächsten steht (Rothman 2011). Welche Faktoren bei deutschsprachigen Lernenden mit Englisch als erster Fremdsprache im Französischen überwiegen, ist wenig untersucht.
 - **Offen:** Längsschnittstudien zu Erwerbsverläufen deutschsprachiger Schülerinnen und Schüler im Französischen fehlen weitgehend; die Stufenmodelle stammen aus Studien mit Erwachsenen und anderen Erstsprachen. Offen ist auch, wie viel außerschulischer Kontakt mit Französisch über Medien und Austausch die geringe Unterrichtszeit ausgleicht, wie sich KI-Werkzeuge auf Erwerbsprozesse auswirken und welche Abfolge von Bewusstmachung und Üben bei welchen Strukturen am besten wirkt.
+
+**Regelwissen, Variation und tatsächlicher Gebrauch.** Eine [Untersuchung zur französischen Verneinung](https://doi.org/10.1093/applin/amr048) verbindet Erklärungen zur Verwendung von [ne]{fr}, die Analyse unterschiedlicher Texte und Chatprotokolle aus Kleingruppen. Studierende im zweiten Französischjahr an einer US-Universität entwickelten zunehmend bewusste Kontrolle über die Varianten. Das Design regt an, Urteile und Sprachgebrauch getrennt zu beobachten. Für die zeitliche Abfolge bei jüngeren Lernenden ist die Studie kein Stufenplan.
 
 ## Querverweise
 

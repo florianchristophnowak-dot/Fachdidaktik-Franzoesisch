@@ -18,7 +18,7 @@ Mehrsprachigkeitsdidaktik nutzt die Sprachen, die Lernende schon mitbringen, sys
 - **Begriffe:** didactique du plurilinguisme, compétence plurilingue et pluriculturelle, répertoire plurilingue, langue tertiaire, intercompréhension, éveil aux langues, didactique intégrée des langues, approches plurielles, faux amis (frz.); plurilingual pedagogy, third language acquisition, crosslinguistic transfer, language awareness, metalinguistic awareness, pedagogical translanguaging, pluralistic approaches, cognates (engl.)
 - **Abgrenzung:** Wann im Unterricht welche Sprache gesprochen wird, siehe A4; Sachfachunterricht auf Französisch siehe A6.
 - **Tags:** #Planung #SekI #SekII #SB #SLK #empirischGut
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
 
 ## Haltung
 
@@ -60,6 +60,12 @@ Mehrsprachigkeitsdidaktik nutzt die Sprachen, die Lernende schon mitbringen, sys
 **Mehrsprachige Spuren in einem Austausch nutzen**
 
 Auf einer Seite steht [Location de vélos]{fr}. Ein englischsprachiger Kommentar fragt nach dem Standort. Die französische Antwort nennt [8 € par heure]{fr}. Welche Deutung von [location]{fr} passt zum Preis? Die Lernenden prüfen ihre erste Vermutung anhand der drei Beiträge. Sie können freiwillig weitere Sprachen zum Vergleich heranziehen. Im letzten Schritt erklären sie dem Gast, was man dort tun kann und welche Information zur Adresse noch fehlt. Der Wechsel der Sprache erzeugt hier zugleich eine Verstehenshilfe und eine mögliche Fehlspur (siehe B6).
+
+**Eine Transferhypothese ausprobieren und begründet verwerfen**
+
+Die Lehrkraft gibt [J’attends le bus.]{fr} und [I attend a French class.]{en} vor. Die Lernenden notieren zuerst, was die ähnliche Form nahelegt. Anschließend lesen sie [Le bus a vingt minutes de retard.]{fr} und begründen, welche Deutung nun trägt. Schließlich formulieren sie [J’attends ma sœur.]{fr} oder [Je suis un cours de français.]{fr} für eine neue Situation.
+
+Im Protokoll stehen drei getrennte Leistungen. Die Person entdeckt eine Ähnlichkeit, überprüft ihre Vermutung an einem unabhängigen Hinweis und nutzt die revidierte Bedeutung später selbst. Wer Englisch nicht als Vergleichssprache nutzen möchte, beginnt mit einem Bild der Haltestelle oder mit einer anderen vertrauten Sprache.
 
 ## Best Practice Französisch
 
@@ -140,9 +146,10 @@ Auf einer Seite steht [Location de vélos]{fr}. Ein englischsprachiger Kommentar
 - **Kein Automatismus:** Lebensweltliche Mehrsprachigkeit bringt beim Fremdsprachenlernen nicht von selbst Vorteile. Wie viel sie nützt, hängt unter anderem von den Kompetenzen in Herkunfts- und Mehrheitssprache ab (Hopp et al. 2019). Das spricht dafür, vorhandene Sprachen im Unterricht gezielt zu aktivieren, statt auf Vorteile zu warten.
 - **Tempus und Aspekt:** Studien zum Spanischen als Tertiärsprache deuten darauf hin, dass vorgelernte Sprachen beim Erwerb des Aspekts mitwirken. Wie stark, hängt von struktureller Ähnlichkeit, explizitem Wissen über die Vorsprache und dem allgemeinen Niveau in der neuen Sprache ab (Eibensteiner 2023). Für die Brücke vom Englischen zu *imparfait* und *passé composé* heißt das: bewusst bauen und ihre Grenzen zeigen.
 - **Implementationslücke:** Lehrkräfte bewerten Mehrsprachigkeit positiv, setzen sie aber selten systematisch um und nutzen vor allem Sprachen, die sie selbst können (Bredthauer 2018). Häufig genannte Hürden sind Zeitdruck, einsprachige Prüfungsformate, fehlende Materialien und Unsicherheit gegenüber Sprachen, die die Lehrkraft nicht spricht. Sprachvergleiche lassen sich gezielt als multilinguales Scaffolding einsetzen (Bredthauer 2019).
-- **Meta-Analyse:** Eine Meta-Analyse von 24 Studien fand Vorteile mehrsprachiger gegenüber einsprachigen Ansätzen, besonders bei Anfängern (Zhang & Brown 2026, *nicht verifiziert*).
 - **Kontrovers:** Wie weit soll man Einzelsprachen theoretisch auflösen? Weitreichende Translanguaging-Positionen verstehen benannte Sprachen vor allem als soziale Konstrukte (vgl. García & Li Wei 2014). *Pedagogical translanguaging* und integrierte Sprachendidaktik halten an Einzelsprachen als Lernzielen fest (Cenoz & Gorter 2021); ein Sammelband bringt die Traditionen von *compétence plurilingue*, Translanguaging und Tertiärsprachendidaktik miteinander ins Gespräch (Dietrich-Grappin et al. 2025). Für den Unterricht trägt eine pragmatische Position: ein integriertes Repertoire und zugleich bewusst wahrgenommene Unterschiede. Umstritten ist auch, wie viel Zeit andere Sprachen bei drei bis vier Wochenstunden bekommen dürfen, ohne Input und Output im Französischen zu schmälern (siehe A4).
 - **Offen:** optimale Dosierung, Langzeiteffekte auf produktive Französischkompetenz (große Längsschnittstudien zu Französisch als Tertiärsprache fehlen), Bewertung plurilingualer Kompetenz bei weitgehend einsprachigen Abschlussprüfungen und die Verankerung in der Lehrkräftebildung, für die das ECML einen Referenzrahmen zu Kompetenzen für plurale Ansätze entwickelt hat.
+
+**Zwei verschiedene Fragen zur Wirksamkeit.** Zhang und Brown (2026) werteten 24 Studien mit 30 Stichproben und insgesamt 2.138 Lernenden aus. Der gewichtete Unterschied zwischen mehrsprachig und einsprachig unterrichteten Gruppen betrug d = 0,49. Der deutlich größere Wert von d = 1,63 bezeichnet Veränderungen innerhalb von Gruppen. Darin können auch Übung, Zeit und allgemeiner Unterricht stecken. Die Befunde fielen unter anderem im Anfangsbereich günstig aus. Wie viel Deutsch in einer bestimmten Französischstunde hilfreich ist, lässt sich aus dieser Gegenüberstellung nicht ableiten. Für die konkrete Aufgabengestaltung bietet das Franzimo-Manual von Göbel und Schmelter (2025) schulnahe Beispiele.
 
 ## Querverweise
 
@@ -166,7 +173,7 @@ A1 Kompetenzorientierung, A4 Einsprachigkeit und Sprachwahl, A5 Motivation und L
 - Bredthauer, S. (2019). Sprachvergleiche als multilinguale Scaffolding-Strategie. *Zeitschrift für Interkulturellen Fremdsprachenunterricht, 24*(1), 127–143. [Volltext](https://tuprints.ulb.tu-darmstadt.de/13093/1/zif-3179-bredthauer.pdf)
 - Fäcke, C. & Meißner, F.-J. (Hrsg.) (2019). *Handbuch Mehrsprachigkeits- und Mehrkulturalitätsdidaktik.* Narr.
 - Hopp, H., Vogelbacher, M., Kieseier, T. & Thoma, D. (2019). Bilingual advantages in early foreign language learning: Effects of the minority and the majority language. *Learning and Instruction, 61*, 99–110. [Eintrag im Repositorium](https://madoc.bib.uni-mannheim.de/48597/)
-- García García, M., Prinz, M. & Reimann, D. (Hrsg.) (2020). *Mehrsprachigkeit im Unterricht der romanischen Sprachen.* Narr. *(nicht verifiziert)*
+- García García, M., Prinz, M. & Reimann, D. (Hrsg.) (2020). [Mehrsprachigkeit im Unterricht der romanischen Sprachen](https://www.fachportal-paedagogik.de/literatur/vollanzeige.html?FId=3472804). Narr Francke Attempto.
 - Bonacina-Pugh, F., da Costa Cabral, I. & Huang, J. (2021). Translanguaging in education. *Language Teaching, 54*(4), 439–471.
 - Cenoz, J. & Gorter, D. (2021). *Pedagogical translanguaging.* Cambridge University Press. [doi.org/10.1017/9781009029384](https://doi.org/10.1017/9781009029384)
 - Hopp, H. & Thoma, D. (2021). Effects of plurilingual teaching on grammatical development in early foreign-language learning. *The Modern Language Journal, 105*(2), 464–483. https://doi.org/10.1111/modl.12709
@@ -175,11 +182,11 @@ A1 Kompetenzorientierung, A4 Einsprachigkeit und Sprachwahl, A5 Motivation und L
 - Eibensteiner, L. (2023). L3 acquisition of aspect: The influence of structural similarity, analytic L2 and general L3 proficiency. *International Review of Applied Linguistics in Language Teaching, 61*(4).
 - Göbel, K., Schmelter, L., Neuber, K. & Struck, L. (2024). Appreciation of multilingual teaching activities by secondary school students in Germany. *Journal of Multilingual and Multicultural Development.* https://doi.org/10.1080/01434632.2024.2355273
 - Dietrich-Grappin, S., Castellotti, V., Hufeisen, B. & Li, W. (Hrsg.) (2025). *Compétence plurilingue / Translanguaging / Tertiärsprachendidaktik.* Peter Lang.
-- Zhang, M. & Brown, A. (2026). The effectiveness of multilingual versus monolingual approaches to L2 teaching and learning: A meta-analysis. *Language Teaching Research.* *(nicht verifiziert)*
+- Zhang, M. & Brown, A. (2026). [The effectiveness of multilingual versus monolingual approaches to L2 teaching and learning](https://doi.org/10.1177/13621688261455050). *Language Teaching Research*.
 
 **Praxis und Online**
 
-- Göbel, K. & Schmelter, L. (2025). *Franzimo – Aufgabenmanual für Lehrpersonen.* Universität Duisburg-Essen. Projektseite: [Sprachtransferunterstützung](https://www.uni-due.de/unterrichtsentwicklung/sprachtransferunterstuetzung.php) *(Manual-DOI nicht verifiziert)*
+- Göbel, K. & Schmelter, L. (2025). [Franzimo. Französisch als 2. Fremdsprache. Interkulturell und mehrsprachigkeitsorientiert. Aufgabenmanual für Lehrpersonen](https://doi.org/10.17185/duepublico/83422). Universität Duisburg-Essen.
 - [CARAP/FREPA-Deskriptoren und Materialien](https://carap.ecml.at/) (ECML)
 - Europarat: [Plurilingualism in the classroom](https://www.coe.int/en/web/common-european-framework-reference-languages/plurilingualism-in-the-classroom)
 - [EuroCom an der Universität des Saarlandes](https://www.uni-saarland.de/lehrstuhl/polzin-haumann/forschung-und-transfer/eurocom.html): Informationen zur Interkomprehension mit den sieben Sieben.

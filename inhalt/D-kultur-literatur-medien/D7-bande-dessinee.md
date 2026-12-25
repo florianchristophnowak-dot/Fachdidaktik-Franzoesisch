@@ -15,7 +15,7 @@ Die *bande dessinée* gilt in der frankophonen Welt als eigene Kunstform, als *n
 - **Begriffe:** bande dessinée, BD, neuvième art, planche, case, vignette, bulle, phylactère, récitatif, onomatopée, gouttière, album, roman graphique, manga, webtoon, scénariste, dessinateur (frz.); comics, graphic novel, panel, speech balloon, gutter, multimodal literacy (engl.)
 - **Abgrenzung:** BD als Literatur und Ganzschrift siehe D2, Bild- und Filmsprache siehe D3, Schreiben siehe B4, digitale Werkzeuge siehe G1.
 - **Tags:** #TMK #FKK #IKK #SekI #SekII #Praxiswissen
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
 
 ## Haltung
 
@@ -39,6 +39,10 @@ Die *bande dessinée* gilt in der frankophonen Welt als eigene Kunstform, als *n
 - **Frankophone Vielfalt:** BD aus Belgien, der Schweiz, Québec und afrikanischen Ländern einbeziehen (siehe D5).
 - **Anlässe nutzen:** das Projekt *Francomics* (Wettbewerb für die Klassen 7 bis 10, im Schuljahr 2026/27 als *année des ressources* mit drei frei zugänglichen Online-Comics und Arbeitsblättern) und das Festival in Angoulême im Januar als Anlass für aktuelle Titel.
 - **Rechte beachten:** Für Kopien und Uploads von BD-Seiten gelten die Regeln von § 60a UrhG; im Zweifel bei Schulleitung oder Medienzentrum nachfragen.
+
+**Wann scheitert die Pointe schon am Leseweg?**
+
+Eine selbst gezeichnete Seite zeigt links zwei kleine Bilder übereinander und rechts ein hohes Bild. Zunächst werden nur die Rahmen gezeigt. Die Lernenden zeichnen ihren Leseweg ein. Danach öffnen sie die Seite mit Sprechblasen und begründen die Reihenfolge anhand einer Frage und der dazugehörigen Antwort. Zuletzt erscheint dieselbe Folge als senkrecht zu scrollende Bilderreihe. [À quel moment comprend-on la réponse ?]{fr} Wenn die Pointe erst in der zweiten Fassung gelingt, überprüft die Lehrkraft den Leseweg, bevor sie zusätzliche Vokabelhilfen anbietet.
 
 ## Best Practice Französisch
 
@@ -119,6 +123,8 @@ Die *bande dessinée* gilt in der frankophonen Welt als eigene Kunstform, als *n
 - **Fachdidaktische Tradition:** Seit den 1990er-Jahren liegen viele Unterrichtsvorschläge vor, etwa die Themenhefte von *Der fremdsprachliche Unterricht Französisch* (1996, 2005, 2009). Bände der Englischdidaktik zu Comics und Graphic Novels bieten übertragbare Ansätze (Elsner, Helff & Viebrock 2013; Ludwig & Pointner 2013).
 - **Theorie:** McCloud (1993) und Groensteen (1999) beschreiben, wie Comics durch Bildfolge, den Raum zwischen den Bildern und das Zusammenspiel von Bild und Text Bedeutung erzeugen, und liefern die Begriffe für die Analyse. Eine deutschsprachige Einführung bieten Abel und Klein (2016); Lacelle, Boutin und Lebrun (2017) liefern begriffliche und didaktische Werkzeuge zur *littératie médiatique multimodale* im digitalen Kontext.
 - **Offen:** ob BD das Leseverstehen bei gleicher Zeit und gleichen Aufgaben stärker fördern als vergleichbare Prosatexte, wem die Bilder helfen und wen sie zusätzlich belasten, wie sich authentische, didaktisierte und wortlose Comics unterscheiden, ob eigene Comics Schreiben und Sprechen stärker fördern als andere kreative Aufgaben und wie sich multimodale Leistungen verlässlich bewerten lassen. Kontrollierte Studien zu Französisch als zweiter Fremdsprache an deutschen Gymnasien fehlen weitgehend; positive Einstellungen sind noch kein Beleg für Lernzuwachs.
+
+**Seitenarchitektur als Leseanforderung.** [Cohn (2013)](https://doi.org/10.3389/fpsyg.2013.00186) ließ leere Panels in unterschiedlichen Seitenanordnungen nummerieren. Die Gruppierung der Bildfelder konnte den erwarteten Leseweg von links nach rechts und von oben nach unten verändern. Gerade das Ausblenden der sprachlichen und bildlichen Inhalte macht den Einfluss der Anordnung untersuchbar. Wie Leserinnen und Leser eine konkrete französische Pointe deuten, wurde damit nicht erhoben.
 
 ## Querverweise
 

@@ -15,7 +15,7 @@ Motivation ist kein festes Merkmal ("die Klasse ist unmotiviert"), sondern ein v
 - **Begriffe:** motivation, dynamique motivationnelle, autonomie de l'apprenant, autonomisation, accompagnement, stratégies d'apprentissage, Portfolio européen des langues, carnet de bord (frz.); L2 motivation, L2 Motivational Self System, self-determination theory, learner autonomy, self-regulated learning, language learning strategies, languages other than English, ELP (engl.)
 - **Abgrenzung:** Lernstrategien dienen dem Aufbau und Behalten von Sprache, etwa Wortschatz vernetzen oder das eigene Verstehen überwachen. Kommunikationsstrategien wie Umschreiben oder Nachfragen sichern das Gespräch trotz Lücken (siehe C5). Neuere Ansätze verstehen Strategien als flexible Werkzeuge der Selbstregulation, kognitiv, affektiv, motivational und sozial (Oxford 2017).
 - **Tags:** #Beratung #Unterrichtsbesuch #SLK #SekI #SekII
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
 
 ## Haltung
 
@@ -53,6 +53,12 @@ Motivation ist kein festes Merkmal ("die Klasse ist unmotiviert"), sondern ein v
 - Außerschulisches Französisch (Serien, Musik, soziale Medien, Nachrichten-Apps) in einem *carnet de bord* aufgreifen und würdigen, ohne es zu verschulen.
 - Abiturvorbereitung mit Strategietransparenz statt bloßem Formattraining: Umgang mit Sprechangst in mündlichen Prüfungen (vgl. Engelen 2025), Überarbeitung mit einer *grille de relecture* nach dem eigenen Fehlerprofil, digitale Wörterbücher und KI als Lern- statt Vermeidungswerkzeug (siehe G2).
 - Portfolio schlank halten: wenige Produkte, aus denen eine Lernentscheidung hervorgeht.
+
+**Wahlmöglichkeiten mit persönlicher Bedeutung verbinden**
+
+Zu Beginn einer Reihe im dritten Lernjahr ergänzen alle privat [J’aimerais pouvoir … parce que …]{fr} Zur Auswahl stehen etwa eine Frage im Austauschgespräch wieder aufnehmen oder beim Hören eines Interviews trotz einer Lücke weiterkommen. Jede Person hält eine konkrete Ausgangsleistung fest und wählt eine Übungsform. Nach zwei Wochen bearbeitet sie eine vergleichbare Aufgabe und zeigt an einer Stelle, was nun gelingt.
+
+Im Beratungsgespräch unterscheiden, ob die Person über das Thema, das Anspruchsniveau oder den Lernweg entschieden hat. Wer die Übung der Lehrkraft übernimmt, kann dies selbstbestimmt tun. Die Begründung der Wahl und ein eigener Vorschlag für den nächsten Schritt sind aussagekräftiger als die Zahl der angebotenen Produkte.
 
 ## Best Practice Französisch
 
@@ -131,7 +137,7 @@ Motivation ist kein festes Merkmal ("die Klasse ist unmotiviert"), sondern ein v
 
 ## Forschungslage
 
-- **Belegungszahlen:** 2021/22 lernten 15,3 Prozent der Schülerinnen und Schüler Französisch, ein Tiefstand (2009/10: 19,1 Prozent). Der Rückgang lässt sich nicht allein mit Motivation erklären; Schulangebot und Wahlstrukturen spielen mit.
+- **Belegungszahlen.** Die häufig zitierten 15,3 Prozent beziehen sich auf das Schuljahr 2021/22. Für einen Zeitvergleich in [Destatis, Tabelle 21111-0006](https://genesis.destatis.de/datenbank/online/table/21111-0006/table-toolbar) dieselbe Schulart und dieselbe Grundgesamtheit wählen. Absolute Belegungen, Anteile an allen Lernenden und Fortführungsquoten einer Kohorte beantworten unterschiedliche Fragen. Das Sprachenangebot begrenzt die Wahlmöglichkeiten (siehe H5).
 - **Abwahl:** ältere Befunde nennen Noten, wahrgenommene Schwierigkeit und Unterrichtsgestaltung. Grein (2022) zeigt, dass die subjektive Bedeutung des Französischen für die Fachwahl wichtiger ist als Genderstereotype. Fritz (2020) rekonstruiert das Unterrichtserleben am Ende der Sek I.
 - **Englisch und die anderen Sprachen:** Motivationsmodelle sind auf das globale Englisch zugeschnitten; für andere Sprachen fehlt oft der äußere Druck, ein eigenes Zukunftsbild muss erst entstehen (Dörnyei & Al-Hoorie 2017). Jugendliche in Bulgarien, Deutschland, den Niederlanden und Spanien bewerten Englisch günstiger als andere europäische Sprachen (Busse 2017). Eine Schweizer Studie verfolgt, wie sich die Motivation für Französisch und Englisch am Übergang in die Sekundarstufe I entwickelt (Brühwiler & Le Pape Racine 2017).
 - **L2MSS:** Eine Meta-Analyse von 32 Studien mit 39 Stichproben (N = 32.078) fand deutliche Zusammenhänge mit der Anstrengungsbereitschaft (Ideal L2 Self r = .61, L2 Learning Experience r = .41, Ought-to L2 Self r = .38), aber nur schwache mit gemessener Leistung (r = .20, .17 und −.05) (Al-Hoorie 2018). Ob die gängigen Fragebögen messen, was sie sollen, ist umstritten: Al-Hoorie, Hiver & In'nami (2024) sprechen von einer Validierungskrise, die Debatte geht in derselben Zeitschrift weiter.
@@ -140,6 +146,8 @@ Motivation ist kein festes Merkmal ("die Klasse ist unmotiviert"), sondern ein v
 - **Portfolio:** Nach Little (2022a) blieb das Europäische Sprachenportfolio auf Systemebene hinter den Erwartungen zurück, auch weil Prüfungs- und Kontrollkulturen echter Autonomisierung entgegenstehen. Brinkmann (2025) untersucht Portfolioarbeit im gymnasialen Französischunterricht.
 - **Kontrovers:** Kritisch diskutiert wird, ob Autonomie in der Schule auf effizientes Selbstmanagement verkürzt wird, statt Mündigkeit und Mitbestimmung zu fördern.
 - **Offen:** Motivationsmodelle stammen überwiegend aus dem Englischunterricht und sind nur bedingt übertragbar (Dörnyei & Al-Hoorie 2017). Autonomieforschung hat ein Definitions- und Messproblem (Chong & Reinders 2025). Zu Französisch als zweiter Fremdsprache in Deutschland gibt es wenig spezifische Evidenz, etwa dazu, was die Motivation am Übergang in die Oberstufe stabilisiert. Offen ist auch, ob KI-Werkzeuge Autonomie fördern oder zum Auslagern verleiten und wie sich informelle digitale Kontakte mit dem Französischen einbinden lassen, ohne ihren Reiz zu verschulen.
+
+**Wer ein Ziel übernimmt, kann dafür äußere Gründe haben.** Eine [mehrstufige Metaanalyse zur Sprachlernmotivation](https://doi.org/10.1017/S0272263126101958) trennt Freude an der Tätigkeit von unterschiedlichen Formen extrinsischer Motivation. Auch ein persönlich als wichtig anerkanntes Ziel hing positiv mit der Leistung zusammen. Für rein äußeren Druck war der Zusammenhang nahe null. Die Korrelationen belegen keine Wirkung einer einzelnen Wahlaufgabe. Aus einer Anmeldung oder Abwahl allein lässt sich der Beweggrund ebenfalls nicht ablesen.
 
 ## Querverweise
 
@@ -167,7 +175,7 @@ A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und S
 - Fritz, J. (2020). *Fremdsprachenunterricht aus Schülersicht. Unterrichtserleben von Französisch- und Spanischlernenden am Ende der Sekundarstufe I.* Narr.
 - Ryan, R. M. & Deci, E. L. (2020). Intrinsic and extrinsic motivation from a self-determination theory perspective: Definitions, theory, practices, and future directions. *Contemporary Educational Psychology, 61*, 101860. [doi.org/10.1016/j.cedpsych.2020.101860](https://doi.org/10.1016/j.cedpsych.2020.101860)
 - Grein, M. (2022). *Fachwahl Französisch und Gender.* Peter Lang.
-- Lemoine Bresson, V. (2022). Autonomie et interculturel en contexte scolaire. *Recherches en didactique des langues et des cultures, 19*(2). *(nicht verifiziert)*
+- Lemoine Bresson, V. (2022). [Autonomie et interculturel en contexte scolaire](https://doi.org/10.4000/rdlc.11023). *Recherches en didactique des langues et des cultures, 19*(2).
 - Little, D. (2022a). Autonomy, autonomisation and the Council of Europe: The interdependence of pedagogy and politics. *Recherches en didactique des langues et des cultures.*
 - Little, D. (2022b). Language learner autonomy: Rethinking language teaching. *Language Teaching, 55*(1), 64–73.
 - Al-Hoorie, A. H., Hiver, P. & In'nami, Y. (2024). The validation crisis in the L2 motivational self system tradition. *Studies in Second Language Acquisition.* [Artikelseite](https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/validation-crisis-in-the-l2-motivational-self-system-tradition/B3C44AE6CCAB93C1C68605A5BFBBF34C)

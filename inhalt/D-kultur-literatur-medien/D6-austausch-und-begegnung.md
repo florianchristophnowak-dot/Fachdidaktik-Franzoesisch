@@ -16,7 +16,7 @@ Austausch und Begegnung machen Französisch zur Sprache echter Beziehungen. Die 
 - **Begriffe:** échange scolaire, échange réciproque, appariement, jumelage, correspondant(e), famille d'accueil, séjour linguistique, rencontre, rencontre en tiers-lieu, animation linguistique, tandem (réciprocité, autonomie), échange virtuel, télécollaboration, mobilité hybride (frz.); virtual exchange, telecollaboration, blended mobility, study abroad, intercultural learning, tandem language learning (engl.)
 - **Abgrenzung:** Interkulturelle Kompetenz als Ziel siehe D1, Frankophonie außerhalb Frankreichs siehe D5, digitale Werkzeuge siehe G1, Werbung für das Fach bei der Sprachenwahl siehe H5, Projektarbeit allgemein siehe E10.
 - **Tags:** #IKK #FKK #SekI #SekII #Fachseminar #Praxiswissen
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
 
 ## Haltung
 
@@ -46,6 +46,10 @@ Austausch und Begegnung machen Französisch zur Sprache echter Beziehungen. Die 
 - **Begegnung im Klassenzimmer:** FranceMobil bringt französische Lektorinnen und Lektoren kostenlos für eine Animationsstunde von 45 bis 90 Minuten in die Schule, präsent oder online. Der Besuch eignet sich als Einstieg ins Französische oder als Auftakt zu einem Austausch; in der Nachbereitung die positive Erfahrung in konkrete Lernziele überführen, statt sie als einzelnes Erlebnis stehen zu lassen.
 - **Auch Lehrkräfte reisen:** Der PAD vermittelt Hospitationen in Frankreich (ein bis drei Wochen) und Fremdsprachenassistenzen, das DFJW fördert Praktika angehender Lehrkräfte. Im Fachseminar lohnt der Hinweis auf diese Wege.
 - **Den Übergang vom Videotreffen zur Gruppenentscheidung planen.** Eine Hälfte der Partnerklasse kann erst später teilnehmen. Die erste Gruppe hält nach der Videokonferenz auf Französisch fest, was beschlossen und was nur vorgeschlagen wurde. Die zweite prüft eine offene Frage und ergänzt eine Bedingung, die dem ersten Team unbekannt war. Beim nächsten Treffen beginnt die erste Gruppe mit [On a changé notre proposition parce que vous avez signalé que…]{fr} Auf dem gemeinsamen Plan ist erkennbar, welchen Einfluss die zeitversetzte Beteiligung hatte (siehe B6).
+
+**Wer darf für wen sprechen?**
+
+Beide Partnerschulen sammeln je zwei unterschiedliche Stimmen zum Mittagessen an ihrer Schule. In gemischten Teams wählt eine Person ein Zitat aus, eine zweite prüft dessen Reichweite, eine dritte formuliert die Bildunterschrift. Beim zweiten Beitrag wechseln die Rollen. Vor Veröffentlichung in der gemeinsamen Kursumgebung prüft die zitierte Person die Formulierung. [Dans notre classe, deux élèves disent que…]{fr} lässt Raum für Widerspruch. Für die Nachbesprechung je eine Stelle sichern, an der jemand eine Zuschreibung korrigiert hat, und die daraufhin geänderte Fassung zeigen.
 
 ## Best Practice Französisch
 
@@ -129,6 +133,8 @@ Austausch und Begegnung machen Französisch zur Sprache echter Beziehungen. Die 
 - **Telekollaboration mit Literatur:** Studierende in Montréal (Französisch als Zweitsprache) und Adelaide (Französisch als Fremdsprache) lasen gemeinsam Migrationsliteratur, schrieben autobiografische Texte und tauschten sich online aus; die gemeinsamen Aktivitäten erwiesen sich als ergiebig für Selbstausdruck und interkulturellen Austausch (Deraïche & Maizonniaux 2018).
 - **Auslandsaufenthalte:** Lernende mit viel Kontakt zu Sprecherinnen und Sprechern des Französischen verwenden informelle Formen häufiger als Lernende, die nur im Unterricht lernen (Dewaele 2004, siehe D5). Kinginger (2009) bündelt die Forschung zu Sprachlernen im Ausland kritisch und betrachtet neben Sprachergebnissen auch Erfahrungen und Identität der Lernenden in Unterricht, Gastfamilie und Alltag.
 - **Offen:** wie stark kurze Schulaustausche die Sprachkompetenz messbar verbessern, welche Verbindung aus Vorbereitung, Begegnung vor Ort und digitaler Nachbereitung am besten wirkt, wie sich Gastfamilie und Drittort unterscheiden und was sprachlich schwächeren oder zurückhaltenden Jugendlichen hilft, gleichberechtigt teilzunehmen. Studien zu deutsch-französischen Schulaustauschen sind oft Evaluationen einzelner Programme mit Selbstauskünften; randomisierte oder langfristig kontrollierte Studien fehlen weitgehend. Zudem messen Selbstauskünfte, Fragebögen, Situationstests und Interaktionsanalysen Verschiedenes: Mehr Selbstvertrauen ist noch kein Nachweis angemesseneren Handelns.
+
+**Rollen im virtuellen Austausch.** [Helm (2024)](https://www.cambridge.org/core/elements/abs/intercultural-communication-in-virtual-exchange/4E5C6BE1D80935FFA7573AB43CD75458) untersucht, wie die Gestaltung des Austauschs kulturelle Zugehörigkeit überhaupt erst zum Thema macht und welche Machtverhältnisse dabei entstehen. Schon eine Frage wie „Wie macht man das bei euch in Frankreich?“ kann eine Person in die Rolle der nationalen Auskunftsstelle drängen. Das ist eine Perspektive für die Aufgabenanalyse. Eine positive Wirkung des bloßen Kontakts folgt daraus nicht.
 
 ## Querverweise
 

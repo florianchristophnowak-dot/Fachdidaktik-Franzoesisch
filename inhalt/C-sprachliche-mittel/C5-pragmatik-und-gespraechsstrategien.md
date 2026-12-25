@@ -18,7 +18,7 @@ Pragmatik fragt, wie man mit Sprache handelt und wie Äußerungen in einer Situa
 - **Begriffe:** pragmatique, compétence pragmatique, compétence sociolinguistique, acte de langage, politesse, face, acte menaçant, adoucisseur, conditionnel de politesse, tutoiement, vouvoiement, formules de politesse, salutations, marqueurs discursifs, régulateurs, tour de parole, stratégies de communication, stratégies de compensation, reformulation, autocorrection, registre (frz.); pragmatics, pragmatic competence, sociolinguistic competence, speech act, politeness, face-threatening act, mitigation, address forms, discourse markers, backchannels, turn-taking, communication strategies, compensation strategies, circumlocution, self-repair, pragmatic failure, pragmatic awareness, instructed pragmatics (engl.)
 - **Abgrenzung:** Sprechen allgemein siehe B3, Register und regionale Varietäten siehe D5, interkulturelle Kompetenz siehe D1, E-Mail und Brief als Textsorten siehe B4, Austausch als Anwendungsfeld siehe D6, Rollenspiel und Szene siehe E9, Interaktion im Unterrichtsgespräch siehe E4, Spracherwerb allgemein siehe A7.
 - **Tags:** #Anfangsunterricht #SekI #SekII #FKK #IKK #SB #Planung #Unterrichtsbesuch #empirischGut #Praxiswissen
-- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
+- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
 
 ## Haltung
 
@@ -41,6 +41,10 @@ Pragmatik fragt, wie man mit Sprache handelt und wie Äußerungen in einer Situa
 - **Vergleichen statt belehren:** Wie bittet, dankt oder lehnt man auf Deutsch, Englisch oder in der Familiensprache ab? Was wäre in dieser Situation unhöflich? Die Lernenden in Filmszenen, in Videos oder beim Austausch selbst beobachten lassen (siehe D3 und D6).
 - **Wirkung zurückmelden und bewerten:** in Rollenspielen und mündlichen Prüfungen Situationsangemessenheit, Gesprächsinitiative und Strategien eigens beachten, wie es der Lehrplan vorsieht (Abschnitt 7.2; siehe F1). Rückmeldung zur Wirkung geben, nicht nur zur Korrektheit: "Das klang sehr direkt. Wie könntest du es freundlicher sagen?"
 - **Den Adressatenkreis wechseln, ohne den Anschluss zu verlieren.** Eine Bitte wird öffentlich gestellt, die Absage kommt privat. [Je préfère te répondre ici.]{fr} Wer muss nun erfahren, dass eine Aufgabe noch offen ist? Im Kurschat reicht mitunter [On cherche encore quelqu’un pour samedi.]{fr} Die Lernenden überlegen, welche Information sie weglassen und wie sie privat prüfen, ob die andere Person mit dem Vorgehen einverstanden ist. Im zweiten Durchgang erhalten zwei Personen verschiedene Rückfragen. Sie klären, wen [tu]{fr} oder [vous]{fr} an der jeweiligen Stelle bezeichnet (siehe B6).
+
+**Eine Bitte nach einer Absage neu formulieren**
+
+Zunächst bittet die Klasse per Nachricht um ein Interview mit einer französischen Partnerschule. Dann kommt die Antwort [Cette semaine, ça va être compliqué.]{fr} Zwei Tandems erproben unterschiedliche Fortsetzungen. [Est-ce que la semaine prochaine vous conviendrait mieux ?]{fr} prüft, ob der Termin das Problem ist. [On peut aussi vous envoyer nos questions par écrit, si vous préférez.]{fr} bietet einen anderen Kanal. Die Partnerkarte lässt auch eine endgültige Absage zu. Im Rückblick zeigen die Lernenden am Wortlaut, was sie wussten, was sie vermuteten und wie sie dem Gegenüber einen Ausstieg ermöglichten.
 
 ## Best Practice Französisch
 
@@ -99,6 +103,8 @@ Pragmatik fragt, wie man mit Sprache handelt und wie Äußerungen in einer Situa
 - **Diskursmarker:** 17 junge anglophone Erwachsene in Montréal verwendeten im Französischen meist deutlich weniger Diskursmarker als im Englischen; nur fünf erreichten die Häufigkeit von Muttersprachlern. Häufiger Gebrauch hing mit grammatischer Sicherheit zusammen, *là* und *bien* mit frühem Kontakt zum Französischen außerhalb der Schule. Die Autorinnen und Autoren folgern, dass der angemessene Gebrauch Kontakt mit der Alltagssprache voraussetzt (Sankoff et al. 1997).
 - **Kommunikationsstrategien:** Ein Training in Themenvermeidung und -ersatz, Umschreibung und Füllausdrücken verbesserte bei ungarischen Englischlernenden in der Sekundarstufe Qualität und Häufigkeit der Strategien (Dörnyei 1995). Eine verbreitete Systematik der Strategien bieten Dörnyei und Scott (1997).
 - **Offen:** Studien mit deutschsprachigen Lernenden des Französischen in der Schule sind selten; fast alles stammt aus dem Englischen oder aus Kanada. Offen ist auch, wie sich Angemessenheit zuverlässig bewerten lässt, wie sich Anredekonventionen in digitaler Kommunikation verändern und was das für den Unterricht bedeutet.
+
+**Was misst eine Ergänzungsaufgabe?** Eine [Meta-Analyse zur Vermittlung pragmatischer Kompetenz](https://eric.ed.gov/?id=EJ1414309) fand die größten Effekte bei schriftlichen Aufgaben, in denen eine Äußerung zu einer vorgegebenen Situation ergänzt wurde. Die Effekte für mündliche Produktion und Auswahlaufgaben fielen kleiner aus. Der Unterschied zwischen expliziter und impliziter Instruktion war in dieser Analyse statistisch nicht gesichert. Eine vorbereitete Bitte zeigt nur einen Ausschnitt der Fähigkeit, sie im Gespräch anzupassen.
 
 ## Querverweise
 

@@ -18,7 +18,7 @@ Grossman et al. (2009) beschreiben drei Arten, wie Praxis in der Ausbildung vork
 - **Begriffe:** formation des enseignants, formateur et formatrice, analyse de pratiques (professionnelles), autoconfrontation simple et croisée, vidéoformation, microenseignement, praticien réflexif (frz.); teacher education pedagogy, practice-based teacher education, core practices, high-leverage teaching practices, approximations of practice, rehearsal, microteaching, professional vision, noticing, video club, lesson study, teacher educator (engl.)
 - **Abgrenzung:** Beobachtung von Unterricht siehe H2, Nachbesprechung und kollegiale Fallberatung siehe H3, Unterrichtsplanung siehe H1, Portfolio und Berufsrolle siehe H4.
 - **Tags:** #Fachseminar #Planung #Beratung #Praxiswissen #kontrovers
-- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
+- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
 
 ## Haltung
 
@@ -72,6 +72,10 @@ Die Hinweise beziehen sich auf Seminarsitzungen: Ablauf, Aufträge, Material und
 - **Das Portfolio anbinden:** Seminaraufträge so stellen, dass ein Portfolioeintrag entsteht: Ziel, Erprobung, Beleg, nächster Schritt. Das Portfolio dokumentiert die selbst gesetzten Ziele und den Weg dorthin (§ 2 Abs. 5 ThürAZStPLVO); Portfolioarbeit gehört zu den eigenverantwortlichen Lernzeiten (§ 11 Abs. 2). Zur Selbsteinschätzung eignet sich das EPOSA (Newby et al. 2007, siehe H4).
 - **Die Sitzung auswerten:** Am Ende zwei Fragen schriftlich: Was erproben Sie, und woran erkennen Sie die Wirkung? Was hat Ihnen in der Sitzung beim Lernen geholfen? Über ein Halbjahr vier Ebenen getrennt betrachten: Akzeptanz, Wahrnehmung und Wissen, Unterrichtshandeln, Lernen der Klassen. Lehrerbildungsmaßnahmen wirken am stärksten auf das Wissen und am schwächsten auf das Lernen der Schülerinnen und Schüler (König et al. 2025).
 - **Aufnahmen datenschutzgerecht planen:** Unterrichtsaufnahmen brauchen die Zustimmung der Schulleitung und in der Regel eine schriftliche, freiwillige und widerrufliche Einwilligung der Erziehungsberechtigten und, je nach Alter, der Schülerinnen und Schüler. Was in eine solche Erklärung gehört, zeigt das Formblatt eines hessischen Studienseminars: Zweck nur Aus-, Fort- und Weiterbildung, keine Weitergabe an Dritte, Löschung nach Erreichen des Zwecks und spätestens mit Ende der Ausbildung, kein Nachteil bei Ablehnung oder Widerruf; ab 16 Jahren unterschreiben die Lernenden mit, und im Mittelpunkt der Aufnahme steht die Lehrkraft. In Thüringen vorab mit dem Studienseminar klären, welche Vorlage und welche Speicherorte gelten. Wer nicht eingewilligt hat, sitzt außerhalb des Bildes. Für Forschungsvorhaben verlangt § 57 Abs. 5 ThürSchulG zusätzlich eine Genehmigung, in der Regel durch das Schulamt (TMBWK 2025).
+
+**Eine schwierige Lehrerhandlung im Seminar zweimal erproben**
+
+Drei Personen übernehmen Lehrkraft, Lernendenrolle und Beobachtung. Die Lehrkraft erteilt den Auftrag [Mettez les photos dans l’ordre et justifiez votre choix.]{fr} Die Lernendenrolle nennt nur die Nummern. Die Gruppe stoppt und formuliert zwei mögliche Impulse, etwa [Quel détail te fait penser que cette photo vient avant l’autre ?]{fr} Im zweiten Versuch bleibt die Ausgangsantwort gleich. Die Beobachtung gilt dem sprachlichen Mehrwert der nächsten Äußerung. Beim nächsten Unterrichtsbesuch wird eine vergleichbare Sequenz mit tatsächlichen Lernenden protokolliert. Im digitalen Seminar kann der erste Versuch über den Chat, der zweite mündlich erfolgen. Für den Vergleich ist der Kanalwechsel dann ausdrücklich mitzudenken.
 
 ## Best Practice Französisch
 
@@ -171,6 +175,8 @@ Hier geht es um die Auswertung von Seminarsitzungen: durch die Fachleitung selbs
 - **Fortbildungsforschung als Orientierung:** Lipowsky und Rzejak (2026) nennen zehn Merkmale wirksamer Fortbildungen, darunter das Aufgreifen relevanter Kernpraktiken, die Verknüpfung von Input-, Erprobungs- und Reflexionsphasen sowie Feedback und Coaching. Für Fachseminare im Vorbereitungsdienst sind diese Merkmale nicht eigens geprüft; sie liefern aber begründete Planungsfragen.
 - **Kontrovers:** ob Kernpraktiken die Reflexion stärken oder verdrängen; wie viel Seminarzeit Proben bekommen sollen; ob eigene Videos im Vorbereitungsdienst wegen der Beurteilungssituation mehr schaden als nützen; welche Wirkung Lesson Study auf das Lernen der Klassen hat.
 - **Offen:** wie Fachseminarformate im deutschen Vorbereitungsdienst auf Unterrichtshandeln und Schülerlernen wirken; welche Kernpraktiken für Französisch als zweite Fremdsprache zentral sind; wie frei zugängliche und datenschutzgerechte Videos aus dem Französischunterricht entstehen können. Die Portalübersicht von 2022 fand Französischunterricht nur in vier zugangsbeschränkten Portalen (Rzejak et al. 2022).
+
+**Was leisten vereinfachte Unterrichtsproben?** Eine [systematische Übersicht zu praxisnahen Proben in der Lehrkräftebildung](https://doi.org/10.3102/00346543251368383) berichtet über 23 Studien mit Verbesserungen nach solchen Übungen und benennt methodische Grenzen. Eine [Fallstudie in drei Seminaren zur englischen Sprach- und Literaturdidaktik](https://doi.org/10.1016/j.tate.2019.01.004) zeigt, wie konkrete Texte, Ziele, Planungsgerüste und Unterrichtsbeispiele die Aufmerksamkeit der Teilnehmenden bündeln können. Ob eine Handlung später im Klassenzimmer gelingt, ist eine eigene Frage.
 
 ## Querverweise
 

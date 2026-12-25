@@ -19,7 +19,7 @@ Szenische Verfahren lassen Lernende Französisch mit Stimme, Körper und Raum er
 - **Begriffe:** jeu de rôle, saynète, improvisation, match d'impro, tableau vivant, arrêt sur image, lecture théâtralisée, lecture mise en voix, mise en scène, théâtre-forum, simulation globale, atelier théâtre (frz.); drama in education, role play, still image, freeze frame, readers theatre, process drama, teacher in role, forum theatre, global simulation, performative teaching (engl.)
 - **Abgrenzung:** Sprechen siehe B3, Aussprache siehe C3, Literatur siehe D2, Chansons und Slam siehe D4, kooperative Formen siehe E4, Lernspiele siehe E6, Projekte siehe E10.
 - **Tags:** #FKK #IKK #TMK #SekI #SekII #Planung #Praxiswissen
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
 
 ## Haltung
 
@@ -45,6 +45,10 @@ Szenische Verfahren lassen Lernende Französisch mit Stimme, Körper und Raum er
 - **Zweite Runde einplanen:** Nach dem ersten Durchgang gibt es Rückmeldung zu genau einer Sache, etwa einer Gesprächsstrategie, dann sofort einen zweiten Durchgang, gern mit veränderter Lage (*Le train est supprimé !*). Erst die zweite Version zeigt, was gelernt wurde. Während des Spiels greift die Lehrkraft nur bei echten Verständigungsproblemen ein (siehe E2 und E3).
 - **Bewerten mit Augenmaß:** Proben sind Lernzeit. Wenn szenische Leistungen bewertet werden, dann nach vorher bekannten sprachlichen Kriterien und nicht nach schauspielerischem Talent (siehe F1). Vorab steht fest, ob die Szene Lernaufgabe oder angekündigte Leistungsfeststellung ist. Ein mögliches Raster gewichtet Aufgabenbewältigung und Interaktion mit je einem Viertel, Verständlichkeit und sprachliche Mittel mit je einem Fünftel und die Reflexion der eigenen Sprachwahl mit einem Zehntel. Lesetheater prüft keine spontane Interaktion, und in Gruppenszenen müssen Einzelbeiträge erkennbar sein. Videoaufnahmen nur mit geklärter Einwilligung.
 - **Theater-AG:** französischsprachige Jugendstücke, Szenen nach Lektüren oder selbst geschriebene Texte erarbeiten. Aufführungen am Tag der offenen Tür, am Deutsch-Französischen Tag (22. Januar) oder mit der Partnerschule (siehe D6) machen das Fach sichtbar (siehe H5). Ein Zyklus von acht bis zwölf Treffen führt vom Vertrauen in der Gruppe über Stimme, Körper und kleine Improvisationen zur Szenenentwicklung, zum sprachlichen Lektorat, zu Proben und zur Werkstattaufführung. Spiel, Schreibteam, Regie, Technik und Programmheft lassen sich auf verschiedene Personen verteilen.
+
+**Was bleibt, wenn das Skript wegfällt?**
+
+Eine Gruppe spielt die vorbereitete Szene am Fahrkartenschalter. Dann wechselt die Partnerin und meldet überraschend [Le dernier train vient de partir.]{fr} Es gibt kein Skript mehr, die Figuren behalten ihr Ziel. Eine Person protokolliert, wer die neue Information aufgreift, nach einer anderen Verbindung fragt oder die Situation für die Reisegruppe zusammenfasst. Die Auswertung trennt Ausdruck und Zusammenspiel in der einstudierten Szene von spontaner Verständigung in der Variante. Ein Audiotelefonat ohne Bühne bietet einen zweiten Zugang zur selben kommunikativen Anforderung.
 
 ## Best Practice Französisch
 
@@ -132,6 +136,8 @@ Szenische Verfahren lassen Lernende Französisch mit Stimme, Körper und Raum er
 - **Französisch:** Studierende eines Lehramtsstudiengangs für frühkindliche Bildung verbesserten in einem Französischkurs mit Prozessdrama Aussprache, Intonation, Flüssigkeit und nonverbale Kommunikation; die Fallstudie mit Vor- und Nachtest erlaubt keine kausalen Schlüsse (Míguez-Álvarez 2025). Zum Forumtheater im Unterricht Französisch als Fremdsprache liegt ein Erfahrungsbericht mit Erasmus-Studierenden vor (del Olmo 2015). Die Forschung zu Theaterpraktiken im französischen Bildungswesen bezeichnet sich selbst als noch in den Anfängen (Eschenauer et al. 2023).
 - **Studien aus Deutschland:** Ein frei zugänglicher Sammelband enthält empirische Studien aus Schule und Hochschule, unter anderem zu Globalen Simulationen, zur Rollenübernahme in Englisch-Theater-AGs und zur Haltung von Englischlehrkräften zur Dramapädagogik (Delius et al. 2021).
 - **Offen:** Kontrollierte Wirkungsstudien aus dem schulischen Französischunterricht fehlen weitgehend. Viele Befunde stammen aus kleinen Stichproben, aus Englisch oder Deutsch als Fremdsprache und aus Designs ohne Vergleichsgruppe. Offen ist etwa, ob kurze improvisierte Rollenspiele mehr bringen als gleich lange Sprechaufgaben ohne Szene, ob ein Standbild mit Belegpflicht zu besseren Figurendeutungen führt als eine schriftliche Analyse und was nach einer Theater-AG in gewöhnlichen Gesprächen bleibt. Ergebnisse aus Theater-AGs lassen sich nicht ohne Weiteres auf den Unterricht übertragen, weil dort Freiwillige über längere Zeit arbeiten.
+
+**Sprechleistung außerhalb der Aufführung.** [Bora (2017)](https://repository.essex.ac.uk/21287/) untersuchte in einer italienischen Abschlussklasse zunächst textbezogene, anschließend aufführungsbezogene Theaterarbeit. Zur Erhebung dienten auch Interview, Nacherzählung und angeleitetes Rollenspiel. Die Befunde unterscheiden sich je nach Aspekt der Sprechleistung. Da die Klasse beide Verfahren nacheinander durchlief, lässt sich die Veränderung zwischen den Phasen nicht eindeutig dem jeweils zweiten Verfahren zuschreiben.
 
 ## Querverweise
 

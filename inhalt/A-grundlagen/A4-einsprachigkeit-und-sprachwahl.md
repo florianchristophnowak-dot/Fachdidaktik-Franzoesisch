@@ -15,7 +15,7 @@ Aufgeklärte Einsprachigkeit (Butzkamm 1973), in manchen Lehrplänen funktionale
 - **Begriffe:** emploi de la langue cible, recours à la langue première, langue maternelle, alternance codique, translangage, langue de la classe, discours de l'enseignant, phrases utiles (frz.); target-language use, L1 use, principled use of the L1, code-switching, (pedagogical) translanguaging, teacher talk, classroom language (engl.)
 - **Abgrenzung:** Wie alle Sprachen der Lernenden systematisch für das Französischlernen genutzt werden, siehe A3; geplanter Sprachwechsel im bilingualen Sachfachunterricht siehe A6.
 - **Tags:** #Unterrichtsbesuch #Beratung #Anfangsunterricht #SekII #kontrovers
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
 
 ## Haltung
 
@@ -51,6 +51,12 @@ Aufgeklärte Einsprachigkeit (Butzkamm 1973), in manchen Lehrplänen funktionale
 - Sach- und Literaturdiskussion weit überwiegend französisch, mit französischer Metasprache (*le subjonctif, la mise en relief, le registre soutenu*) und Redemitteln für Analyse, Diskussionsleitung und Stellungnahme (*analyser, caractériser, commenter*).
 - Wortschatz vor allem einsprachig klären: Synonyme, Gegensätze, Wortfamilien, Umschreibung. Deutsch punktuell bei stilistischen Nuancen und kulturgebundenen Begriffen wie *laïcité* oder *banlieue*.
 - Andere Sprachen dort, wo die sprachliche Differenz selbst Gegenstand ist: Übersetzungsvergleich, Sprachmittlung, Diskursanalyse (siehe B5).
+
+**Wer übernimmt nach dem Sprachwechsel das Wort?**
+
+Für fünf Minuten im Unterrichtsgespräch je eine Zeile pro Sprecherwechsel führen. Festhalten, welche Sprache verwendet wurde, welche Funktion der Wechsel hatte und wer danach in welcher Sprache weitersprach. Bei paralleler Partnerarbeit nur ein Tandem beobachten und die Stichprobe benennen.
+
+Eine Schülerin fragt im Planungsgespräch „Wie sagt man absagen?“ Die Lehrkraft gibt [annuler]{fr} und wartet. Die Schülerin präzisiert [On peut annuler la réservation jusqu’à vendredi.]{fr} In einer zweiten Szene löst die Lehrkraft die gesamte Äußerung selbst. Beide Hilfen dauern nur wenige Sekunden. Im Nachgespräch vergleichen, wer das sprachliche Problem abschließend gelöst hat und ob der Ausdruck später erneut verfügbar war.
 
 ## Best Practice Französisch
 
@@ -120,9 +126,11 @@ Aufgeklärte Einsprachigkeit (Butzkamm 1973), in manchen Lehrplänen funktionale
 - **Anfangsunterricht:** Eine quasi-experimentelle Studie im Anfängerunterricht fand Vorteile eines prinzipiengeleiteten Einbezugs der Erstsprache gegenüber reiner Zielsprache (de la Fuente & Goldenberg 2022). Brown (2023) fand in Anfängerkursen Französisch und Arabisch Vorteile mehrsprachiger gegenüber einsprachiger Instruktion.
 - **Gegenrisiko:** In 45 norwegischen Französischstunden lag der L1-Anteil bei rund vier Fünfteln (Vold & Brkan 2020).
 - **Einstellungen:** Lernende wünschen sich nach dem Review von Shin, Dixon & Choi (2020) mehrheitlich viel Zielsprache, schätzen aber kurze Hilfen in der Erstsprache, jüngere und unsichere Lernende eher mehr. Wie viel Lehrkräfte die Zielsprache nutzen, hängt nach Selbstauskünften auch mit ihrer eingeschätzten eigenen Sprachkompetenz zusammen (Wilden & Porsch 2020, für Englisch in der Grundschule).
-- **Lehrerrede dominiert:** Eine Videostudie mit 192 Englisch- und Französischstunden in England, Frankreich und Norwegen berichtet nur etwa 20 Prozent Schülerrede (Eiene, Brevik & Vold 2026, *nicht verifiziert*).
+- **Redeanteile in unterschiedlichen Kontexten.** [Eiene, Brevik und Vold (2026)](https://doi.org/10.1111/modl.70077) untersuchten 192 videografierte Stunden in 48 Klassen in England, Frankreich und Norwegen. Die Schülerrede beanspruchte im Mittel 20 Prozent der Unterrichtszeit. Die Lehrkräfte sprachen im erstsprachlichen Kontext durchschnittlich 58 Prozent, im zweit- oder fremdsprachlichen 42 Prozent der Zeit. Die Werte beziehen sich auf Englisch und Französisch in mehreren Ländern. Sie sind keine Sollwerte für den deutschen Französischunterricht.
 - **Kontrovers:** Weitreichende Translanguaging-Positionen stellen die Trennung benannter Sprachen grundsätzlich infrage; gemäßigte Ansätze wie *pedagogical translanguaging* und die europäische Didaktik der Mehrsprachigkeit halten an ihr fest (MacSwan 2017; Vallejo & Dooly 2020; Cenoz & Gorter 2021). Cavalli & Egli Cuenat (2024) fragen aus frankophoner Sicht, ob die Verbreitung des Translanguaging-Begriffs eher Globalisierung oder Dominanz spiegelt. Für eine zweite Fremdsprache heißt das: Ungesteuerte Sprachmischung begünstigt leicht die ohnehin starken Sprachen Deutsch und Englisch. Dazu kommt das Argument der Effizienz: Bei drei bis vier Wochenstunden ist verlorener französischer Input kaum auszugleichen.
 - **Offen:** Es gibt keinen belegten "optimalen Prozentsatz" und kaum Längsschnittstudien zu Französisch als zweiter Fremdsprache in Deutschland. Befunde aus dem Englischunterricht oder aus Universitätskursen lassen sich nicht einfach übertragen. Wenig erforscht ist auch, wie Lernende ihre Sprachwahl in Partner- und Gruppenarbeit selbst steuern lernen und wie mehrsprachig gestützte Lernprozesse zu weitgehend einsprachigen Prüfungen passen.
+
+**Wie der Zeitanteil zu lesen ist.** Der Mittelwert einer ganzen Klasse für Schülerrede ist kein Wert für die Sprechzeit einer einzelnen Person. Auch ist eine Videobeobachtung kein experimenteller Beleg dafür, dass ein bestimmter Umfang von Sprachwechseln mehr Beteiligung verursacht. Für die Beratung ist die zeitliche Folge interessant. Hat eine kurze Verständnishilfe eine längere eigenständige Äußerung ermöglicht oder übernimmt danach wieder die Lehrkraft?
 
 ## Querverweise
 
@@ -155,11 +163,11 @@ A3 Mehrsprachigkeitsdidaktik, A6 Bilingualer Sachfachunterricht, A7 Spracherwerb
 - Brown, A. (2023). Monolingual versus multilingual foreign language teaching: French and Arabic at beginning levels. *Language Teaching Research, 27*(6), 1634–1659. https://doi.org/10.1177/1362168821990347
 - Cavalli, M. & Egli Cuenat, M. (2024). Translanguaging – effet de mondialisation ou de domination ? *Recherches en didactique des langues et des cultures.* [Eintrag im DOAJ](https://doaj.org/article/fabcecd9a7574ac980f9fd2aa7f54bcb)
 - Vold, E. T. (2025). Learner spoken output and teacher response in second versus foreign language classrooms. *Language Teaching Research, 29*(2).
-- Eiene, S. M., Brevik, L. M. & Vold, E. T. (2026). Fluid multilingualism: Classroom talk in English and French classes in England, France and Norway. *The Modern Language Journal, 110*(3). *(nicht verifiziert)*
+- Eiene, S. M., Brevik, L. M. & Vold, E. T. (2026). [Fluid Multilingualism. Classroom Talk in English and French Classes in England, France and Norway](https://doi.org/10.1111/modl.70077). *The Modern Language Journal, 110*(3), 794–811.
 
 **Praxis und Online**
 
-- Lamers-Etienne, A. *Unterrichtssprache Französisch.* Cornelsen. Redemittelsammlung für die Lehrkraft. *(Auflage nicht verifiziert)*
-- Reimann, D., Mayer, C. O. & Kersten, L. (2025). *Schulpraktikum/Praxissemester Französisch – Italienisch – Spanisch.* Narr. *(nicht verifiziert)*
+- Lamers-Etienne, A. [Unterrichtssprache Französisch, 4. Auflage](https://www.cornelsen.de/produkte/unterrichtssprache-unterricht-francais-francais-unterricht-4-auflage-unterricht-sicher-in-der-zielsprache-gestalten-buch-9783589156887). Cornelsen. Redemittelsammlung für die Lehrkraft.
+- Reimann, D., Mayer, C. O. & Kersten, L. (2025). [Schulpraktikum/Praxissemester Französisch – Italienisch – Spanisch](https://www.narr.de/schulpraktikumpraxissemester-franzosisch-italienisch-spanisch-1089-1/). Narr Francke Attempto.
 
 *Hinweis: Eigener Entwurf, ergänzt um zwei Deep-Research-Berichte (Oktober und November 2026). Aus dem zweiten Bericht im November 2026 bibliografisch geprüft und übernommen: Castellotti (2001), Butzkamm (2012, Verlagsankündigung), Lee und Levine (2020), Wilden und Porsch (2020), Vallejo und Dooly (2020), de la Fuente und Goldenberg (2022) sowie Cavalli und Egli Cuenat (2024, Eintrag im DOAJ; Heftangabe und DOI des Berichts sind nicht geprüft und weggelassen). Die Befunde dieser Studien folgen dem Bericht und sind vorsichtig formuliert. Nicht übernommen sind die Zahlen des Berichts zu Shin, Dixon und Choi (Anteile von 27 bis 69 Prozent, 87 Prozent Zustimmung), weil sie sich nicht prüfen ließen. Cenoz und Gorter sind wie in E7 mit dem Jahr 2021 und DOI zitiert. Ebenfalls nicht übernommen: das Butzkamm-Zitat von 1990, Turnbull (2019) und Morris (2026), die sich per Websuche nicht bestätigen ließen, weitere im Bericht genannte Titel, die für diesen Eintrag nicht einzeln geprüft wurden (Zhao und Macaro 2014, Macaro und Lee 2013, Macaro, Tian und Chu 2020 zu englischsprachigem Fachunterricht, Otheguy, García und Reid 2015, MacSwan 2022), die allgemeinen Einführungen von Decke-Cornill und Küster, Fäcke, Leupold und Nieweler, die der Bericht ohne Bezug auf einzelne Aussagen nennt, die Materialien aus Schleswig-Holstein, Baden-Württemberg und Berlin-Brandenburg, weil sie sich auf andere Länder beziehen, sowie die Angaben des Berichts zu einem Thüringer Lehrplan von 2024 mit Geltung ab 2026/27. Die Thüringer Angaben stützen sich weiter auf den Lehrplan 2026 in der Erprobungsfassung. Die Unterrichtsbeispiele sind didaktische Entwürfe, keine erprobten Verfahren.*

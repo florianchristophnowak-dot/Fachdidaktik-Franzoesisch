@@ -17,7 +17,7 @@ Am besten belegt ist eine Strategie, die Profis anwenden: lateral lesen. Statt e
 - **Begriffe:** éducation aux médias et à l'information (EMI), actualité, source, infox, fausse information, désinformation, mésinformation, rumeur, théorie du complot, vérification des faits, recouper les sources, lecture latérale, recherche inversée d'images, deepfake, biais de confirmation, conditionnel journalistique (frz.); news literacy, media literacy, misinformation, disinformation, malinformation, fact-checking, lateral reading, civic online reasoning, prebunking, inoculation, debunking, deepfake (engl.)
 - **Abgrenzung:** Digitale Medien als Werkzeug und Gegenstand allgemein siehe G1, KI-Werkzeuge und KI-Kompetenz siehe G2, Erklärvideos auswählen und prüfen siehe G3, Film und Bildmedien siehe D3, Lesestile und Lesestrategien siehe B2, Hör-Sehverstehen siehe B1, Quellen zu Geschichte und Gedenken siehe D8, Hassrede und Gegenrede siehe D9. Nachrichtenkompetenz ist enger als Medienbildung: Sie betrifft Informationen über das Zeitgeschehen, ihre Herkunft und ihre Prüfung, nicht Mediennutzung und Mediengestaltung insgesamt.
 - **Tags:** #SekI #SekII #Abitur #Planung #TMK #IKK #kontrovers
-- **Stand:** Entwurf Claude mit eigener Recherche (November 2026)
+- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
 
 ## Haltung
 
@@ -48,6 +48,10 @@ Am besten belegt ist eine Strategie, die Profis anwenden: lateral lesen. Statt e
 - **Strittiges strittig lassen:** Bei politischen Themen gelten die Grundsätze der politischen Bildung. Die Lehrkraft drängt den Lernenden ihr Urteil nicht auf, und was in Gesellschaft und Wissenschaft strittig ist, bleibt auch im Unterricht strittig (siehe A8 und D8). Beispiele aus verschiedenen politischen Richtungen wählen. Geprüft wird, ob eine Behauptung belegt ist, nicht, welcher Richtung sie nützt.
 - **Selbst Nachrichten machen:** Eine Nachrichtensendung der Klasse, ein Podcast oder eine Wandzeitung machen die Arbeit von Redaktionen erfahrbar: auswählen, prüfen, Quellen nennen, Meldung und Kommentar trennen. Persönlichkeitsrechte und Datenschutz, beide im Themenfeld *Les médias* genannt, gelten auch für Schülerprodukte. Einen Anlass bietet die *Semaine de la presse et des médias dans l'École* des CLEMI, im März 2026 unter dem Motto *Où est l'info ?* mit rund 3,1 Millionen angemeldeten Schülerinnen und Schülern (CLEMI 2026). Ihr Material ist für französische Klassen geschrieben und eignet sich in Auszügen für die Oberstufe.
 - **Auf das Abitur hinarbeiten, ohne sich zu verengen:** Medienverantwortung, Meinungsfreiheit und Desinformation eignen sich für Analyse und Stellungnahme im Themenfeld *Les médias* (siehe F4). Deutschsprachige Nachrichtentexte bieten Material für die Sprachmittlung (siehe B5).
+
+**Eine Richtigstellung, die den Zusammenhang wiederherstellt**
+
+In einer fiktiven Meldung heißt es, das Schwimmbad werde wegen der Wasserqualität geschlossen. Die datierte Mitteilung der Stadt nennt Arbeiten am Dach und beschränkt die Schließung auf die Halle. Die Klasse veröffentlicht im simulierten Gruppenchat eine Korrektur mit Quelle. [La mairie annonce des travaux sur le toit. Seul le bassin couvert sera fermé.]{fr} Einen Tag später fragt eine neue Person nach dem Grund und nach einer Alternative. An der Antwort lässt sich prüfen, welche Erklärung fortwirkt und ob die Gruppe aus der Mitteilung vorschnell auf die Öffnungszeiten des Freibads schließt.
 
 ## Best Practice Französisch
 
@@ -119,6 +123,8 @@ Am besten belegt ist eine Strategie, die Profis anwenden: lateral lesen. Statt e
 - **Nutzung und Vertrauen:** Der Digital News Report 2026 mit rund 97.500 Befragten in 48 Ländern misst das niedrigste Vertrauen in Nachrichten seit 2015 (37 Prozent); 62 Prozent sind besorgt, im Netz Echtes nicht von Falschem unterscheiden zu können. In Frankreich vertrauen 29 Prozent den Nachrichten, 37 Prozent meiden sie manchmal oder oft, und bei den Kommunalwahlen im März 2026 gab es eine Desinformationskampagne mit gefälschten Websites lokaler Medien (Reuters Institute 2026). Nach der JIM-Studie 2025 mit 1.200 Jugendlichen in Deutschland nutzen 70 Prozent KI zur Informationssuche, 27 Prozentpunkte mehr als im Vorjahr; fast die Hälfte der 16- bis 19-Jährigen folgt Influencerinnen und Influencern, die über aktuelle Nachrichten berichten (mpfs 2025).
 - **Kontrovers:** ob Lernspiele und Vorab-Immunisierung die Urteilsfähigkeit verbessern oder vor allem die Skepsis erhöhen; ob Checklisten zur Bewertung von Websites noch taugen oder durch laterales Lesen ersetzt werden sollten; wie viel Misstrauen gesund ist; ob Maßnahmen bei Einzelnen ansetzen sollen oder vor allem bei Plattformen und Regulierung.
 - **Offen:** wie Nachrichtenkompetenz in einer Fremdsprache auf niedrigerem Sprachniveau gelingt und ob Prüfgewohnheiten aus dem Unterricht in den Alltag mit dem Smartphone übergehen. Die meisten Studien stammen aus den USA und arbeiten mit Erwachsenen oder Studierenden; Langzeitwirkungen und der Einfluss von KI-Chatbots als Nachrichtenquelle sind kaum untersucht.
+
+**Warum eine Korrektur mehr als ein Dementi braucht.** Der [Forschungsüberblick zu Falschinformationen und ihrer Korrektur](https://www.cambridge.org/core/books/social-media-and-democracy/misinformation-and-its-correction/61FA7FD743784A723BA234533012E810) beschreibt, dass widerlegte Informationen spätere Schlussfolgerungen weiterhin beeinflussen können. Mehrere Studien sprechen dafür, die entstandene Erklärungslücke mit einer belegten Alternative zu schließen. Liegt diese noch nicht vor, muss die Lücke ausdrücklich offenbleiben. Eine erfundene Gegengeschichte wäre selbst eine neue Falschinformation.
 
 ## Querverweise
 

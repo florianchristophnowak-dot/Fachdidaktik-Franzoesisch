@@ -14,7 +14,7 @@ Das DELF (Diplôme d'études en langue française) ist das offizielle Sprachdipl
 - **Begriffe:** DELF, DALF, DELF scolaire, DELF junior, DELF Prim, DELF tout public, DELF scolaire intégré, épreuve, épreuves collectives, épreuve individuelle, compréhension de l'oral, compréhension des écrits, production écrite, production orale, grille d'évaluation, examinateur-correcteur, TCF, CECRL, AbiBac (frz.); proficiency test, certification, washback, backwash, high-stakes testing, teaching to the test, criterion-referenced assessment (engl.)
 - **Abgrenzung:** Noten und Bewertung siehe F1, Diagnose siehe F2, Austausch siehe D6, Fachprofil und Werbung siehe H5.
 - **Tags:** #FKK #SekI #SekII #Abitur #Prüfung #Planung #Praxiswissen
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
 
 ## Haltung
 
@@ -37,6 +37,10 @@ Das DELF (Diplôme d'études en langue française) ist das offizielle Sprachdipl
 - **Note und Diplom trennen:** Wo es ein DELF scolaire intégré gibt, ersetzt der schriftliche Teil eine Klassenarbeit und wird in eine Note umgerechnet. Ohne eine solche Regel ist das DELF eine außerschulische Prüfung, deren Ergebnis nicht in die Zeugnisnote eingeht (siehe F1). Eine DELF-ähnliche Aufgabe im Unterricht kann aber als eigene Leistung nach den schulischen Regeln bewertet werden.
 - **Ergebnisse auswerten:** Wo die Schule die Ergebnisse je Prüfungsteil erhält, diese anonym auswerten: Welche Fertigkeit sollte der Unterricht für alle stärker fördern? Einzelergebnisse und Diplome werden vertraulich weitergegeben.
 - **Perspektiven zeigen:** In der Mittelstufe auf DELF B1 und B2, in der Oberstufe auf CertiLingua und, wo vorhanden, auf das AbiBac hinweisen. Erfolge beim Elternabend zur Sprachenwahl nennen (siehe H5). Auf Anfrage stellt eine Referentin des Institut français das DELF kostenlos in Workshops an der Schule vor.
+
+**Vom vorbereiteten Standpunkt zur unerwarteten Wendung**
+
+In einer B1-Übung ist für den Fotokurs der falsche Termin gebucht. Die erste Bitte um Umbuchung scheitert an [Le groupe du mercredi est complet.]{fr} Das Gegenüber lässt mehrere Wege offen. Wer fragt nach einer Warteliste, schlägt einen anderen Kurs vor oder klärt die Bedingungen einer Erstattung? Anschließend melden die Lernenden der Projektgruppe schriftlich, was vereinbart wurde und was offen ist. Die mündliche Lösung wird anhand der Prüfungsanforderungen besprochen. Die Nachricht ist eine zusätzliche Lernaufgabe und erhält keine erfundenen DELF-Punkte.
 
 ## Best Practice Französisch
 
@@ -111,6 +115,8 @@ Das DELF (Diplôme d'études en langue française) ist das offizielle Sprachdipl
 - **Akzeptanz des DELF:** In Kanada hielt ein hoher Anteil der befragten Lernenden, Lehrkräfte und Eltern das DELF für ein faires und angemessenes Messinstrument (Vandergrift 2015). In einem Projektbericht desselben Autors zu einer Befragung von 2012 urteilten über 94 Prozent der 117 antwortenden Lernenden, die Prüfung sei fair oder sehr fair; über 74 Prozent sahen einen gewissen oder starken Einfluss auf ihre Einstellung zum Französischlernen, über 93 Prozent würden sie weiterempfehlen (Vandergrift o. J.). Es handelt sich um freiwillige Selbstauskünfte, nicht um einen Wirkungsnachweis.
 - **Begründung der Länder:** NRW verbindet das DELF scolaire intégré mit dem Ziel, Lernende zu motivieren und für die Wahl von Französisch zu gewinnen.
 - **Offen:** Studien dazu, wie DELF scolaire und DELF intégré in Deutschland auf Motivation, Unterricht und Fachwahl wirken, fanden sich weder bei der eigenen Recherche noch im Deep-Research-Bericht, für Thüringen ebenfalls nicht. Offen ist etwa, wer angesichts von Gebühren und Wegen teilnimmt, wie sich die Motivation nach Bestehen oder Nichtbestehen verändert und ob DELF-Ergebnisse den Unterricht verbessern oder nur Prüfungstraining auslösen. Belege bräuchten Längsschnittdaten mit Vergleichsgruppen und Transferaufgaben, die nicht trainiert wurden.
+
+**Was das DELF B1 über Interaktion zeigt.** Das [Kandidatenhandbuch von France Éducation international, Abschnitt 4.2.2](https://www.france-education-international.fr/document/manuel-candidat-delf-b1#page=15) beschreibt eine ungewohnte Alltagssituation, in der Prüflinge im Rollenspiel eine Meinung vertreten und Lösungen vorschlagen. Das ist eine Spezifikation der geforderten Handlung. Für schriftliche Interaktion im Gruppenchat oder den Umgang mit mehreren gleichzeitig Sprechenden liefert eine solche Leistung nur indirekte Hinweise.
 
 ## Querverweise
 
