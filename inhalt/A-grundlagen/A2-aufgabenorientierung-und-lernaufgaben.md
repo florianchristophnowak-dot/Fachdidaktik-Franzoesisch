@@ -159,7 +159,7 @@ Die Lehrkraft dokumentiert erstens, ob die Zuordnung gelang, zweitens, welche R�
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B3 Sprechen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, D6 Austausch und Begegnung, E1 Differenzierung und Inklusion, E4 Kooperatives Lernen und Unterrichtsgespräch, E5 Lehrwerk und Materialauswahl, E7 Anfangsunterricht, E8 Üben und Wiederholen, E10 Projektunterricht und Lernen durch Lehren, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H1 Unterrichtsplanung
+A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B3 Sprechen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, D6 Austausch und Begegnung, E1 Differenzierung und Inklusion, E4 Kooperatives Lernen und Unterrichtsgespräch, E5 Lehrwerk und Materialauswahl, E7 Anfangsunterricht, E8 Üben und Wiederholen, E10 Projektunterricht und Lernen durch Lehren, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, A11 Kognitive Aktivierung im Französischunterricht
 
 ## Bibliografie
 
@@ -184,7 +184,7 @@ A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und S
 - Bechtel, M. (Hrsg.) (2015). *Fördern durch Aufgabenorientierung. Bremer Schulbegleitforschung zu Lernaufgaben im Französisch- und Spanischunterricht der Sekundarstufe I.* Peter Lang.
 - Shintani, N. (2016). *Input-based Tasks in Foreign Language Instruction for Young Learners.* John Benjamins.
 - Erlam, R. & Ellis, R. (2018). Task-based language teaching for beginner-level learners of L2 French: An exploratory study. *The Canadian Modern Language Review, 74*(1), 1–26. https://doi.org/10.3138/cmlr.3831
-- Ollivier, C. (2018). *Littératie numérique et approche socio-interactionnelle pour l'enseignement-apprentissage des langues.* Éditions du Conseil de l'Europe (CELV). [PDF](https://ecml.at/portals/1/5mtp/ollivier/e-lang%20fr.pdf)
+- Ollivier, C. (2018). *Littératie numérique et approche socio-interactionnelle pour l'enseignement-apprentissage des langues.* Éditions du Conseil de l'Europe (CELV). [PDF](https://www.ecml.at/Portals/1/documents/ECML-resources/elang-FR-A4_28112018_112636.pdf#page=3)
 - Erlam, R. & Ellis, R. (2019). Input-based tasks for beginner-level learners: An approximate replication and extension of Erlam & Ellis (2018). *Language Teaching, 52*(4), 490–511. https://doi.org/10.1017/S0261444818000216
 - Bryfonski, L. & McKay, T. H. (2019). TBLT implementation and evaluation: A meta-analysis. *Language Teaching Research, 23*(5), 603–632. https://doi.org/10.1177/1362168817744389
 - Ellis, R. (2019). Towards a modular language curriculum for using tasks. *Language Teaching Research, 23*(4), 454–475. https://doi.org/10.1177/1362168818765315

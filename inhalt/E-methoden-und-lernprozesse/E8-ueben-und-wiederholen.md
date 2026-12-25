@@ -129,7 +129,7 @@ Zunächst antwortet das Tandem zu mehreren bekannten Zielen in derselben Zeitfor
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, B5 Sprachmittlung, C1 Wortschatzarbeit, C2 Grammatikvermittlung, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E6 Gamification und Lernspiele, E7 Anfangsunterricht, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, G1 Digitale Medien, G3 Erklärvideos und Flipped Classroom
+A2 Aufgabenorientierung und Lernaufgaben, B5 Sprachmittlung, C1 Wortschatzarbeit, C2 Grammatikvermittlung, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E6 Gamification und Lernspiele, E7 Anfangsunterricht, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, G1 Digitale Medien, G3 Erklärvideos und Flipped Classroom, A9 Sprachlernkompetenz
 
 ## Bibliografie
 

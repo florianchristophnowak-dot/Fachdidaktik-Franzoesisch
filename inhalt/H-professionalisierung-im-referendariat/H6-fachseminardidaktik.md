@@ -146,6 +146,11 @@ Hier geht es um die Auswertung von Seminarsitzungen: durch die Fachleitung selbs
 - **Beratung im Anschluss:** Was in einer Probe auffällt, ist kein Befund über den Unterricht der Person. Es kann Anlass für ein Gespräch sein, das auf Wunsch in einen Unterrichtsbesuch führt (siehe H3).
 - Leitfrage: "Was haben Sie heute geübt, das Sie in Ihrer nächsten Stunde brauchen?"
 
+**Drei Rollen für die Fallarbeit**
+
+Eine Person liest in der Hospitationsszene nur die mittlere Protokollspalte (siehe H2). Die zweite vertritt die Unterrichtsplanung und erklärt, welche Leistung der Auftrag auslösen sollte. Die dritte führt die Beratung und darf vor dem ersten Vorschlag nur Beobachtungen benennen oder Alternativerklärungen erfragen. Rollen wechseln, sobald zwei plausible Deutungen vorliegen. Die Gruppe vergleicht ihre Vereinbarung mit der Folgebeobachtung im Beratungsfall (siehe H3).
+
+
 ## Reflexionsfragen
 
 **Für Referendarinnen und Referendare**

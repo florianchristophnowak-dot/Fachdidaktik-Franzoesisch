@@ -162,6 +162,33 @@ Lernnachweis ist die zweite Gesprächsrunde, beobachtet an wenigen Kriterien; di
 - **1./2. Lernjahr, "Ma chambre en vidéo":** Lernaufgabe ist ein kurzer Videorundgang durch das eigene Zimmer für die Austauschpartner. Die Stunden davor: Möbelwortschatz mit Bildern, Präpositionen (*sur, sous, à côté de*), ein Hörtext zum Zuordnen, ein Skript mit Redemitteln, Probeaufnahme mit Feedback.
 - **3./4. Lernjahr, "Un job d'été":** Lernaufgabe ist eine Bewerbung für einen Ferienjob, als E-Mail und als simuliertes Telefonat. Rückwärts geplant ergeben sich die Zwischenziele: Anzeigen verstehen, einen kurzen Lebenslauf schreiben, Höflichkeitsformen und Telefonroutinen üben.
 
+**Jahresplanung im 3. Lernjahr · Eine Vereinbarung zuverlässig weitergeben**
+
+Beispiel für vier Reihen in Klasse 8 bei Lernbeginn in Klasse 6. Die Zeitfenster sind ausgewählte Unterrichtsabschnitte. Sie lassen Platz für andere Lernziele, Lektüre und lokale Termine. Vorab die Themen mit der tatsächlich eingeführten Lehrplanfassung und den Vereinbarungen der Fachschaft abgleichen (siehe F5).
+
+| Zeitfenster und Kontext | Neues Lernproblem | Was aus der Vorreihe wiederkehrt | Individueller Nachweis |
+| --- | --- | --- | --- |
+| August–September · Sport-AG | Aus zwei Vorschlägen eine passende Zeit aushandeln | Fragen und Uhrzeiten aus dem Vorjahr | Ohne Vorlage den Gegenvorschlag begründen und eine Zusage einholen. |
+| November · Kinobesuch | Eine mündliche Änderung erkennen und einem abwesenden Freund mitteilen | Uhrzeit und Bedingung, jetzt ohne Blickkontakt | Eine fremde Person trägt aus der Sprachnachricht die richtige Vorstellung ein. |
+| Januar–Februar · Austausch | Im Gruppenchat eine veraltete Angabe berichtigen | Zeit, Ort und Ausnahme, jetzt mit mehreren Gesprächsfäden | Auf eine verspätete Nachricht reagieren und die Klärung belegen. |
+| April–Mai · Schulfest | Einen internen Beschluss für Gäste verständlich und diskret veröffentlichen | Geänderte Information und ihre Gültigkeit | Eine eigene öffentliche Fassung verfassen und eine bewusst ausgelassene Angabe erklären. |
+
+Nach jedem Abschnitt eine Probe aufheben. Im Juni eine zuvor unbekannte Einladung mit nachträglicher Raumänderung ausgeben. Die Lehrkraft vergleicht mit der ersten Probe, ob die Person eine Änderung inzwischen eigenständig erkennt und eine Vereinbarung überprüft. Die längere Nachricht allein ist kein Fortschrittsmaß.
+
+**Eine Folge von sechs Stunden · [On se retrouve où ?]{fr}**
+
+1. Zwei überkreuzte Nachrichten ohne Hilfekarte beurteilen. Jede Person schreibt eine Antwort. Diagnosefrage ist, ob der Bezug zur gemeinten Nachricht sichtbar wird.
+2. In einem kurzen Chat Bezug, Zeitpunkt und Urheber mit Pfeilen verbinden. Zwei Fassungen derselben Antwort vergleichen. Bei Bedarf [Tu parles de… ?]{fr} modellieren.
+3. Eine Sprachnachricht mit Selbstkorrektur hören. Die Klasse prüft das Ergebnis vom Vortag und trennt Treffpunkt und Beginn. Eine Zeitachse ist für die erste Runde verfügbar.
+4. Eine neue Information im Paar verarbeiten. Eine Person kennt die Änderung, die andere einen zusätzlichen Hinderungsgrund. Die Klasse probiert aus, wie eine tatsächliche Bestätigung klingt.
+5. In der Museumsaufgabe mit einer verspäteten Nachricht arbeiten (siehe B6). Für die Beobachtung nur einen Ausschnitt aus drei Beiträgen sichern (siehe H2). Die Schlussnachricht für Abwesende einzeln formulieren.
+6. Zwei Antworten vergleichen. Eine fremde Person rekonstruiert aus der Schlussnachricht die Vereinbarung. Anschließend jede Person den eigenen Text gezielt revidieren lassen.
+
+**Wenn die Diagnose den Plan ändert**
+
+Wer nach Stunde 3 noch Besuchsbeginn und Treffzeit verwechselt, erhält vor der Gruppenphase einen kurzen zweiten Hörimpuls mit vertauschter Reihenfolge. Wer die Zeiten sicher verarbeitet, übernimmt die zusätzliche Rückfrage. Nach zwei Wochen eine Bushaltestelle statt des Museums verwenden und die Hilfen zurücknehmen, soweit sie für den Zugang entbehrlich sind. Für den Anschluss in der Oberstufe kann eine Redaktionsgruppe eine Korrektur mit bestätigter Quelle und offener Frage veröffentlichen (siehe A10).
+
+
 ## Stolpersteine
 
 Die Tabelle beschreibt typische Muster, keine empirisch gesicherte Rangfolge.
@@ -286,7 +313,7 @@ Standards und Lehrpläne begründen Zielrichtungen und Anforderungen. Eine besti
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A6 Bilingualer Sachfachunterricht, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, D3 Film und Bildmedien, D4 Chansons, Musik und Slam, E1 Differenzierung und Inklusion, E3 Feedback und Lernbegleitung, E5 Lehrwerk und Materialauswahl, E10 Projektunterricht und Lernen durch Lehren, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen
+A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A6 Bilingualer Sachfachunterricht, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, D3 Film und Bildmedien, D4 Chansons, Musik und Slam, E1 Differenzierung und Inklusion, E3 Feedback und Lernbegleitung, E5 Lehrwerk und Materialauswahl, E10 Projektunterricht und Lernen durch Lehren, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, A11 Kognitive Aktivierung im Französischunterricht, E11 Klassenführung im Französischunterricht
 
 ## Bibliografie
 

@@ -157,7 +157,7 @@ Im Seminar zwei Protokolle unabhängig auswerten. Zu jedem Urteil die genaue Tex
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A7 Spracherwerb und Lernersprache, A8 Demokratiebildung und Nachhaltigkeit, B3 Sprechen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, D2 Literatur, D5 Frankophonie und Varietäten, E2 Fehlerkultur und Korrektur, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen
+A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A7 Spracherwerb und Lernersprache, A8 Demokratiebildung und Nachhaltigkeit, B3 Sprechen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, D2 Literatur, D5 Frankophonie und Varietäten, E2 Fehlerkultur und Korrektur, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, A9 Sprachlernkompetenz, A10 Sprachbewusstheit, A11 Kognitive Aktivierung im Französischunterricht
 
 ## Bibliografie
 
@@ -195,7 +195,7 @@ A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A7 Sprac
 - KMK (2012). [Bildungsstandards für die fortgeführte Fremdsprache (Englisch/Französisch) Abitur](https://www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/2012/2012_10_18-Bildungsstandards-Fortgef-FS-Abi.pdf).
 - Europarat (2020). *GeR Begleitband.* Klett. Online: [The action-oriented approach](https://www.coe.int/fr/web/common-european-framework-reference-languages/the-action-oriented-approach).
 - IQB: [Lernaufgaben Französisch Sek I](https://www.iqb.hu-berlin.de/de/schule/aufgaben/seki/lernaufgaben-franzoesisch/), u. a. *Les malentendus*, *Plaidoyer*, *Discussion en ligne*.
-- IQB: [Gemeinsame Abituraufgabenpools, Dokumente Französisch](https://www.iqb.hu-berlin.de/abitur/dokumente/franzoesisch/), mit Hinweisen zur Struktur der Aufgaben und zur Bewertung.
+- IQB: [Gemeinsame Abituraufgabenpools, Dokumente Französisch](https://www.iqb.hu-berlin.de/de/schule/sekundarstufe-ii/begleitendedokumente/), mit Hinweisen zur Struktur der Aufgaben und zur Bewertung.
 - TV5MONDE: [Enseigner le français](https://enseigner.tv5monde.com/), authentische Videos mit Unterrichtsmaterial nach Niveaustufen, auch für Lernaufgaben zum Hör-Sehverstehen.
 - Christian Puren: [christianpuren.com](https://www.christianpuren.com/), frei zugängliche Texte und Arbeitsmaterialien zur *perspective actionnelle* und zur Planung von Unterrichtseinheiten.
 

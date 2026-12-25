@@ -7,11 +7,12 @@ Angelegt von Florian am 29. Oktober 2026.
 Diese Enzyklopädie bündelt für die Französisch-Fachleitung zentrale Themen der Fremdsprachendidaktik als Arbeitsgrundlage für Fachseminare, Unterrichtsbesuche und Beratungsgespräche. Jeder Eintrag folgt derselben Vorlage, damit man schnell springen, vergleichen und ergänzen kann.
 
 - **Aufbau:** Diese Datei erklärt Vorlage, Systematik und Tags. Jeder Bereich (A bis H) hat einen eigenen Ordner mit einer Datei je Eintrag.
+- **Unterricht planen und beraten.** Eine Jahresplanung mit einer Folge von sechs Stunden verbindet Planung, Hospitation und Nachbesprechung (siehe H1, H2 und H3). Für Klassenführung und kognitive Aktivierung siehe E11 und A11. Für Lernstrategien und Sprachreflexion siehe A9 und A10.
 - **Kommunikation über die Lernjahre.** Vom ersten Austausch bis zur Moderation einer Gruppe zeigen acht Entwicklungsverläufe, welche sprachliche Handlung hinzukommt (siehe B6). Dazu passen die Sprechabsichten nach Lernjahren (siehe C1) und die Analyse von sechs veröffentlichten Aufgaben (siehe E5).
 - **Leistungen vergleichen.** Acht Aufträge mit 24 konstruierten Beispielen und kommentierten Förderentscheidungen stehen in der Vergleichssammlung (siehe F6), drei längere Texte in der Schreibwerkstatt (siehe F1). Den Ablauf für eine Seminarsitzung und Hilfen für die einzelnen Fälle bieten die Beiträge zur Fachseminardidaktik und Differenzierung (siehe H6 und E1).
 - **Thüringen.** Die Lehrplanverweise im Bestand folgen der Erprobungsfassung Französisch für das Gymnasium 2026, meist Kapitel 3 für die zweite Fremdsprache. Ihre Geltung für einzelne Jahrgänge und die Staffelung konnten hier nicht unabhängig bestätigt werden. Für Planung, Leistungsnachweise, BLF und Abitur die Übersicht mit den jeweils geprüften Fundstellen nutzen (siehe F5).
 - **Bibliografie:** Quellen aus den Deep-Research-Berichten werden vor der Übernahme per Websuche geprüft. Was sich nicht bestätigen ließ, steht mit dem Vermerk "nicht verifiziert" da. Bei Entwürfen ist die Quellenprüfung im jeweiligen Eintrag ausgewiesen, sofern sie bereits erfolgt ist. Einträge mit dem Stand „Entwurf Claude mit eigener Recherche“ hat Claude ohne Deep-Research-Bericht selbst recherchiert; am Ende jedes dieser Einträge steht, welche Quellen einzeln geprüft wurden.
-- **Reichweite der Prüfung.** Ein bibliografischer Nachweis bestätigt die Angaben zum Werk. Für die inhaltliche Übertragbarkeit zählen auch Lernalter, Zielsprache, Aufgabenformat und die tatsächlich erhobene Leistung. Hinweise auf noch ungeklärte Quellen und auf die Thüringer Erprobungsfassung bleiben erhalten.
+- **Reichweite der Prüfung.** Die Beiträge unterscheiden Studienbefunde, Empfehlungen und selbst entwickelte Aufgaben. Für die Übertragung einer Studie auf eine Lerngruppe zählen besonders Sprache, Lernzeit, Alter und Untersuchungsform. Frühere Recherchevermerke in der Bibliografie dokumentieren den damaligen Stand. Bei Lehrplan und Prüfungsverfahren die datierten Fundstellen in der Übersicht heranziehen (siehe F5).
 - **Deep Research:** Ergebnisse aus ChatGPT werden pro Eintrag eingearbeitet. Der Status in der Systematik zeigt, wo das schon geschehen ist.
 - **Eigene Ergänzungen:** Direkt in der Datei auf GitHub ändern (auf der Website über „Auf GitHub bearbeiten“) oder Claude damit beauftragen. Gute Beispiele aus Unterrichtsbesuchen lassen sich unter "Best Practice" anhängen.
 
@@ -35,7 +36,7 @@ Jeder Eintrag hat dieselben elf Rubriken. Leere Rubriken bleiben stehen, damit L
 
 ## Systematik
 
-54 Einträge in acht Bereichen. Das Kürzel dient als Querverweis, der Status kennzeichnet die bisherige Einarbeitung von Rechercheberichten. Die Vertiefung vom Dezember 2026 ist zusätzlich im Stand jedes Artikels vermerkt.
+58 Einträge in acht Bereichen. Das Kürzel dient als Querverweis, der Status kennzeichnet die bisherige Einarbeitung von Rechercheberichten. Die Vertiefung vom Dezember 2026 ist zusätzlich im Stand jedes Artikels vermerkt.
 
 | Kürzel | Eintrag | Bereich | Status |
 | --- | --- | --- | --- |
@@ -47,6 +48,9 @@ Jeder Eintrag hat dieselben elf Rubriken. Leere Rubriken bleiben stehen, damit L
 | A6 | Bilingualer Sachfachunterricht | Grundlagen | Entwurf Claude mit eigener Recherche |
 | A7 | Spracherwerb und Lernersprache | Grundlagen | Entwurf Claude mit eigener Recherche |
 | A8 | Demokratiebildung und Nachhaltigkeit | Grundlagen | Entwurf Claude mit eigener Recherche |
+| A9 | Sprachlernkompetenz | Grundlagen | Entwurf mit Quellenprüfung (Dezember 2026) |
+| A10 | Sprachbewusstheit | Grundlagen | Entwurf mit Quellenprüfung (Dezember 2026) |
+| A11 | Kognitive Aktivierung im Französischunterricht | Grundlagen | Entwurf mit Quellenprüfung (Dezember 2026) |
 | B1 | Hör- und Hör-Sehverstehen | Kommunikative Kompetenzen | Deep Research eingearbeitet |
 | B2 | Leseverstehen | Kommunikative Kompetenzen | Deep Research eingearbeitet |
 | B3 | Sprechen | Kommunikative Kompetenzen | Deep Research eingearbeitet |
@@ -77,6 +81,7 @@ Jeder Eintrag hat dieselben elf Rubriken. Leere Rubriken bleiben stehen, damit L
 | E8 | Üben und Wiederholen | Methoden und Lernprozesse | Deep Research eingearbeitet |
 | E9 | Szenisches Lernen und Theater | Methoden und Lernprozesse | Deep Research eingearbeitet |
 | E10 | Projektunterricht und Lernen durch Lehren | Methoden und Lernprozesse | Entwurf Claude mit eigener Recherche |
+| E11 | Klassenführung im Französischunterricht | Methoden und Lernprozesse | Entwurf mit Quellenprüfung (Dezember 2026) |
 | F1 | Leistungsfeststellung und Bewertung | Leistung | Deep Research eingearbeitet |
 | F2 | Diagnose | Leistung | Deep Research eingearbeitet |
 | F3 | DELF scolaire und Zertifikate | Leistung | Deep Research eingearbeitet |
@@ -153,7 +158,13 @@ Die Suche auf der Website findet neben dem eingegebenen Wort auch die gleichbede
 | Klassenarbeit | Klausur |
 | Erwartungshorizont | Bewertungsraster, Kriterienraster, grille d'évaluation |
 | Stundenentwurf | Unterrichtsentwurf, Unterrichtsplanung |
-| Unterrichtsstörung | Klassenführung, Classroom Management |
+| Unterrichtsstörung | Klassenführung, Classroom Management, Klassenmanagement |
+| Sprachlernkompetenz | Lernstrategien, Sprachlernstrategien, SLK |
+| Sprachbewusstheit | Sprachbewusstsein, language awareness, Sprachreflexion |
+| Kognitive Aktivierung | kommunikativ-kognitive Aktivierung, Denkarbeit |
+| Schülerleistungen | Ankerbeispiele, Vergleichsurteile, Schülertexte |
+| BLF | besondere Leistungsfeststellung |
+| Jahresplanung | Jahresplan, Sequenzplanung, Reihenplanung |
 | Lehrerrolle | Lehrerpersönlichkeit, professionelle Identität |
 | Lehrbuch | Lehrwerk, Schulbuch |
 | Differenzierung | Heterogenität, Individualisierung |

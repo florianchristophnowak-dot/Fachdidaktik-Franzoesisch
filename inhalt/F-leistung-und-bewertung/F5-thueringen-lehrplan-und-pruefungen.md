@@ -103,7 +103,7 @@ Die Schulordnung gibt Auskunft über den Rahmen einer Leistung. Aus diesem Rahme
 
 ## Querverweise
 
-A1 Kompetenzorientierung, E1 Differenzierung und Inklusion, E7 Anfangsunterricht, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, H1 Unterrichtsplanung
+A1 Kompetenzorientierung, A9 Sprachlernkompetenz, A10 Sprachbewusstheit, B3 Sprechen, C4 Orthografie, E1 Differenzierung und Inklusion, E7 Anfangsunterricht, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, F6 Schülerleistungen vergleichen und fördern, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, H1 Unterrichtsplanung
 
 
 ## Bibliografie

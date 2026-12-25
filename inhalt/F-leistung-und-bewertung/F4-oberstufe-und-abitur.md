@@ -106,6 +106,20 @@ Der [IQB-Grundstock Französisch ab Prüfungsjahr 2027](https://www.iqb.hu-berli
 - **Thüringen, Abiturprüfung.** § 97 Abs. 4 nennt für Französisch 315 Minuten. Aus dieser Gesamtzeit lässt sich die Zuordnung der einzelnen Prüfungsteile nicht herleiten. Vor der Jahresplanung das Dokument zum eigenen Prüfungsjahr mit Themenfeldern, Aufgabenwahl, Hilfsmitteln und Bewertung heranziehen. Die im Literaturverzeichnis genannte Anlage 3 vom 25. Juli 2025 war beim erneuten Abgleich nicht im Volltext zugänglich (siehe F5).
 - **Thüringen, Einführungsphase.** Für die besondere Leistungsfeststellung in Klasse 10 zwischen der ersten und der auf Antrag wählbaren zweiten Fremdsprache unterscheiden. Frist, Voraussetzungen und Prüfungszeiten nach § 68 stehen in der Übersicht (siehe F5).
 
+**Welche Themenfelder gelten für das Schreiben im Pool?**
+
+Die [IQB-Vereinbarungen vom 5. Januar 2026](https://www.iqb.hu-berlin.de/media/documents/F_Inhaltliche_Vereinbarungen_zur_Gestaltung_der_Aufgaben_y1JxF4k.pdf#page=2) ordnen dem Schreiben vier gleichzeitig geltende Felder zu. Ein Feld gilt regulär sechs Jahre. Alle drei Jahre wechseln zwei Felder. Für die Planung das Kalenderjahr der Prüfung eintragen. Im Schuljahr 2026/27 ist das für den regulären Abschluss das Prüfungsjahr 2027.
+
+| Prüfungsjahre | Beibehalten | Wechsel gegenüber dem vorigen Zeitraum |
+| --- | --- | --- |
+| 2027–2029 | [Modes de vie en transformation]{fr} und [La France et la francophonie]{fr} | Neu sind Arbeitswelt und Medienkommunikation. Sie lösen Individuum und Gesellschaft sowie Globalisierung ab. |
+| 2030–2032 | [Le monde du travail]{fr} und [Les médias]{fr} | Hinzu kommen Werte und die Rolle Frankreichs und Deutschlands in Europa. |
+
+Für jede der vier Zeilen im eigenen Jahresplan einen literarischen und einen nichtliterarischen Zugang sammeln. Beispiel für das Medienfeld. Ein fiktionaler Tagebucheintrag und eine öffentliche Richtigstellung schildern denselben Vorfall. Die Klasse prüft, welche Information bei der Veröffentlichung ihren Sinn verändert und wie sich die Verantwortung der Redaktion zeigen lässt (siehe G4).
+
+Der Pool gibt den Rahmen für diese Schreibaufgaben vor. Welche Schwerpunkte der Kurs insgesamt bearbeitet und wie die Prüfung im Land durchgeführt wird, ist mit der eingeführten Lehrplanfassung und den jahresbezogenen Thüringer Hinweisen abzugleichen (siehe F5).
+
+
 ## Forschungslage
 
 - **Rückwirkung von Prüfungen:** Dass Prüfungen auf Unterricht und Lernen zurückwirken (*washback*), ist in der Sprachtestforschung gut belegt; Stärke und Richtung hängen von der Prüfung, vom Kontext und von den Lehrkräften ab (Cheng, Watanabe & Curtis 2004). Ein aktueller Überblick beschreibt Lehrkräfte als vermittelnde Akteure: Fortbildung und Entscheidungsspielräume begünstigen eine förderliche Rückwirkung, Erwartungsdruck und fehlende Ressourcen eine verengende (Cheng 2026).
@@ -144,9 +158,9 @@ A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A6 Bilingualer Sachfachu
 
 **Praxis und Online**
 
-- Institut zur Qualitätsentwicklung im Bildungswesen (2021). *Gemeinsame Abituraufgabenpools der Länder. Französisch: Hinweise zur Bewertung der sprachlichen Leistung* (Stand 08.11.2021). [iqb.hu-berlin.de](https://www.iqb.hu-berlin.de/abitur/dokumente/franzoesisch/)
-- Institut zur Qualitätsentwicklung im Bildungswesen (2024a). *Gemeinsame Abituraufgabenpools der Länder. Aufgaben für die Fächer Englisch und Französisch: Beschreibung der Struktur der Aufgaben* (Stand 19.06.2024). [iqb.hu-berlin.de](https://www.iqb.hu-berlin.de/abitur/dokumente/franzoesisch/)
-- Institut zur Qualitätsentwicklung im Bildungswesen (2024b). *Gemeinsame Abituraufgabenpools der Länder. Französisch: Hinweise zur Verwendung von Hilfsmitteln* (Stand 19.06.2024). [iqb.hu-berlin.de](https://www.iqb.hu-berlin.de/abitur/dokumente/franzoesisch/)
+- Institut zur Qualitätsentwicklung im Bildungswesen (2021). *Gemeinsame Abituraufgabenpools der Länder. Französisch: Hinweise zur Bewertung der sprachlichen Leistung* (Stand 08.11.2021). [iqb.hu-berlin.de](https://www.iqb.hu-berlin.de/media/documents/F_Hinweise_zur_Bewertung_der_sprachlichen_Leistung.pdf)
+- Institut zur Qualitätsentwicklung im Bildungswesen (2024a). *Gemeinsame Abituraufgabenpools der Länder. Aufgaben für die Fächer Englisch und Französisch: Beschreibung der Struktur der Aufgaben* (Stand 19.06.2024). [iqb.hu-berlin.de](https://www.iqb.hu-berlin.de/media/documents/F_Beschreibung_der_Struktur_der_Aufgaben.pdf#page=1)
+- Institut zur Qualitätsentwicklung im Bildungswesen (2024b). *Gemeinsame Abituraufgabenpools der Länder. Französisch: Hinweise zur Verwendung von Hilfsmitteln* (Stand 19.06.2024). [iqb.hu-berlin.de](https://www.iqb.hu-berlin.de/media/documents/F_Hinweise_zur_Verwendung_von_Hilfsmitteln.docx.pdf)
 - Institut zur Qualitätsentwicklung im Bildungswesen (o. J.). *Gemeinsame Abituraufgabenpools der Länder. Evaluation von Aufgaben der Pools für das Prüfungsjahr 2022. Ergebnisse zur Bewährung der Aufgaben* (Hoffmann, Riemenschneider & Stanat). [IQB, Evaluationsbericht 2022](https://www.iqb.hu-berlin.de/media/documents/Pools_f%C3%BCr_das_Pr%C3%BCfungsjahr_2022_-_Ergebnisse_der_Evaluation_zur_Bew%C3%A4hrung_der_Aufgaben.pdf#page=3)
 - Thüringer Landtag (2024). Antwort der Landesregierung auf die Kleine Anfrage 7/6046 zu Durchfallquoten bei der besonderen Leistungsfeststellung und beim Abitur. Drucksache 7/10464 vom 30.07.2024. [parldok.thueringer-landtag.de](https://parldok.thueringer-landtag.de/ParlDok/dokument/99133)
 - Thüringer Ministerium für Bildung, Wissenschaft und Kultur (2025). *Festlegungen zu den Abiturprüfungen Thüringens mit Anteilen aus den gemeinsamen Abituraufgabenpools der Länder in den folgenden Schuljahren*, Anlage 3 (Stand 25. Juli 2025). [schulportal-thueringen.de](https://www.schulportal-thueringen.de/get-data/195a49a1-267c-4dc3-baa5-aad49deee481/1034136_20250818_124534_Anlage_3_2025_07_25_Festlegungen_zu_den_Abiturpruefungen.pdf)

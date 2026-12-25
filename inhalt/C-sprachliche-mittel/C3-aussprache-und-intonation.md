@@ -77,7 +77,7 @@ Ein Tandem nimmt den Weg vom Bahnhof zum Treffpunkt auf. Zwei andere Personen ze
 
 **Zwei Uhr oder zwölf Uhr?**
 
-Eine Person nennt [deux heures]{fr} oder [douze heures]{fr} im Satz. Die andere stellt die Uhr und fragt bei Unsicherheit nach. Die Verbindung mit einem hörbaren s-Laut wie in [zéro]{fr} kommt bei beiden vor. Den Unterschied der Vokale /ø/ und /u/ an wechselnden Beispielen hören, dann selbst verständlich machen. Weitere Sprechabsichten nach Lernjahren siehe C1.
+Eine Person nennt [deux heures]{fr} oder [douze heures]{fr} im Satz. Die andere stellt die Uhr und fragt bei Unsicherheit nach. Bei beiden ist zwischen dem ersten Vokal und [heures]{fr} ein stimmhaftes /z/ hörbar. Bei [deux heures]{fr} entsteht es durch die Liaison, bei [douze]{fr} gehört es schon zum Wort. Den Unterschied der Vokale /ø/ und /u/ an wechselnden Beispielen hören, dann selbst verständlich machen. Weitere Sprechabsichten nach Lernjahren siehe C1.
 
 
 ## Best Practice Französisch

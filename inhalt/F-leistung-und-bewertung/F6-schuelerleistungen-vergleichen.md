@@ -2,7 +2,7 @@
 
 ## Auf einen Blick
 
-Drei Lernende nennen die richtige Uhrzeit. Eine hat eine Korrektur gehört, einer hat sie aus dem Untertitel gelesen und der dritte hat geraten. Welche Probe trennt diese Erklärungen? Acht Aufgaben mit jeweils drei konstruierten Schülerleistungen laden dazu ein, Urteile am Material zu prüfen.
+Drei Lernende nennen die richtige Uhrzeit. Eine hat eine Korrektur gehört, einer hat die Information aus dem Untertitel und ein dritter hat geraten. Welche Probe trennt diese Erklärungen? Acht Aufgaben mit jeweils drei konstruierten Schülerleistungen laden dazu ein, Urteile am Material zu prüfen.
 
 - **Begriffe:** productions d’élèves, harmonisation des jugements, évaluation formative (frz.); learner performances, moderation, formative assessment (engl.)
 - **Tags:** #FKK #SekI #SekII #Unterrichtsbesuch #Fachseminar #Beratung #Praxiswissen
@@ -233,7 +233,7 @@ Galaczi (2014) untersucht die gemeinsame Gestaltung von Paarprüfungen, unter an
 
 ## Querverweise
 
-B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, E1 Differenzierung und Inklusion, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, H6 Fachseminardidaktik, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen
+B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, E1 Differenzierung und Inklusion, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, H3 Beratung und Nachbesprechung, H6 Fachseminardidaktik
 
 
 ## Bibliografie
