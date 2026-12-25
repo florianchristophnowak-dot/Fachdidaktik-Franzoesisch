@@ -17,7 +17,7 @@ Kooperatives Lernen organisiert Partner- und Gruppenarbeit so, dass alle gebrauc
 - **Begriffe:** apprentissage coopératif, apprentissage collaboratif, travail de groupe, interdépendance positive, responsabilité individuelle, interaction en classe, discours de classe, échange ternaire, enseignement dialogique, questionnement, temps de parole, temps d'attente, réticence, langue de classe, consigne, étayage, négociation du sens (frz.); cooperative learning, collaborative learning, positive interdependence, individual accountability, IRF/IRE pattern, dialogic teaching, classroom interactional competence, student talking time (STT), teacher talking time (TTT), wait time, display questions, referential questions, pushed output, willingness to communicate, negotiation of meaning, language-related episodes (engl.)
 - **Abgrenzung:** Kooperatives Lernen ist strukturierte Gruppenarbeit; nicht jede Gruppenarbeit ist kooperativ. Zur Sprachwahl in Gruppen siehe A4, zu Gesprächsstrategien siehe C5, zu Feedback im Gespräch siehe E3, zu Projekten und Lernen durch Lehren siehe E10.
 - **Tags:** #Unterrichtsbesuch #Planung #Beratung #FKK #empirischGut
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
 
 | Begriff | Bedeutung |
 | --- | --- |
@@ -71,6 +71,10 @@ Kooperatives Lernen organisiert Partner- und Gruppenarbeit so, dass alle gebrauc
 - **Rollen:** anspruchsvolle Diskursrollen wie *modérateur* oder *modératrice*, *avocat du diable*, *observateur linguistique* und *rapporteur*.
 - **Sicherung:** kriteriengeleitete Peer-Rückmeldung (siehe E3), Synthese im Plenum, Überführung in Schreibformate wie *commentaire* oder *essai* (siehe B4).
 - **Denkpausen aushalten:** bei komplexen Problemfragen Stille bewusst zulassen und Blockaden offen ansprechen (*Est-ce un problème de compréhension ou de vocabulaire ?*).
+
+**Gleich viele Beiträge, aber wessen Entscheidung?**
+
+Zwei Personen schreiben eine gemeinsame Antwort an die Partnerschule. Die eine schlägt [On refuse.]{fr} vor, die andere ändert den Satz in [Cette date ne nous convient pas.]{fr} Im Versionsverlauf ist nur der Austausch sichtbar. Die beobachtende Person protokolliert ergänzend, wer nach dem Grund fragt, wer eine Alternative einbringt und wie beide die Endfassung festlegen. Fehlt der Austausch, erhält das Tandem einen neuen Auftrag. Vor dem Abschicken erklärt jede Person eine Entscheidung der jeweils anderen und lässt sich gegebenenfalls korrigieren.
 
 ## Best Practice Französisch
 
@@ -158,6 +162,8 @@ Kooperatives Lernen organisiert Partner- und Gruppenarbeit so, dass alle gebrauc
 - **Kontrovers, heterogene Gruppen:** Leistungsstarke und statushohe Lernende dominieren oft die Gespräche, schwächere ziehen sich zurück (social loafing) oder werden ausgeschlossen. Lehrkräfte berichten von entsprechenden Schwierigkeiten bei der Umsetzung (Connac 2017, 2020; Buchs et al. 2017). Nötig sind ein Training sozialer und sprachlicher Rollen und adaptive Unterstützung (siehe E1).
 - **Offen:** Die meisten Studien zu Unterrichtsinteraktion, Wartezeit, Schweigen und Peer-Interaktion stammen aus dem Englischunterricht oder aus kanadischer Immersion; videobasierte Interventionsstudien zum schulischen Französisch als zweiter Fremdsprache im deutschsprachigen Raum sind rar. Wenig erforscht ist, wie sich eingeschliffene Gesprächsroutinen im Referendariat nachhaltig verändern lassen, etwa durch Videoreflexion oder konversationsanalytische Nachbesprechungen (siehe H3), und wie KI-gestützte Sprachpartner und KI-vorbereitete Redemittel das kooperative Sprechen verändern (siehe G2). Offen bleibt auch, wie viel Deutsch in Gruppenarbeit lernförderlich ist (siehe A4).
 
+**Aufgabenkontrolle und wechselseitige Bezugnahme.** [Storch (2002)](https://doi.org/10.1111/1467-9922.00179) untersuchte zehn erwachsene Englischlerntandems über ein Semester hinweg. Zwei Dimensionen halfen, die Interaktionsmuster zu beschreiben. Wie gleichberechtigt steuern die Beteiligten die Aufgabe? Wie intensiv gehen sie aufeinander ein? Ein Tandem kann die Arbeit hälftig teilen und trotzdem kaum voneinander lernen. Die kleine Untersuchung liefert Beobachtungskategorien für die Schule, keine festen Persönlichkeitstypen.
+
 ## Querverweise
 
 A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A8 Demokratiebildung und Nachhaltigkeit, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, C5 Pragmatik und Gesprächsstrategien, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E10 Projektunterricht und Lernen durch Lehren, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung
@@ -194,7 +200,7 @@ A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsp
 - Waring, H. Z. (2016). *Theorizing Pedagogical Interaction: Insights from Conversation Analysis.* Routledge.
 - Buchs, C., Filippou, D., Pulfrey, C. & Volpé, Y. (2017). Challenges for cooperative learning implementation: Reports from elementary school teachers. *Journal of Education for Teaching, 43*(3), 296–306. *(DOI und Seitenzahlen bitte verifizieren; Forschungsgruppe der Universitäten Genf/Lausanne, Schweiz.)*
 - Connac, S. (2017). *La coopération entre élèves.* Réseau Canopé.
-- Fäcke, C. (2017). *Fachdidaktik Französisch. Eine Einführung* (überarb. und erw. Aufl.). Narr Francke Attempto. *(Auflagenzählung nicht verifiziert: Die Berichte nennen die 2. bzw. 3. Auflage.)*
+- Fäcke, C. (2017). [Fachdidaktik Französisch. Eine Einführung](https://www.narr.de/fachdidaktik-franz%C3%B6sisch-18063/) (2., überarbeitete und erweiterte Auflage). Narr Francke Attempto.
 - Nieweler, A. (Hrsg.) (2017). *Fachdidaktik Französisch. Das Handbuch für Theorie und Praxis* (2., völlig neu bearb. Aufl.). Klett Kallmeyer.
 - Loewen, S. & Sato, M. (2018). Interaction and instructed second language acquisition. *Language Teaching, 51*(3), 285–329. *(DOI und Seitenzahlen bitte verifizieren.)*
 - Lyster, R. (2018). *Content-Based Language Teaching.* Routledge.
@@ -207,7 +213,7 @@ A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsp
 **Praxis und Online**
 
 - Brüning, L. & Saum, T. (2009). *Erfolgreich unterrichten durch Kooperatives Lernen. Strategien zur Schüleraktivierung* (Bd. 1, 5. Aufl.). Neue Deutsche Schule. *(Hinweis: Neuere Auflagen erschienen; gewünschte Auflagenzählung bitte verifizieren.)*
-- Europarat (2020). *Gemeinsamer europäischer Referenzrahmen für Sprachen: lernen, lehren, beurteilen. Begleitband.* Klett. Englisches Original, Deskriptoren und Material zur Mediation: [Council of Europe, CEFR](https://www.coe.int/en/web/common-european-framework-of-reference-languages).
+- Europarat (2020). *Gemeinsamer europäischer Referenzrahmen für Sprachen: lernen, lehren, beurteilen. Begleitband.* Klett. Englisches Original, Deskriptoren und Material zur Mediation: [Council of Europe, CEFR](https://www.coe.int/en/web/common-european-framework-reference-languages).
 - KMK (2023). [Bildungsstandards für die erste Fremdsprache (Englisch/Französisch) ESA/MSA](https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2023/2023_06_22-Bista-ESA-MSA-ErsteFremdsprache.pdf), Beschluss vom 22.06.2023.
 - KMK (2012). [Bildungsstandards für die fortgeführte Fremdsprache (Englisch/Französisch) Abitur](https://www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/2012/2012_10_18-Bildungsstandards-Fortgef-FS-Abi.pdf), Beschluss vom 18.10.2012.
 - IQB: [Lernaufgaben Französisch Sek I](https://www.iqb.hu-berlin.de/de/schule/aufgaben/seki/lernaufgaben-franzoesisch/), illustrierende Lernaufgaben zu den Bildungsstandards.

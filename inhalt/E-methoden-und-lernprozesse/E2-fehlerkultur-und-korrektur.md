@@ -16,7 +16,7 @@ Fehler sind Lernspuren: Sie zeigen, welche Hypothesen Lernende über die neue Sp
 - **Begriffe:** erreur, faute, interlangue, fossilisation, analyse des erreurs, remédiation, culture de l'erreur, rétroaction corrective (orale, écrite), reformulation, incitation, négociation de la forme, autocorrection, reprise, réparation (frz.); error, mistake, interlanguage, fossilization, error analysis, oral and written corrective feedback, recast, prompt, uptake, repair, focused and unfocused feedback, immediate and delayed feedback, positive/negative evidence, feedback literacy (engl.)
 - **Abgrenzung:** Fehler im engeren Sinn sind systematisch und zeigen den Lernstand (error, frz. *erreur*), Versehen passieren trotz Wissen (mistake, frz. *faute*), nach Corder. Im Französischen klingt in *faute* zudem eine moralisch wertende Sicht mit, während *erreur* den Lernprozess betont. Ob ein Fehler systematisch ist, zeigt erst das Muster: *tu as aller* statt *tu es allé* kann ein Versehen sein, ist bei vielen Lernenden aber ein typischer Fehler bei Hilfsverb und Partizip. Lyster und Ranta bündeln explizite Korrektur und Recast als Reformulierungen, die übrigen vier Formen als Aufforderungen zur Selbstkorrektur (*incitations*, prompts). Recasts liefern vor allem das richtige Modell (positive Evidenz). Prompts zeigen deutlicher, dass etwas falsch ist (negative Evidenz), und fordern Selbstkorrektur heraus; Lyster spricht von *négociation de la forme*.
 - **Tags:** #Unterrichtsbesuch #Beratung #FKK #SB #empirischGut
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
 
 | Begriff | Kern |
 | --- | --- |
@@ -63,6 +63,10 @@ Fehler sind Lernspuren: Sie zeigen, welche Hypothesen Lernende über die neue Sp
 
 - **Mündlich:** Der Schwerpunkt verschiebt sich zu sprachlicher Differenziertheit, Register und Pragmatik, etwa *connecteurs logiques*, *subjonctif* und idiomatischen Wendungen. Vorrang für Aufforderungen und metasprachliche Impulse, weil fortgeschrittene Lernende mehr Vorwissen haben und Selbstkorrektur oft bevorzugen. Bei Diskussionen und Präsentationen konsequent verzögert korrigieren und das Feedback anschließend gemeinsam besprechen.
 - **Schriftlich:** Hilfen schrittweise reduzieren, etwa Korrekturzeichen am Rand ohne genaue Markierung des Wortes. Individuelle Fehlerprofile über mehrere Klausuren führen. Überarbeitung in Durchgängen üben (*relecture ciblée*: erst Inhalt und Kohärenz, dann Verben und Tempora, dann *accord* und Rechtschreibung) und KI-gestützte Korrekturhilfen kritisch nutzen: Vorschläge prüfen und begründen statt blind übernehmen (siehe G2).
+
+**Rückfrage, Korrektur oder beides?**
+
+Im Gespräch fragt jemand [On se retrouve devant le gare ?]{fr} Das Gegenüber versteht den Treffpunkt. Soll zuerst die Verabredung gelingen, reicht [Oui, devant la gare, à cinq heures.]{fr} In der anschließenden Übungsphase lenkt die Lehrkraft den Blick auf den Artikel und lässt die Ortsangabe neu formulieren. Bei einer tatsächlich unklaren Ortsangabe wie [devant la gare ou la mairie ?]{fr} braucht die Gruppe zuerst eine inhaltliche Klärung. In der Mitschrift die jeweilige Absicht und die Reaktion nebeneinanderstellen. Eine ausbleibende Wiederholung beweist noch kein Überhören.
 
 ## Best Practice Französisch
 
@@ -145,6 +149,8 @@ Fehler sind Lernspuren: Sie zeigen, welche Hypothesen Lernende über die neue Sp
 - **Angehende Lehrkräfte:** Bei angehenden Lehrkräften für Englisch als Zweitsprache in Québec fallen Überzeugungen zur Korrektur und tatsächliches Korrigieren im Unterricht auseinander; unter der Komplexität echten Unterrichts korrigieren sie weniger oder anders als beabsichtigt (Kartchava et al. 2020).
 - **Kontrovers:** ob sofortiges oder verzögertes Feedback besser wirkt, nachdem neuere experimentelle Befunde unter bestimmten Bedingungen Vorteile für sofortiges Feedback zeigen (Fu & Li 2022) und offen ist, wie sich das auf schulischen Französischunterricht mit wenigen Wochenstunden übertragen lässt; wie fokussierte Korrektur, die in Kurzzeitstudien oft überlegen ist, mit der umfassenden Rückmeldung zusammengeht, die Klassenarbeiten und Abitur verlangen (Mao, Lee & Li 2024).
 - **Offen:** welche Korrektur für welche Strukturen und Lernenden am besten passt, wie viel Korrektur sinnvoll ist und wie Fehlerangst mit Sprechbereitschaft zusammenhängt (siehe B3); wie Arbeitsgedächtnis, Sprachlerneignung, Vorwissen, Alter und Emotionen die Verarbeitung verschiedener Feedbackformen im schulischen Französischunterricht beeinflussen, der weit weniger erforscht ist als der universitäre Englischunterricht; wie automatisiertes Feedback durch KI-Werkzeuge auf Nachhaltigkeit, oberflächliches Übernehmen und die Feedbackkompetenz von Lernenden und Lehrkräften wirkt (siehe G2).
+
+**Korrektur in der französischen Immersion.** [Lyster (2004)](https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/abs/differential-effects-of-prompts-and-recasts-in-formfocused-instruction/2C69A2DBB417D64B57EC2A7E3FA682BA) untersuchte mit 179 Kindern in acht Klassen, wie sie das Genus anhand von Nomenendungen lernen. Bei gleicher Ausrichtung auf die Form waren Aufforderungen zur Selbstkorrektur vor allem in den schriftlichen Tests erfolgreicher als korrigierendes Wiederholen oder Unterricht ohne dieses Feedback. Die Unterschiede traten mündlich schwächer hervor. Außerdem war jede Art der Rückmeldung an eine andere Lehrkraft gebunden. Eine generelle Vorrangregel für alle Fehler ergibt sich daraus nicht.
 
 ## Querverweise
 

@@ -16,7 +16,7 @@ Ohne Üben keine Sprachkompetenz: Wörter, Formen und Wendungen müssen so oft a
 - **Begriffe:** exercice, exercice fermé, exercice semi-ouvert, exercice ouvert, entraînement, répétition, répétition espacée, pratique distribuée, rappel actif, pratique de récupération, pratique entrelacée, pratique bloquée, révision, devoirs, réemploi, automatisation, exercice structural, exercice à trous, fiche de révision (frz.); practice, spaced practice, distributed practice, retrieval practice, testing effect, interleaving, blocked practice, desirable difficulties, automatization, proceduralization, homework, skill acquisition (engl.)
 - **Abgrenzung:** Lernaufgaben siehe A2, Wortschatz siehe C1, Grammatik siehe C2, Feedback siehe E3, Spiele siehe E6, Diagnose siehe F2, Erklärvideos zur Vorbereitung im Flipped Classroom siehe G3.
 - **Tags:** #FKK #SLK #SekI #SekII #Planung #empirischGut
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
 
 ## Haltung
 
@@ -41,6 +41,10 @@ Ohne Üben keine Sprachkompetenz: Wörter, Formen und Wendungen müssen so oft a
 - **Lernstrategien vermitteln:** zeigen, wie man allein übt: abfragen statt lesen, laut sprechen, Beispielsätze bilden, verteilt lernen. Den Unterschied zwischen "Ich habe es gelesen" und "Ich kann es abrufen" bewusst machen.
 - **Digitale Werkzeuge:** Lernapps mit Wiederholungsplan und Selbsttests unterstützen das Üben, wenn die Inhalte zur Stunde passen und der Datenschutz geklärt ist (siehe G1). Nur schulisch freigegebene Dienste nutzen, keine privaten Konten voraussetzen und eine Papierkartei als gleichwertige Alternative zulassen. Prüfen, ob die App die Lösung erst nach der Antwort zeigt und ob Genus, Aussprache und Beispielsätze stimmen. Dass ein bestimmtes Wiederholungsprogramm wirkt, gilt nicht für jede App (Lindsey et al. 2014).
 - **Sek II: Redemittel nach Funktionen wiederholen:** Diskursmittel nach ihrer Funktion ordnen (*concéder, nuancer, reformuler*), in neuen Texten wiederfinden und in neuen Debatten oder Sprachmittlungen verwenden. Musteraufsätze nicht als Ersatz für eigenes Argumentieren auswendig lernen lassen.
+
+**Genauer oder flüssiger mit y?**
+
+Zunächst antwortet das Tandem zu mehreren bekannten Zielen in derselben Zeitform. [Tu vas à la piscine ? Oui, j’y vais.]{fr} Danach wechseln die Zeitangaben auf den Karten. [Hier ? J’y suis allé. Demain ? Je vais y aller.]{fr} In der folgenden Stunde dient ein anderer Stadtplan als Anlass. Für die Auswertung zwei Fragen stellen. Stand [y]{fr} jeweils vor dem passenden Verb? Wo geriet der Satz innerhalb einer Wortgruppe ins Stocken? Bei sicherer Stellung und häufigen Pausen lohnt eine kurze Wiederholungsrunde. Bei flüssigen Fehlplatzierungen hilft der direkte Vergleich zweier Formen.
 
 ## Best Practice Französisch
 
@@ -120,6 +124,8 @@ Ohne Üben keine Sprachkompetenz: Wörter, Formen und Wendungen müssen so oft a
 - **Wortschatz, Apps und Input:** Ein personalisiertes Wiederholungsprogramm verbesserte in einem Fremdsprachenkurs der Mittelstufe über ein Halbjahr das langfristige Behalten um 16,5 Prozent gegenüber der üblichen Unterrichtspraxis und um 10 Prozent gegenüber einem für alle gleichen verteilten Wiederholen (Lindsey et al. 2014). Bei Lernenden mit Französisch als erster und Englisch als zweiter Fremdsprache war der englische Wortschatz trotz weniger Unterrichtsjahre deutlich größer, was die Studie auf viel englischen Input außerhalb der Schule zurückführt; Französischunterricht hing positiv mit dem rezeptiven Wortschatz zusammen, die Zuwächse blieben bei wenig Kontakt außerhalb der Schule aber bescheiden (Peters et al. 2019).
 - **Theorie:** Fertigkeitstheorien beschreiben den Weg vom deklarativen Wissen über die Prozeduralisierung zur Automatisierung durch Übung (DeKeyser 2007). Genauigkeit, Tempo und Behalten sind verschiedene Ziele: In einer Studie zur Morphologie des Japanischen führte gebündeltes Üben zu ebenso genauen Äußerungen wie verteiltes und möglicherweise zu schnelleren (Suzuki & DeKeyser 2017).
 - **Offen:** wie gut sich Befunde aus Laborstudien und dem Englischunterricht auf das Grammatiküben im schulischen Französischunterricht übertragen lassen. Ungeklärt ist auch, welche Abstände für welche französischen Strukturen günstig sind, wie viel Übung eine Struktur braucht, bis sie im spontanen Sprechen verfügbar ist, ob gemischtes Üben bei *passé composé* und *imparfait* langfristig hilft und wie Papier- und App-Karteien im fairen Vergleich abschneiden. Langzeitstudien zu Französisch als zweiter Fremdsprache in Deutschland fehlen.
+
+**Ein französischer Gegenstand, zwei Erfolgskriterien.** Eine [Studie zum Pronomen y](https://doi.org/10.1075/jsls.00047.buh) verglich zwei bestehende Lerngruppen mit 22 und 23 chinesischen Studierenden im ersten Jahr. Sie übten das Pronomen in drei Zeitformen geblockt oder abwechselnd. Die Gruppe mit wechselnden Kontexten verwendete es genauer. In der geblockten Gruppe gab es weniger Pausen innerhalb von Äußerungen. Die kleine Untersuchung spricht dafür, bei der Wahl der Übungsfolge Genauigkeit und Flüssigkeit getrennt zu berücksichtigen.
 
 ## Querverweise
 

@@ -18,7 +18,7 @@ Eine Besprechung kann beim beobachtbaren Handeln ansetzen (*Was haben Sie in die
 - **Unterscheidungen:** Mentoring meint eine längerfristige Begleitung, Feedback die Rückmeldung zu einem Ziel. Bei einer summativen Beurteilung verantwortet die zuständige Person ein Urteil anhand ausgewiesener Kriterien.
 - **Abgrenzung:** Beobachtung siehe H2, Feedback an Lernende siehe E3, Entwicklung der Berufsrolle siehe H4, Gestaltung von Fachseminarsitzungen siehe H6.
 - **Tags:** #Beratung #Unterrichtsbesuch #Fachseminar #Praxiswissen #kontrovers
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
 
 | Format | Wer berät | Verhältnis zur Beurteilung |
 | --- | --- | --- |
@@ -80,6 +80,10 @@ Ist eine Einschätzung des Ausbildungsstands vorgesehen, folgt sie als eigener, 
 Praxisbeiträge zu Leistungsbewertung und Rückmeldung bieten die Themenhefte *Prozessorientierte Leistungsbewertung* (Heft 189) und *Feedback fördern* (Heft 201) von *Unterricht Französisch*.
 
 Für einen Besuch genügt ein Schwerpunkt, wenn das erhobene Material eine begründete Aussage zulässt.
+
+**Vom Urteil zur gemeinsam geprüften Alternative**
+
+Nach dem Satz „Ich musste ins Deutsche wechseln“ wählt die Fachleitung eine konkrete Stelle aus der Mitschrift. [Mettez-vous d’accord.]{fr} Danach schrieben drei Lernende getrennte Listen. Was hatten sie über das gemeinsame Ergebnis verstanden? Die Lehrkraft in Ausbildung entwirft eine veränderte Fassung, etwa [Choisissez ensemble une seule activité et notez vos deux raisons.]{fr} Beide vereinbaren für die nächste Stunde, woran die Wirkung erkennbar wäre. Eine gemeinsame Wahl mit zwei begründeten Beiträgen wäre ein Indiz. Ein stiller Arbeitsbeginn allein reicht dafür nicht.
 
 ## Best Practice Französisch
 
@@ -205,6 +209,8 @@ Diese Signale betreffen auch die Fachleitung: Wer alle Themen setzt oder eine ge
 - **Französisch:** In Interviews mit fast zwanzig Studierenden im Fachpraktikum Französisch zeigt Schädlich (2019), wie fachdidaktisches Wissen in konkreten Situationen zu einer situativen „Interimsdidaktik“ umgeformt wird; fachdidaktisches Wissen in Praxisphasen ist danach Wissen in der Praxis (Schädlich 2022). Rudolph (2025) untersucht fallbasierte Reflexionskompetenz von Französisch- und Spanisch-Lehramtsstudierenden in verschiedenen fachdidaktischen Lehr-Lern-Formaten. Für die Beratung folgt daraus eine präzise Frage: „Welche Bedeutung hatte diese grammatische Form für das, was die Klasse sagen wollte?“
 - **Kontrovers:** Wann Fragen weiterführen und wann die Fachleitung etwas zeigen sollte, ist umstritten, ebenso der Umgang mit Bewertungsdruck und der Nutzen standardisierter Bögen. Diskutiert wird auch, ob Beraten und Beurteilen personell getrennt werden sollten oder sich in einem transparenten Rahmen verbinden lassen. Mann und Walsh (2017) kritisieren eine ritualisierte Reflexionspflicht und fordern Reflexion, die von Unterrichtsdaten ausgeht und im Gespräch entsteht. Offen ist zudem, wie stark Ausbildung Normen guten Unterrichts vorgeben und wie weit sie an den eigenen Handlungsmustern der Lehrkräfte ansetzen soll. Eine belastbare Rangfolge von ALACT, Fallberatung und Coaching für das Französisch-Referendariat ergibt sich aus der Forschung nicht.
 - **Offen:** wie Nachbesprechungen im Vorbereitungsdienst das spätere Unterrichtshandeln beeinflussen; fachspezifische Forschung zum Französisch-Referendariat fehlt weitgehend. Die internationale Forschung zu Nachbesprechungen stammt überwiegend aus dem Englischunterricht, Studien zum fachspezifischen Unterrichtscoaching vor allem aus der Mathematik und der allgemeinen Didaktik. Kaum geklärt ist auch, wie Fortbildungen zur Beratungskompetenz von Fachleitungen auf das Unterrichtshandeln der Lehrkräfte und das Lernen der Klassen wirken und ob Videoannotation oder datenschutzkonforme automatische Auswertungen von Redezeit und Transkript Nachbesprechungen besser belegen, ohne das Vertrauen zu gefährden (siehe G2). Für eine Seminarauswertung sollten vier Ergebnisse getrennt betrachtet werden: Akzeptanz des Gesprächs, Qualität der Reflexion, verändertes Unterrichtshandeln und sprachliches Lernen der Klasse.
+
+**Gesprächshandlungen in der Nachbesprechung.** [Vanassche (2023)](https://doi.org/10.1016/j.tate.2023.104301) unterscheidet nach der Analyse von zehn Nachbesprechungen fünf Gesprächsmuster. Die Beteiligten geben Anweisungen, normalisieren Erfahrungen, analysieren, rechtfertigen oder bewerten. Die Muster beschreiben, was die Beteiligten im Austausch tun. Sie bilden keine Rangfolge guter Beratung. Für die Fachleitung stellt sich die Frage, welche eigene Äußerung der Lehrkraft in Ausbildung eine genauere Analyse ermöglicht.
 
 ## Querverweise
 

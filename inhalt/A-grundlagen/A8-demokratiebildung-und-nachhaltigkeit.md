@@ -16,7 +16,7 @@ Drei Bezugsrahmen helfen bei der Planung. Byrams Konzept der interkulturellen B�
 - **Begriffe:** éducation à la citoyenneté, citoyenneté interculturelle, compétences pour une culture de la démocratie, enseignement moral et civique (EMC), valeurs de la République, laïcité, droits de l'Homme, engagement, débat réglé, débat argumenté, éducation au développement durable (EDD), objectifs de développement durable (ODD), éco-délégué (frz.); education for democratic citizenship, intercultural citizenship, competences for democratic culture, global citizenship education, education for sustainable development (ESD), sustainable development goals (SDGs), controversial issues, open classroom climate (engl.)
 - **Abgrenzung:** Interkulturelle Kompetenz siehe D1, Erinnerungskultur und deutsch-französische Beziehungen siehe D8, Nachrichten und Desinformation siehe G4, Austausch und Begegnung siehe D6, Gesprächsstrategien und angemessenes Widersprechen siehe C5, Diversität und Repräsentation siehe D9, Kompetenzbegriff und seine Grenzen siehe A1. Demokratiebildung im Französischunterricht ergänzt den Politik- und Geschichtsunterricht, ersetzt ihn aber nicht.
 - **Tags:** #SekI #SekII #Abitur #Planung #IKK #FKK #kontrovers
-- **Stand:** Entwurf Claude mit eigener Recherche (November 2026)
+- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
 
 ## Haltung
 
@@ -48,6 +48,12 @@ Drei Bezugsrahmen helfen bei der Planung. Byrams Konzept der interkulturellen B�
 - **Doppelt planen:** Für jede Einheit ein sprachliches Ziel und ein Ziel für Urteil oder Handeln festlegen. Beide gehören in den Stundenentwurf.
 - **Sprache und Begründung bewerten, nie die Meinung:** Bewertet werden sprachliche Mittel, Struktur und Stichhaltigkeit der Argumente. Welche Position jemand vertritt und ob jemand sich außerhalb des Unterrichts engagiert, ist kein Bewertungskriterium.
 - **Betroffenheit beachten:** Bei Migration, Religion oder Diskriminierung können Lernende persönlich betroffen sein. Niemanden als Fachperson für seine Herkunft vorführen; Rollenkarten und Positionen, die nicht die eigenen sein müssen, schaffen Abstand. Zum Schutz der Lernenden und zum Umgang mit abwertender Sprache siehe D9.
+
+**Politischen Widerspruch sprachlich ermöglichen**
+
+Im Kurs wird eine fiktive kommunale Entscheidung über eine autofreie Straße vor der Schule beraten. Die Gruppen erhalten eine Verkehrszählung und zwei unterschiedliche Interessenbekundungen. Sie sortieren zuerst überprüfbare Angaben, Prognosen und Werturteile. Jede Person darf eine Position als Beobachterin oder Beobachter einbringen. Eine private Betroffenheit muss niemand offenlegen.
+
+Im zweiten Durchgang beginnt jede Erwiderung mit einer fairen Wiedergabe. [Si je comprends bien, tu crains que …]{fr} Das Gegenüber darf korrigieren. Erst dann folgt die eigene Gewichtung. Für die Rückmeldung zählen die Genauigkeit der Wiedergabe, die Verbindung von Argument und Beleg und der Umgang mit Einwänden. Die abschließende politische Entscheidung bleibt offen.
 
 ## Best Practice Französisch
 
@@ -114,6 +120,8 @@ Drei Bezugsrahmen helfen bei der Planung. Byrams Konzept der interkulturellen B�
 - **Französisch in Deutschland:** Ein Sammelband zu Demokratie- und Europabildung im Französischunterricht geht davon aus, dass dieser Auftrag alle Fächer betrifft, für die einzelnen Fächer aber "noch spezifiziert werden muss". Seine Beiträge behandeln Konflikte und Krisen als Lerngegenstand, etwa Flucht in der frankophonen Gegenwartsliteratur, den *roman national* und Friedensbildung (Plötner & Willems 2020).
 - **Kontrovers:** ob Fremdsprachenunterricht politische Bildung leisten soll oder sich auf Sprache konzentrieren sollte. Fäcke hält Fremdsprachenunterricht für "an sich politisch"; politische Bildung könne "keine politische Neutralität beanspruchen" (Fäcke 2025). Gerlach plädiert für universelle Menschenrechte als "Wertekompass", fragt aber selbst, wie sich wertorientierter Unterricht mit offener Aushandlung verträgt (Gerlach 2024). Ein Themenheft der Zeitschrift für Fremdsprachenforschung zu rassismuskritischem Fremdsprachenunterricht regt an, Beutelsbacher Konsens und Neutralitätsgebot neu zu diskutieren (Braselmann & Mihan 2025). Strittig ist auch, ob BNE vor allem individuelles Verhalten oder strukturelle Fragen in den Blick nehmen soll.
 - **Offen:** Belastbare Studien zur Wirkung auf Einstellungen, Urteilsfähigkeit und Handeln im Französischunterricht an deutschen Schulen fehlen weitgehend; das genannte Themenheft verweist auf wenige empirische Studien (Braselmann & Mihan 2025). Offen ist auch, wie sich Sprachstand und Urteilsfähigkeit in der Fremdsprache gegenseitig beeinflussen und wie viel Unterrichtszeit solche Themen brauchen, ohne den Spracherwerb zu verdrängen.
+
+**Was offene Diskussion voraussetzt.** Der [Europarat zur Arbeit mit kontroversen Themen](https://www.coe.int/en/web/campaign-free-to-speak-safe-to-learn/addressing-controversial-issues) betont den Schutz vor Herabsetzung und die Verantwortung der Lehrkraft für die Gesprächsbedingungen. Die ICCS-Befunde betreffen Zusammenhänge auf der Grundlage wahrgenommener Diskussionsgelegenheiten. Ob jemand in der Fremdsprache widersprechen kann, hängt außerdem davon ab, ob sprachliche Mittel, Denkzeit und ein risikoarmer Einstieg zur Verfügung stehen.
 
 ## Querverweise
 

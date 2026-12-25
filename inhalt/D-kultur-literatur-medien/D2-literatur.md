@@ -14,7 +14,7 @@ Literarische Texte sind im Französischunterricht mehr als Sprechanlass: Sie erm
 - **Begriffe:** lecture littéraire, sujet lecteur, lecture subjective, participation et distanciation, approche créative, atelier d'écriture, réception, œuvre intégrale, lecture d'extraits, lecture cursive, débat interprétatif, cercle de lecture, carnet de lecture, littérature de jeunesse, bande dessinée, roman graphique, slam (frz.); literary learning, literary competence, reader response, creative writing, extensive reading, literature circles, multiliteracies (engl.)
 - **Abgrenzung:** Lesestrategien und Leseverstehen siehe B2; Literaturverfilmungen, Bilder und Bildsprache siehe D3; die BD als eigenes Medium siehe D7; szenische Verfahren siehe E9; Literatur als Zugang zum Fremdverstehen siehe D1.
 - **Tags:** #TMK #IKK #SekI #SekII #Abitur #kontrovers
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
 
 | Begriff | Kern |
 | --- | --- |
@@ -64,6 +64,10 @@ Literarische Texte sind im Französischunterricht mehr als Sprechanlass: Sie erm
 **Eine Deutung vor und nach dem Lesen fremder Kommentare**
 
 Ein für diese Übung erfundener Zweizeiler lautet [Elle a posé deux tasses sur la table. Puis elle en a rangé une.]{fr} Eine Hälfte der Klasse erhält zusätzlich einen Kommentar [C’est la fin de leur histoire.]{fr} Beide Gruppen halten zunächst für sich fest, was sie wissen, was sie vermuten und was im Text offenbleibt. Dann bekommen alle den vorangehenden Satz [Le train de sa sœur avait du retard.]{fr} Sie entscheiden mit Textbeleg, welche Lesarten sich jetzt verändern. Die erste Notiz aufheben. Im Vergleich erkennt man, wie der Kommentar das eigene Lesen beeinflusst haben könnte (siehe B2 und B6).
+
+**Eine Deutung vor und nach dem Lesegespräch**
+
+Vor der gemeinsamen digitalen Annotation einer Kurzgeschichte notiert jede Person verdeckt eine Deutung zu einer Leerstelle. [Pourquoi ne répond-elle pas à sa sœur ?]{fr} Anschließend werden zwei widersprechende Randnotizen sichtbar. Die Gruppe sucht zu beiden eine stützende und eine irritierende Textstelle. Zum Abschluss überarbeitet jede Person die erste Notiz oder verteidigt sie gegen einen konkreten Einwand. [Au début, je pensais que… Le mot … me fait hésiter.]{fr} Bewertbar ist die Beziehung zwischen Textbefund und Deutung. Eine persönliche Familiengeschichte muss niemand preisgeben.
 
 ## Best Practice Französisch
 
@@ -144,6 +148,8 @@ Ein für diese Übung erfundener Zweizeiler lautet [Elle a posé deux tasses sur
 - **Kompetenzorientierung und Handlungsorientierung:** Die Debatte um Kompetenzorientierung und Literatur dreht sich um den Eigenwert ästhetischer Erfahrung gegenüber Messbarkeit (Küster, Lütge & Wieland 2015). Strittig ist, ob die Output-Logik Ziele wie ästhetische Erfahrung, Irritationsfähigkeit, Empathie und Offenheit für Mehrdeutigkeit verdrängt oder ob Kompetenzmodelle (Hallet, Surkamp & Krämer 2015) und die neuen GeR-Skalen Literatur im standardisierten Curriculum gerade absichern. Handlungsorientierte Arrangements lösen nach Beiträgen in Küster, Lütge und Wieland (2015) nur dann tieferes literarisches Lernen aus, wenn kognitive Aktivierung und Rückbindung an den Text gesichert sind.
 - **Kanon und Textwahl:** Diskutiert wird, wie weit der Kanon französischer Werke für vielfältige frankophone, postkoloniale, mehrsprachige und jugendkulturelle Stimmen geöffnet werden soll. Ebenso umstritten ist, ab wann authentische Texte in der zweiten Fremdsprache zumutbar sind und ob vereinfachte Klassiker literarisches Lernen anbahnen oder durch den Verlust ästhetischer Komplexität eher untergraben.
 - **Offen:** wie literarische Kompetenz in der Fremdsprache modelliert und bewertet werden kann, insbesondere wie sich die GeR-Deskriptoren zu persönlicher Reaktion und zu Analyse fair und entwicklungsorientiert nutzen lassen, ohne subjektive Leseerfahrungen zu normieren (siehe F1); wie Lektüre langfristig auf die Sprachentwicklung wirkt; wie Ganzschriften und Lyrik im Französischen als zweiter Fremdsprache auf den Niveaus A1 bis B1 wirken, wozu Interventions- und Längsschnittstudien fehlen; wie #BookTok, digitale Lyrik und generative KI literarisches Lernen und seine Bewertung verändern (siehe G2).
+
+**Innere und gemeinsame Lektüre.** In einer [quasi-experimentellen Untersuchung mit Fünfzehnjährigen](https://doi.org/10.1016/j.learninstruc.2019.101216) verbanden Schrijvers et al. (2019) die persönliche Auseinandersetzung mit Erzählungen und das Gespräch darüber. Die Interventionsgruppe berichtete unter anderem mehr Einsicht in menschliches Verhalten und eine höhere Motivation für den Literaturunterricht. Geprüft wurde ein Unterrichtskonzept mit mehreren Bestandteilen. Der Beitrag einer Einzelmethode und der sprachliche Ertrag im Französischunterricht bleiben offen.
 
 ## Querverweise
 

@@ -8,7 +8,7 @@ Eine Schülerin schreibt im Gruppenchat [Ça marche !]{fr} Zwei Fragen sind no
 
 - **Begriffe:** situation de communication, interaction écrite, interaction en ligne, échange à plusieurs, message vocal, prise de tour, négociation du sens, médiation (frz.); participation framework, written interaction, online interaction, turn-taking, repair, multimodality, collaborative writing (engl.)
 - **Tags:** #FKK #TMK #IKK #SB #SLK #SekI #SekII #Planung #Unterrichtsbesuch #Fachseminar #Praxiswissen
-- **Stand:** Entwurf mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf und Vertiefung mit Quellenprüfung (Dezember 2026)
 
 **Was sich unabhängig voneinander verändert**
 
@@ -73,6 +73,10 @@ Eine Aussage durch mehrere Kontexte verfolgen. Ein Interviewausschnitt wird gek�
 **Die Aufgabe zugänglich machen**
 
 Für den ersten Versuch genügen erfundene Rollen und nacheinander ausgetauschte Papierstreifen. Damit lässt sich Bezugnahme üben. Paralleles Tippen, Antwortmarkierungen und Verzögerungen brauchen eine eigene Simulation oder eine schulisch geeignete Plattform. Keine privaten Verläufe der Klasse als Material voraussetzen. Lesezeit und zugängliche Darstellungen einplanen, benötigte Hilfen verlässlich anbieten. Im Beobachtungsbogen vermerken, ob etwa Ton, Bild und Transkript gemeinsam verfügbar waren (siehe E1).
+
+**Wann ist die Buchung verbindlich?**
+
+Eine Dreiergruppe wählt im Klassenchat einen Workshop. Nur eine Person sieht die automatische Antwort [Demande reçue. Votre inscription sera confirmée après réception de la liste des participants.]{fr} Eine zweite schreibt [Super, c’est réservé !]{fr} Die dritte benötigt für die Austauschklasse eine verlässliche Auskunft. Die Gruppe berichtigt den Status, verteilt den nächsten Schritt und formuliert eine Zwischenmeldung. Erst danach erhält sie [Inscription confirmée.]{fr} Für die Auswertung zwei Textstellen sichern. Wo wird aus dem gemeinsamen Wunsch eine Anfrage? Welcher Beleg rechtfertigt die verbindliche Zusage? Eine Simulation mit Nachrichtenzetteln genügt.
 
 ## Best Practice Französisch
 
@@ -202,6 +206,8 @@ Estade und Le Maire (2018) untersuchen Sprachnachrichten in französischsprachig
 - In den IQB-Lernaufgaben für Französisch sind produktive Ansätze bereits greifbar. In [Discussion en ligne]{fr} beziehen sich Lernende auf Blogbeiträge. In [Plaidoyer]{fr} reagieren sie mit einer Sprachnachricht auf einen Podcast und erhalten Rückmeldung. Für die eigene Lerngruppe kann eine weitere Runde folgen, in der jemand unerwartet widerspricht.
 
 Ist eine als Lernziel ausgewiesene Handlung für die Lösung entbehrlich, verdient die Aufgabe einen zweiten Blick. Für das Urteil über eine Reihe muss zusätzlich geprüft werden, ob die Lernenden an anderer Stelle Gelegenheit zu dieser Handlung hatten. Für die Häufigkeit solcher Lücken im deutschen Französischunterricht fehlt eine repräsentative Gesamterhebung in den hier ausgewerteten Quellen.
+
+**Gespräch und Transaktion.** Der [Europarat zur Online-Interaktion](https://www.coe.int/en/web/common-european-framework-reference-languages/online-interaction) trennt Online-Gespräche und Diskussionen von zielorientierten Online-Transaktionen und Kooperation. Im selben Nachrichtenverlauf kann die Anforderung wechseln. Beim Abwägen zweier Angebote zählt, wie die Beteiligten aufeinander eingehen. Bei der anschließenden Buchung müssen sie den Verfahrensstand erkennen, fehlende Angaben ergänzen und prüfen, ob der nächste Schritt gelungen ist. Das ist eine Unterscheidung im Referenzrahmen, keine Aussage über Unterrichtshäufigkeiten.
 
 ## Querverweise
 

@@ -7,7 +7,7 @@ Kompetenzorientierter Unterricht plant vom Ende her: Was können die Lernenden n
 - **Begriffe:** approche par compétences (APC), perspective actionnelle, perspective co-actionnelle, tâche complexe, tâche finale, acteur social, situation-problème (frz.); competency-based language teaching, action-oriented approach, task-supported language teaching (TSLT), backward design, constructive alignment, washback (engl.)
 - **Abgrenzung:** Aufgaben und Lernaufgaben siehe A2, Spracherwerb und Lernersprache siehe A7, Bewertung siehe F1, Abiturformate siehe F4, Planung von Stunden und Reihen siehe H1
 - **Tags:** #Planung #Unterrichtsbesuch #FKK #kontrovers
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
 
 | Tradition | Leitbegriffe | Akzent |
 | --- | --- | --- |
@@ -63,6 +63,18 @@ Kompetenzorientierter Unterricht plant vom Ende her: Was können die Lernenden n
 **Die Bedingungen der Handlung mitdenken**
 
 Der Satz „Die Lernenden können eine Verabredung treffen“ lässt zentrale Bedingungen offen. Besprechen sich zwei Personen unmittelbar oder schreiben drei zeitversetzt? Ist ein gemeinsamer Plan sichtbar? Eine beobachtbare Erweiterung lautet „Die Lernenden können in einem Gruppenchat eine inzwischen überholte Verabredung erkennen, den neuen Vorschlag klären und ihn für ein fehlendes Mitglied festhalten.“ Der Plan dieses Mitglieds zeigt, was angekommen ist. Für eine Progression kann bei gleicher sprachlicher Absicht ein weiterer Gesprächsfaden hinzukommen (siehe B6).
+
+**Von einer beobachteten Leistung zum begründeten Urteil**
+
+Im dritten Lernjahr beraten zwei Jugendliche einen Gast zu einem Ausflug. Das Ziel lautet „Die Lernenden können eine Empfehlung mit einer Bedingung des Gastes begründen und nach einer Rückfrage anpassen.“ Das Beobachtungsblatt hat drei Spalten.
+
+| Was war möglich? | Was wurde tatsächlich gesagt? | Was lässt sich daraus schließen? |
+| --- | --- | --- |
+| Ein Vorschlag mit Satzanfang | [On pourrait faire du vélo.]{fr} | Einen Vorschlag mithilfe des Gerüsts formuliert. Die Anpassung steht noch aus. |
+| Der Gast wendet ein [Je ne sais pas faire de vélo.]{fr} | [Alors, on peut aller au lac à pied.]{fr} | Den Einwand aufgegriffen und den Plan selbstständig geändert. Eine Begründung fehlt noch. |
+| Einige Tage später plant ein anderer Gast bei Regen. | Die beobachtende Person protokolliert die erste selbst gewählte Begründung. | Erst jetzt lässt sich einschätzen, ob die Strategie bei verändertem Inhalt erneut verfügbar ist. |
+
+Im Seminar zwei Protokolle unabhängig auswerten. Zu jedem Urteil die genaue Textstelle, die verfügbare Hilfe und eine plausible alternative Erklärung nennen. Das schützt auch vor einem vorschnellen Urteil über die gesamte GeR-Stufe.
 
 ## Best Practice Französisch
 
@@ -134,12 +146,14 @@ Der Satz „Die Lernenden können eine Verabredung treffen“ lässt zentrale Be
 
 ## Forschungslage
 
-- **Standards und Unterricht:** Ein empirischer Nachweis, dass Bildungsstandards an sich den Französischunterricht verbessert haben, fehlt; ihre Rückwirkungen auf den Unterricht (Washback) sind kaum erforscht. Der IQB-Bildungstrend 2022 erfasst Französisch nur bei Lernenden, die es als erste Fremdsprache lernen (Stanat et al. 2023). Für Französisch als zweite Fremdsprache, also für die große Mehrheit der Lernenden, gibt es keine vergleichbaren Leistungsdaten.
-- **Aufgabenorientierung:** Für aufgabenorientiertes Lernen ist die Evidenz günstiger. Bryfonski und McKay (2019) fanden einen großen Effekt (d = 0,93), eine Reanalyse kam auf einen moderateren Wert, und Boers und Faez (2026) halten die Datenbasis für Vergleiche verschiedener TBLT-Programme noch für zu heterogen (siehe A2).
+- **Standards und Unterricht.** Rossa (2016) diskutiert unterschiedliche Rückwirkungen von Standards und zentralen Prüfungen. Die Umsetzung in Lerngelegenheiten ist eine eigene empirische Frage. Im [IQB-Bildungstrend 2022](https://www.iqb.hu-berlin.de/media/documents/IQB_Bildungstrend2022_Berichtsband.pdf#page=21) wurden für Französisch 2.489 Neuntklässlerinnen und Neuntklässler aus sechs Ländern berücksichtigt, die spätestens seit Klasse 5 durchgängig Französisch lernten. Erfasst wurden Lese- und Hörverstehen. Für einen Beginn ab Klasse 6 und für produktive oder interaktive Leistungen liefert dieser Vergleich keine entsprechende Schätzung.
+- **Aufgabenorientierung.** Je nach Auswahl und Definition der Vergleichsprogramme ergeben sich verschiedene Effektschätzungen. Bei der Übertragung auf die einzelne Lernaufgabe ist entscheidend, welche Lernzeit und welche Form der Unterstützung miteinander verglichen wurden (siehe A2).
 - **Form und Feedback:** Für Korrektheit reichen kommunikative Aufgaben allein nach dem Stand der Forschung nicht; sie wirken besser zusammen mit gezielter Aufmerksamkeit für Formen und korrektivem Feedback (Ellis et al. 2020). Für den schulischen Fremdsprachenunterricht hat etwa eine niederländische Interventionsstudie Recasts und Prompts beim Lernen neuer grammatischer Strukturen in aufgabenbasiertem Unterricht verglichen (van de Guchte et al. 2015; siehe E2).
 - **Kompetenzbegriff:** Kontrovers bleibt der Kompetenzbegriff selbst: Transparenz und Transfer auf der einen, Reduktion von Bildung auf Messbares auf der anderen Seite (DGFF-Positionspapier, Caspari et al. 2008). Besonders scharf zeigt sich das bei Literatur: Ästhetische Erfahrung braucht Zeit, Muße und zeitweise Freiheit von Erfolgsdruck und passt schlecht zu einer getakteten Prüfungslogik (Küster 2015). Auch interkulturelle Kompetenz lässt sich nur begrenzt standardisiert testen.
 - **Schlagwörter:** Schmenk, Breidbach und Küster (2019) zeigen, wie Leitbegriffe wie Kompetenz, Autonomie oder Output im bildungspolitischen Diskurs zu Schlagwörtern verflachen können, die viel versprechen und wenig festlegen.
 - **Offen:** ob die breiteren Standards von 2023 Unterricht verändern oder nur längere Etikettenlisten erzeugen; wie sich plurilinguale Kompetenz, digitale Mündlichkeit und literarisch-ästhetisches Lernen in alltagstaugliche Aufgaben übersetzen lassen, ohne sie einer engen Testlogik zu unterwerfen; wie generative KI das Verständnis von Schreib-, Mediations- und Sprachlernkompetenz und die Prüfungsformate verändert (siehe G2).
+
+**Wie weit trägt die Beobachtung?** Rossa und Wilden (2024) unterscheiden die Beschreibung erwarteter Lernergebnisse von der methodischen Gestaltung des Unterrichts. Die [Hinweise des Europarats zur formativen Beurteilung](https://www.coe.int/en/web/common-european-framework-reference-languages/classroom-assessment) empfehlen, aus den Deskriptoren die für die konkrete Handlung relevanten auszuwählen. Eine einzelne gelungene Vorstellung belegt zunächst eine Leistung unter den gegebenen Bedingungen. Ob das Können auf andere Inhalte und Adressaten übertragbar ist, braucht einen zweiten Beleg. Derselbe Kompetenzbereich kann bei vertrauten Themen und unter Zeitdruck ein sehr unterschiedliches Profil ergeben.
 
 ## Querverweise
 
@@ -172,8 +186,8 @@ A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A7 Sprac
 - Stanat, P. et al. (Hrsg.) (2023). *IQB-Bildungstrend 2022. Sprachliche Kompetenzen am Ende der 9. Jahrgangsstufe im dritten Ländervergleich.* Waxmann. [Zusammenfassung (PDF)](https://www.iqb.hu-berlin.de/media/documents/IQB_BT2022_Summary.pdf)
 - Coste, D. (2024). Retour réflexif sur un parcours notionnel. *Recherches en didactique des langues et des cultures.* (Dezember 2024)
 - Boers, F. & Faez, F. (2026). Meta-analysis to estimate the relative effectiveness of TBLT programs: Are we there yet? *Language Teaching Research, 30*(3), 1525–1543. https://doi.org/10.1177/13621688231167573
-- Rossa, H. (2016). Wie verändern Bildungsstandards und zentrale Prüfungen den Fremdsprachenunterricht? *Zeitschrift für Fremdsprachenforschung, 27*(1), 99–122. *(nicht verifiziert)*
-- Rossa, H. & Wilden, E. (2024). Was bedeutet es, eine Fremdsprache zu können? *Zeitschrift für Fremdsprachenforschung, 35*(1), 5–22. *(nicht verifiziert)*
+- Rossa, H. (2016). [Wie verändern Bildungsstandards und zentrale Prüfungen den Fremdsprachenunterricht?](https://www.dgff.de/assets/Uploads/ausgaben-zff/ZFF-1-2016-Henning-Rossa.pdf#page=1) *Zeitschrift für Fremdsprachenforschung, 27*(1), 99–122.
+- Rossa, H. & Wilden, E. (2024). [Was bedeutet es, eine Fremdsprache zu können?](https://dgff.de/publikationen/zff/ausgabe/band-35-heft-1-2024/aufsaetze/was-bedeutet-es-eine-fremdsprache-zu-koennen-bildungsstandards-fur-die-erste-fremdsprache-als-unterrichtsbezogener-referenzrahmen-und-instrument-politischer-steuerung) *Zeitschrift für Fremdsprachenforschung, 35*(1), 5–22.
 
 **Praxis und Online**
 

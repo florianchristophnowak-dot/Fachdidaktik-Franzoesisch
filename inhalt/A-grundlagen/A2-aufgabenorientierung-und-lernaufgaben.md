@@ -22,7 +22,7 @@ Eine Aufgabe (task, tâche) ist eine Sprachhandlung mit einem außersprachlichen
 - **Begriffe:** tâche, tâche cible, tâche finale, approche par tâches, perspective actionnelle, perspective co-actionnelle, approche socio-interactionnelle (frz.); task-based / task-supported language teaching, focused / unfocused task, input-based task, task repetition, taskifying, focus on form, modular curriculum (engl.)
 - **Varianten:** starkes TBLT (Long: Bedarfsanalyse, Aufgaben als Curriculum) · Willis-Zyklus (pre-task, task cycle, language focus) · TSLT (Aufgaben im lehrwerk- und progressionsgestützten Unterricht) · modulares Curriculum (Ellis: ein Aufgabenmodul neben einem Strukturmodul) · komplexe Kompetenzaufgabe (Hallet) · *perspective co-actionnelle* (Puren: gemeinsames Handeln an einem Projekt). Für die deutsche Schule beschreibt TSLT die Realität meist am besten. Längere Vorhaben mit einem Produkt für ein Publikum siehe E10.
 - **Tags:** #Planung #Unterrichtsbesuch #FKK #empirischGut
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
 
 ## Haltung
 
@@ -72,6 +72,12 @@ Eine Aufgabe (task, tâche) ist eine Sprachhandlung mit einem außersprachlichen
 **Die Aufgabe auf echte Abhängigkeit prüfen**
 
 Eine Person wählt aus drei Freizeitangeboten und schreibt eine Empfehlung. Im zweiten Durchgang bekommt nur das Gegenüber eine neue Bedingung, etwa [J’ai déjà vu le film.]{fr} Es entscheidet selbst, wie es reagiert. Welche nächste Äußerung muss sich jetzt ändern? So lässt sich schon beim Entwerfen prüfen, ob der Beitrag des Partners für die Lösung gebraucht wird. Eine Übung am Modell darf der offenen Fortsetzung vorausgehen. Die Unterscheidung ist für den Chat ebenso wichtig wie für das Rollenspiel (siehe B4 und B6).
+
+**Eine Aufgabe dreimal spielen und den Transfer prüfen**
+
+Im vierten Lernjahr gibt A dem Partner telefonisch Auskunft über einen verlorenen Koffer. B hat vier ähnliche Abbildungen und muss den richtigen zuordnen. In Runde zwei erklärt A denselben Fall einer neuen Person. Vorher hört A eine Rückmeldung zu genau einer missverständlichen Stelle. [Il est noir avec une petite étiquette rouge sur le côté.]{fr} In der nächsten Stunde meldet A ein verlorenes Fahrrad, dessen unterscheidendes Merkmal der Gepäckträger ist.
+
+Die Lehrkraft dokumentiert erstens, ob die Zuordnung gelang, zweitens, welche Rückfrage nötig war, und drittens, ob das entscheidende Merkmal spontan genannt wurde. Eine kürzere Beschreibung kann leistungsstärker sein, wenn sie den Gegenstand früher eindeutig identifiziert. Im Fachseminar vergleichen, was durch Vertrautheit mit der Aufgabe und was durch präzisere Sprache erklärbar ist.
 
 ## Best Practice Französisch
 
@@ -140,7 +146,7 @@ Eine Person wählt aus drei Freizeitangeboten und schreibt eine Empfehlung. Im z
 
 ## Forschungslage
 
-- **Gesamtwirkung:** Bryfonski und McKay (2019) fanden über 52 Studien d = 0,93, bei großer Heterogenität, und überwiegend positive Einschätzungen von Lernenden und Lehrkräften (siehe A1 zur Diskussion um die Effektgröße).
+- **Was die Effektgrößen vergleichen.** Bryfonski und McKay (2019) nahmen 52 Studien auf. Für die viel zitierte Schätzung d = 0,93 waren 27 vergleichende Studien maßgeblich. [Xuan, Cheung und Liu](https://doi.org/10.1177/13621688221131127) berichten in ihrer Neuauswertung g = 0,61. Die beiden Kennwerte beruhen auf unterschiedlichen Entscheidungen zur Studienauswahl und Auswertung. [Boers und Faez](https://eric.ed.gov/?id=EJ1500344) problematisieren insbesondere, ob die Programme ein aufgabenbasiertes Curriculum oder einen durch Aufgaben ergänzten Sprachkurs darstellen. Daraus lässt sich keine bestimmte Wirkung einer einzelnen Aufgabe im Französischunterricht vorhersagen.
 - **Anfangsunterricht:** Erlam und Ellis (2018, 2019) zeigten mit jugendlichen Anfängern in Französisch Lernzuwächse durch input-basierte Aufgaben. Shintani (2016) fand Ähnliches bei sehr jungen Anfängern; Ellis (2020) fasst die Befunde zu jungen Anfängern zusammen.
 - **Wiederholung und Kooperation:** Task repetition verbessert vor allem die Flüssigkeit, unter Bedingungen auch Genauigkeit und Komplexität. Für Französisch als Zweitsprache gibt es Studien zum kollaborativen Schreiben, in dem Lernende über Sprache verhandeln (Lindberg et al. 2023).
 - **Schulpraxis:** Eine rekonstruktive Fallstudie zum Französischunterricht zeigt, wie eingespielte Muster das Potenzial von Lernaufgaben unterlaufen können: lehrergelenkte Frage-Antwort-Folgen, Prüfungs- und Korrekturdruck, eine unklare Trennung von Übung und Aufgabe (Tesch 2010). Lehrkräfte passen TBLT an die Bedingungen ihrer Schule an (Erlam & Tolosa 2022). Für Französisch als zweite Fremdsprache in Deutschland ist die direkte Evidenz dünn.
@@ -148,6 +154,8 @@ Eine Person wählt aus drei Freizeitangeboten und schreibt eine Empfehlung. Im z
 - **Simulation oder Teilhabe:** Aus der frankophonen Didaktik kommt die Kritik, viele schulische Lernaufgaben blieben Als-ob-Simulationen (Puren 2004). Ollivier (2018, 2022) fordert Aufgaben mit echter sozialer Interaktion, etwa im Netz; dagegen stehen Datenschutz, Zeit und sprachliche Hürden.
 - **Formfokus und Abfolge:** Kontrovers bleibt, wann Formfokus am besten wirkt (vor, während, nach der Aufgabe) und wie Aufgaben nach Komplexität zu sequenzieren sind (Robinson vs. Skehan). Ein Themenheft der Zeitschrift für Fremdsprachenforschung fragt, wie sich Aufgaben stärker an belegten Erwerbsstufen ausrichten lassen, etwa nach der Verarbeitbarkeitstheorie (Hirzinger-Unterrainer & Lenzing 2026; siehe A7).
 - **Offen:** wie im Französischunterricht als zweiter Fremdsprache der Übergang von input-basierten zu freieren Aufgaben über mehrere Lernjahre gelingt (Längsschnittstudien fehlen); wie KI-Chatbots Interaktion und Feedback in Aufgaben verändern (siehe G2); wie sich im Referendariat die Fähigkeit aufbauen lässt, Lernaufgaben zu entwerfen, anzupassen und zu steuern.
+
+**Gleicher Auftrag oder neues Problem?** Die [Metaanalyse zur mündlichen Aufgabenwiederholung](https://doi.org/10.1016/j.system.2025.103868) unterscheidet syntaktische Komplexität, Korrektheit, lexikalische Komplexität und Flüssigkeit. Art und Abstand der Wiederholung sowie der Aufgabentyp verändern die Befunde. Eine schnellere zweite Erzählung mit denselben Bildern ist ein sinnvoller Übungserfolg. Wie gut sich die Struktur auf eine andere Erzählung übertragen lässt, bleibt damit offen.
 
 ## Querverweise
 
@@ -164,7 +172,7 @@ A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und S
 - Van den Branden, K. (Hrsg.) (2006). *Task-Based Language Education: From Theory to Practice.* Cambridge University Press.
 - Willis, D. & Willis, J. (2007). *Doing Task-Based Teaching.* Oxford University Press.
 - Tesch, B., Leupold, E. & Köller, O. (Hrsg.) (2008). *Bildungsstandards Französisch: konkret.* Cornelsen Scriptor. (Beiträge u. a. von Caspari und Kleppin zu Lernaufgaben)
-- Leupold, E. (2008). À chaque cours suffit sa tâche ? Bedeutung und Konzeption von Lernaufgaben. *Der fremdsprachliche Unterricht Französisch, 42*(96), 2–8. *(nicht verifiziert)*
+- Leupold, E. (2008). À chaque cours suffit sa tâche ? Bedeutung und Konzeption von Lernaufgaben. *Der fremdsprachliche Unterricht Französisch*, Heft 96, 2–8. [Bibliografischer Sekundärnachweis](https://fis.uni-bamberg.de/server/api/core/bitstreams/7c09deae-efdc-4249-b92e-ceda093fa701/content#page=195).
 - Ellis, R. (2009). Task-based language teaching: Sorting out the misunderstandings. *International Journal of Applied Linguistics, 19*(3), 221–246.
 - Tesch, B. (2010). *Kompetenzorientierte Lernaufgaben im Fremdsprachenunterricht. Konzeptionelle Grundlagen und eine rekonstruktive Fallstudie zur Unterrichtspraxis (Französisch).* Peter Lang.
 - Müller-Hartmann, A. & Schocker-v. Ditfurth, M. (2011). *Teaching English: Task-Supported Language Learning.* Schöningh/UTB.
@@ -195,5 +203,8 @@ A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und S
 - *La Revue de l'AQEFLS, 33*(1) (2020): Themenheft *Enseignement basé sur les tâches en français langue seconde*, frei über Érudit.
 - [TBLT Language Learning Task Bank](https://tblt.indiana.edu) der Indiana University: frei zugängliche Sammlung begutachteter Aufgaben für verschiedene Sprachen.
 - TV5MONDE: [Enseigner le français](https://enseigner.tv5monde.com/), Unterrichtsmaterial zu authentischen Videos nach Niveaustufen, als Input für Lernaufgaben.
+
+- Xuan, Q., Cheung, A. & Liu, J. [How effective is task-based language teaching to enhance second language learning?](https://doi.org/10.1177/13621688221131127) *Language Teaching Research*.
+- Boers, F. & Faez, F. (2026). [Meta-analysis to estimate the relative effectiveness of TBLT programs. Are we there yet?](https://doi.org/10.1177/13621688231167573) *Language Teaching Research, 30*(3), 1525–1543.
 
 *Hinweis: Eigener Entwurf, ergänzt um zwei Deep-Research-Berichte (Oktober und November 2026). Aus dem zweiten Bericht im November 2026 geprüft und übernommen: Van den Branden (2006), Willis und Willis (2007), Tesch (2010), Hallet und Krämer (Verlagsseite; die DOI des Berichts mit dem Präfix 10.5555 löst nicht auf und ist weggelassen), Shintani (2016), Ellis (2019, 2020), Ollivier (2018, 2022), Lindberg et al. (2023), das Themenheft von Hirzinger-Unterrainer und Lenzing (2026) und die Task Bank der Indiana University; Puren (2004) ist in A1 geprüft. Korrigiert: Willis (1996) unterscheidet sechs Aufgabentypen, der Bericht nennt sieben, weil er das Zuordnen gesondert zählt. Nicht übernommen, weil sie sich nicht bestätigen ließen oder nicht einzeln geprüft wurden: Linden (2024), Carver und Kim (2020), McDonough, Ammar und Sellami (2022), die Kapitelangaben zu Caspari, Grotjahn und Kleppin sowie Caspari und Kleppin (2008), Leupold (2008, "Chacun son truc?", und 2010), Müller-Hartmann und Schocker-v. Ditfurth (2005), das Konzept des scénario-action ohne Literaturangabe und die Implementationsbroschüre der KMK. Ebenfalls nicht übernommen: Materialien der QUA-LiS NRW, weil sie sich auf Nordrhein-Westfalen beziehen, und der Abschnitt des Berichts zu einem nicht festgelegten Bundesland. Die Thüringer Angaben stützen sich weiter auf den Lehrplan 2026 in der Erprobungsfassung.*

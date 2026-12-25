@@ -7,7 +7,7 @@ Interkulturelle kommunikative Kompetenz ist die Fähigkeit und Bereitschaft, in 
 - **Begriffe:** compétence interculturelle, compétence de communication interculturelle, compétence plurilingue et pluriculturelle, transculturalité, acteur social, stéréotypes, représentations, décentration, francophonie, incident critique (frz.); intercultural communicative competence, intercultural speaker, critical cultural awareness, intercultural citizenship, symbolic competence, critical interculturality, critical incident, othering (engl.)
 - **Abgrenzung:** Landeskunde liefert Wissen (savoirs). Interkulturelle Kompetenz umfasst zusätzlich Einstellungen, Deutung und Handeln. Kulturelle Aspekte der Sprachmittlung siehe B5, Literatur und Film als Zugänge siehe D2 und D3, Anrede, Höflichkeit und Gesprächsführung siehe C5, Frankophonie und Varietäten siehe D5, Austausch und Begegnung siehe D6, Erinnerungskultur siehe D8, Demokratiebildung und interkulturelle Bürgerschaft siehe A8, Diversität und Repräsentation in Material und Unterricht siehe D9.
 - **Tags:** #IKK #SekI #SekII #Abitur #kontrovers
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
 
 | Konzept | Leitbegriffe | Akzent |
 | --- | --- | --- |
@@ -71,6 +71,10 @@ Interkulturelle kommunikative Kompetenz ist die Fähigkeit und Bereitschaft, in 
 **Ein knappes Zeichen, mehrere Lesarten**
 
 Eine Austauschpartnerin antwortet auf einen langen Vorschlag mit [OK.]{fr} Ein Gruppenmitglied liest Verärgerung heraus. Die Lernenden nennen zwei weitere mögliche Erklärungen und formulieren eine möglichst offene Rückfrage. [Qu’est-ce qui te conviendrait le mieux ?]{fr} Erst danach wird die Fortsetzung gezeigt. [Désolée, je montais dans le bus. J’aime bien ta deuxième idée !]{fr} Welche Annahme hat sich verändert? Welchen Unterschied würde es machen, die Irritation vor der ganzen Gruppe anzusprechen? Die Übung trennt die beobachtete Form von einer vorschnellen kulturellen Zuschreibung (siehe B6).
+
+**Was bedeutet die ausbleibende Antwort?**
+
+Im Austauschforum bleibt [Vous en pensez quoi ?]{fr} einen Tag lang ohne Antwort. Auf dem Protokoll stehen zunächst nur Zeitpunkt, Wortlaut und Empfängerkreis. Zwei mögliche Lesarten prüfen lassen. Wartet jede Person auf eine Antwort der anderen? War die Frage zu unbestimmt? Die Gruppe bittet gezielt um eine Entscheidung zwischen zwei Entwürfen und setzt eine gemeinsam vereinbarte Frist. Nach der Antwort markieren die Lernenden, welche Vermutung sie ändern und was offenbleibt. Im Seminar lohnt ein Blick darauf, wann aus einer Beobachtung erstmals eine Zuschreibung wie „Die Franzosen sind …“ wurde.
 
 ## Best Practice Französisch
 
@@ -145,6 +149,8 @@ Eine Austauschpartnerin antwortet auf einen langen Vorschlag mit [OK.]{fr} Ein G
 - **Lehrwerke:** Wie deutsche Französischlehrwerke Frankreich, die Frankophonie und gesellschaftliche Vielfalt darstellen, ist kaum systematisch untersucht (siehe D9). Umso mehr hängt es von der Lehrkraft ab, ob sie Darstellungen im Unterricht aufbricht oder unkommentiert übernimmt (siehe E5).
 - **Lehrkräfte:** Für die Lehrerbildung wird betont, dass interkulturelle Einstellungen eine Grundlage für interkulturelles Handeln von Lehrkräften sind (Busse & Göbel 2017).
 - **Offen:** wie sich interkulturelle Kompetenz valide bewerten lässt, ohne sie zu trivialisieren (siehe A1); wie diskurs- und machtkritisches Lernen schon auf den Niveaus A1 und A2 gelingt, ohne an fehlenden Sprachmitteln zu scheitern; welche Langzeitwirkungen hybride Formate wie Tele-Tandem mit anschließender Drittortbegegnung im Vergleich zum klassischen Austausch haben; wie generative KI westliche Perspektiven und sprachliche Standardnormen wiederholt und wie Lernende ihre Ausgaben kritisch prüfen lernen (siehe G2); wie die Vielfalt der Frankophonie im Regelunterricht angemessen vorkommt.
+
+**Begegnungen im Netz rekonstruieren.** Die [Autobiografie interkultureller Begegnungen im Internet des Europarats](https://rm.coe.int/prems-041322-gbr-2508-autobiography-aieti-txt-a4-web-1-/1680a9b032#page=57) fragt unter anderem nach dem verwendeten Zeichensystem, der Sprache und dem Kreis der Angesprochenen. Das Instrument strukturiert die Reflexion über eine Begegnung. Es liefert weder einen Testwert für Offenheit noch eine Erklärung für das Verhalten einer ganzen Gruppe.
 
 ## Querverweise
 
