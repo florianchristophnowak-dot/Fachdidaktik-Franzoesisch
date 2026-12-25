@@ -139,6 +139,19 @@ Die Gruppe hört [On devait partir à neuf heures, mais finalement le car part �
 
 Bei einer falschen Zeit zuerst klären, ob die Lautfolge [neuf heures]{fr}, die Korrektur durch [finalement]{fr} oder die Unterscheidung zwischen [départ]{fr} und [rendez-vous]{fr} Schwierigkeiten machte. In einer zweiten Runde Rollen und Zeiten wechseln. Wer das Hören prüfen möchte, lässt den Nachtrag erst nach der ersten Sicherung lesen.
 
+**2. Lernjahr · Le départ du car**
+
+Für den ersten Hörgang den Text aus Fall 1 der Vergleichssammlung vorlesen (siehe F6). Die Gruppe zeigt, ob die Abfahrtszeit bestätigt oder verändert wird. Im zweiten Hörgang trägt jedes Kind die beiden Zeiten ein. Als Auswahl zusätzlich 8.30 Uhr anbieten. Diese Ablenkung prüft die Verarbeitung der Selbstkorrektur. Wer beide endgültigen Zeiten vertauscht, braucht eine andere Hilfe als jemand, der am ersten Wert festhält.
+
+Bei Bedarf als Zwischenschritt nur [Soyez devant le collège…]{fr} und [Il part…]{fr} vorsprechen. Die Lernenden wählen ein Symbol für Treffpunkt oder Abfahrt. Anschließend die ursprüngliche Aufnahme oder den Vorlesetext erneut anbieten. Eine nach dieser Hilfe gelöste Aufgabe als solche vermerken.
+
+**Transfer und Auswertung**
+
+Nach einigen Tagen ohne eingeblendete Zeiten vorlesen. [Rendez-vous à la gare à dix heures. Le train part à dix heures vingt. Ah, attendez, je vérifie… Le départ est à dix heures quarante. Pour le rendez-vous, on ne change rien.]{fr} Erwartet werden 10 Uhr und 10.40 Uhr. 10.20 Uhr bezeichnet die verworfene Abfahrt. Bei dieser Probe bleibt die zuerst genannte Zeit gültig. So lässt sich die bloße Strategie „immer die erste Zahl streichen“ erkennen.
+
+Für das Hör-Sehverstehen die Szene aus Fall 2 spielen. Im neuen Durchgang Türen und alte Einblendung beibehalten, die Sprecherin zeigt nun auf Tür 1 und sagt [Les groupes passent par ici. Les autres prennent la deuxième porte.]{fr} Welcher Hinweis war für die Entscheidung der Klasse ausschlaggebend?
+
+
 ## Stolpersteine
 
 | Stolperstein | Woran man es erkennt | Was dahintersteckt |
@@ -216,9 +229,14 @@ Bei einer falschen Zeit zuerst klären, ob die Lautfolge [neuf heures]{fr}, die 
 
 **Worterkennung und Situationsverstehen.** Bei [Montero Perez et al. (2014)](https://lirias.kuleuven.be/retrieve/21efa86e-cfb8-4f2c-bc67-aace724b61ea#page=1) sahen 133 flämische Studierende drei französische Clips jeweils zweimal. Vier Bedingungen unterschieden sich darin, ob und wie Wörter in der Zielsprache eingeblendet wurden. Die Gruppen unterschieden sich bei den Verstehensfragen nicht signifikant. Vorteile für einzelne Wortschatzmaße lassen sich also nicht pauschal auf das Verstehen der Handlung übertragen. Der Befund betrifft diese Clips, Aufgaben und Lernenden.
 
+**Untertitel als Hilfe und als Teil der Aufgabe**
+
+Montero Perez, Van Den Noortgate und Desmet (2013) werteten 18 Studien zu gleichsprachigen Untertiteln aus, darunter 15 mit Daten zum Hörverstehen. Sie berichten Vorteile für das Verstehen, deren Größe auch mit der Testform zusammenhing. Daraus folgt für eine Unterrichtsbeobachtung die Frage, welcher Kanal eine konkrete Antwort ermöglichte. Eine bessere Lösung mit Schriftunterstützung ist ein wichtiger Lernbefund. Für eine Aussage über rein auditives Verstehen braucht es eine entsprechende zusätzliche Gelegenheit (siehe E1).
+
+
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C3 Aussprache und Intonation, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation
+A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C3 Aussprache und Intonation, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, F6 Schülerleistungen vergleichen und fördern
 
 ## Bibliografie
 
@@ -272,3 +290,5 @@ A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B2 Leseverstehe
 - IQB. [Plaidoyer](https://www.iqb.hu-berlin.de/media/exercise_files/Lernaufgaben_Franz%C3%B6sisch/Plaidoyer_Aufgabe.pdf). Lernaufgabe zum Hören eines Podcasts, zum Reagieren per Sprachnachricht und zur Rückmeldung im Jahrgang 10.
 
 *Hinweis: Eigener Entwurf, ergänzt um zwei Deep-Research-Berichte (Oktober und November 2026). Aus dem zweiten Bericht per Websuche geprüft und übernommen: Parpette (2008), Leupold (2010), Fäcke (2017), Vandergrift und Baker (2015), Detey et al. (2016), Graham (2017), Roussel (2021), der Tagungsband von Dietz (2022), die zweite Auflage von Goh und Vandergrift (2022), die Hefte 145 und 163 von Der fremdsprachliche Unterricht Französisch mit den Basisartikeln von Mischke (2017) und Blume (2020), die Quellenliste des ISB (2022) und der Tipp zum Hörverstehen aus Découvertes. Angaben in eckigen Klammern stammen aus dem Bericht und markieren Teilangaben, die schon dort nicht vollständig geprüft werden konnten. Steffens und Baiwir (2021) sowie Rioult (2026) sind bibliografisch nachgewiesen. Die Primärstudie von Montero Perez et al. (2014) ist in der Forschungslage verlinkt. Der Vorbehalt zum DELF-Video bleibt bestehen. Der Abschnitt des Berichts zu einem nicht festgelegten Bundesland wurde nicht übernommen; die Thüringer Angaben stützen sich auf den Lehrplan 2026 in der Erprobungsfassung.*
+
+- Montero Perez, M., Van Den Noortgate, W. & Desmet, P. (2013). [Captioned video for L2 listening and vocabulary learning. A meta-analysis](https://kulak.kuleuven.be/~u0006844/publications/2013%2C%20monteroperez_vandennoortgate_desmet_system.pdf#page=1). *System, 41*, 720–739.

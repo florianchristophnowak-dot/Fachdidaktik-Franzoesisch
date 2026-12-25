@@ -184,6 +184,13 @@ Eine Redaktion schreibt [Rendez-vous devant le collège à 17 h.]{fr} Eine zwei
 - Überarbeitung: "Schauen wir auf zwei Texte, Erstfassung und Überarbeitung: Welche Impulse haben zu substanziellen Änderungen geführt?"
 - Leitfrage: "Was haben Ihre Lernenden über das Schreiben gelernt, nicht nur über diesen Text?"
 
+**Zwei Texte, zwei Arten von Selbstständigkeit**
+
+Im ersten Durchlauf korrigiert eine Partnerin eine Einladung. Im zweiten setzt der Lernende ohne fremde Formulierung den Termin neu an. Die Lehrkraft markiert im ersten Text, welche Änderung die andere Person vorgeschlagen hat und welche der Lernende selbst erklärt. Im zweiten prüft sie, ob er den Adressaten ohne die Hilfe über die Änderung informiert. Das gemeinsame Produkt und den selbstständig verfassten Beitrag getrennt besprechen. Drei längere Beispiele für eine Urteilsabstimmung stehen unter „Best Practice Französisch“ (siehe F1), eine Variante mit simulierter KI-Rückmeldung unter derselben Rubrik zur künstlichen Intelligenz (siehe G2).
+
+Zur öffentlichen Mitteilung und zur Chatantwort siehe die Fälle 6 und 7 mit Auftrag, drei konstruierten Leistungen und kommentierten Fördervorschlägen (siehe F6).
+
+
 ## Reflexionsfragen
 
 - Enthält meine Schreibaufgabe einen echten kommunikativen Grund zum Schreiben, oder hätte sie genauso gut eine isolierte Grammatikübung sein können? Für wen schreiben meine Lernenden?
@@ -223,7 +230,7 @@ Eine Redaktion schreibt [Rendez-vous devant le collège à 17 h.]{fr} Eine zwei
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, C4 Orthografie, D2 Literatur, D6 Austausch und Begegnung, D7 Bande dessinée, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz
+A3 Mehrsprachigkeitsdidaktik, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, C4 Orthografie, D2 Literatur, D6 Austausch und Begegnung, D7 Bande dessinée, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, F6 Schülerleistungen vergleichen und fördern
 
 ## Bibliografie
 

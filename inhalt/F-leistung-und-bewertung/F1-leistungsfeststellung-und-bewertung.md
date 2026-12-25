@@ -101,6 +101,18 @@ Beobachtbare Leistung, gewährte Hilfe und fehlende Gelegenheit getrennt dokumen
 
 In einer Übungsprüfung zur Planung eines Austauschtags schlägt A ohne Pause drei Ziele vor und entscheidet sofort. Im Bogen für B steht zunächst „kein Raum für einen Gegenvorschlag“. In der zweiten Runde erhält B einen eigenen Entscheidungsauftrag und Gelegenheit zum Widerspruch. Beobachtet werden Bezug auf den Vorschlag, Begründung und Reaktion auf eine Rückfrage. In der Fachschaft einen Grenzfall besprechen. Welche Leistung fehlt trotz gebotener Gelegenheit? Welche konnte das Format gar nicht auslösen? Verbindliche Prüfungsabläufe bleiben davon unberührt.
 
+**Welche Leistung zählt bei welchem Auftrag?**
+
+| Ziel | Als Beleg geeignet | Was daraus offenbleibt |
+| --- | --- | --- |
+| Lernberatung zu einem Entwurf | markierte Änderung, Kommentar und nächste Fassung | individuelle Schreibleistung unter festgelegten Prüfungsbedingungen |
+| Eigenständig schreiben | Text aus einer Arbeitsphase mit bekannten, zugelassenen Hilfen | Beitrag zu einem gemeinsamen Schreibprozess |
+| Schriftlich interagieren | Ausgangsbeitrag, eigene Reaktion und nächster Anschluss | spätere Reparatur, wenn der Verlauf abbricht |
+| Projekt mit KI-Unterstützung | abgegrenzter Eigenanteil, begründete Entscheidung über einen Vorschlag, vergleichbare Aufgabe ohne generierende Hilfe | allein aus der Qualität des Endprodukts keine Aussage über die individuelle Sprachbeherrschung |
+
+Die letzte Zeile ist ein Vorschlag für eine Lernaufgabe, keine allgemeine Zulassung von Hilfsmitteln. Für die konkrete Durchführung siehe G2 und F5.
+
+
 ## Best Practice Französisch
 
 **1. Lernjahr, A1/A1+: "Ma chambre de rêve".** Eine mündliche Leistungsfeststellung im ersten Lernjahr (Klasse 6 oder 7), angelehnt an einen Praxisbeitrag (Mügge 2019, nicht verifiziert). Ziele sind zusammenhängendes Sprechen (A1/A1+), an Gesprächen teilnehmen (A1) und der Wortschatz zu *meubles*, *prépositions de lieu*, *couleurs* und *activités*. In einer unbenoteten Lernphase von vier bis fünf Stunden erarbeiten die Lernenden Redemittel, gestalten ihr Traumzimmer als Schuhkarton-Modell oder Grundriss-Plakat und üben im Kugellager (*double cercle*) mit Peer-Feedback nach dem späteren Raster (siehe E4). Die Prüfung dauert zehn Minuten pro Tandem: Zuerst stellt jede Person ihr Zimmer zwei Minuten lang am Modell vor, ohne einen Fließtext abzulesen. Dann folgt ein Gespräch von vier Minuten mit Rollenkarte (*Tu visites la chambre de ton/ta correspondant(e) français(e). Pose 3 questions et réagis !*), etwa zu Lieblingsplätzen, Aktivitäten und einem Wunschobjekt (*Pourquoi est-ce que tu as … ?*). Prüfende und protokollierende Lehrkraft kreuzen direkt im Raster mit vier Kriterien zu je vier Stufen an. In den zwei Minuten Wechselzeit gibt es eine kurze Rückmeldung mit zwei Stärken und einem konkreten Tipp.
@@ -113,9 +125,25 @@ In einer Übungsprüfung zur Planung eines Austauschtags schlägt A ohne Pause d
 
 **4. Lernjahr: "Brouillon, feedback, version finale".** Lernende schreiben eine Stellungnahme zur Frage *Les réseaux sociaux : plutôt utiles ou plutôt dangereux ?* Sie sammeln Argumente in einer Mindmap, schreiben eine Rohfassung und geben sich mit Leitfragen Feedback (*Est-ce que l'avis est clair ? · Quels arguments et exemples ? · Quels connecteurs ?*). Nach der Überarbeitung schreiben alle die Endfassung im Unterricht. Bewertet wird nur diese, mit dem Raster, das die Klasse aus der Feedbackphase kennt.
 
-**Sek II: "Calibrer la grille".** Vor der ersten Klausur bewertet der Kurs drei anonymisierte Schülertexte mit dem Abiturraster und vergleicht die Ergebnisse. In der Klausur schätzen die Lernenden ihren Text vor der Abgabe selbst ein, die Lehrkraft vergleicht diese Einschätzung mit ihrer Bewertung.
+**Sek II · Calibrer la grille**
 
-**Sek II, B1+/B2: "Les relations franco-allemandes : un moteur pour l'Europe ?".** Eine mündliche Übung in der Qualifikationsphase. Für den möglichen Einsatz als sonstige Leistung siehe F5. Ziele sind Sprechen in Monolog und Interaktion (B1+/B2), Text- und Medienkompetenz und interkulturelle kommunikative Kompetenz (siehe D8). Die Prüflinge bereiten sich 25 bis 30 Minuten einzeln unter Aufsicht vor, mit Wörterbuch nach den Landesvorgaben und Notizen nur in Stichpunkten; die Prüfung dauert 20 bis 25 Minuten. Teil 1 (etwa vier Minuten pro Person): strukturierte Präsentation und Deutung einer Karikatur oder Infografik, etwa zu deutsch-französischen Jugendinitiativen oder zur Energie- und Klimapolitik (*présenter*, *analyser*). A und B erhalten verschiedene Materialien, damit eine echte Informationslücke entsteht. Teil 2 (etwa zehn bis zwölf Minuten): eine Podiumsdiskussion im *Forum franco-allemand des jeunes* mit Rollenkarten für gegensätzliche Positionen, mehr gemeinsame EU-Projekte oder nationale Schwerpunkte. Die Prüflinge müssen Argumente des Gegenübers aufgreifen, nachfragen und einen Kompromiss aushandeln. Bewertet werden Inhalt und Aufgabenerfüllung zu 40 Prozent, Sprache und Interaktion zu 60 Prozent: Interaktionsfähigkeit, Flüssigkeit und Aussprache, Wortschatz, Grammatik.
+Im Seminar zuerst nur Auftrag und Texte austeilen. Die drei Texte sind konstruiert, alle Fehler im Material beabsichtigt. Sie sind Ausschnitte einer kurzen argumentativen Schreibaufgabe und keine vollständigen Abiturklausuren. Für den Vergleich stehen unten in „Beobachten und beraten“ getrennte Urteile zu Inhalt und Sprache.
+
+[Le conseil de la vie lycéenne propose de fermer le foyer pendant la pause de midi pour en faire une salle de travail silencieuse. Les élèves qui souhaitent discuter pourraient aller dans la cour. Pour le journal du lycée, prenez position. Examinez une objection et proposez une solution réalisable, même quand il pleut.]{fr}
+
+**Text A**
+
+[À midi, notre lycée a besoin de calme. Il est difficile de préparer un contrôle entre deux cours. Au foyer, les conversations et les téléphones empêchent souvent les élèves de se concentrer. Je soutiens donc la proposition du conseil. Ceux qui veulent parler ont déjà toute la cour pour se retrouver. On pourrait placer une affiche à l’entrée du foyer pour rappeler la règle du silence. Avec un peu de bonne volonté, chacun trouverait sa place et la pause serait plus agréable pour tous.]{fr}
+
+**Text B**
+
+[Je voudrais garder le foyer ouvert pour discuter. Plusieurs élèves a besoin d’un endroit calme pour travailler, je le comprends. Mais quand il pleut, nous n’avons aucune autre salle pour manger ensemble. Pourquoi ne pas ouvrir la salle 12 pour ceux qui veut réviser ? Elle est vide à midi le mardi et le jeudi. On peut essayer pendant deux semaines ces jours-là et demander après aux deux groupes si ça marche. Si les deux salles sont pleines, il faut chercher une autre solution.]{fr}
+
+**Text C**
+
+[Vous avez déjà essayé de réviser au milieu d’une partie de cartes ? Moi, oui. Pourtant, transformer le seul endroit où l’on peut discuter à l’abri reviendrait à réserver la pause à ceux qui veulent travailler. Ouvrons plutôt la petite salle de réunion aux élèves qui cherchent le calme, à condition qu’un adulte puisse en assurer la surveillance. Pendant quinze jours, notons aussi combien d’élèves n’y trouvent pas de place. Le conseil pourra alors décider, chiffres à l’appui, s’il faut ouvrir une deuxième salle.]{fr}
+
+**Sek II, B1+/B2: "Les relations franco-allemandes : un moteur pour l'Europe ?".** Eine mündliche Übung in der Qualifikationsphase. Für den möglichen Einsatz als sonstige Leistung siehe F5. Ziele sind Sprechen in Monolog und Interaktion (B1+/B2), Text- und Medienkompetenz und interkulturelle kommunikative Kompetenz (siehe D8). Vorschlag für die Übung mit vorher vereinbartem Wörterbuch und Stichwortzettel. Die Lernenden haben 25 bis 30 Minuten für die Vorbereitung. Das Gespräch einschließlich der Präsentationen dauert 20 bis 25 Minuten. Teil 1 (etwa vier Minuten pro Person): strukturierte Präsentation und Deutung einer Karikatur oder Infografik, etwa zu deutsch-französischen Jugendinitiativen oder zur Energie- und Klimapolitik (*présenter*, *analyser*). A und B erhalten verschiedene Materialien, damit eine echte Informationslücke entsteht. Teil 2 (etwa zehn bis zwölf Minuten): eine Podiumsdiskussion im *Forum franco-allemand des jeunes* mit Rollenkarten für gegensätzliche Positionen, mehr gemeinsame EU-Projekte oder nationale Schwerpunkte. Die Lernenden müssen Argumente des Gegenübers aufgreifen, nachfragen und einen Kompromiss aushandeln. Ein mögliches Übungsraster gewichtet Inhalt und Aufgabenerfüllung mit 40 Prozent. Die übrigen 60 Prozent verteilen sich auf Interaktionsfähigkeit, Flüssigkeit und Aussprache, Wortschatz, Grammatik.
 
 ## Stolpersteine
 
@@ -148,6 +176,19 @@ In einer Übungsprüfung zur Planung eines Austauschtags schlägt A ohne Pause d
 - **Bewertungslogik:** "Wie gewichten Sie bei diesem Schülerprodukt die kommunikative Zielerreichung gegenüber der formalen Sprachrichtigkeit, und woran erkennen die Lernenden diesen Maßstab vorab?"
 - **Sonstige Mitarbeit:** "Auf welcher Grundlage könnten Sie einer zurückhaltenden Schülerin nach dieser Stunde nachvollziehbar begründen, wo sie steht und wie sie sich verbessern kann?"
 - **Nachbereitung:** "Welche Konsequenzen ziehen Sie aus den typischen Fehlermustern dieser Klassenarbeit für die Planung der nächsten Reihe?"
+
+**Calibrer la grille · Drei Vergleichsurteile**
+
+Für diese Übung unterscheiden wir Position und Argumentation, Umgang mit dem Einwand, Umsetzbarkeit bei Regen sowie Sprache und Textgestaltung. Die Schule entscheidet für den konkreten Leistungsnachweis über das einschlägige Raster. Die folgenden Urteile sind begründete Vorschläge für die Rückmeldung.
+
+| Text | Inhalt und kommunikative Wirkung | Sprache und nächste Überarbeitung |
+| --- | --- | --- |
+| A | Teilweise erfüllt. Das Ruhebedürfnis ist anschaulich erklärt. Die Ausweichmöglichkeit im Hof greift die Vorgabe auf, scheitert aber bei Regen. Das Schild regelt den Lärm, der Einwand bleibt unbearbeitet. | Klarer Aufbau und sichere Verknüpfungen können die inhaltliche Lücke verdecken. [Et les jours de pluie, où iront les autres ?]{fr} Die letzten zwei Sätze umarbeiten. |
+| B | Für die genannten Tage weitgehend erfüllt. Erkennt den Einwand an, prüft Raumnutzung und plant eine Rückmeldung. Für die übrigen Tage ist der Vorschlag noch zu präzisieren. | Der Gedankengang bleibt trotz zweier Kongruenzfehler verständlich. [Plusieurs élèves ont]{fr} und [ceux qui veulent]{fr} gemeinsam herleiten. Den begrenzten Geltungsbereich der Probe explizit machen. |
+| C | Überzeugend erfüllt. Der Einstieg nimmt das Gegenargument ernst. Aufsicht, befristete Erprobung und eine beobachtbare Entscheidungsgrundlage machen den Vorschlag überprüfbar. Die Verfügbarkeit des Raumes müsste noch geklärt werden. | Leseransprache und Bedingung sind funktional eingesetzt. Für eine anschließende kurze Mail an die Schulleitung den ersten Satz und die Bitte um Aufsicht adressatengerecht neu fassen. |
+
+Zwei Personen beurteilen unabhängig und nennen pro Bereich eine Textstelle. Wer A gegenüber B bevorzugt, legt offen, welches Kriterium die Entscheidung trägt. Anschließend die Sprachurteile abdecken und nur die Bearbeitung der Regenfrage vergleichen. Bei Uneinigkeit eine Auslegung des Kriteriums notieren und an einem vierten, neuen Text erproben. Für die übrigen kommunikativen Kompetenzen siehe F6.
+
 
 ## Reflexionsfragen
 
@@ -188,7 +229,7 @@ In einer Übungsprüfung zur Planung eines Austauschtags schlägt A ohne Pause d
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C4 Orthografie, C5 Pragmatik und Gesprächsstrategien, D1 Inter- und transkulturelle Kompetenz, D2 Literatur, D6 Austausch und Begegnung, D8 Erinnerungskultur und deutsch-französische Beziehungen, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E10 Projektunterricht und Lernen durch Lehren, F2 Diagnose, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen
+A1 Kompetenzorientierung, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C4 Orthografie, C5 Pragmatik und Gesprächsstrategien, D1 Inter- und transkulturelle Kompetenz, D2 Literatur, D6 Austausch und Begegnung, D8 Erinnerungskultur und deutsch-französische Beziehungen, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E10 Projektunterricht und Lernen durch Lehren, F2 Diagnose, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern
 
 ## Bibliografie
 

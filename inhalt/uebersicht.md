@@ -8,7 +8,7 @@ Diese Enzyklopädie bündelt für die Französisch-Fachleitung zentrale Themen d
 
 - **Aufbau:** Diese Datei erklärt Vorlage, Systematik und Tags. Jeder Bereich (A bis H) hat einen eigenen Ordner mit einer Datei je Eintrag.
 - **Kommunikation über die Lernjahre.** Vom ersten Austausch bis zur Moderation einer Gruppe zeigen acht Entwicklungsverläufe, welche sprachliche Handlung hinzukommt (siehe B6). Dazu passen die Sprechabsichten nach Lernjahren (siehe C1) und die Analyse von sechs veröffentlichten Aufgaben (siehe E5).
-- **Vertiefung mit Quellenprüfung, Dezember 2026.** Für alle 52 Artikel wurde je eine fachliche Frage nachrecherchiert. Die Rubrik „Forschungslage“ ordnet den Befund oder die fachliche Empfehlung ein. Unter „Handlungshinweise“ steht eine Anwendung für Unterricht, Fachseminar oder Beratung. Die Beispiele sind didaktische Vorschläge. Sie wurden für die Enzyklopädie formuliert und sind keine Wirksamkeitsnachweise.
+- **Leistungen vergleichen.** Acht Aufträge mit 24 konstruierten Beispielen und kommentierten Förderentscheidungen stehen in der Vergleichssammlung (siehe F6), drei längere Texte in der Schreibwerkstatt (siehe F1). Den Ablauf für eine Seminarsitzung und Hilfen für die einzelnen Fälle bieten die Beiträge zur Fachseminardidaktik und Differenzierung (siehe H6 und E1).
 - **Thüringen.** Die Lehrplanverweise im Bestand folgen der Erprobungsfassung Französisch für das Gymnasium 2026, meist Kapitel 3 für die zweite Fremdsprache. Ihre Geltung für einzelne Jahrgänge und die Staffelung konnten hier nicht unabhängig bestätigt werden. Für Planung, Leistungsnachweise, BLF und Abitur die Übersicht mit den jeweils geprüften Fundstellen nutzen (siehe F5).
 - **Bibliografie:** Quellen aus den Deep-Research-Berichten werden vor der Übernahme per Websuche geprüft. Was sich nicht bestätigen ließ, steht mit dem Vermerk "nicht verifiziert" da. Bei Entwürfen ist die Quellenprüfung im jeweiligen Eintrag ausgewiesen, sofern sie bereits erfolgt ist. Einträge mit dem Stand „Entwurf Claude mit eigener Recherche“ hat Claude ohne Deep-Research-Bericht selbst recherchiert; am Ende jedes dieser Einträge steht, welche Quellen einzeln geprüft wurden.
 - **Reichweite der Prüfung.** Ein bibliografischer Nachweis bestätigt die Angaben zum Werk. Für die inhaltliche Übertragbarkeit zählen auch Lernalter, Zielsprache, Aufgabenformat und die tatsächlich erhobene Leistung. Hinweise auf noch ungeklärte Quellen und auf die Thüringer Erprobungsfassung bleiben erhalten.
@@ -35,7 +35,7 @@ Jeder Eintrag hat dieselben elf Rubriken. Leere Rubriken bleiben stehen, damit L
 
 ## Systematik
 
-53 Einträge in acht Bereichen. Das Kürzel dient als Querverweis, der Status kennzeichnet die bisherige Einarbeitung von Rechercheberichten. Die Vertiefung vom Dezember 2026 ist zusätzlich im Stand jedes Artikels vermerkt.
+54 Einträge in acht Bereichen. Das Kürzel dient als Querverweis, der Status kennzeichnet die bisherige Einarbeitung von Rechercheberichten. Die Vertiefung vom Dezember 2026 ist zusätzlich im Stand jedes Artikels vermerkt.
 
 | Kürzel | Eintrag | Bereich | Status |
 | --- | --- | --- | --- |
@@ -82,6 +82,7 @@ Jeder Eintrag hat dieselben elf Rubriken. Leere Rubriken bleiben stehen, damit L
 | F3 | DELF scolaire und Zertifikate | Leistung | Deep Research eingearbeitet |
 | F4 | Oberstufe und Abitur | Leistung | Entwurf Claude mit eigener Recherche |
 | F5 | Thüringen · Lehrplan, Leistungsnachweise und Prüfungen | Leistung | Entwurf mit Quellenprüfung (Dezember 2026) |
+| F6 | Schülerleistungen vergleichen und fördern | Leistung | Entwurf mit Quellenprüfung (Dezember 2026) |
 | G1 | Digitale Medien | Digitalität | Deep Research eingearbeitet |
 | G2 | Künstliche Intelligenz | Digitalität | Deep Research eingearbeitet |
 | G3 | Erklärvideos und Flipped Classroom | Digitalität | Entwurf Claude mit eigener Recherche |

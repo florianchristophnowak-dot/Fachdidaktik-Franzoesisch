@@ -103,6 +103,18 @@ Die Lernenden entwerfen eine Beschwerde über einen falsch gelieferten Artikel. 
 
 **Sek II, B2: "Héritage colonial ou levier d'avenir ?".** In zwei Doppelstunden überarbeiten Lernende einen eigenen *commentaire personnel* kriteriengeleitet mit KI und prüfen kulturelle Verzerrungen. Unter Klausurbedingungen schreiben sie ohne KI eine erste Fassung von etwa 250 Wörtern zur Frage *La langue française en Afrique : héritage colonial ou levier d'avenir ?*, damit Argumentation und eigene Stimme gesichert sind. In der Revision geben sie ausgewählte Absätze in DeepL Write ein, mit Blick auf Konnektoren (*connecteurs logiques*) und Interferenzen aus dem Deutschen, und dokumentieren jede Änderung in drei Spalten: *Ma version*, *Proposition de l'IA*, *Ma décision et justification*. Danach lassen sie einen Chatbot ein Gegenargument zur eigenen Position formulieren und prüfen in Kleingruppen, welche Perspektiven das Modell ausblendet, etwa durch eine eurozentrische Sicht oder fehlende Unterschiede zwischen dem Maghreb und Subsahara-Afrika. Abgegeben werden Erstfassung, Endfassung und Revisionsdokumentation; bewertet werden die Qualität der sprachlichen Entscheidungen und die Tiefe der Reflexion, nicht die Fehlerfreiheit der Endfassung.
 
+**Sek I und Sek II · Wem gehört die Entscheidung?**
+
+Drei Karten genügen, ein Konto ist entbehrlich. Als Quelle steht [Le gymnase est ouvert aux groupes sur réservation. Les accompagnateurs entrent gratuitement.]{fr} Ein simulierter KI-Entwurf lautet [Le gymnase est gratuit pour tous les groupes. Vous pouvez venir quand vous voulez.]{fr} Eine Austauschpartnerin fragt [On peut donc venir demain sans payer ?]{fr}
+
+1. Zunächst ohne den Entwurf die beiden Bedingungen in der Quelle markieren und eine Antwort skizzieren. Das ist die Eingangsprobe.
+2. Jetzt den Entwurf öffnen. Die Person kennzeichnet eine falsche Aussage, belegt die Entscheidung und überarbeitet die Nachricht. Eine mögliche Fassung ist [Il faut réserver. C’est gratuit pour les accompagnateurs. Pour les élèves, il faut demander le tarif.]{fr}
+3. Die zweite Gruppe verlangt eine Begründung. Ein knapper Verweis auf [sur réservation]{fr} oder [accompagnateurs]{fr} genügt. Die französische Ausdrucksfähigkeit gesondert beurteilen, wenn eine mündliche Erklärung selbst Ziel ist.
+4. Eine Woche später ohne Entwurf eine neue Quelle bearbeiten. [Visite sur inscription. Entrée libre pour les moins de douze ans.]{fr} Eine 13-Jährige fragt nach einem kostenlosen spontanen Besuch. Anmeldung ist nötig. Eine Kostenfreiheit für die 13-Jährige ist aus dem Text nicht ableitbar.
+
+Im Anfangsbereich zwei Signalwörter zur Auswahl stellen, in der Oberstufe eine begründete Rückfrage an den Anbieter formulieren lassen. Zur Auswertung Quelle richtig gelesen, maschinellen Vorschlag begründet verändert und selbstständig übertragen getrennt dokumentieren. Ein Text, der perfekt klingt, beweist weder einen Regelverstoß noch Eigenständigkeit. Vor einer Benotung Aufgabe, erlaubte Hilfsmittel und schulische Vorgaben festlegen (siehe F1 und F5).
+
+
 ## Stolpersteine
 
 | Stolperstein | Woran man es erkennt | Beratungsimpuls |
@@ -210,7 +222,7 @@ Die Lernenden entwerfen eine Beschwerde über einen falsch gelieferten Artikel. 
 
 ## Querverweise
 
-B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C4 Orthografie, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, G1 Digitale Medien, G3 Erklärvideos und Flipped Classroom, G4 Nachrichten und Desinformation
+B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C4 Orthografie, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, G1 Digitale Medien, G3 Erklärvideos und Flipped Classroom, G4 Nachrichten und Desinformation, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen
 
 ## Bibliografie
 

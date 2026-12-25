@@ -201,6 +201,9 @@ Ein technisch unterbrochener Kontakt rechtfertigt für sich kein Urteil über di
 - „Wessen Beitrag hat etwas am Ergebnis verändert, obwohl er in der Endfassung fehlt?“
 - „Welche einzelne Bedingung verändern wir im zweiten Durchgang, damit wir unsere Vermutung überprüfen können?“
 
+Für drei unterschiedlich gelungene Reaktionen auf die verspätete Museumsnachricht siehe Fall 7 mit Auftrag, drei konstruierten Leistungen und kommentierten Fördervorschlägen (siehe F6).
+
+
 ## Reflexionsfragen
 
 - Wo entscheide ich für die Lernenden, wann sie nachfragen, erneut hören oder weiterblättern sollen?
@@ -238,7 +241,7 @@ Ist eine als Lernziel ausgewiesene Handlung für die Lösung entbehrlich, verdie
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, C5 Pragmatik und Gesprächsstrategien, D1 Inter- und transkulturelle Kompetenz, D2 Literatur, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, E1 Differenzierung und Inklusion, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, G1 Digitale Medien, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H6 Fachseminardidaktik
+A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, C5 Pragmatik und Gesprächsstrategien, D1 Inter- und transkulturelle Kompetenz, D2 Literatur, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, E1 Differenzierung und Inklusion, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, G1 Digitale Medien, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H6 Fachseminardidaktik, F6 Schülerleistungen vergleichen und fördern
 
 ## Bibliografie
 

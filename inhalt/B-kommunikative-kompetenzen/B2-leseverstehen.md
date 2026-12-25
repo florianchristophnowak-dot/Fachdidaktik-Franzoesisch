@@ -169,6 +169,9 @@ Für jede Entscheidung einen Beleg markieren. Für Léo ist der Eintritt frei. A
 - Lesekultur: "Welche Rolle spielte das persönliche Leseerlebnis neben der inhaltlichen Kontrolle?"
 - Leitfrage: "Wie viele französische Wörter haben Ihre Lernenden in dieser Woche gelesen?"
 
+Zu Quelle und Weiterleitung siehe Fall 3 mit Auftrag, drei konstruierten Leistungen und kommentierten Fördervorschlägen (siehe F6).
+
+
 ## Reflexionsfragen
 
 - Was genau sollten meine Lernenden nach jedem Lesevorgang verstehen, und war das aus dem Auftrag erkennbar?
@@ -208,7 +211,7 @@ Für jede Entscheidung einen Beleg markieren. Für Léo ist der Eintritt frei. A
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, B1 Hör- und Hör-Sehverstehen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C3 Aussprache und Intonation, D2 Literatur, E1 Differenzierung und Inklusion, E7 Anfangsunterricht, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation
+A3 Mehrsprachigkeitsdidaktik, B1 Hör- und Hör-Sehverstehen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C3 Aussprache und Intonation, D2 Literatur, E1 Differenzierung und Inklusion, E7 Anfangsunterricht, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, F6 Schülerleistungen vergleichen und fördern
 
 ## Bibliografie
 

@@ -138,6 +138,17 @@ Eine Schülerin entnimmt [Le car ne partira qu’à midi.]{fr}, der Bus fahre ga
 - **Ökonomie:** "Welcher Teil Ihres Instruments hat den größten Informationsgewinn pro Minute gebracht, und worauf ließe sich im Schulalltag verzichten?"
 - **Sprachspezifik:** "Hat Ihre Diagnose gezeigt, ob die Schwierigkeit im Verstehen (Wortschatz, Segmentieren beim Hören), im Formulieren oder in der Aufgabenstellung lag?"
 
+**Vom ersten Fehler zur überprüfbaren Vermutung**
+
+Ein Lernender notiert „9.15 Uhr am Treffpunkt, 9.00 Uhr Abfahrt“ (Fall 1, siehe F6). Vermutung 1 lautet, dass er die Zahlwörter verwechselt. Vermutung 2 lautet, dass er die Zeiten hört, aber den Rollen falsch zuweist. Zunächst zwei isoliert gesprochene Zeiten zeigen lassen. Stimmen sie, dieselben Zeiten in zwei Sätzen mit wechselndem Verb anbieten. Gelingt die Zuordnung nun auch, bleibt als weitere Erklärung die Verarbeitung der ganzen Nachricht unter Zeitdruck. Die Hypothesen mit einer fremden Nachricht überprüfen (siehe B1).
+
+| Datum und Aufgabe | Sichtbarer Beleg | Vermutung und Alternative | Eine veränderte Bedingung | Folgerung für das nächste Üben |
+| --- | --- | --- | --- | --- |
+| … | … | … | … | … |
+
+Ein richtiges Ergebnis nach einer Hilfe erlaubt eine Aussage über die Nutzung der Hilfe. Erst eine neue Aufgabe mit vergleichbarer Schwierigkeit zeigt, was ohne sie verfügbar ist.
+
+
 ## Reflexionsfragen
 
 - Was weiß ich über einzelne Lernende jenseits ihrer Note?
@@ -179,7 +190,7 @@ Eine Schülerin entnimmt [Le car ne partira qu’à midi.]{fr}, der Bus fahre ga
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen
+A3 Mehrsprachigkeitsdidaktik, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern
 
 ## Bibliografie
 

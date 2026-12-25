@@ -168,6 +168,9 @@ Vier Personen beraten über die Handynutzung an der Partnerschule. Die vierte sc
 - Feedback: "Woran haben die Zuhörenden während der Präsentation gearbeitet, und wie wurde ihr Feedback für das weitere Lernen wirksam?"
 - Leitfrage: "Was konnten Ihre Lernenden nach dieser Stunde mündlich, was sie vorher nur mit mehr Hilfe konnten?"
 
+Zu Wegauskunft und Aushandlung siehe die Fälle 4 und 5 mit Auftrag, drei konstruierten Leistungen und kommentierten Fördervorschlägen (siehe F6).
+
+
 ## Reflexionsfragen
 
 - Welches kommunikative Problem ließ sich heute nur auf Französisch lösen?
@@ -206,7 +209,7 @@ Vier Personen beraten über die Handynutzung an der Partnerschule. Die vierte sc
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A8 Demokratiebildung und Nachhaltigkeit, B1 Hör- und Hör-Sehverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C3 Aussprache und Intonation, C5 Pragmatik und Gesprächsstrategien, D4 Chansons, Musik und Slam, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, E9 Szenisches Lernen und Theater, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen
+A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A8 Demokratiebildung und Nachhaltigkeit, B1 Hör- und Hör-Sehverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C3 Aussprache und Intonation, C5 Pragmatik und Gesprächsstrategien, D4 Chansons, Musik und Slam, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, E9 Szenisches Lernen und Theater, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern
 
 ## Bibliografie
 

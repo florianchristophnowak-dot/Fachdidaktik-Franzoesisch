@@ -169,6 +169,9 @@ Für die Beratung je eine Äußerung markieren, die einen Begriff geklärt hat, 
 - Rückmeldung: "Wenn Sie das Schülerprodukt aus Sicht der Zielperson lesen oder hören: Hat die Kommunikation ihr Ziel erreicht? Wie spiegelt Ihre Rückmeldung diese Priorität?"
 - Leitfrage: "Was hätte die französische Person am Ende gewusst, was sie vorher nicht wusste?"
 
+Zur vertraulichen Anfrage mit zwei Adressaten siehe Fall 8 mit Auftrag, drei konstruierten Leistungen und kommentierten Fördervorschlägen (siehe F6).
+
+
 ## Reflexionsfragen
 
 - Unterscheiden meine Aufgaben und Kriterien klar zwischen Sprachmittlung und Übersetzung? Bewerte ich im Kopf noch nach "möglichst nah am Original" oder nach "möglichst hilfreich und verständlich für das Gegenüber"?
@@ -210,7 +213,7 @@ Der [Europarat zur Mediation](https://www.coe.int/en/web/common-european-framewo
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B3 Sprechen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C5 Pragmatik und Gesprächsstrategien, D1 Inter- und transkulturelle Kompetenz, D6 Austausch und Begegnung, E2 Fehlerkultur und Korrektur, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz
+A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B3 Sprechen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C5 Pragmatik und Gesprächsstrategien, D1 Inter- und transkulturelle Kompetenz, D6 Austausch und Begegnung, E2 Fehlerkultur und Korrektur, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, F6 Schülerleistungen vergleichen und fördern
 
 ## Bibliografie
 
