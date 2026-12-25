@@ -14,7 +14,7 @@ Literarische Texte sind im Französischunterricht mehr als Sprechanlass: Sie erm
 - **Begriffe:** lecture littéraire, sujet lecteur, lecture subjective, participation et distanciation, approche créative, atelier d'écriture, réception, œuvre intégrale, lecture d'extraits, lecture cursive, débat interprétatif, cercle de lecture, carnet de lecture, littérature de jeunesse, bande dessinée, roman graphique, slam (frz.); literary learning, literary competence, reader response, creative writing, extensive reading, literature circles, multiliteracies (engl.)
 - **Abgrenzung:** Lesestrategien und Leseverstehen siehe B2; Literaturverfilmungen, Bilder und Bildsprache siehe D3; die BD als eigenes Medium siehe D7; szenische Verfahren siehe E9; Literatur als Zugang zum Fremdverstehen siehe D1.
 - **Tags:** #TMK #IKK #SekI #SekII #Abitur #kontrovers
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 | Begriff | Kern |
 | --- | --- |
@@ -60,6 +60,10 @@ Literarische Texte sind im Französischunterricht mehr als Sprechanlass: Sie erm
 - **Analyse und Gestaltung verbinden:** Erzählperspektive, Figurenzeichnung, Sprache, Wirkung und Kontext untersuchen und die Operatoren der Abiturprüfung transparent machen (siehe F1 und F4). Auf das Erkennen erzählerischer Mittel (*point de vue*, *discours indirect libre*, *métaphore*, *ironie*) folgt oft eine gestaltende Aufgabe wie innerer Monolog, Fortsetzung, Perspektivwechsel oder fiktive Kritik; umgekehrt kann kreatives Schreiben die Analyse vorbereiten.
 - **Werk im Text- und Medienensemble:** Lektüren zu den Abiturthemen nicht isoliert abhaken, sondern mit Sachtext, Karikatur, Film, Chanson oder Podcast verbinden, um die Vielstimmigkeit der Literatur gegenüber journalistischen Darstellungen herauszuarbeiten (siehe D3).
 - **Deutungsdebatten pflegen:** offene Streitfragen zu ambivalenten Entscheidungen von Figuren oder offenen Schlüssen nutzen, um literarisches Urteilen, Diskursfähigkeit und den Beleg am Text (*prouver par le texte*) auf B2-Niveau aufzubauen.
+
+**Eine Deutung vor und nach dem Lesen fremder Kommentare**
+
+Ein für diese Übung erfundener Zweizeiler lautet [Elle a posé deux tasses sur la table. Puis elle en a rangé une.]{fr} Eine Hälfte der Klasse erhält zusätzlich einen Kommentar [C’est la fin de leur histoire.]{fr} Beide Gruppen halten zunächst für sich fest, was sie wissen, was sie vermuten und was im Text offenbleibt. Dann bekommen alle den vorangehenden Satz [Le train de sa sœur avait du retard.]{fr} Sie entscheiden mit Textbeleg, welche Lesarten sich jetzt verändern. Die erste Notiz aufheben. Im Vergleich erkennt man, wie der Kommentar das eigene Lesen beeinflusst haben könnte (siehe B2 und B6).
 
 ## Best Practice Französisch
 
@@ -143,7 +147,7 @@ Literarische Texte sind im Französischunterricht mehr als Sprechanlass: Sie erm
 
 ## Querverweise
 
-A1 Kompetenzorientierung, B2 Leseverstehen, B4 Schreiben, D1 Inter- und transkulturelle Kompetenz, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D7 Bande dessinée, E1 Differenzierung und Inklusion, E9 Szenisches Lernen und Theater, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz
+A1 Kompetenzorientierung, B2 Leseverstehen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, D1 Inter- und transkulturelle Kompetenz, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D7 Bande dessinée, E1 Differenzierung und Inklusion, E9 Szenisches Lernen und Theater, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz
 
 ## Bibliografie
 

@@ -25,7 +25,7 @@ Für deutschsprachige Lernende, die Französisch meist nach Englisch lernen, sin
 - **Begriffe:** prononciation, phonétique corrective, intonation, liaison, enchaînement, graphie-phonie, groupe rythmique, crible phonologique, méthode verbo-tonale (frz.); intelligibility, comprehensibility, accentedness, prosody, functional load, segmentals and suprasegmentals, perception training (engl.)
 - **Abgrenzung:** Aussprache im Hörverstehen siehe B1, beim Sprechen siehe B3, Korrektur siehe E2, Rechtschreibung siehe C4.
 - **Tags:** #FKK #Anfangsunterricht #SekI #SekII #Unterrichtsbesuch #empirischGut
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 ## Haltung
 
@@ -64,6 +64,12 @@ Für deutschsprachige Lernende, die Französisch meist nach Englisch lernen, sin
 - **Varietäten hören und einordnen:** authentische Hör- und Sehdokumente aus Südfrankreich, Québec, der Schweiz, Belgien und dem frankophonen Afrika einbeziehen, etwa über YouGlish oder Daten des Projekts PFC. Die Lernenden untersuchen, wie *e caduc*, Nasalvokale oder Rhythmus regional variieren, und denken über Normvorstellungen nach (siehe D5).
 - **Spracherkennung, KI und Visualisierung reflektiert nutzen:** die französische Diktierfunktion als schneller Verständlichkeitstest, Intonationskurven in Praat, KI-gestütztes Feedback, immer verbunden mit dem kritischen Blick auf die Normen, die dahinterstehen (siehe G2).
 - **Gestaltend sprechen:** Vorlesen mit Ausdruck, Poetry Slam (siehe D4).
+
+**Wenn beim Tippen ein Laut als Hinweis entfällt**
+
+Beim gemeinsamen Essen ist von weiteren Portionen die Rede. In der bejahenden Äußerung [J’en veux plus.]{fr} kann das gesprochene Schluss-s den Wunsch nach mehr anzeigen. Beim verneinenden [Je n’en veux plus.]{fr} bleibt es in dieser Position stumm. Fällt im informellen Gespräch auch [ne]{fr} weg, kann dieselbe knappe Schreibung für zwei Absichten stehen. Die [Erläuterung des Office québécois de la langue française](https://vitrinelinguistique.oqlf.gouv.qc.ca/23066/la-prononciation/prononciation-de-mots-particuliers/prononciation-de-plus) differenziert nach Bedeutung und Stellung im Satz.
+
+Zuerst zwei Aufnahmen im Kontext deuten. Danach bekommt die Küche nur eine Textnachricht. Wer noch etwas möchte, schreibt etwa [J’en voudrais encore.]{fr} Wer genug hat, schreibt [Non merci, je n’en veux plus.]{fr} Die Küche entscheidet, ob sie nachlegt. Zum Schluss eine Zweifelsfrage formulieren. [Tu en reprends ou tu as fini ?]{fr} Auch die Entscheidung nachzufragen ist ein sinnvolles Ergebnis (siehe B6 und C4).
 
 ## Best Practice Französisch
 
@@ -173,7 +179,7 @@ Für deutschsprachige Lernende, die Französisch meist nach Englisch lernen, sin
 
 ## Querverweise
 
-B1 Hör- und Hör-Sehverstehen, B3 Sprechen, C1 Wortschatzarbeit, C4 Orthografie, D4 Chansons, Musik und Slam, D5 Frankophonie und Varietäten, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E7 Anfangsunterricht, E9 Szenisches Lernen und Theater, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz
+B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C4 Orthografie, D4 Chansons, Musik und Slam, D5 Frankophonie und Varietäten, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E7 Anfangsunterricht, E9 Szenisches Lernen und Theater, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz
 
 ## Bibliografie
 

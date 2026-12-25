@@ -13,7 +13,7 @@ Leistungsfeststellung umfasst alle Verfahren, mit denen fremdsprachliche Kompete
 - **Begriffe:** contrôle des acquis, évaluation des apprentissages, évaluation formative, évaluation sommative, évaluation certificative, évaluation diagnostique, notation, jugement professionnel, grille d'évaluation, critères, copie étalon, co-évaluation, littératie en évaluation (frz.); language testing, classroom-based assessment, formative assessment, assessment for learning, summative assessment, assessment of learning, diagnostic assessment, validity, reliability, washback, scoring rubric, rating scale, language assessment literacy (engl.)
 - **Abgrenzung:** Lernsituationen dienen dem Üben, Fehler sind dort erwünscht (siehe E2). Leistungssituationen dienen der Bewertung. Feedback (siehe E3) und Diagnose (siehe F2) bereiten Bewertung vor, ersetzen sie aber nicht. Zu Zertifikaten siehe F3, zum Abitur siehe F4.
 - **Tags:** #Planung #Unterrichtsbesuch #Beratung #Abitur #empirischGut
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 | Begriff | Bedeutung |
 | --- | --- |
@@ -84,6 +84,18 @@ Leistungsfeststellung umfasst alle Verfahren, mit denen fremdsprachliche Kompete
 | Zusammenhängendes Sprechen | etwa 2 bis 3 Minuten pro Person | etwa 4 bis 5 Minuten pro Person |
 | Gespräch | etwa 4 bis 6 Minuten | etwa 8 bis 10 Minuten |
 | Vorbereitung | etwa 10 bis 15 Minuten mit Stichwortzettel | meist 20 bis 30 Minuten |
+
+**Individuelle Leistungen in einem gemeinsamen Verlauf**
+
+Bei einer Schreibkonferenz oder einem Gruppenchat vorab festlegen, welche Leistung pro Person sichtbar werden soll. Für die Rückmeldung einen kurzen Ausschnitt aus Ausgangsbeitrag, Reaktion und Folge wählen. Beispiel und Beobachtungsbogen siehe B6.
+
+| Beleg | Welche Leistung er zeigt | Was noch offen ist |
+| --- | --- | --- |
+| [Du rendez-vous.]{fr} nach einer konkreten Rückfrage | Die Person ordnet ihre frühere Zustimmung eindeutig zu. | Kann sie eine Absprache für Abwesende zusammenhängend formulieren? |
+| [Quelle entrée ? Il y en a deux.]{fr} am Rand eines Entwurfs | Sie erkennt eine Lücke aus Sicht der Leserschaft. | Kann sie die Einladung selbst präzisieren? |
+| Eine sorgfältig geschnittene Sprachnachricht | Die Endfassung kann verständlich aufgebaut und ausgesprochen sein. | Wie reagiert die Person spontan auf eine neue Rückfrage? |
+
+Beobachtbare Leistung, gewährte Hilfe und fehlende Gelegenheit getrennt dokumentieren. Eine mehrdeutige Formulierung, die die Person selbst klärt, erlaubt Rückmeldung zu Genauigkeit und Reparatur. Wer in einer Teilaufgabe keine Rückfrage bekommen hat, braucht für dieses Kriterium eine weitere Gelegenheit. Dieses Verfahren dient der formativen Rückmeldung.
 
 ## Best Practice Französisch
 
@@ -170,7 +182,7 @@ Leistungsfeststellung umfasst alle Verfahren, mit denen fremdsprachliche Kompete
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, C4 Orthografie, C5 Pragmatik und Gesprächsstrategien, D1 Inter- und transkulturelle Kompetenz, D2 Literatur, D6 Austausch und Begegnung, D8 Erinnerungskultur und deutsch-französische Beziehungen, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E10 Projektunterricht und Lernen durch Lehren, F2 Diagnose, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz
+A1 Kompetenzorientierung, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C4 Orthografie, C5 Pragmatik und Gesprächsstrategien, D1 Inter- und transkulturelle Kompetenz, D2 Literatur, D6 Austausch und Begegnung, D8 Erinnerungskultur und deutsch-französische Beziehungen, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E10 Projektunterricht und Lernen durch Lehren, F2 Diagnose, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz
 
 ## Bibliografie
 

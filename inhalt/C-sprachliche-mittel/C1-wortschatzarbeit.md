@@ -26,7 +26,7 @@ Im mentalen Lexikon sind Wörter nicht alphabetisch wie im Wörterbuch gespeiche
 - **Begriffe:** lexique, vocabulaire, lexique mental, compétence lexicale, collocations, blocs lexicaux, sémantisation, répétition espacée (frz.); vocabulary breadth and depth, mental lexicon, chunks, collocations, multiword units, spaced repetition, retrieval practice, incidental vs. intentional learning, involvement load (engl.)
 - **Abgrenzung:** Wortschatzarbeit umfasst Einführung (Semantisierung), Festigung (Üben, Wiederholen) und Anwendung in Aufgaben. Vokabeltests sind ein Teil davon, nicht das Ganze. Die Schreibung von Wörtern behandelt C4, Üben und Wiederholen allgemein E8.
 - **Tags:** #SB #SLK #Anfangsunterricht #SekI #SekII #Unterrichtsbesuch #empirischGut
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 ## Haltung
 
@@ -64,6 +64,10 @@ Im mentalen Lexikon sind Wörter nicht alphabetisch wie im Wörterbuch gespeiche
 - **Register und Varietäten:** *français familier, courant, soutenu* kontrastieren (*bosser, travailler*; *un truc, une chose*) und frankophone Varietäten aus Québec, Belgien, der Schweiz und Afrika einbeziehen, etwa mit dem *Dictionnaire des francophones* (siehe D5).
 - **Wortbildung und Kollokationen vertiefen:** Präfixe und Suffixe (*dé-, in-/im-, -tion, -ment*), Nominalisierungen und abstrakte Kollokationen (*mener une politique, prendre conscience de, exercer une influence sur*) für präzisen Ausdruck in Klausur und Abitur.
 - **Hilfsmittel kritisch nutzen:** ein- und zweisprachige Online-Wörterbücher (PONS, LEO, Larousse, CNRTL) und Kontextsuchen wie Reverso Context sicher verwenden, Kollokationen gezielt nachschlagen und KI-Übersetzer als Lernwerkzeug statt als Abkürzung reflektieren (siehe G2). Im Abitur sind Wörterbücher als Hilfsmittel vorgesehen (siehe F4).
+
+**Wendungen nach ihrer Funktion im Gespräch abrufen**
+
+Drei Karten geben dieselbe Absicht mit wachsendem Abstand zum Ausgangsbeitrag vor. Unmittelbar nachfragen mit [Quel vendredi ?]{fr}, einen älteren Plan im Gruppenchat wieder aufnehmen mit [Pour vendredi prochain, on en est où ?]{fr} oder das Schulbüro um Bestätigung bitten mit [Pourriez-vous nous confirmer la date de la sortie ?]{fr} Die Lernenden wählen selbst eine Wendung und begründen, wie viel Vorgeschichte das Gegenüber braucht. Eine Woche später in einem anderen Medium erproben, welche Formulierungen frei verfügbar sind (siehe B6).
 
 ## Best Practice Französisch
 
@@ -169,7 +173,7 @@ Im mentalen Lexikon sind Wörter nicht alphabetisch wie im Wörterbuch gespeiche
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B2 Leseverstehen, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, D5 Frankophonie und Varietäten, E2 Fehlerkultur und Korrektur, E6 Gamification und Lernspiele, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz
+A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B2 Leseverstehen, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, D5 Frankophonie und Varietäten, E2 Fehlerkultur und Korrektur, E6 Gamification und Lernspiele, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz
 
 ## Bibliografie
 

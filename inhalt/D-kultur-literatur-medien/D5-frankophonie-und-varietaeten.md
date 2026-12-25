@@ -14,7 +14,7 @@ Französisch ist eine Weltsprache mit mehreren Zentren. Nach dem Bericht *La lan
 - **Begriffe:** francophonie, Francophonie (als Institution, OIF), norme, français standard, français de référence, français parlé, variété, variation diatopique / diastratique / diaphasique / diamésique / diachronique, registre soutenu / courant / familier, belgicisme, helvétisme, québécisme, africanisme, parler jeune, verlan, argot, alternance codique (frz.); pluricentric language, standard language ideology, sociolinguistic competence, stylistic variation, register, code-switching, translanguaging, accent familiarity (engl.)
 - **Abgrenzung:** Frankophonie als Thema und Varietäten als Sprachgebrauch hängen zusammen, sind aber nicht dasselbe. Eine Stunde über Sehenswürdigkeiten in Montréal ist noch keine Arbeit an Varietäten; eine Höraufgabe mit einer Sprecherin aus Montréal kann es sein, wenn die Lernenden dabei Verstehensstrategien aufbauen und Besonderheiten einordnen. Interkulturelles Lernen allgemein siehe D1, Aussprache siehe C3, Rechtschreibnormen siehe C4, Lieder aus der Frankophonie siehe D4, Begegnung und Austausch siehe D6, Korrektur siehe E2, Sprachbiografie und Akzent der Lehrkraft siehe H4, Diversität und Repräsentation siehe D9.
 - **Tags:** #IKK #FKK #SB #SekI #SekII #Abitur
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 ## Haltung
 
@@ -39,6 +39,7 @@ Französisch ist eine Weltsprache mit mehreren Zentren. Nach dem Bericht *La lan
 - **Sek II: Sprachideologien und Macht:** Leitfragen sind etwa: Wer legt fest, welches Französisch als korrekt oder prestigeträchtig gilt? Warum gelten manche Merkmale als regionaler Reichtum, andere als Bildungsdefizit? Wie stehen Französisch, Arabisch, Amazigh-Sprachen, Wolof oder Kreolsprachen in einer konkreten mehrsprachigen Situation zueinander? Wie unterscheidet sich die Darstellung der Frankophonie durch ihre Institutionen von dem, was Sprecherinnen und Sprecher selbst über ihre Sprachen sagen? Geeignet sind Interviews, Sprachbiografien, literarische Auszüge, Reportagen und Texte zur Sprachpolitik. Postkoloniale Perspektiven gehören dazu, ohne frankophone Gesellschaften auf ihre Kolonialgeschichte zu reduzieren: Kreativität, Gegenwartskultur, Mehrsprachigkeit und Handlungsmacht werden ebenso sichtbar wie Ungleichheit und Konflikt.
 - **Lehrwerk prüfen:** Wer kommt zu Wort, und in welcher Funktion: nur als Auskunftsperson für Reisende oder als Menschen mit eigenen Anliegen? Klingt die Sprache glaubwürdig und an einen Kontext gebunden, oder werden Besonderheiten karikiert? Nutzt die Aufgabe das Gehörte kommunikativ? Ist Paris beim Vergleich stillschweigend der Maßstab? Erklären Sprecherinnen und Sprecher ihre Varianten selbst, oder spricht eine Außensicht über sie? Wie unterschiedlich Lehrwerke Varietäten darstellen, zeigt ein Vergleich von Lehrwerken aus Frankreich und Québec (Duchemin 2017); auf die in Thüringen genutzten Lehrwerke lassen sich solche Befunde nicht ohne eigene Prüfung übertragen.
 - **Anlässe nutzen:** den Internationalen Tag der Frankophonie am 20. März, Lieder und Filme aus der Frankophonie (siehe D3 und D4) und Kontakte zu Partnerklassen außerhalb Frankreichs (siehe D6).
+- **Stimme, Aufnahme und Situation auseinanderhalten.** Zwei kurze Beiträge aus verschiedenen frankophonen Kontexten über dasselbe Thema hören. Eine Person spricht frei in einer Sprachnachricht, die andere liest einen Nachrichtentext. Welche Unterschiede könnten am Anlass oder an der Aufnahme liegen? Nun möglichst einen zweiten Beitrag derselben Person in anderer Situation hinzunehmen. Die Klasse revidiert ihre erste Einordnung und sammelt Formulierungen für wertschätzendes Nachfragen, etwa [Comment tu dirais ça dans un message à un ami ?]{fr} Eine Stimme repräsentiert keine ganze Region (siehe B6).
 
 ## Best Practice Französisch
 
@@ -121,7 +122,7 @@ Französisch ist eine Weltsprache mit mehreren Zentren. Nach dem Bericht *La lan
 
 ## Querverweise
 
-B1 Hör- und Hör-Sehverstehen, C3 Aussprache und Intonation, C4 Orthografie, C5 Pragmatik und Gesprächsstrategien, D1 Inter- und transkulturelle Kompetenz, D3 Film und Bildmedien, D4 Chansons, Musik und Slam, D6 Austausch und Begegnung, D9 Diversität und Repräsentation, E2 Fehlerkultur und Korrektur, H4 Professionelle Identität
+B1 Hör- und Hör-Sehverstehen, B6 Kommunikationskonstellationen im Wandel, C3 Aussprache und Intonation, C4 Orthografie, C5 Pragmatik und Gesprächsstrategien, D1 Inter- und transkulturelle Kompetenz, D3 Film und Bildmedien, D4 Chansons, Musik und Slam, D6 Austausch und Begegnung, D9 Diversität und Repräsentation, E2 Fehlerkultur und Korrektur, H4 Professionelle Identität
 
 ## Bibliografie
 

@@ -14,7 +14,7 @@ Filme, Kurzfilme, Serien, Videoclips, Dokumentationen, Bilder, Karikaturen und B
 - **Begriffe:** plan, cadrage, plongée / contre-plongée, champ / contrechamp, montage, bande-son, voix off, sous-titres, court métrage, bande-annonce, arrêt sur image, compréhension audiovisuelle, lecture d'image, éducation à l'image, littératie médiatique multimodale, caricature, dessin de presse, planche de BD (frz.); film literacy, visual literacy, multimodality, audiovisual input, captions, subtitles (engl.)
 - **Abgrenzung:** Hör-Sehverstehen als Fertigkeit siehe B1; Literaturverfilmungen und BD als Literatur siehe D2; die BD als eigenes Medium siehe D7; digitale Werkzeuge siehe G1; Nachrichtensendungen und Desinformation siehe G4; Diversität, Repräsentation und Besetzung im Film siehe D9; Erklärvideos siehe G3.
 - **Tags:** #TMK #IKK #SekI #SekII #Abitur
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 | Begriff | Kern |
 | --- | --- |
@@ -72,6 +72,12 @@ Filme, Kurzfilme, Serien, Videoclips, Dokumentationen, Bilder, Karikaturen und B
 | Sek II, Qualifikationsphase, B2 | *C.R.A.Z.Y.* (Jean-Marc Vallée, 2005, Québec) oder *Deux jours, une nuit* (Jean-Pierre und Luc Dardenne, 2014, Belgien), Spielfilme | Frankophonie außerhalb Frankreichs: Identität und Familie in Québec mit sprachlicher Varietät, Arbeitswelt und Solidarität im belgischen Sozialrealismus. |
 
 *Vor dem Einsatz im Unterricht stets Altersfreigabe (FSK), Schulfilmlizenzen und das Angebot der Medienzentren sowie das schulinterne Curriculum prüfen.*
+
+**Wer spricht, wer schneidet, wer teilt?**
+
+Eine selbst gedrehte Kantinenszene oder drei Bildkarten reichen. Eine Schülerin sagt vor einem fast leeren Teller [Franchement, c’est pas mal.]{fr} Der Schnitt zeigt eine Warteschlange. Die Einblendung lautet [Quarante minutes pour ça ?]{fr} Eine andere Person teilt den Ausschnitt mit [Personne n’aime la cantine.]{fr}
+
+Den Ton, die montierte Szene und den geteilten Beitrag nacheinander erschließen. [Qui critique quoi ? D’où vient le chiffre ? Quelle légende proposeriez-vous ?]{fr} Die Einstellung allein belegt weder die Wartezeit noch die Meinung der Schulgemeinschaft. Die Lernenden begründen eine eigene Bildunterschrift anhand zweier konkreter Stellen. Im Unterrichtsbesuch prüfen, welche Deutung ohne das Bild anders ausgefallen wäre (siehe B1 und B6).
 
 ## Best Practice Französisch
 
@@ -152,7 +158,7 @@ Filme, Kurzfilme, Serien, Videoclips, Dokumentationen, Bilder, Karikaturen und B
 
 ## Querverweise
 
-B1 Hör- und Hör-Sehverstehen, B3 Sprechen, D1 Inter- und transkulturelle Kompetenz, D2 Literatur, D5 Frankophonie und Varietäten, D7 Bande dessinée, D9 Diversität und Repräsentation, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, G3 Erklärvideos und Flipped Classroom, G4 Nachrichten und Desinformation
+B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B6 Kommunikationskonstellationen im Wandel, D1 Inter- und transkulturelle Kompetenz, D2 Literatur, D5 Frankophonie und Varietäten, D7 Bande dessinée, D9 Diversität und Repräsentation, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, G3 Erklärvideos und Flipped Classroom, G4 Nachrichten und Desinformation
 
 ## Bibliografie
 

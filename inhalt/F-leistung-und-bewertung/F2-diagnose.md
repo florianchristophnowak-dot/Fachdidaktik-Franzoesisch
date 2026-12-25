@@ -13,7 +13,7 @@ Diagnose erhebt, was Lernende schon können und wo sie stehen, um Unterricht und
 - **Begriffe:** évaluation diagnostique, diagnostic pédagogique, diagnostic, bilan, test de positionnement, profil d'apprenant, régulation des apprentissages, évaluation dynamique, auto-évaluation, descripteurs « je peux », Portfolio européen des langues (frz.); diagnostic assessment, diagnostic language assessment, placement assessment, learner profile, dynamic assessment, self-assessment, can-do statements, European Language Portfolio, teacher judgement accuracy, diagnostic competence (engl.)
 - **Abgrenzung:** Diagnose dient der Förderung, Bewertung dem Urteil (siehe F1). Beide können dieselben Instrumente nutzen, etwa ein Raster; Diagnose findet aber im geschützten Lernraum statt, Bewertung im Leistungsraum. Feedback gibt diagnostische Information an die Lernenden zurück (siehe E3).
 - **Tags:** #Planung #Unterrichtsbesuch #Beratung #SLK #Praxiswissen
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 | Begriff | Bedeutung |
 | --- | --- |
@@ -77,6 +77,12 @@ Diagnose erhebt, was Lernende schon können und wo sie stehen, um Unterricht und
 - Fokussiert zurückmelden statt alles anzustreichen: Laut Bericht wirkt selektives, kriteriengeleitetes Feedback mit anschließender Überarbeitung besser als ungeordnete Vollkorrekturen (Kang & Han 2015; Karim & Nassaji 2020). In Übungsklausuren zwei oder drei wiederkehrende Muster markieren; die Lernenden führen eine *fiche d'erreurs personnelles*, die vor jeder Klausur als Checkliste dient (siehe E2).
 - Mündlichkeit gezielt diagnostizieren: Weil das Unterrichtsgespräch kaum genaue Einzeldiagnosen erlaubt, eignen sich kurze Audio- oder Videoabgaben von 90 bis 120 Sekunden, etwa ein *commentaire oral* zu einer Karikatur. Getrennt beurteilt werden Inhalt, Flüssigkeit (Sprechtempo, Pausen, Selbstkorrekturen; Tavakoli, Nakatsuhara & Hunter 2020), Aussprache und Verständlichkeit sowie Diskursmittel (siehe B3, C3).
 - Abiturraster und DELF B1/B2 als Anker zur Selbststeuerung nutzen: die Raster in schülernahe Checklisten für Selbst- und Peer-Einschätzung übertragen, etwa "Habe ich bei der Sprachmittlung Adressatenbezug und Textsortenkonventionen beachtet, statt wörtlich zu übersetzen?" (siehe F3, F4).
+
+**Eine Bedingung ändern und die erste Vermutung prüfen**
+
+Eine Lerngruppe nennt nach einer Sprachnachricht die richtige Abfahrt, trägt sie aber als Treffzeit ein. Drei Vermutungen auseinanderhalten. Ist der Lautstrom unklar, sind die Wörter für die beiden Zwecke unvertraut oder wurde eine frühere Angabe mit der Korrektur verwechselt? Zuerst die beiden Stellen erneut hören lassen. Dann die Angaben zwei Symbolen zuordnen. Erst bei Bedarf das Transkript hinzunehmen. Festhalten, welche Hilfe die Zuordnung ermöglicht hat.
+
+Ein ähnlicher Beitrag mit anderer Stimme und neuen Zeiten zeigt später, ob die Strategie übertragen wird. Eine bessere zweite Antwort zum selben Text kann auch auf Erinnerung beruhen. Der Beobachtungsbogen in der Zusammenschau der Kompetenzen unterscheidet Hilfe, Selbstständigkeit und fehlende Gelegenheit (siehe B6).
 
 ## Best Practice Französisch
 
@@ -167,7 +173,7 @@ Diagnose erhebt, was Lernende schon können und wo sie stehen, um Unterricht und
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz
+A3 Mehrsprachigkeitsdidaktik, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz
 
 ## Bibliografie
 

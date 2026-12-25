@@ -16,7 +16,7 @@ Das Lehrwerk ist im Französischunterricht der Sekundarstufe I, vor allem in Fra
 - **Beispiele:** verbreitete Lehrwerke für Französisch als zweite Fremdsprache am Gymnasium sind etwa *À plus !* (Cornelsen) und *Découvertes* (Klett), für mittlere Schulformen *Tous ensemble* (Klett) und *À toi !* (Cornelsen).
 - **Abgrenzung:** Zur Planung einer Reihe siehe H1, zu Lernaufgaben siehe A2, zu digitalen Lehrwerken und Plattformen siehe G1.
 - **Tags:** #Planung #Unterrichtsbesuch #Beratung #SekI #Praxiswissen
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 ## Haltung
 
@@ -64,6 +64,10 @@ Das Lehrwerk ist im Französischunterricht der Sekundarstufe I, vor allem in Fra
 | Worauf achten | Materialfülle: Kürzungsoptionen nutzen, *Atelier B* nicht überfrachten | flache Progression: für starke Gruppen anspruchsvoll genug? | Übergang in die Oberstufe: Brücken zu Textanalyse und Schreiben schlagen |
 
 - **Hinweis zum Vergleich:** Angaben laut Bericht nach Verlagskonzeptionen und Stoffverteilungsplänen; Bandzahlen und Ausgaben vor der Übernahme *prüfen*. Für mittlere Schulformen gibt es bei Cornelsen parallel *À toi !*, das sich nach denselben Kriterien vergleichen lässt.
+
+**Was verändert die digitale Darstellung an der Aufgabe?**
+
+Die gleiche Lehrwerkseite zweimal lesen. Zuerst markieren, welche Formate dargestellt sind, etwa Chat, Videokonferenz oder Sprachnachricht. Dann alle Sprechblasen und Plattformnamen gedanklich entfernen. Welche Entscheidungen bleiben bei den Lernenden? Für jede Aufgabe festhalten, ob sie den Verlauf lesen, einen Beitrag verfassen oder auf eine tatsächlich unbekannte Antwort eingehen. Bei einem vollständig vorgegebenen Dialog nur die letzte Antwort verdecken und einer Person ein abweichendes Anliegen geben. Was muss der Partner jetzt verstehen? Zur empirischen Einordnung der Lehrwerksbefunde und zu weiteren Varianten siehe B6.
 
 ## Best Practice Französisch
 
@@ -151,7 +155,7 @@ Das Lehrwerk ist im Französischunterricht der Sekundarstufe I, vor allem in Fra
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B5 Sprachmittlung, D1 Inter- und transkulturelle Kompetenz, D5 Frankophonie und Varietäten, D9 Diversität und Repräsentation, E1 Differenzierung und Inklusion, E4 Kooperatives Lernen und Unterrichtsgespräch, E9 Szenisches Lernen und Theater, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, H1 Unterrichtsplanung
+A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, D1 Inter- und transkulturelle Kompetenz, D5 Frankophonie und Varietäten, D9 Diversität und Repräsentation, E1 Differenzierung und Inklusion, E4 Kooperatives Lernen und Unterrichtsgespräch, E9 Szenisches Lernen und Theater, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, H1 Unterrichtsplanung
 
 ## Bibliografie
 

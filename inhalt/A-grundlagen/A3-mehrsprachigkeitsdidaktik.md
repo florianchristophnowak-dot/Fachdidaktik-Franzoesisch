@@ -18,7 +18,7 @@ Mehrsprachigkeitsdidaktik nutzt die Sprachen, die Lernende schon mitbringen, sys
 - **Begriffe:** didactique du plurilinguisme, compétence plurilingue et pluriculturelle, répertoire plurilingue, langue tertiaire, intercompréhension, éveil aux langues, didactique intégrée des langues, approches plurielles, faux amis (frz.); plurilingual pedagogy, third language acquisition, crosslinguistic transfer, language awareness, metalinguistic awareness, pedagogical translanguaging, pluralistic approaches, cognates (engl.)
 - **Abgrenzung:** Wann im Unterricht welche Sprache gesprochen wird, siehe A4; Sachfachunterricht auf Französisch siehe A6.
 - **Tags:** #Planung #SekI #SekII #SB #SLK #empirischGut
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 ## Haltung
 
@@ -56,6 +56,10 @@ Mehrsprachigkeitsdidaktik nutzt die Sprachen, die Lernende schon mitbringen, sys
 - Sprachkontakt und Varietäten reflektieren: Anglizismen in Frankreich und Québec, *camfranglais* in Kamerun, Kreolsprachen, Wörter arabischer Herkunft im *français des jeunes* wie *kiffer* oder *avoir le seum*, *verlan* (siehe D5). Lernende mit Arabischkenntnissen können hier Expertise einbringen, wenn sie wollen, ohne zu Vertretern einer Kultur gemacht zu werden.
 - Bildungssprache vergleichend aufbauen: Konnektoren und abstrakten Wortschatz über Englisch, Latein und Deutsch erschließen (*cependant – however*, *néanmoins – nevertheless*, Wortfamilien wie *conclure, conclusion, concluant*).
 - Sprachmittlung mit mehrsprachigen Ausgangsmaterialien, auch in Klausur- und Projektformaten (siehe B5 und F4).
+
+**Mehrsprachige Spuren in einem Austausch nutzen**
+
+Auf einer Seite steht [Location de vélos]{fr}. Ein englischsprachiger Kommentar fragt nach dem Standort. Die französische Antwort nennt [8 € par heure]{fr}. Welche Deutung von [location]{fr} passt zum Preis? Die Lernenden prüfen ihre erste Vermutung anhand der drei Beiträge. Sie können freiwillig weitere Sprachen zum Vergleich heranziehen. Im letzten Schritt erklären sie dem Gast, was man dort tun kann und welche Information zur Adresse noch fehlt. Der Wechsel der Sprache erzeugt hier zugleich eine Verstehenshilfe und eine mögliche Fehlspur (siehe B6).
 
 ## Best Practice Französisch
 
@@ -142,7 +146,7 @@ Mehrsprachigkeitsdidaktik nutzt die Sprachen, die Lernende schon mitbringen, sys
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, A6 Bilingualer Sachfachunterricht, A7 Spracherwerb und Lernersprache, B2 Leseverstehen, B5 Sprachmittlung, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, D1 Inter- und transkulturelle Kompetenz, D5 Frankophonie und Varietäten, D9 Diversität und Repräsentation, E2 Fehlerkultur und Korrektur, H5 Sprachenwahl und Fachprofil
+A1 Kompetenzorientierung, A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, A6 Bilingualer Sachfachunterricht, A7 Spracherwerb und Lernersprache, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, D1 Inter- und transkulturelle Kompetenz, D5 Frankophonie und Varietäten, D9 Diversität und Repräsentation, E2 Fehlerkultur und Korrektur, H5 Sprachenwahl und Fachprofil
 
 ## Bibliografie
 

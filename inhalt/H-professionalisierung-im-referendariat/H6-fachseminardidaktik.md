@@ -18,7 +18,7 @@ Grossman et al. (2009) beschreiben drei Arten, wie Praxis in der Ausbildung vork
 - **Begriffe:** formation des enseignants, formateur et formatrice, analyse de pratiques (professionnelles), autoconfrontation simple et croisée, vidéoformation, microenseignement, praticien réflexif (frz.); teacher education pedagogy, practice-based teacher education, core practices, high-leverage teaching practices, approximations of practice, rehearsal, microteaching, professional vision, noticing, video club, lesson study, teacher educator (engl.)
 - **Abgrenzung:** Beobachtung von Unterricht siehe H2, Nachbesprechung und kollegiale Fallberatung siehe H3, Unterrichtsplanung siehe H1, Portfolio und Berufsrolle siehe H4.
 - **Tags:** #Fachseminar #Planung #Beratung #Praxiswissen #kontrovers
-- **Stand:** Entwurf Claude mit eigener Recherche (November 2026)
+- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 ## Haltung
 
@@ -86,6 +86,12 @@ Fünf Seminarsitzungen zeigen, wie die Formate im Fachseminar Französisch ausse
 **Lesson Study, Klasse 9 oder 10: "Une leçon de recherche".** (über drei Sitzungen) Drei Referendarinnen und Referendare wählen eine gemeinsame Frage zur Sprachmittlung (siehe B5): Wie gelingt es den Lernenden, sinngemäß statt Wort für Wort zu übertragen? Sie planen eine Stunde, in der ein deutscher Flyer zum Schulfest für die französischen Austauschpartner aufbereitet wird, und sagen vorher, wie zwei Fokuslernende reagieren werden. Eine Person unterrichtet, die anderen notieren, was diese Lernenden sagen und schreiben. In der Auswertung sprechen alle zuerst über die Lernenden, dann über die Planung; die überarbeitete Stunde wird in einer zweiten Klasse erprobt. Die Fachleitung bringt am Ende eine fachdidaktische Sicht ein. Abschluss ist ein kurzer Bericht im Seminar mit zwei Schülerprodukten.
 
 **Autoconfrontation croisée, zweites Ausbildungsjahr: "Deux façons d'entrer en classe".** (60 Minuten) Zwei Referendarinnen filmen mit Einwilligung die ersten fünf Minuten einer Stunde, die Kamera auf die Lehrkraft gerichtet. Jede kommentiert zuerst ihren eigenen Ausschnitt (Was wollte ich hier erreichen?), dann den der anderen; die Gruppe notiert, wo beide unterschiedlich handeln und mit welcher Begründung. Zum Vergleich dient, sofern ein Zugang besteht, ein Video aus Néopass@ction zum Thema *l'entrée en classe et la mise au travail des élèves*. Ergebnis ist keine Norm, sondern ein Repertoire begründeter Varianten.
+
+**Fachseminar · Gleiche Absicht, andere Bedingungen (25 Minuten)**
+
+Dreiergruppen erhalten die Situation „Treffpunkt klären“ aus der Lernaufgabe zum Museumsbesuch (siehe B6). Eine Person beobachtet, zwei spielen die Szene auf Französisch. In Runde eins sehen beide denselben Plan (4 Minuten). In Runde zwei bekommt eine Person nur eine Sprachnachricht und darf erst danach antworten (5 Minuten). Die Beobachtung hält jeweils einen Beitrag und seine Wirkung im Wortlaut fest.
+
+Die Gruppe vergleicht, wann eine Zeigegeste genügte, wann die Ortsangabe ausdrücklich benannt werden musste und welche Rückfrage nötig wurde (5 Minuten). Nun verändert sie an einer eigenen Lehrwerkaufgabe genau eine Bedingung und formuliert ein passendes Beobachtungskriterium (8 Minuten). Zum Abschluss tauschen zwei Gruppen ihre Aufträge und prüfen, ob man die Aufgabe auch ohne die angestrebte Handlung lösen kann (3 Minuten).
 
 ## Stolpersteine
 
@@ -168,7 +174,7 @@ Hier geht es um die Auswertung von Seminarsitzungen: durch die Fachleitung selbs
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, C2 Grammatikvermittlung, D1 Inter- und transkulturelle Kompetenz, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, F1 Leistungsfeststellung und Bewertung, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, H4 Professionelle Identität
+A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, D1 Inter- und transkulturelle Kompetenz, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, F1 Leistungsfeststellung und Bewertung, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, H4 Professionelle Identität
 
 ## Bibliografie
 

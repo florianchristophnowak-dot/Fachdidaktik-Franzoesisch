@@ -17,7 +17,7 @@ Im Französischunterricht kommen fachspezifische Fragen hinzu: Wie verständlich
 - **Unterscheidungen:** Angebot, Nutzung und Ertrag; Sicht- und Tiefenstrukturen; "guter" Unterricht (normativ, etwa über Bildungsziele und respektvolle Beziehungen) und "wirksamer" Unterricht (empirisch feststellbare Wirkungen auf bestimmte Zielgrößen). Ein einzelner Leistungstest erfasst nicht alle legitimen Bildungsziele. Abzugrenzen sind außerdem Unterrichtseffektivität (Erreichen der Ziele), Unterrichtseffizienz (Ertrag im Verhältnis zur eingesetzten Lernzeit) und die Kompetenz der Lehrkraft, die Voraussetzung guten Unterrichts ist, aber nicht dasselbe wie das beobachtbare Unterrichtsgeschehen.
 - **Abgrenzung:** Planung siehe H1, Nachbesprechung siehe H3, Gestaltung von Fachseminarsitzungen siehe H6.
 - **Tags:** #Unterrichtsbesuch #Beratung #Fachseminar #empirischGut #kontrovers
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026, zwei Berichte)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026, zwei Berichte) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 ## Haltung
 
@@ -78,6 +78,10 @@ Im Französischunterricht kommen fachspezifische Fragen hinzu: Wie verständlich
 | MOLT (Guilloteaux & Dörnyei 2008) | Erfasst in kurzen Zeitintervallen motivationsfördernde Strategien der Lehrkraft und das motivierte Verhalten der Lernenden | Im koreanischen Englischunterricht entwickelt; Übertragung auf Französisch prüfen; erfasst nur einen Ausschnitt von Qualität. |
 | SETT (Walsh 2011) | Selbstauswertung der eigenen Unterrichtssprache per Audioaufnahme: Fragen, Wartezeit, Rückmeldungen, Raum für längere Schüleräußerungen | Blick auf die Lehrersprache; Lernertrag wird nicht erfasst. |
 | Fachbezogenes Schülerfeedback (Molway 2021) | Erfasst wiederkehrende Erfahrungen von Französischlernenden, die in einer Einzelstunde unsichtbar bleiben | In England entwickelt; Übersetzung und Übertragung prüfen; Schülerurteile sind eine Datenquelle unter mehreren. |
+
+**Drei Beiträge und ihre Wirkung protokollieren**
+
+Ein Mitglied schreibt [Ça marche !]{fr} Eine zweite Person fragt nach, welche von zwei Fragen gemeint ist. Die erste präzisiert. Für das Beobachtungsprotokoll alle drei Beiträge festhalten und gesondert notieren, welcher Punkt noch offen ist. Im Gespräch mit der Lehrkraft zuerst nach der Wirkung der Rückfrage fragen. Dann klären, welche Formulierung selbst gewählt und welche durch eine Rollenkarte vorgegeben war. Die Kopiervorlage unter „Beobachten und beraten“ im Eintrag zu Kommunikationskonstellationen enthält ein ausgefülltes Beispiel (siehe B6).
 
 ## Best Practice Französisch
 
@@ -213,7 +217,7 @@ Bildungsstandards und GeR beschreiben Ziele und Kompetenzprofile. Sie belegen ni
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B5 Sprachmittlung, C2 Grammatikvermittlung, C3 Aussprache und Intonation, D1 Inter- und transkulturelle Kompetenz, D2 Literatur, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E5 Lehrwerk und Materialauswahl, E7 Anfangsunterricht, E8 Üben und Wiederholen, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, H3 Beratung und Nachbesprechung, H5 Sprachenwahl und Fachprofil, H6 Fachseminardidaktik
+A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, C3 Aussprache und Intonation, D1 Inter- und transkulturelle Kompetenz, D2 Literatur, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E5 Lehrwerk und Materialauswahl, E7 Anfangsunterricht, E8 Üben und Wiederholen, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, H3 Beratung und Nachbesprechung, H5 Sprachenwahl und Fachprofil, H6 Fachseminardidaktik
 
 ## Bibliografie
 

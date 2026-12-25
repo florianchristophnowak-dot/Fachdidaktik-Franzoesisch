@@ -2,14 +2,14 @@
 
 ## Auf einen Blick
 
-Hörverstehen ist aktive Bedeutungskonstruktion unter Zeitdruck. Gesprochene Sprache ist flüchtig (*fugacité de l'oral*): Sie verläuft als Lautstrom, den man nicht zurückblättern kann, und Tempo und Aufbau bestimmen die Sprechenden, nicht die Hörenden. Lernende verbinden Laute, Wörter und Sätze (bottom-up) mit Vorwissen, Situation und Erwartungen (top-down); kompetentes Hören ist das flexible Zusammenspiel beider Richtungen. Im Französischen ist der Weg vom Schriftbild zum Klang besonders weit (liaison, enchaînement, Elision, Schwa-Ausfall, *j'sais pas*, *chuis*), weil gesprochene Silbengrenzen systematisch von geschriebenen Wortgrenzen abweichen.
+Hörverstehen ist aktive Bedeutungskonstruktion, häufig unter Zeitdruck. Im laufenden Gespräch ist der Lautstrom flüchtig (*fugacité de l'oral*). Rückfragen können den Verlauf verändern. Bei einer Aufnahme können Hörende je nach Situation anhalten und zurückspringen. Lernende verbinden Laute, Wörter und Sätze (bottom-up) mit Vorwissen, Situation und Erwartungen (top-down); kompetentes Hören ist das flexible Zusammenspiel beider Richtungen. Im Französischen ist der Weg vom Schriftbild zum Klang besonders weit (liaison, enchaînement, Elision, Schwa-Ausfall, *j'sais pas*, *chuis*), weil gesprochene Silbengrenzen systematisch von geschriebenen Wortgrenzen abweichen.
 
 Hör-Sehverstehen (audiovisuelles Verstehen) verarbeitet zusätzlich Bild, Mimik, Gestik, Raum, Bildkomposition, Montage und Schrift auf dem Bildschirm (Einblendungen, Untertitel) und bezieht sie auf Sprache, Prosodie, Geräusche und Musik. Es ist keine bebilderte Erleichterung des Hörens, sondern eine eigene multimodale Rezeptionskompetenz: Bilder können das Verstehen stützen, bei hoher Informationsdichte oder wenn Bild und Ton auseinanderlaufen aber das Arbeitsgedächtnis zusätzlich belasten. Der GeR-Begleitband führt audiovisuelles Verstehen als eigene Rezeptionsaktivität.
 
 - **Begriffe:** compréhension de l'oral, compréhension audiovisuelle, traitement ascendant / descendant, segmentation lexicale, document authentique / didactisé, français parlé (frz.); listening comprehension, audio-visual comprehension, bottom-up / top-down processing, captions, micro-listening, extensive listening (engl.)
 - **Hörstile:** global (Worum geht es?), selektiv (bestimmte Information), detailliert (möglichst vollständig), inferierend (Haltung, implizite Bedeutung)
 - **Tags:** #FKK #TMK #SekI #SekII #Abitur #Unterrichtsbesuch #empirischGut
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 | Hören testen | Hören lehren |
 | --- | --- |
@@ -24,7 +24,7 @@ Hör-Sehverstehen (audiovisuelles Verstehen) verarbeitet zusätzlich Bild, Mimik
 | --- | --- |
 | Bottom-up-Verarbeitung (*traitement ascendant*) | Laute unterscheiden, Wortgrenzen finden (*segmentation lexicale*), Prosodie und Satzbau erkennen. Im Französischen durch liaison, enchaînement, Elision und den Ausfall des *e caduc* besonders anspruchsvoll. |
 | Top-down-Verarbeitung (*traitement descendant*) | Welt-, Situations-, Kontext- und Textsortenwissen nutzen, um Hypothesen zu bilden und Schlüsse zu ziehen. Läuft parallel zur Bottom-up-Verarbeitung, nicht danach. |
-| Mediales und interaktives Hören (*réception orale*, *réception en interaction*) | Einseitige Rezeption ohne Eingriffsmöglichkeit (Radio, Podcast, Video, Durchsage) oder Hören im Gespräch, in dem man nachfragen, um Wiederholung bitten und Bedeutung aushandeln kann. |
+| Mediales und interaktives Hören (*réception orale*, *réception en interaction*) | Bei einer Durchsage oder einem Podcast fehlt oft der direkte Zugang zur sprechenden Person. Eine Aufnahme kann trotzdem steuerbar sein. Im Gespräch kann man nachfragen und Bedeutung aushandeln. Auch ein später beantworteter Audiobeitrag kann zu einem Gespräch gehören. |
 | Authentisches und didaktisiertes Material (*document authentique*, *document didactisé*) | Für zielsprachliche Kommunikation produziert oder eigens für Lernende erstellt. Authentisch kann auch die Hörsituation sein, nicht nur der Text. |
 | *Français parlé* und Varietäten | Gesprochene Gebrauchssprache (Wegfall von *ne*, Dislokationen, Verkürzungen, Diskursmarker) sowie regionale Ausprägungen in Frankreich, Québec, Belgien, der Schweiz und Afrika und situative Register (*variation diatopique, diastratique, diaphasique*). |
 
@@ -79,6 +79,12 @@ Hör-Sehverstehen (audiovisuelles Verstehen) verarbeitet zusätzlich Bild, Mimik
 | Hürden | Keine visuelle Stütze; mehrere Stimmen oder Hintergrundgeräusche überfordern schnell. | Überlastung durch geteilte Aufmerksamkeit (*split attention*); Bild und Ton laufen auseinander, etwa bei einer Nachrichtenstimme im Off zu assoziativen Bildern. |
 | Praxisregel | Kurze Sequenzen (Sek I ein bis zwei, Sek II drei bis fünf Minuten); bei Monologen Gliederungshilfen geben; Dialoge erleichtern die Orientierung oft mehr als reine Off-Texte. | Bild und Ton in der Aufgabe verknüpfen; französische Untertitel (*captions*) nach Lernziel einsetzen, deutsche Untertitel im Kompetenztraining vermeiden. |
 
+**Wer steuert das Hören?**
+
+Bei einer Durchsage kann ich mir die entscheidende Angabe merken oder sie notieren. Am Telefon kann ich um genau die fehlende Information bitten. Bei einer Sprachnachricht kann ich die kritische Stelle erneut anhören und auf einen Nachtrag im Chat beziehen. Dieselbe Aussage unter zwei dieser Bedingungen anbieten. Festhalten, welche Verstehenslücke die Hörenden selbst erkennen und wie sie diese schließen (siehe B6).
+
+Für das Hör-Sehverstehen die Aufnahme zunächst ohne eingeblendeten Kommentar zeigen. Dann die kommentierte Fassung vergleichen. Wem gehört welches Urteil? Im Videogespräch kann eine sichtbare Reaktion ihrerseits zum Anlass für eine Rückfrage werden. [Yanis, on ne t’entend plus. Tu voulais ajouter quelque chose ?]{fr} Bei automatischen Untertiteln unterscheiden, was hörbar, sichtbar und lesbar war.
+
 ## Best Practice Französisch
 
 **2. Lernjahr, A1/A2: "Qu'est-ce que tu fais le week-end ?"** Material sind drei authentische Kurzaufnahmen von je 30 bis 45 Sekunden, in denen Jugendliche aus verschiedenen frankophonen Regionen über ihr Wochenende sprechen, ausgewählt über Audio-Lingua (Niveau A1/A2, Thema Freizeit). Schwerpunkt ist globales und selektives Verstehen authentischer Alltagssprache und eine erste Wahrnehmung des *français parlé*. Ablauf in etwa 35 Minuten:
@@ -118,6 +124,12 @@ Hör-Sehverstehen (audiovisuelles Verstehen) verarbeitet zusätzlich Bild, Mimik
 - **3./4. Lernjahr, "Une vidéo sans son":** Ein Kurzfilm oder Werbespot von 60 bis 90 Sekunden mit klarer Bilddramaturgie. Erst stumm ansehen und die Handlung vermuten, dann nur den Ton hören und Vermutungen korrigieren, dann vollständig ansehen. Die Lernenden markieren, welche Information aus dem Bild, aus dem Ton oder aus beidem stammt. Abschluss: ein Voice-over aus einer anderen Perspektive.
 - **Sek II, "Journal en français facile":** Zwei bis drei Minuten aus der RFI-Sendung. Aus den Schlagzeilen drei mögliche Meldungen vermuten, beim ersten Hören nur Themen notieren, beim zweiten zu einer Meldung *qui, quoi, où, pourquoi*. Dann das Transkript: Die Lernenden markieren drei Stellen, die sie trotz bekannter Wörter nicht erkannt haben, und benennen den Grund (Tempo, Reduktion, Wortgrenze, Kollokation, Hintergrundwissen). Abschluss: eine eigene Meldung von 30 Sekunden.
 
+**2./3. Lernjahr · Le car part à quelle heure ?**
+
+Die Gruppe hört [On devait partir à neuf heures, mais finalement le car part à neuf heures et demie. Rendez-vous à neuf heures et quart.]{fr} Auf zwei Uhren Treffzeit und Abfahrt markieren. Eine Hälfte hört die Mitteilung als Anruf und kann nachfragen. Die andere bekommt eine Aufnahme und entscheidet selbst, welche Stelle sie erneut hört. Danach treffen beide auf den Nachtrag [Finalement, rendez-vous à 9 h 10.]{fr} Was muss auf den Uhren verändert werden? Die Abfahrt bleibt bei 9.30 Uhr.
+
+Bei einer falschen Zeit zuerst klären, ob die Lautfolge [neuf heures]{fr}, die Korrektur durch [finalement]{fr} oder die Unterscheidung zwischen [départ]{fr} und [rendez-vous]{fr} Schwierigkeiten machte. In einer zweiten Runde Rollen und Zeiten wechseln. Wer das Hören prüfen möchte, lässt den Nachtrag erst nach der ersten Sicherung lesen.
+
 ## Stolpersteine
 
 | Stolperstein | Woran man es erkennt | Was dahintersteckt |
@@ -133,6 +145,8 @@ Hör-Sehverstehen (audiovisuelles Verstehen) verarbeitet zusätzlich Bild, Mimik
 | Schulfranzösisch und Zeitdruck | Die Lehrkraft liest Hörtexte übertrieben langsam selbst vor, statt Audios zu nutzen, oder das Audio startet, während die Klasse noch das Arbeitsblatt liest. | Echte Sprechgeschwindigkeit und Prosodie werden vermieden; es fehlt Einlesezeit. |
 | Authentizität ohne Passung | Nur künstliche Lehrbuchdialoge oder unvermittelt Radiofranzösisch im 2. Lernjahr. | Das Material ist nicht am Lernstand ausgerichtet; es fehlt die Brücke vom Lehrwerk zu echten Stimmen. |
 | Frankophonie als Akzentfolklore | Québécois oder westafrikanisches Französisch tauchen nur als "schwer verständlich" auf. | Varietäten werden als Abweichung behandelt statt als Normalfall des Französischen. |
+| Einheitliche Wiederholung für alle | Alle hören den gesamten Beitrag noch einmal, obwohl einzelne nur ein Wort oder eine Zahl klären müssen. | Die Lernenden können die passende Klärung nicht selbst wählen. |
+| Ein Video ohne Sehauftrag | Der reine Ton genügt für jede Lösung. | Der Beitrag des Bildes zum Verstehen bleibt unbestimmt. |
 
 ## Beobachten und beraten
 
@@ -146,6 +160,7 @@ Hör-Sehverstehen (audiovisuelles Verstehen) verarbeitet zusätzlich Bild, Mimik
 - **Bild:** Wurde beim Video die Bildinformation eigens genutzt oder nur nebenbei gezeigt?
 - **Lernklima:** Hören die Lernenden trotz Lücken weiter?
 - Indikatoren: Lernende formulieren überprüfbare Hypothesen, unterscheiden sicher Verstandenes von Erschlossenem und kennen Reparaturstrategien. Die Hörtexte enthalten zunehmend Merkmale echter gesprochener Sprache.
+- Wer entscheidet über das erneute Hören oder eine Rückfrage? Welche Antwort wäre ohne Bild anders ausgefallen? Welche Angabe haben die Lernenden tatsächlich gelesen?
 
 **Beraten**
 
@@ -168,6 +183,7 @@ Hör-Sehverstehen (audiovisuelles Verstehen) verarbeitet zusätzlich Bild, Mimik
 - Welches Bild von "richtigem Französisch" vermitteln meine Hörtexte? Bereiten sie auf echtes, lebendiges Französisch einschließlich der Varietäten vor, ohne die Gruppe im jetzigen Lernjahr zu frustrieren?
 - Wie reagiere ich, wenn jemand nach dem ersten Durchgang "Ich habe nichts verstanden!" ruft, und wie mache ich Teilerfolge sichtbar?
 - Wie viel französischen Hörinput bekommen die Lernenden außerhalb von Hörphasen, etwa durch meine Unterrichtssprache?
+- Wie würde sich meine Aufgabe verändern, wenn die Lernenden die Sprecherin unterbrechen könnten oder nur eine Aufnahme für später hätten?
 
 ## Bezüge
 
@@ -191,7 +207,7 @@ Hör-Sehverstehen (audiovisuelles Verstehen) verarbeitet zusätzlich Bild, Mimik
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B2 Leseverstehen, B5 Sprachmittlung, C3 Aussprache und Intonation, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation
+A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C3 Aussprache und Intonation, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation
 
 ## Bibliografie
 
@@ -242,5 +258,6 @@ A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B2 Leseverstehe
 - Kultusministerkonferenz (2023). [Bildungsstandards für die erste Fremdsprache (Englisch/Französisch) für den Ersten Schulabschluss und den Mittleren Schulabschluss](https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2023/2023_06_22-Bista-ESA-MSA-ErsteFremdsprache.pdf), dazu die [Implementationsbroschüre](https://www.kmk.org/fileadmin/Dateien/pdf/Bildung/Qualitaet/2023-06-16_ImplBroschuere_BiSta_1FS.pdf).
 - Europarat (2020). *Gemeinsamer europäischer Referenzrahmen für Sprachen: lernen, lehren, beurteilen. Begleitband.* Klett.
 - [Thüringer Schulportal](https://www.schulportal-thueringen.de/): Lehrpläne und Festlegungen zur Abiturprüfung Französisch (aktuelle Fassung dort prüfen).
+- IQB. [Plaidoyer](https://www.iqb.hu-berlin.de/media/exercise_files/Lernaufgaben_Franz%C3%B6sisch/Plaidoyer_Aufgabe.pdf). Lernaufgabe zum Hören eines Podcasts, zum Reagieren per Sprachnachricht und zur Rückmeldung im Jahrgang 10.
 
 *Hinweis: Eigener Entwurf, ergänzt um zwei Deep-Research-Berichte (Oktober und November 2026). Aus dem zweiten Bericht per Websuche geprüft und übernommen: Parpette (2008), Leupold (2010), Fäcke (2017), Vandergrift und Baker (2015), Detey et al. (2016), Graham (2017), Roussel (2021), der Tagungsband von Dietz (2022), die zweite Auflage von Goh und Vandergrift (2022), die Hefte 145 und 163 von Der fremdsprachliche Unterricht Französisch mit den Basisartikeln von Mischke (2017) und Blume (2020), die Quellenliste des ISB (2022) und der Tipp zum Hörverstehen aus Découvertes. Angaben in eckigen Klammern stammen aus dem Bericht und markieren Teilangaben, die schon dort nicht vollständig geprüft werden konnten. Steffens und Baiwir (2021), Rioult (2026) und das DELF-Video ließen sich nicht bestätigen und tragen den Vermerk "nicht verifiziert". Ein Satz des Berichts nannte "Montero Perez et al., 2014, referiert in" ohne Nachweis; die Aussage stützt sich hier auf den Überblick von Montero Perez (2022), eine Quelle wurde nicht ergänzt. Der Abschnitt des Berichts zu einem nicht festgelegten Bundesland wurde nicht übernommen; die Thüringer Angaben stützen sich auf den Lehrplan 2026 in der Erprobungsfassung.*

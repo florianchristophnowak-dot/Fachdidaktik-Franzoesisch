@@ -22,7 +22,7 @@ Explizite Vermittlung ist wirksam, wenn sie mit bedeutungsvoller Verwendung verb
 - **Begriffe:** grammaire inductive / déductive, démarche de découverte, conceptualisation, grammaire fonctionnelle, grammaire en usage, tâche finale (frz.); focus on form, focus on forms, noticing, input enhancement, explicit / implicit instruction, processability, task-based language teaching (engl.)
 - **Abgrenzung:** Korrektur von Grammatikfehlern siehe E2, Grammatik in Lernaufgaben siehe A2, Erwerbsreihenfolgen und Lernersprache siehe A7, Erklärvideos und Flipped Classroom siehe G3.
 - **Tags:** #SB #Planung #Unterrichtsbesuch #SekI #SekII #kontrovers
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 ## Haltung
 
@@ -69,6 +69,10 @@ Weitere Problemfelder sind der Teilungsartikel und die Angleichung des *particip
 - **Systematisieren statt neu vermitteln:** Grammatikarbeit richtet sich nach Bedarf und Fehlern in den Schreib- und Sprechprodukten der Lernenden, etwa in *ateliers de langue* nach Klausuren; mehr Selbsterklärung, etwa in einer *conférence de grammaire*, in der Lernende sich gegenseitig eine Struktur erklären.
 - **Text- und Diskursgrammatik:** *subjonctif* in Meinungsäußerung und Einräumung (*bien que, quoique*), *participe présent* und *gérondif*, Hervorhebung (*c'est … qui / que*), indirekte Rede in der Vergangenheit, Ersatzformen des Passivs (*on*, reflexives Passiv).
 - **Sprachreflexion an Texten und Korpora:** Lernende untersuchen Pressetexte, literarische Auszüge oder Aufnahmen gesprochener Sprache, etwa den Wegfall von *ne* im *français parlé* oder den tatsächlichen Gebrauch des *subjonctif* nach *après que* (siehe D5).
+
+**Grammatik beim Wechsel vom Gespräch zur Meldung**
+
+Ein Team hört [On va réserver les places.]{fr} Im gemeinsamen Dokument schreibt jemand [On a réservé les places.]{fr} Ein drittes Mitglied entscheidet, ob es noch etwas erledigen muss. Die Klasse rekonstruiert, an welcher Verbform die Entscheidung hängt. Im zweiten Versuch bestätigt die erste Gruppe die Buchung tatsächlich. Die Redaktion aktualisiert ihre Notiz. So werden [futur proche]{fr} und [passé composé]{fr} beim Wechsel von der Absicht zum Bericht funktional unterscheidbar (siehe B6).
 
 ## Best Practice Französisch
 
@@ -172,7 +176,7 @@ Weitere Problemfelder sind der Teilungsartikel und die Angleichung des *particip
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, C1 Wortschatzarbeit, C4 Orthografie, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, G2 Künstliche Intelligenz, G3 Erklärvideos und Flipped Classroom
+A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C4 Orthografie, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, G2 Künstliche Intelligenz, G3 Erklärvideos und Flipped Classroom
 
 ## Bibliografie
 
