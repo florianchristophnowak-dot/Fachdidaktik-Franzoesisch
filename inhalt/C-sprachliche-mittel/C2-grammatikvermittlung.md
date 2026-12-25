@@ -78,6 +78,11 @@ Ein Team hört [On va réserver les places.]{fr} Im gemeinsamen Dokument schreib
 
 Zwei Einladungen im Gruppenchat betreffen dieselben Personen. [Léa invite Sami et Noé. Elle les invite samedi.]{fr} Später steht dort [Ils l’invitent dimanche.]{fr} Auf einem Wochenplan tragen die Lernenden für jeden Tag Gäste und Gastgeber ein. Die zweite Nachricht erzwingt die Zuordnung der Pronomen. Anschließend vertauscht ein Tandem die Rollen und berichtet einer abwesenden Person, ohne die Namen ständig zu wiederholen. Wer den Plan richtig führt, aber bei der Mitteilung alle Namen wiederholt, hat die Beziehungen verstanden. Für die eigene Verwendung der Pronomen braucht es einen weiteren Anlass.
 
+**Von der Bedingung zur Zusage**
+
+A sagt [Si le bus arrive à temps, on vient.]{fr} B protokolliert [Ils viennent.]{fr} Die Gruppe zeigt, welche Voraussetzung verloren ging. Alternativen mit [si]{fr} und [à condition que]{fr} vergleichen. Erst danach die Verbformen ordnen. Weitere Sprechabsichten nach Lernjahren siehe C1.
+
+
 ## Best Practice Französisch
 
 **2./3. Lernjahr, A2: "Enquête policière".** Material ist ein kurzer fiktiver Polizeibericht über einen Diebstahl im Jugendzentrum (*Le vol du vélo électrique*), vier Zeugenaussagen als Hör- oder Lesetexte mit hervorgehobenen Verbformen und Rollenkarten für ein Verhör. Schwerpunkt ist die funktionale Unterscheidung von *imparfait* (Umstände) und *passé composé* (Ereignis) beim Berichten. Ablauf in einer Doppelstunde:

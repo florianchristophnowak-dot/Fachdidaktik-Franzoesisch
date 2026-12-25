@@ -46,6 +46,11 @@ Pragmatik fragt, wie man mit Sprache handelt und wie Äußerungen in einer Situa
 
 Zunächst bittet die Klasse per Nachricht um ein Interview mit einer französischen Partnerschule. Dann kommt die Antwort [Cette semaine, ça va être compliqué.]{fr} Zwei Tandems erproben unterschiedliche Fortsetzungen. [Est-ce que la semaine prochaine vous conviendrait mieux ?]{fr} prüft, ob der Termin das Problem ist. [On peut aussi vous envoyer nos questions par écrit, si vous préférez.]{fr} bietet einen anderen Kanal. Die Partnerkarte lässt auch eine endgültige Absage zu. Im Rückblick zeigen die Lernenden am Wortlaut, was sie wussten, was sie vermuteten und wie sie dem Gegenüber einen Ausstieg ermöglichten.
 
+**Dasselbe Anliegen, andere Beziehung**
+
+Die Gruppe bittet eine Freundin und den Empfang des Museums um dieselbe Änderung. Beides vorlesen und die vermutete Beziehung begründen lassen. Auch eine knappe Frage mit [vous]{fr} kann höflich wirken. Anrede, Begründung, Tonfall und Entscheidungsspielraum gemeinsam untersuchen. Weitere Sprechabsichten nach Lernjahren siehe C1.
+
+
 ## Best Practice Französisch
 
 **Beim Bäcker: *Je veux* oder *Je voudrais* ? (Klassenstufe 6).** Die Lernenden hören zwei kurze Dialoge beim Bäcker: einmal mit *Bonjour Madame*, *Je voudrais une baguette, s'il vous plaît* und *Merci, bonne journée*, einmal ohne Gruß und mit *Je veux une baguette*. Sie beschreiben, wie die beiden Kunden wirken, sammeln die Formeln und spielen die Szene in Varianten: mit einer jungen Verkäuferin, mit einem älteren Herrn, mit Freunden am Kiosk. Zum Schluss vergleichen sie mit einem Einkauf in Deutschland. Hintergrund: Gruß, Bitte und Dank bilden beim Einkauf ein Ritual (Kerbrat-Orecchioni 2005); Bewusstmachen wirkt (Taguchi 2015). Der Lehrplan nennt für Klassenstufe 6 Begrüßungs- und Verabschiedungsformeln, *je voudrais* und Höflichkeitsformen (Abschnitt 3.5.2).
@@ -108,7 +113,7 @@ Zunächst bittet die Klasse per Nachricht um ein Interview mit einer französisc
 
 ## Querverweise
 
-A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, D1 Inter- und transkulturelle Kompetenz, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, E4 Kooperatives Lernen und Unterrichtsgespräch, E6 Gamification und Lernspiele, E7 Anfangsunterricht, E9 Szenisches Lernen und Theater, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur
+A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, D1 Inter- und transkulturelle Kompetenz, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, E4 Kooperatives Lernen und Unterrichtsgespräch, E6 Gamification und Lernspiele, E7 Anfangsunterricht, E9 Szenisches Lernen und Theater, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, C1 Wortschatzarbeit
 
 ## Bibliografie
 

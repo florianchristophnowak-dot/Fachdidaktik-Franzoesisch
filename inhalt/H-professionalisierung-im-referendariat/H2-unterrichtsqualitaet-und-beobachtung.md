@@ -169,6 +169,11 @@ Die Tabellen beschreiben typische Muster, keine empirisch gesicherte Rangfolge. 
 - **Lehrproben:** Fachliche Richtigkeit, begründete Zielsetzung, Passung zu den Lernvoraussetzungen, Qualität der Aufgaben und Interaktionen, lernförderliche Unterstützung, Diagnose und adaptive Entscheidungen sind tragfähige fachliche Prüffragen. Verbindlich sind die geltenden Ausbildungs- und Prüfungsregelungen; aus UFB-, EMU- oder TIOS-Werten lässt sich kein Notenschlüssel ableiten. Eine begründete Abweichung vom Entwurf kann angemessen sein (siehe H3). Transparent machen, welche Kriterien im Unterrichtsbesuch dem Erproben und gemeinsamen Analysieren dienen und welche Mindestanforderungen in der benoteten Lehrprobe unverzichtbar sind; der Bericht nennt ein fachlich korrektes Sprachvorbild, eine schüleraktivierende Steuerung und Zieltransparenz.
 - Leitfrage: "Woran haben Sie gemerkt, dass die Lernenden etwas gelernt haben, und bei wem?"
 
+**Was der Auftrag ermöglichte und was die Gruppe tat**
+
+Eine beobachtende Person markiert die Stelle im Auftrag, die ein zweites Eingehen auf das Gegenüber erfordert. Eine zweite protokolliert drei aufeinander bezogene Beiträge. Beide vergleichen ihre Notizen mit dem Erwartungshorizont. Falls die Aufgabe den zweiten Bezug offenlässt, im Gespräch zuerst nach einer spontan entstandenen Nachfrage suchen. Eine leere Protokollzeile kann eine fehlende Beobachtungsgelegenheit bedeuten. Die Auswertungsvorlage und sechs Beispiele stehen unter „Forschungslage“ (siehe E5).
+
+
 ## Reflexionsfragen
 
 - Was konnten meine Lernenden am Ende selbstständiger oder genauer als zuvor, und woran erkenne ich das?

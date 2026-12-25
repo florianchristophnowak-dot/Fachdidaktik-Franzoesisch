@@ -78,6 +78,33 @@ Für den ersten Versuch genügen erfundene Rollen und nacheinander ausgetauschte
 
 Eine Dreiergruppe wählt im Klassenchat einen Workshop. Nur eine Person sieht die automatische Antwort [Demande reçue. Votre inscription sera confirmée après réception de la liste des participants.]{fr} Eine zweite schreibt [Super, c’est réservé !]{fr} Die dritte benötigt für die Austauschklasse eine verlässliche Auskunft. Die Gruppe berichtigt den Status, verteilt den nächsten Schritt und formuliert eine Zwischenmeldung. Erst danach erhält sie [Inscription confirmée.]{fr} Für die Auswertung zwei Textstellen sichern. Wo wird aus dem gemeinsamen Wunsch eine Anfrage? Welcher Beleg rechtfertigt die verbindliche Zusage? Eine Simulation mit Nachrichtenzetteln genügt.
 
+**Wie sich acht kommunikative Handlungen entwickeln**
+
+Für die Fachkonferenz mit Französisch ab Klasse 6. Die vier Stationen sind Vorschläge für wiederkehrende Lerngelegenheiten. Sie beschreiben weder verbindliche Klassenstufenziele noch eine Zuordnung zu GeR-Niveaus. Bei späterem Beginn die Lernzeit und eine kurze Eingangsaufgabe zugrunde legen.
+
+Ein roter Faden für die Reihe ist die Frage [Qu’est-ce qui a changé et qui doit le savoir ?]{fr} Die Anforderungen wachsen, wenn eine Information weniger ausdrücklich formuliert ist, wenn mehrere Perspektiven zusammentreffen oder wenn jemand ohne Vorwissen handeln soll. Für einen diagnostischen Vergleich jeweils nur eine dieser Bedingungen verändern.
+
+| Handlung | Klasse 6 · mit Modell | Klassen 7–8 · mit Auswahl | Klassen 9–10 · selbstständig | Qualifikationsphase · begründet entscheiden |
+| --- | --- | --- | --- | --- |
+| Hören | Nach einer Korrektur das richtige Zeitkärtchen zeigen | Bei einer Sprachnachricht gezielt die geänderte Angabe wiederfinden | Im Gespräch eine fehlende Einschränkung erfragen | Aus einer Debatte Zusage, Vorbehalt und Widerruf den Stimmen zuordnen |
+| Hör-Sehverstehen | Bei [par ici]{fr} dem Blick und der Geste folgen | Die gemeinte Tür aus zwei ähnlichen Bildern wählen | Ältere Untertitel und aktuelle Tonspur auseinanderhalten | Begründen, wie ein späterer Schnitt eine Äußerung umdeutet |
+| Lesen | Im kurzen Verlauf Frage und Antwort verbinden | Eine zitierte Mitteilung ihrem ursprünglichen Datum zuordnen | Bei widersprüchlichen Beiträgen die gültige Quelle finden | Reichweite einer Korrektur mit Version, Urheber und Adressatenkreis belegen |
+| Zusammenhängendes Sprechen | Mit einer Skizze einen Treffpunkt erklären | Eine Aufnahme ohne Zeigegesten verständlich machen | Für Abwesende einen Beschluss samt Ausnahme erläutern | Bei einem Briefing gesicherte und noch offene Folgen kenntlich machen |
+| Mündliche Interaktion | Nach einem undeutlichen Wort gezielt fragen | Einen Gegenvorschlag aufgreifen und nachverhandeln | Nach einer Unterbrechung einer Person das Wort zurückgeben | Im Videogespräch widersprechende Stimmen und Chatbeiträge zu einer überprüfbaren Vereinbarung führen |
+| Schriftliche Produktion | Wer, wann und wo in einer Einladung nennen | Eine private Notiz um den fehlenden Kontext ergänzen | Aus einer Diskussion einen öffentlichen Hinweis ohne Privatdetails erstellen | Eine Richtigstellung mit Quelle, Gültigkeitsbereich und Konsequenzen veröffentlichungsreif formulieren |
+| Schriftliche Interaktion | Eine konkrete Frage beantworten und eine eigene stellen | Bei gekreuzten Nachrichten den Bezug durch Zitat oder Anrede sichern | Einen verspäteten Einwand bearbeiten und eine Änderung bestätigen lassen | Mehrere Gesprächsfäden moderieren, Dissens kenntlich machen und eine Entscheidung zur Prüfung stellen |
+| Mediation | Für einen Gast die passende Angabe aus einem Aushang auswählen | Eine unbekannte Regel an einem Beispiel erklären | Zwei Vorstellungen einer fairen Lösung verbinden und rückfragen | Eine mehrsprachige Gruppe zu gemeinsam verstandenen Kriterien führen und offene Differenzen sichern |
+
+**Eine Lernspur über mehrere Jahre**
+
+1. Zwei Arbeitsproben aufbewahren. In Klasse 6 schickt Léa [À quelle heure ?]{fr} und erhält [À trois heures. Et toi, tu viens ?]{fr} In Klasse 8 stehen zwei Fragen im Verlauf. Welches Wort zeigt jetzt, auf welche Frage sich die Antwort bezieht?
+2. In Klasse 10 kommt nach dem Beschluss eine abweichende Nachricht. Erst den bisherigen Stand notieren, dann den Beitrag lesen. An welcher Stelle muss die Gruppe ihre Entscheidung wirklich ändern?
+3. In der Qualifikationsphase eine Person aus einer anderen Gruppe die Zusammenfassung lesen lassen. Sie benennt Entscheidung, noch strittigen Punkt und nächsten Schritt. Ein fehlerfreier Text kann an dieser Stelle zu wenig Auskunft geben.
+4. Eine Woche später das Kommunikationsproblem mit anderem Wortschatz wieder aufnehmen. Für jede Probe Datum, Aufgabe, verfügbare Hilfe, belegte Handlung und die nächste offene Frage vermerken. Ein kürzerer, eindeutig adressierter Beitrag kann einen Fortschritt zeigen.
+
+Zur Aufgabenanalyse an sechs veröffentlichten Beispielen siehe E5. Für Stundenbeobachtungen Aufgabe, tatsächlichen Verlauf und bewertete Leistung auseinanderhalten (siehe H2).
+
+
 ## Best Practice Französisch
 
 **1./2. Lernjahr · À qui est la trousse ?**

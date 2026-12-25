@@ -77,6 +77,11 @@ Bei weitergeleiteten Nachrichten die Daten der ursprünglichen Veröffentlichung
 
 Eine Seite behauptet [Entrée gratuite pour tous dimanche.]{fr} Die Klasse prüft zuerst die Herkunft der Meldung, dann auf der Museumsseite den Geltungsbereich von [gratuit pour les moins de 18 ans tous les jours]{fr} und [gratuit pour tous le premier dimanche du mois]{fr}. Für zwei Besuchstage und zwei Altersgruppen begründet sie ihre Empfehlung mit einem Textbeleg. In der Nachbesprechung unterscheiden wir drei Schwierigkeiten. Wurde die Quelle identifiziert? Wurde die Einschränkung verstanden? Wurde sie auf das richtige Datum bezogen? Ausdrucke der verlinkten Seiten erlauben dieselbe Entscheidung ohne Live-Suche.
 
+**Wer hat wann was widerrufen?**
+
+Zunächst die beiden Nachrichten [Lundi, 18 h — Piscine fermée demain.]{fr} und [Mardi, 8 h — Finalement, ouverture à midi.]{fr} ordnen. In der zweiten Runde erscheint am Dienstag um 9 Uhr eine Weiterleitung der Montagsmeldung. [Peut-on nager mardi à 14 h ? Quelle ligne t’aide ?]{fr} Das neueste Sendedatum kann zur ältesten Auskunft gehören. In der Oberstufe die 8-Uhr-Mitteilung als unbestätigten Beitrag einer Besucherin kennzeichnen. Die angemessene Antwort lässt die Öffnung dann bis zur Auskunft des Bades offen.
+
+
 ## Best Practice Französisch
 
 **1./2. Lernjahr, A1/A1+: "Chasse au trésor".** Material ist ein authentisches Programmplakat oder ein Website-Auszug eines französischen Jugend- oder Kulturangebots, etwa zur *Fête de la Musique* oder zu einem Freizeitpark, dazu eine *fiche de mission* und eine kleine *boîte à stratégies*. Schwerpunkt ist globales und selektives Lesen eines Gebrauchstexts, verbunden mit Erschließungsstrategien und einem kurzen Blick auf die Laut-Schrift-Zuordnung. Ablauf in 45 Minuten:

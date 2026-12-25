@@ -81,6 +81,11 @@ Auch die umgekehrte Richtung ist ergiebig. [Il arrive.]{fr} und [Ils arrivent.]{
 
 Für die Austauschseite entstehen zwei Bildunterschriften. Die erste lautet [Le frère des jumelles arrive.]{fr} Die zweite lautet [Les frères de Julie arrivent.]{fr} Die Formen [arrive]{fr} und [arrivent]{fr} klingen gleich. Vor dem Freigeben ersetzt die Redaktion die gesamte Subjektgruppe durch [il]{fr} oder [ils]{fr} und erklärt die Endung im Kommentar. Zum Vergleich dienen [Le frère arrive.]{fr} und [Les frères arrivent.]{fr} Häufen sich Abweichungen erst bei der längeren Gruppe, hilft das Einklammern der Ergänzung. Treten sie auch im kurzen Satz auf, wird zunächst die Zuordnung von Subjekt und Verbform gesichert.
 
+**Was beim Schreiben sichtbar werden muss**
+
+Zwei mögliche Helfergruppen stehen auf dem Plan. Eine Aufnahme mit [Elle arrive demain.]{fr} oder [Elles arrivent demain.]{fr} kann im Französischen gleich klingen. Die Zahl der Personen erfragen, dann die Bestätigung mit passendem Pronomen und Verb schreiben. Zuerst klären, was bekannt war, dann die Schreibung beurteilen. Weitere Sprechabsichten nach Lernjahren siehe C1.
+
+
 ## Best Practice Französisch
 
 **Klassenstufe 6: "Les lettres muettes ont un rôle".** Zweimal 20 Minuten. Die Lernenden sammeln aus ihren ersten Texten Wörter mit stummen Endbuchstaben (*petit, grand, les amis, ils parlent, le temps*) und sortieren sie: Plural, Person, Genus, Wortfamilie, ohne erkennbare Aufgabe. Mit femininen Formen machen sie den stummen Buchstaben hörbar (*petit, petite*; *grand, grande*; *gris, grise*; *français, française*). Dann schreiben sie drei Sätze als kurzes Diktat und erklären der Partnerin oder dem Partner je einen stummen Buchstaben. Ergebnis ist eine Plakatwand, die im Lauf des Jahres wächst.

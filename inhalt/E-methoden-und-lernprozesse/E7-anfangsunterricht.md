@@ -45,6 +45,11 @@ Die ersten Wochen Französisch prägen Aussprache, Lerngewohnheiten und das Bild
 
 Im ersten Lernjahr begegnet [ou]{fr} in bekannten Wörtern wie [bonjour]{fr} und [rouge]{fr}. Die Klasse hört eine kurze Nachricht, ordnet ihr ein Bild zu und vergleicht dann Laut und Schreibung der bekannten Wörter. Anschließend erscheint auf einem neuen Schild [La boutique est ouverte.]{fr} Wer [ou]{fr} in [boutique]{fr} und [ouverte]{fr} lautlich erschließt, zeigt eine erste Übertragung. Ob das Geschäft gerade geöffnet ist, prüfen die Lernenden anschließend an zwei kontrastierenden Schildern. Die Rückmeldung hält Entziffern und Bedeutungserschließung getrennt fest.
 
+**Ein erster Wechsel von Stimme zu Schrift**
+
+Ein Kind hört [Mercredi, au parc ?]{fr} und legt eine Tageskarte. Auf seiner privaten Karte steht für Mittwoch ein Fußballtraining. Es antwortet nach eigenem Ermessen mit [Mercredi, je ne peux pas. Et jeudi ?]{fr} oder einer anderen verständlichen Alternative. Das Gegenüber antwortet mündlich. Erst danach schreibt jedes Kind den vereinbarten Tag auf. Bei einer Abweichung die letzte Einigung wiederholen lassen. Ein richtig geschriebenes [mercredi]{fr} kann gerade die überholte Information sein. Für den späteren Aufbau siehe B6.
+
+
 ## Best Practice Französisch
 
 **Erste Stunde: "Bonjour, je m'appelle …".** Die Klasse begrüßt sich im Kreis mit einem Ball: *Je m'appelle … Et toi ?* Danach sammelt sie französische Wörter, die sie schon kennt (*bonjour, merci, le croissant*), und hört, dass *Bonjour* anders klingt, als es geschrieben wird. Jedes Kind verlässt den Raum mit einem Satz, den es auf Französisch sagen kann.
@@ -125,7 +130,7 @@ Im ersten Lernjahr begegnet [ou]{fr} in bekannten Wörtern wie [bonjour]{fr} und
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, C1 Wortschatzarbeit, C3 Aussprache und Intonation, C4 Orthografie, D4 Chansons, Musik und Slam, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E5 Lehrwerk und Materialauswahl, E6 Gamification und Lernspiele, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, H1 Unterrichtsplanung, H5 Sprachenwahl und Fachprofil, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen
+A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, C1 Wortschatzarbeit, C3 Aussprache und Intonation, C4 Orthografie, D4 Chansons, Musik und Slam, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E5 Lehrwerk und Materialauswahl, E6 Gamification und Lernspiele, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, H1 Unterrichtsplanung, H5 Sprachenwahl und Fachprofil, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, B6 Kommunikationskonstellationen im Wandel
 
 ## Bibliografie
 

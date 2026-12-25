@@ -82,6 +82,11 @@ Eine Reaktion mit einem Symbol kann bedeuten, dass jemand eine Nachricht gesehen
 
 Im gemeinsamen Reisetagebuch ändert eine Mitschülerin [elle est parti]{fr} zu [elle est partie]{fr}. Die Verfasserin kommentiert am Text, worauf sich die Endung bezieht. Einige Tage später schreibt sie ohne die alte Fassung über die Abreise zweier Freundinnen. Die Lehrkraft hält drei Beobachtungen getrennt fest. Wurde die Änderung angenommen? Konnte die Schülerin sie erklären? Gelingt [elles sont parties]{fr} in einem neuen Zusammenhang? Bei einer anderen treffenden Formulierung ohne Partizip bleibt die letzte Frage offen. Die Schülerin erhält eine weitere passende Schreibgelegenheit.
 
+**Ein Verlauf, zwei Schreibziele**
+
+Ausgangsfrage [On réserve pour douze ?]{fr} Erst die Zahl mit Begründung bestätigen. Dann trifft eine neue Nachricht ein. [Avec les deux correspondantes, on est quatorze.]{fr} Eine Person klärt im Chat, ob schon reserviert wurde. Eine andere schreibt anschließend eine eigenständig verständliche Anfrage an das Restaurant. Beim Chat zählt, was die Rückmeldung auslöst. Beim zweiten Text muss die Empfängerin ohne Chat wissen, für wann, wie viele Personen und unter welchem Namen angefragt wird. Fehlende Angaben vorher einholen. Die Textsorten in der Oberstufe um eine öffentliche Mitteilung mit begrenzter Platzzahl erweitern.
+
+
 ## Best Practice Französisch
 
 **2. Lernjahr, A1+/A2: "Mon weekend catastrophe !".** Lernziel ist ein zusammenhängender, unterhaltsamer Blog- oder Chat-Eintrag über ein erfundenes, misslungenes Wochenende im *passé composé*, der im Tandem nach Kriterien überarbeitet wird. Material sind sechs Bildkarten mit witzigen Pannen (verpasster Zug, Regen beim Camping, versalzenes Essen), ein Planungsbogen (*Qui ? Quand ? Où ? Quoi ? Quelle réaction ?*), eine differenzierte *boîte à outils* (Verben im *passé composé* mit *avoir* und *être*, Konnektoren wie *d'abord, puis, soudain, heureusement, finalement*, Ausrufe wie *Quelle catastrophe !*) und eine *grille de relecture* mit drei Kriterien. Ablauf in einer Doppelstunde:

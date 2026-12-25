@@ -114,6 +114,23 @@ In einer Aufgabe des IQB-Abiturpools 2024 erklären die Lernenden einem französ
 
 Die französische Seite formuliert jetzt eine konkrete Rückfrage zum Vorhaben. Die mittelnde Person gibt diese auf Deutsch an die Kontaktstelle weiter. Für die letzte Runde erhält nur die Kontaktstelle eine erfundene Antwortkarte „Die Entscheidung steht noch aus. Bitte reichen Sie zuerst die Kostenaufstellung ein.“ Die Gruppe entscheidet nach der erneuten Vermittlung, was sie als Nächstes tun kann. Beobachten, ob Obergrenze, ausstehende Entscheidung und nächster Schritt beim Sprach- und Kanalwechsel erhalten bleiben.
 
+**Klassen 8–9 · Was heißt hier kostenlos?**
+
+Die Austauschgruppe hört [L’entrée est gratuite, mais il faut laisser une caution de cinq euros pour l’audioguide. On vous rend l’argent à la sortie.]{fr} Eine Person kommentiert [Donc, la visite coûte cinq euros.]{fr} Zwei andere halten „gratis“ für „ohne Geld hingehen“. Zu dritt mit fünf Spielmünzen beide Lesarten erproben. Eine Person erklärt, was man vorübergehend braucht und was man am Ende bezahlt. Danach fragt ein Gast [Et si je ne prends pas d’audioguide ?]{fr}
+
+Beobachten, wer aus den widersprüchlichen Deutungen die Unterscheidung zwischen Preis und Pfand entwickelt. Als Verstehensprobe die Gruppe zwei getrennte Felder ausfüllen lassen. Mit Audioguide braucht man vor Ort fünf Euro und bezahlt bei Rückgabe für den beschriebenen Besuch null Euro. Für den Transfer eine kostenlose Führung mit kostenpflichtigem Schließfach anbieten.
+
+**Sek II · Wer entscheidet, was fair ist?**
+
+Die Gruppe hat zwei Plätze für ein Austauschprojekt. A fordert [Les deux qui parlent le mieux pourront représenter la classe.]{fr} B entgegnet [Justement, d’autres ont davantage besoin de pratiquer.]{fr} C erhält auf Deutsch den Einwand, dass eine Person bisher keine Fahrt finanzieren konnte und vertraulich beraten werden möchte. C darf diese Information nicht einzelnen Personen zuordnen.
+
+1. Zunächst formuliert die Moderation auf Französisch zwei Kriterien, etwa Vertretung der Klasse und Zugang zu Lerngelegenheiten. Beide Seiten bestätigen oder korrigieren die Wiedergabe. Das ist die Arbeit an den Begriffen.
+2. B zieht sich mit [Bon, laissez tomber.]{fr} zurück. Die Moderation bietet einen neuen Zugang an, etwa eine private Notiz oder ein späteres Wort, ohne B zur Offenlegung zu drängen. Die Gruppe prüft, wie vertrauliche Anliegen eingebracht werden können.
+3. Das Protokoll enthält ein gemeinsam verstandenes Kriterium, eine offene Differenz und einen nächsten Entscheidungsschritt. Eine Einigung ist möglich, aber keine Bedingung für gelungene Mediation.
+
+Für die Beratung je eine Äußerung markieren, die einen Begriff geklärt hat, und eine, die einer Person die Beteiligung erleichtert hat. Woran zeigt der nächste Beitrag eine Wirkung? Ein bloßes Zusammenfassen der Standpunkte lässt diese Frage noch offen.
+
+
 ## Stolpersteine
 
 | Stolperstein | Woran man es erkennt | Was dahintersteckt |
@@ -185,6 +202,11 @@ Die französische Seite formuliert jetzt eine konkrete Rückfrage zum Vorhaben. 
 - **Offen:** wie sich Sprachmittlungs- und Mediationskompetenz im Französischunterricht als zweiter Fremdsprache von der Sek I bis zum Abitur tatsächlich entwickelt, denn Längsschnittstudien fehlen (zur Validierung der GeR-Skalen North & Piccardo 2019); wie sich relationale, konzeptuelle und interkulturelle Mediationsleistungen jenseits schriftlicher Textübertragung fair, valide und praktikabel bewerten lassen; wie wirksam gezieltes Strategietraining ist; wie Herkunftssprachen der Lernenden (etwa Arabisch, Türkisch, Ukrainisch) systematisch in die Sprachmittlung einbezogen werden können, ohne Lehrkräfte zu überfordern (Ansätze bei Reimann 2019; Stathopoulou et al. 2023); wie schriftliche Sprachmittlungsaufgaben, auch im Abitur, angesichts leistungsfähiger KI-Übersetzung weiterzuentwickeln sind, damit kritische Quellenauswahl, kulturelle Urteilskraft, situative Anpassung und spontane mündliche Interaktion ins Zentrum rücken.
 
 **Mediation vom Bedarf her beurteilen.** Der [METLA-Leitfaden des Europäischen Fremdsprachenzentrums](https://www.ecml.at/Portals/1/documents/ECML-resources/METLA-teaching-guide-EN.pdf?ver=2025-01-20-093509-397#page=86) verbindet die Aufgabenentwicklung mit der Auswahl passender Beurteilungskriterien für sprachübergreifende Mediation. Eine wichtige Konsequenz für die Diagnose ist die Trennung von sachgerechter Auswahl, verständlicher Umformulierung und Gesprächssteuerung. Den Umgang mit einer Rückfrage kann nur zeigen, wer Gelegenheit zur Rücksprache erhält.
+
+**Zwei verschiedene Beobachtungsfragen**
+
+Der [Europarat zur Mediation](https://www.coe.int/en/web/common-european-framework-reference-languages/mediation) unterscheidet beim gemeinsamen Handeln unter anderem die Erarbeitung von Bedeutung und das Ermöglichen der Verständigung. Auch innerhalb des Französischen kann die Gruppe daran arbeiten, was etwa [équitable]{fr} bedeuten soll. Für eine Prüfung, die ausdrücklich das Übertragen bestimmter Textinformationen verlangt, bleibt die jeweilige Aufgabenanforderung maßgeblich. Die beiden Szenarien unter „Best Practice Französisch“ illustrieren einen breiteren Lernbereich.
+
 
 ## Querverweise
 

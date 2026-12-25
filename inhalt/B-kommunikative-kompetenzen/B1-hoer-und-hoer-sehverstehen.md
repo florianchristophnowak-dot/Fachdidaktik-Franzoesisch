@@ -89,6 +89,11 @@ Für das Hör-Sehverstehen die Aufnahme zunächst ohne eingeblendeten Kommentar 
 
 Zwei Freunde planen einen Ausflug. Im Clip hört man [On devait partir à huit heures, mais le car a du retard.]{fr} Auf dem Bild steht weiterhin 8 Uhr. Jede Person hält fest, was geplant war und was jetzt sicher ist. Beim zweiten Durchgang kann sie französische Untertitel hinzunehmen und markiert die Stelle, die ihre Entscheidung stützt. Wer [huit heures]{fr} richtig hört und als neue Abfahrt meldet, braucht Arbeit am Verhältnis von Plan und Änderung. Wer erst mit Schrift [devait]{fr} erkennt, vergleicht Klang und Schrift an einer zweiten Äußerung. Benötigte Zugangshilfen bleiben verfügbar.
 
+**Dieselbe Änderung hören und sehen**
+
+Die Lehrkraft sagt [On passe par là, enfin, par la porte du fond.]{fr} Zwei Türen sind eingezeichnet. Erst wird nur gehört, dann kommt ein Zeigen auf die vordere Tür bei [là]{fr} hinzu. Für die spätere Variante zeigt das Standbild noch die alte Geste, während die Sprecherin sich korrigiert. Wer jetzt die hintere Tür wählt und die Korrektur lokalisiert, kann widersprechende Hinweise gewichten. Wenn unklar bleibt, ob [du fond]{fr} verstanden wurde, mit einem zweiten Raum ohne Geste prüfen.
+
+
 ## Best Practice Französisch
 
 **2. Lernjahr, A1/A2: "Qu'est-ce que tu fais le week-end ?"** Material sind drei authentische Kurzaufnahmen von je 30 bis 45 Sekunden, in denen Jugendliche aus verschiedenen frankophonen Regionen über ihr Wochenende sprechen, ausgewählt über Audio-Lingua (Niveau A1/A2, Thema Freizeit). Schwerpunkt ist globales und selektives Verstehen authentischer Alltagssprache und eine erste Wahrnehmung des *français parlé*. Ablauf in etwa 35 Minuten:

@@ -63,7 +63,7 @@ Das Lehrwerk ist im Französischunterricht der Sekundarstufe I, vor allem in Fra
 | Medien | Medienkompetenz (*le coin médias*), Textsorten aus sozialen Medien, Videos, App und E-Book | lexikogrammatischer Ansatz, Aussprache- und Wortschatzschulung mit Audios und Videos; laut Bericht teils ein interaktives Arbeitsheft mit KI-Feedback | Alltagskommunikation, Mündlichkeit, digitale Unterrichtsmedien |
 | Worauf achten | Materialfülle: Kürzungsoptionen nutzen, *Atelier B* nicht überfrachten | flache Progression: für starke Gruppen anspruchsvoll genug? | Übergang in die Oberstufe: Brücken zu Textanalyse und Schreiben schlagen |
 
-- **Hinweis zum Vergleich:** Angaben laut Bericht nach Verlagskonzeptionen und Stoffverteilungsplänen; Bandzahlen und Ausgaben vor der Übernahme *prüfen*. Für mittlere Schulformen gibt es bei Cornelsen parallel *À toi !*, das sich nach denselben Kriterien vergleichen lässt.
+- **Zum Vergleich.** Die Tabelle bündelt Beschreibungen der Reihen. Ausgabe, Band und konkrete Aufgabe vor einem Beschluss anhand der Schulbücher prüfen. Unter „Forschungslage“ folgt eine kleine Analyse einzelner zugänglicher Aufträge mit Fundstellen.
 
 **Was verändert die digitale Darstellung an der Aufgabe?**
 
@@ -139,7 +139,7 @@ Ein Lehrwerksdialog fordert zum Aushandeln einer Freizeitaktivität auf. Auf der
 - **GeR-Begleitband 2020:** Der handlungsorientierte Ansatz liefert Kriterien für Aufgaben in Materialien: Lernende bewältigen als soziale Akteure bedeutsame Aufgaben in analogen und digitalen Kontexten. Für die Analyse und Ergänzung von Lehrwerken wichtig sind die Skalen zur Mediation von Texten, Konzepten und Kommunikation, die eigenen Deskriptoren für Online-Interaktion und -Transaktion, die plurilinguale und plurikulturelle Kompetenz statt eines Muttersprachlerideals und die neuen Skalen zu kreativen Texten einschließlich Literatur.
 - **Thüringen:** Im Lehrplan Französisch 2026 sind die Themenfelder der verbindliche inhaltliche Rahmen; über Art und Reihenfolge der Behandlung entscheiden die Lehrkräfte, und es sind didaktisierte und authentische Texte heranzuziehen (Abschnitt 3.5.1). Klassenstufe 10 schließt den vorrangig lehrwerksgestützten Lehrgang der zweiten Fremdsprache ab und bereitet auf lehrwerksunabhängiges, themenorientiertes Arbeiten in der Qualifikationsphase vor (Abschnitt 3.4). Stoffverteilungspläne der Verlage ersetzen den Lehrplan nicht und können sich noch auf den Vorgängerlehrplan beziehen. Ob ein Lehrwerk zugelassen sein muss, nach den Thüringer Lernmittelregeln prüfen.
 - **Thüringen, Stoffverteilung:** Für *Découvertes* gibt es einen Thüringer Stoffverteilungsplan für das erste Lernjahr in Klasse 6 mit drei Wochenstunden, gültig ab 1. August 2025 (siehe G1); auf welchen Lehrplan er sich bezieht, *prüfen*.
-- **Thüringen, Abgleich laut zweitem Bericht:** Der Bericht nennt vier Dokumente, an denen die Lehrwerkarbeit im Fachseminar zu spiegeln ist. Für Thüringen: (1) Lehrplan: Kompetenzerwartungen und Themenfelder mit dem eingeführten Lehrwerk abgleichen (siehe oben); die Niveaustufen, die der Bericht als typisch nennt (A1 bis A1+ nach dem ersten, A2 nach dem zweiten oder dritten Lernjahr, A2+ bis B1 am Ende der Sek I), am Lehrplan *prüfen*. (2) Lernmittel: Zulassung von Lehrwerken und digitalen Ausgaben sowie den Datenschutz bei Verlagsplattformen, Apps und KI-gestützten Arbeitsheften nach den Thüringer Regeln *prüfen*. (3) Schulinterner Lehrplan: die Verbindlichkeit von Pflicht- und Wahlteilen wie den *Ateliers*, vereinbarte Lektüren und Prüfungsformate in der Fachkonferenz klären; das zeigt Lehramtsanwärterinnen und Lehramtsanwärtern ihren Spielraum für Adaptionen. (4) Medienbildung: digitale Lehrwerksteile und Online-Ressourcen mit dem Rahmenplan "Medienkompetenzen in einer Kultur der Digitalität" (2024) verknüpfen, auf den der Lehrplan verweist (Abschnitt 1.4.2; siehe G1).
+- **Thüringen, Materialauswahl.** Zulassung für Schulart und Jahrgang, eingeführte Lehrplanfassung, Sprachenfolge und geplante Leistungsnachweise getrennt dokumentieren. Lehrwerkspläne eines Verlags als Vorschlag zur Verteilung lesen (siehe F5).
 - **Thüringen Vorbereitungsdienst:** Kompetenzbereich Unterrichten (§ 2 Abs. 1 ThürAZStPLVO).
 
 ## Forschungslage
@@ -159,9 +159,37 @@ Ein Lehrwerksdialog fordert zum Aushandeln einer Freizeitaktivität auf. Auf der
 
 **Material im Unterrichtsverlauf.** In einer [Fallstudie von Guerrettaz und Johnston (2013)](https://doi.org/10.1111/j.1540-4781.2013.12027.x) gab das Lehrbuch in einem universitären Englischkurs sowohl die inhaltliche Abfolge als auch einen Großteil der Interaktion vor. Der Einzelfall macht eine Unterscheidung analytisch nutzbar. Welches Handeln ermöglicht die Seite? Welches Handeln erzeugen Arbeitsauftrag, Präsentationsweise und Ergebnissicherung tatsächlich?
 
+**Kleine Materialanalyse · Was muss auf den ersten Beitrag folgen?**
+
+Gezielte Auswahl von sechs Arbeitsaufträgen aus vier frei zugänglichen Dokumenten am 25. Dezember 2026. Gesucht waren unterschiedliche Formen von Adressierung, vom akustischen Signal bis zum öffentlichen Blog. Die beiden Verlagsbeispiele stammen aus einer Vorschau und einem didaktischen Zusatzangebot. Die Poolaufgaben dienen als Kontrast auf einer anderen Lernstufe. Ausgewertet wurde jeweils der Arbeitsauftrag einschließlich des ausdrücklich verlangten Produkts. Die letzte Spalte enthält eigene Unterrichtsideen.
+
+| Fundstelle | Verlangte Handlung | Was bleibt offen? | Mögliche Anschlussaufgabe |
+| --- | --- | --- | --- |
+| [Cornelsen, À plus ! 1, Vorkurs](https://www.cornelsen.de/_Resources/Persistent/0/4/c/c/04cc1f519659a6ac10b40da020533ba0d75deb64/0001100000220%20Prospekt_A_plus_Auftakt__low.pdf#page=6), Antwort nach dem Tonsignal | Auf die Vorgabe einer Aufnahme reagieren | Die Aufnahme ändert ihren nächsten Beitrag nicht aufgrund der Antwort. | B hört A und fragt genau ein unerwartetes Detail nach. |
+| Gleiche Vorschau, Rundgang zum Befinden | Andere fragen und auf Fragen antworten | Die Antwort ist variabel. Ein Gespräch kann nach der ersten Antwort enden. | Wer eine Antwort gehört hat, bietet eine dazu passende gemeinsame Aktivität an. |
+| [Fender, Klett, Découvertes](https://www.klett.de/inhalt/media_fast_path/145/_Dec_Arthur_Tipp_13.pdf#page=1), 1. Lernjahr, Einladung von Jules | Eine schriftliche oder gesprochene Nachricht als Reaktion auf die Einladung verfassen | Fragen sind möglich. Eine erneute Antwort von Jules ist im Auftrag nicht vorgesehen. | Jules antwortet mit zwei Uhrzeiten. Die Gruppe entscheidet, wer wann kommt. |
+| Gleicher Verlagsbeitrag, 2. Lernjahr, Kurzvideo zur Ernährung | Eigene Vorschläge in einem kurzen Video präsentieren | Ein Aufruf zum Kommentieren kann vorkommen. Niemand muss auf einen Kommentar eingehen. | Auf den Einwand einer fiktiven Kantine eingehen und nur die betroffene Empfehlung überarbeiten. |
+| [IQB, Pool Französisch 2024, grundlegend, Sport](https://www.iqb.hu-berlin.de/media/exercise_files/Abituraufgaben_Franz%C3%B6sisch/2024FSprachmittlunggrundlegend2_Aufgabe.pdf#page=1) | Informationen aus deutscher Quelle für einen französischen Verein auswählen und per E-Mail vermitteln | Der Verein muss für den Prüfungsauftrag nicht antworten. | Nach der Übung fragt der Verein nach einer Förderbedingung. Was kann die Quelle klären? |
+| [IQB, Pool Französisch 2024, erhöht, BookTok](https://www.iqb.hu-berlin.de/media/exercise_files/Abituraufgaben_Franz%C3%B6sisch/2024FSprachmittlungerh%C3%B6ht2_Aufgabe.pdf#page=1) | Das Format für das Publikum eines französischen Schulblogs erklären | Der digitale Publikationsort verlangt keinen Austausch in Kommentaren. | Die Redaktion prüft zwei kritische Kommentare und begründet, welcher Zusatz in den Beitrag gehört. |
+
+**Ergebnis und Grenze der Auswertung**
+
+In keinem der sechs Aufträge muss dieselbe Person nach einer eigenen Antwort eine neu eintreffende Reaktion verarbeiten. Beim Rundgang ist das ohne Änderung des Materials möglich. In den beiden Prüfungsbeispielen wäre eine solche Forderung ein Wechsel des Prüfungsgegenstands. Für eine Unterrichtsreihe lautet die Frage daher, wo die Lernenden diese zusätzliche Handlung üben können. Die Auswahl erlaubt weder ein Verlagsranking noch eine Aussage über die Häufigkeit im deutschen Unterricht.
+
+**Kopiervorlage für eine Untersuchung in der Fachschaft**
+
+Als Nächstes vorab eine vollständige Unterrichtseinheit je Lernphase und die zugehörigen Leistungsaufgaben festlegen. Jede Teilaufgabe einmal zählen, auch wenn sie mehrere Medien enthält. Aufgaben ohne Interaktionsziel gesondert ausweisen. Zwei Personen ordnen zunächst dieselben zehn Aufträge unabhängig ein. Unterschiedliche Zuordnungen mit der strittigen Textstelle dokumentieren und die Definition nachschärfen.
+
+| Kennung und Lernjahr | Ziel und Auftrag | Verlauf im Unterricht | Was wurde beurteilt? |
+| --- | --- | --- | --- |
+| … | Kanal, Beteiligte, Zeitversatz, Hilfen. Ist ein Folgebeitrag erforderlich, möglich oder ausgeschlossen? | Anonymisiertes A–B–A-Beispiel festhalten. Welches Detail aus B verändert die zweite Äußerung von A? | Kriterium und belegte individuelle Handlung eintragen. Bei fehlender Beobachtung „unbekannt“ vermerken. |
+
+Für jede Lernphase getrennt berichten, bei wie vielen Interaktionsaufträgen eine erneute Bezugnahme verlangt, tatsächlich beobachtet und im Raster erfasst wurde. Die Nenner können verschieden sein. Unbeobachtete Stunden bleiben aus der Auswertung des Verlaufs heraus. Zum Einsatz im Unterrichtsbesuch siehe H2 und B6.
+
+
 ## Querverweise
 
-A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, D1 Inter- und transkulturelle Kompetenz, D5 Frankophonie und Varietäten, D9 Diversität und Repräsentation, E1 Differenzierung und Inklusion, E4 Kooperatives Lernen und Unterrichtsgespräch, E9 Szenisches Lernen und Theater, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, H1 Unterrichtsplanung
+A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, D1 Inter- und transkulturelle Kompetenz, D5 Frankophonie und Varietäten, D9 Diversität und Repräsentation, E1 Differenzierung und Inklusion, E4 Kooperatives Lernen und Unterrichtsgespräch, E9 Szenisches Lernen und Theater, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung
 
 ## Bibliografie
 

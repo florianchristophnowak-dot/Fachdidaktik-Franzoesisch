@@ -77,6 +77,11 @@ Wenn im Videogespräch nach einer Verzögerung zwei Personen gleichzeitig beginn
 
 Im Videogespräch plant ein Tandem die Arbeit an einer Ausstellung. Auf [Moi, le mercredi, je…]{fr} folgt eine Pause. A wartet, B ergänzt [je garde mon frère]{fr}. In einer zweiten Runde wechselt das Gegenüber. Eine beobachtende Person protokolliert die unvollständige Äußerung, die Reaktion und den nächsten Beitrag. Ist die Pause technisch bedingt, hilft [Tu m’entends toujours ?]{fr} Fehlt ein Wort, kann [Tu veux dire que tu n’es pas libre ?]{fr} weiterhelfen. Erst der Folgebeitrag zeigt, ob die Hilfe Raum zum Weiterreden eröffnet oder das Anliegen übergangen hat.
 
+**Was ändert die Anwesenheit des Gegenübers?**
+
+Zunächst mit demselben Plan erklären, wie man vom Bahnhof zur Jugendherberge kommt. A darf zeigen. Beim nächsten Mal hört B eine Aufnahme ohne Bild und zeichnet die Route. Zeigt B auf einen anderen Startpunkt, im zweiten Versuch nur die Ortsreferenz präzisieren. Für die Dialogvariante meldet B anschließend spontan [Je suis devant la poste, moi.]{fr} Das neue Ansetzen am Standort der anderen Person getrennt von der Qualität der ersten Erklärung beobachten. In der Oberstufe zusätzlich die Einwendung einer dritten Person über den Chat aufnehmen lassen.
+
+
 ## Best Practice Französisch
 
 **2. Lernjahr, A1+/A2: "On fait quoi samedi ?".** Lernziel ist, Freizeitvorschläge zu machen, anzunehmen oder begründet abzulehnen und einen Kompromiss auszuhandeln. Material ist pro Person eine laminierte Terminkarte für Samstag von 10 bis 20 Uhr mit drei festen Terminen, zwei Vorlieben und einem No-Go (*pas d'argent*, *déteste le sport*), die der Partner nicht sieht, dazu gestufte Redemittelkarten in der Tischmitte (*Proposer : On pourrait ... / Ça te dit de ... ?*, *Refuser poliment : Dommage, je ne peux pas parce que ...*, *Trouver un compromis : Alors, on se retrouve à ... ?*). Ablauf in etwa 35 Minuten:
