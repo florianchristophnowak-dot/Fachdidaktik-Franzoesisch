@@ -114,6 +114,23 @@ In einer Aufgabe des IQB-Abiturpools 2024 erklären die Lernenden einem französ
 
 Die französische Seite formuliert jetzt eine konkrete Rückfrage zum Vorhaben. Die mittelnde Person gibt diese auf Deutsch an die Kontaktstelle weiter. Für die letzte Runde erhält nur die Kontaktstelle eine erfundene Antwortkarte „Die Entscheidung steht noch aus. Bitte reichen Sie zuerst die Kostenaufstellung ein.“ Die Gruppe entscheidet nach der erneuten Vermittlung, was sie als Nächstes tun kann. Beobachten, ob Obergrenze, ausstehende Entscheidung und nächster Schritt beim Sprach- und Kanalwechsel erhalten bleiben.
 
+**Klassen 8–9 · Was heißt hier kostenlos?**
+
+Die Austauschgruppe hört [L’entrée est gratuite, mais il faut laisser une caution de cinq euros pour l’audioguide. On vous rend l’argent à la sortie.]{fr} Eine Person kommentiert [Donc, la visite coûte cinq euros.]{fr} Zwei andere halten „gratis“ für „ohne Geld hingehen“. Zu dritt mit fünf Spielmünzen beide Lesarten erproben. Eine Person erklärt, was man vorübergehend braucht und was man am Ende bezahlt. Danach fragt ein Gast [Et si je ne prends pas d’audioguide ?]{fr}
+
+Beobachten, wer aus den widersprüchlichen Deutungen die Unterscheidung zwischen Preis und Pfand entwickelt. Als Verstehensprobe die Gruppe zwei getrennte Felder ausfüllen lassen. Mit Audioguide braucht man vor Ort fünf Euro und bezahlt bei Rückgabe für den beschriebenen Besuch null Euro. Für den Transfer eine kostenlose Führung mit kostenpflichtigem Schließfach anbieten.
+
+**Sek II · Wer entscheidet, was fair ist?**
+
+Die Gruppe hat zwei Plätze für ein Austauschprojekt. A fordert [Les deux qui parlent le mieux pourront représenter la classe.]{fr} B entgegnet [Justement, d’autres ont davantage besoin de pratiquer.]{fr} C erhält auf Deutsch den Einwand, dass eine Person bisher keine Fahrt finanzieren konnte und vertraulich beraten werden möchte. C darf diese Information nicht einzelnen Personen zuordnen.
+
+1. Zunächst formuliert die Moderation auf Französisch zwei Kriterien, etwa Vertretung der Klasse und Zugang zu Lerngelegenheiten. Beide Seiten bestätigen oder korrigieren die Wiedergabe. Das ist die Arbeit an den Begriffen.
+2. B zieht sich mit [Bon, laissez tomber.]{fr} zurück. Die Moderation bietet einen neuen Zugang an, etwa eine private Notiz oder ein späteres Wort, ohne B zur Offenlegung zu drängen. Die Gruppe prüft, wie vertrauliche Anliegen eingebracht werden können.
+3. Das Protokoll enthält ein gemeinsam verstandenes Kriterium, eine offene Differenz und einen nächsten Entscheidungsschritt. Eine Einigung ist möglich, aber keine Bedingung für gelungene Mediation.
+
+Für die Beratung je eine Äußerung markieren, die einen Begriff geklärt hat, und eine, die einer Person die Beteiligung erleichtert hat. Woran zeigt der nächste Beitrag eine Wirkung? Ein bloßes Zusammenfassen der Standpunkte lässt diese Frage noch offen.
+
+
 ## Stolpersteine
 
 | Stolperstein | Woran man es erkennt | Was dahintersteckt |
@@ -152,6 +169,9 @@ Die französische Seite formuliert jetzt eine konkrete Rückfrage zum Vorhaben. 
 - Rückmeldung: "Wenn Sie das Schülerprodukt aus Sicht der Zielperson lesen oder hören: Hat die Kommunikation ihr Ziel erreicht? Wie spiegelt Ihre Rückmeldung diese Priorität?"
 - Leitfrage: "Was hätte die französische Person am Ende gewusst, was sie vorher nicht wusste?"
 
+Zur vertraulichen Anfrage mit zwei Adressaten siehe Fall 8 mit Auftrag, drei konstruierten Leistungen und kommentierten Fördervorschlägen (siehe F6).
+
+
 ## Reflexionsfragen
 
 - Unterscheiden meine Aufgaben und Kriterien klar zwischen Sprachmittlung und Übersetzung? Bewerte ich im Kopf noch nach "möglichst nah am Original" oder nach "möglichst hilfreich und verständlich für das Gegenüber"?
@@ -186,9 +206,14 @@ Die französische Seite formuliert jetzt eine konkrete Rückfrage zum Vorhaben. 
 
 **Mediation vom Bedarf her beurteilen.** Der [METLA-Leitfaden des Europäischen Fremdsprachenzentrums](https://www.ecml.at/Portals/1/documents/ECML-resources/METLA-teaching-guide-EN.pdf?ver=2025-01-20-093509-397#page=86) verbindet die Aufgabenentwicklung mit der Auswahl passender Beurteilungskriterien für sprachübergreifende Mediation. Eine wichtige Konsequenz für die Diagnose ist die Trennung von sachgerechter Auswahl, verständlicher Umformulierung und Gesprächssteuerung. Den Umgang mit einer Rückfrage kann nur zeigen, wer Gelegenheit zur Rücksprache erhält.
 
+**Zwei verschiedene Beobachtungsfragen**
+
+Der [Europarat zur Mediation](https://www.coe.int/en/web/common-european-framework-reference-languages/mediation) unterscheidet beim gemeinsamen Handeln unter anderem die Erarbeitung von Bedeutung und das Ermöglichen der Verständigung. Auch innerhalb des Französischen kann die Gruppe daran arbeiten, was etwa [équitable]{fr} bedeuten soll. Für eine Prüfung, die ausdrücklich das Übertragen bestimmter Textinformationen verlangt, bleibt die jeweilige Aufgabenanforderung maßgeblich. Die beiden Szenarien unter „Best Practice Französisch“ illustrieren einen breiteren Lernbereich.
+
+
 ## Querverweise
 
-A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B3 Sprechen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C5 Pragmatik und Gesprächsstrategien, D1 Inter- und transkulturelle Kompetenz, D6 Austausch und Begegnung, E2 Fehlerkultur und Korrektur, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz
+A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B3 Sprechen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C5 Pragmatik und Gesprächsstrategien, D1 Inter- und transkulturelle Kompetenz, D6 Austausch und Begegnung, E2 Fehlerkultur und Korrektur, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, F6 Schülerleistungen vergleichen und fördern
 
 ## Bibliografie
 
@@ -235,7 +260,7 @@ A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und S
 - Reimann, D. & Franke, M. (2018). Pragmatisches Scaffolding zur Sprachmittlung – Gezielte Hilfen zur Verbesserung der Kommunikation im informellen Dolmetschen. *Praxis Fremdsprachenunterricht Französisch*, (1), 4–8. [Publikationsliste von Manuela Franke](https://www.uni-due.de/romanistik/personen_franke_publikationen.php).
 - *Der fremdsprachliche Unterricht Französisch* (2023). Transkulturelle Mediation und Sprachmittlung [Themenheft], (185). Friedrich. Zum Mediationsbegriff der KMK-Standards 2023, mit Unterrichtsbeispielen (u. a. *laïcité*, Film *Close*).
 - Böing, M. (2023). [Von der Sprachmittlung zur transkulturellen Mediation. Soziokulturelles Lernen und Handeln im Französischunterricht fördern](https://www.friedrich-verlag.de/shop/mwdownloads/download/link/id/111629/#page=1). *Der fremdsprachliche Unterricht Französisch*, Heft 185.
-- Stathopoulou, M., Vassallo Gauci, P., Liontou, M. & Melo-Pfeifer, S. (2023). *Mediation in Teaching, Learning and Assessment (METLA): A Teaching Guide for Language Educators.* Europarat. Die [Projektseite](https://ecml.at/de/ECML-Programme/Programme-2020-2023/Mediation-in-teaching-and-assessment) des Europäischen Fremdsprachenzentrums bietet den frei zugänglichen Leitfaden, auch als *guide pédagogique* auf Französisch, und eine Datenbank mit Aufgaben zur Sprachmittlung.
+- Stathopoulou, M., Vassallo Gauci, P., Liontou, M. & Melo-Pfeifer, S. (2023). *Mediation in Teaching, Learning and Assessment (METLA): A Teaching Guide for Language Educators.* Europarat. [Leitfaden des Europäischen Fremdsprachenzentrums mit Aufgaben und Erläuterungen](https://www.ecml.at/Portals/1/documents/ECML-resources/METLA-teaching-guide-EN.pdf?ver=2025-01-20-093509-397#page=13).
 - Kultusministerkonferenz (2012). [Bildungsstandards für die fortgeführte Fremdsprache (Englisch/Französisch) für die Allgemeine Hochschulreife](https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2012/2012_10_18-Bildungsstandards-Fortgef-FS-Abi.pdf).
 - Kultusministerkonferenz (2023a). [Bildungsstandards für die erste Fremdsprache (Englisch/Französisch) für den Ersten Schulabschluss und den Mittleren Schulabschluss](https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2023/2023_06_22-Bista-ESA-MSA-ErsteFremdsprache.pdf), in der Fassung vom 22.06.2023.
 - Kultusministerkonferenz (2023b). [Bildungsstandards erste Fremdsprache (Sekundarstufe I): Beitrag zur Implementation](https://www.kmk.org/fileadmin/Dateien/pdf/Bildung/Qualitaet/2023-06-16_ImplBroschuere_BiSta_1FS.pdf). Vom Schulausschuss am 16.06.2023 zur Veröffentlichung freigegeben.

@@ -85,6 +85,22 @@ In einer Videokonferenz verpasst eine Schülerin die Gelegenheit, ihre Idee einz
 
 Die Klasse plant auf Grundlage einer französischen Ausschreibung einen Ausflug. Für die Entscheidung über die Teilnahme stehen gegliederter Text und eine Hörfassung zur Wahl. Alle begründen, welche Bedingung für die Gruppe wichtig ist. In einer kurzen, getrennten Lernphase übt ein Teil der Klasse, häufige Wörter aus der Ausschreibung im Schriftbild zu erkennen. Für die Nachbesprechung festhalten, ob die Hilfe den Zugang zur Sache oder genau die gerade zu übende Teilhandlung übernommen hat. Vereinbarte Unterstützungsmaßnahmen bleiben bestehen. Die Unterrichtsprobe entscheidet nicht über einen Nachteilsausgleich.
 
+**Zugang und Lernziel bei acht Aufgaben**
+
+Die Nummern verweisen auf die Beispiele und Vergleichsurteile unter „Best Practice Französisch“ und „Beobachten und beraten“ (siehe F6). Mögliche Lernhilfen individuell erproben. In einer Prüfung die für die Person geltenden Entscheidungen und die fachliche Anforderung berücksichtigen (siehe F5).
+
+| Fall | Zugang erleichtern | Bei der Auswertung beachten |
+| --- | --- | --- |
+| 1 · Hören | ruhiger Platz, technische Hörhilfe, Uhrkarten zum Zeigen | Ein Transkript liefert zusätzlich Schriftinformation. Die genutzte Hilfe ausweisen. |
+| 2 · Hör-Sehverstehen | große kontrastreiche Türnummern, Geste im sichtbaren Bereich | Eine Beschreibung, die die gewählte Tür schon nennt, nimmt die Bildentscheidung vorweg. Bei einem Ersatzformat die beobachtbare Handlung neu benennen. |
+| 3 · Lesen | vergrößerbarer linearer Verlauf, Zeit und ursprüngliche Quelle als Text | Eine nach Gültigkeit vorsortierte Version löst die Kernfrage bereits. |
+| 4 · Sprechen | Plan tastbar oder groß, kurze Planungszeit und Stichwörter | Vollständig ausformulierter Vorlesetext verändert die Aussage über freies Erklären. |
+| 5 · Mündlich interagieren | übersichtliche Endzeiten, Pause vor der Antwort, sichtbares Signal für Sprecherwechsel | Eine vorab verteilte fertige Einigung lässt kein Aushandeln erkennen. |
+| 6 · Schreiben | gut bedienbare Tastatur, vergrößerte Ansicht, klare Gliederung | Dokumentieren, welche Sprachfunktionen des Schreibprogramms aktiv waren. |
+| 7 · Chat | Antworten als nummerierte Karten, verlängerte Lesezeit und expliziter Zitatbezug | Bleiben beide offenen Gesprächsfäden erhalten? Schnelles Tippen ist hier kein Ziel. |
+| 8 · Mediation | Empfänger getrennt zeigen, Quelle übersichtlich segmentieren | Wer die vertraulichen Angaben vorher entfernt, beseitigt die Auswahlentscheidung. |
+
+
 ## Best Practice Französisch
 
 **1. Lernjahr: "Mon portrait en trois niveaux".** Alle schreiben einen Steckbrief über sich. Hilfekarte 1 enthält Satzmuster (*Je m'appelle ... J'habite à ...*), Hilfekarte 2 Wortschatz nach Themen, Hilfekarte 3 einen Beispieltext. Wer keine Hilfe braucht, ergänzt Sätze mit *parce que*. Abschluss: Partnerinterview zum eigenen Steckbrief.
@@ -164,7 +180,7 @@ Die Klasse plant auf Grundlage einer französischen Ausschreibung einen Ausflug.
 - **KMK 2012 (Abitur):** Abschnitt 2.5 Sprachlernkompetenz. Grundlegendes und erhöhtes Niveau sind Anforderungsniveaus des Abschlusses, keine Einteilung der Lerngruppe in feste Leistungsgruppen. Sprachliche Mittel einschließlich Orthografie und Grammatik haben dienende Funktion; das stützt eine kommunikativ-funktionale Gewichtung von Fehlern auch bei LRS.
 - **KMK 2011 (Inklusion):** Die Empfehlungen zur inklusiven Bildung von Kindern und Jugendlichen mit Behinderungen verankern gemeinsamen Unterricht, prozessbegleitende Diagnostik, individuelle Lernplanung und Nachteilsausgleich als Teil barrierefreien Unterrichts über die ganze Schullaufbahn.
 - **GeR-Begleitband 2020:** Rezeption, Produktion, Interaktion und Mediation können bei einer Person unterschiedlich weit entwickelt sein (uneven profiles). Das spricht gegen Etiketten wie "ein A2-Schüler". Der Europarat versteht den Referenzrahmen ausdrücklich nicht als Ausleseinstrument, sondern als Beitrag zu inklusiver Bildung hoher Qualität für alle. Deskriptoren auf Pre-A1 und die Plus-Niveaus (A2+, B1+, B2+) machen auch kleine Fortschritte beschreibbar, etwa im zieldifferenten Unterricht oder bei langsamem Lerntempo. Die Skalen zur Mediation und zur plurilingualen Kompetenz machen kooperative, sprachvergleichende und hilfsmittelgestützte Zugänge zu vollwertigen Kompetenzen.
-- **Thüringen:** Nachteilsausgleich regelt § 59 Abs. 5 ThürSchulO. Die Schulleitung gewährt ihn auf Beschluss der Klassenkonferenz, befristet auf ein Schulhalbjahr; er wird dokumentiert und regelmäßig überprüft. Er ändert die Bedingungen, nicht die Anforderungen (TMBJS 2022). Nicht prüfen ließen sich die Lesefassung der ThürSchulO ab August 2025 und die Regelung zum Notenverzicht; diese Punkte bitte im Thüringer Schulportal abgleichen.
+- **Thüringen.** Nach § 59 Abs. 5 ThürSchulO kann die Schulleitung auf Beschluss der Klassenkonferenz einen Nachteilsausgleich jeweils für ein Halbjahr gewähren, wenn vorhandene Kompetenzen nur wesentlich erschwert nachweisbar sind. Die Anforderungen bleiben erhalten. Eltern informieren und das zuständige Schulamt unterrichten. Ein zeitweiliger Notenverzicht nach Abs. 6 ist eine eigene Entscheidung der Schulleitung auf Beschluss der Klassenkonferenz, aus pädagogischen Gründen im Einzelfall und nur, wenn die Benotung keine Abschlussvoraussetzung ist. Diese Entscheidung regelmäßig überprüfen. Für die Fundstelle siehe F5.
 - **Thüringen, Lehrplan:** Der Lehrplan Französisch 2026 nennt inneres Differenzieren ein zentrales Prinzip des Fachs: Auf Grundlage diagnostizierter Lernvoraussetzungen unterscheiden sich die Lernangebote in Komplexität, Abstraktionsgrad, Unterstützung und Zugangsweisen; für Leistungsschwächere sind vielfältige Übungs- und Festigungsangebote zentral, Leistungsstärkere erhalten gezielte Vertiefungs- und Erweiterungsaufgaben (Kapitel 1). Auch in der Oberstufe hält er Differenzierung für unerlässlich (Kapitel 5).
 - **Thüringen Vorbereitungsdienst:** Ziel ist selbstständige Arbeit unter anderem in den Kompetenzbereichen Unterrichten und Beraten (§ 2 Abs. 1 ThürAZStPLVO); Differenzierung gehört zu beiden.
 
@@ -186,7 +202,7 @@ Die Klasse plant auf Grundlage einer französischen Ausschreibung einen Ausflug.
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C3 Aussprache und Intonation, C4 Orthografie, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H3 Beratung und Nachbesprechung
+A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C3 Aussprache und Intonation, C4 Orthografie, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H3 Beratung und Nachbesprechung, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern, E11 Klassenführung im Französischunterricht
 
 ## Bibliografie
 

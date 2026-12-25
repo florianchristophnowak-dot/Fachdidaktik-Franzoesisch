@@ -45,6 +45,11 @@ Die ersten Wochen Französisch prägen Aussprache, Lerngewohnheiten und das Bild
 
 Im ersten Lernjahr begegnet [ou]{fr} in bekannten Wörtern wie [bonjour]{fr} und [rouge]{fr}. Die Klasse hört eine kurze Nachricht, ordnet ihr ein Bild zu und vergleicht dann Laut und Schreibung der bekannten Wörter. Anschließend erscheint auf einem neuen Schild [La boutique est ouverte.]{fr} Wer [ou]{fr} in [boutique]{fr} und [ouverte]{fr} lautlich erschließt, zeigt eine erste Übertragung. Ob das Geschäft gerade geöffnet ist, prüfen die Lernenden anschließend an zwei kontrastierenden Schildern. Die Rückmeldung hält Entziffern und Bedeutungserschließung getrennt fest.
 
+**Ein erster Wechsel von Stimme zu Schrift**
+
+Ein Kind hört [Mercredi, au parc ?]{fr} und legt eine Tageskarte. Auf seiner privaten Karte steht für Mittwoch ein Fußballtraining. Es antwortet nach eigenem Ermessen mit [Mercredi, je ne peux pas. Et jeudi ?]{fr} oder einer anderen verständlichen Alternative. Das Gegenüber antwortet mündlich. Erst danach schreibt jedes Kind den vereinbarten Tag auf. Bei einer Abweichung die letzte Einigung wiederholen lassen. Ein richtig geschriebenes [mercredi]{fr} kann gerade die überholte Information sein. Für den späteren Aufbau siehe B6.
+
+
 ## Best Practice Französisch
 
 **Erste Stunde: "Bonjour, je m'appelle …".** Die Klasse begrüßt sich im Kreis mit einem Ball: *Je m'appelle … Et toi ?* Danach sammelt sie französische Wörter, die sie schon kennt (*bonjour, merci, le croissant*), und hört, dass *Bonjour* anders klingt, als es geschrieben wird. Jedes Kind verlässt den Raum mit einem Satz, den es auf Französisch sagen kann.
@@ -109,7 +114,7 @@ Im ersten Lernjahr begegnet [ou]{fr} in bekannten Wörtern wie [bonjour]{fr} und
 - **KMK:** Die Bildungsstandards von 2023 gelten für die erste Fremdsprache. Für Französisch als zweite Fremdsprache in der Sekundarstufe I setzen die Lehrpläne der Länder den Rahmen; die Abiturstandards von 2012 gelten auch für fortgeführtes Französisch. Nutzbar ist die Kompetenzstruktur der Standards, für den Anfang vor allem die funktionale kommunikative Kompetenz (Hör- und Hörsehverstehen, Sprechen, Schreiben, Sprachmittlung), Sprachbewusstheit und Sprachlernkompetenz. Folgerungen für Klasse 6 sind didaktische Ableitungen, keine KMK-Anforderungen an das erste Lernjahr.
 - **KMK-Strategie (2022):** empfiehlt einen früheren Beginn der zweiten Fremdsprache in Klasse 5 oder 6 und mehr Werbung für Französisch an den Übergängen (siehe H5).
 - **GeR-Begleitband 2020:** überarbeitete Skalen zur phonologischen Kontrolle (Artikulation einzelner Laute, prosodische Merkmale) und Beschreibungen für die Niveaus Pre-A1 und A1. Die Skalen setzen auf Verständlichkeit statt auf eine muttersprachliche Aussprache. Pre-A1 und A1 sind Orientierung, keine verordnete Stufe für das Ende von Klasse 6; Kann-Beschreibungen wie "Ich kann um Wiederholung bitten" machen Ziele für die Lernenden sichtbar.
-- **Thüringen:** Nach § 51 Abs. 1 der Thüringer Schulordnung (Stand 2018) ist die zweite Fremdsprache in Klassenstufe 6 von der dort geregelten Versetzungsentscheidung ausgenommen; aktuelle Fassung prüfen. Die Ausnahme betrifft nur die Versetzungsentscheidung. Für den Beginn in Klassenstufe 6 beschreibt der Lehrplan Französisch 2026 die Lernausgangslage aus Deutsch, erster Fremdsprache und mehrsprachiger Lebenswelt; Ziel ist eine elementare Sprachkompetenz, die sich in Teilen an A1 orientiert (Abschnitt 3.1, siehe H1). Im Hörverstehen sollen die Lernenden in Klassenstufe 6 kurze Äußerungen und Texte zu vertrauten Themen verstehen, wenn sehr langsam und deutlich gesprochen wird, Illustrationen helfen oder Informationen wiederholt werden, etwa Reime, Lieder und Gespräche (Abschnitt 3.1.1). Für Aussprache und Intonation verlangt der Lehrplan Imitation und das Bewusstmachen von Aussprachetechniken, -regeln und Intonationsmustern, besondere Aufmerksamkeit für Phoneme und Graphem-Phonem-Beziehungen, die für das Französische spezifisch sind, unter anderem für Nasalvokale, *liaison* und *enchaînement* und die Intonation im Fragesatz; wichtige Lautschriftsymbole nutzen die Lernenden rezeptiv (Abschnitt 3.5.2).
+- **Thüringen:** Nach § 51 Abs. 1 der Thüringer Schulordnung (Lesefassung ab August 2025, siehe F5) ist die zweite Fremdsprache in Klassenstufe 6 von der dort geregelten Versetzungsentscheidung ausgenommen. Die Ausnahme betrifft nur die Versetzungsentscheidung. Für den Beginn in Klassenstufe 6 beschreibt der Lehrplan Französisch 2026 die Lernausgangslage aus Deutsch, erster Fremdsprache und mehrsprachiger Lebenswelt; Ziel ist eine elementare Sprachkompetenz, die sich in Teilen an A1 orientiert (Abschnitt 3.1, siehe H1). Im Hörverstehen sollen die Lernenden in Klassenstufe 6 kurze Äußerungen und Texte zu vertrauten Themen verstehen, wenn sehr langsam und deutlich gesprochen wird, Illustrationen helfen oder Informationen wiederholt werden, etwa Reime, Lieder und Gespräche (Abschnitt 3.1.1). Für Aussprache und Intonation verlangt der Lehrplan Imitation und das Bewusstmachen von Aussprachetechniken, -regeln und Intonationsmustern, besondere Aufmerksamkeit für Phoneme und Graphem-Phonem-Beziehungen, die für das Französische spezifisch sind, unter anderem für Nasalvokale, *liaison* und *enchaînement* und die Intonation im Fragesatz; wichtige Lautschriftsymbole nutzen die Lernenden rezeptiv (Abschnitt 3.5.2).
 
 ## Forschungslage
 
@@ -125,7 +130,7 @@ Im ersten Lernjahr begegnet [ou]{fr} in bekannten Wörtern wie [bonjour]{fr} und
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, C1 Wortschatzarbeit, C3 Aussprache und Intonation, C4 Orthografie, D4 Chansons, Musik und Slam, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E5 Lehrwerk und Materialauswahl, E6 Gamification und Lernspiele, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, H1 Unterrichtsplanung, H5 Sprachenwahl und Fachprofil
+A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, C1 Wortschatzarbeit, C3 Aussprache und Intonation, C4 Orthografie, D4 Chansons, Musik und Slam, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E5 Lehrwerk und Materialauswahl, E6 Gamification und Lernspiele, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, H1 Unterrichtsplanung, H5 Sprachenwahl und Fachprofil, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, B6 Kommunikationskonstellationen im Wandel
 
 ## Bibliografie
 
@@ -153,7 +158,7 @@ A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsp
 
 **Praxis und Online**
 
-- Thüringer Schulordnung (ThürSchulO), § 51; rechtsverbindlich ist die aktuelle Fassung im Gesetz- und Verordnungsblatt.
+- Thüringer Schulordnung. [Lesefassung ab August 2025](https://schulamt.thueringen.de/fileadmin/ministerium/publikationen/thueringer_schulordnung.pdf#page=1), § 51 Abs. 1.
 - Begleitmaterial der Lehrwerke für Französisch als zweite Fremdsprache zum Anfangsunterricht (siehe E5).
 - TV5MONDE (Apprendre et enseigner le français): kurze Videos und Lieder für Anfänger.
 

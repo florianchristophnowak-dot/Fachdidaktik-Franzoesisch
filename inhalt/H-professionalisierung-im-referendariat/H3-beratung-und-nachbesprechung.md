@@ -107,6 +107,44 @@ Sechs Unterrichtsfälle zeigen, wie sich Coaching, ALACT und Fallberatung im Fra
 
 **Kollegiale Fallberatung, Sek II, 6./7. Lernjahr: "Un après-midi sans voitures".** Einen Konflikt für die Austauschzeitung vermitteln (50 bis 60 Minuten). Ein ausdrücklich fiktives Dossier enthält eine deutsche Schulmitteilung über einen autofreien Nachmittag und zwei französische Stellungnahmen, eine von einer Schülerin und eine von einem anliefernden Betrieb. Die Lernenden schreiben für das Partnergymnasium einen Artikel, der das Vorhaben erklärt, beide Positionen wiedergibt und eine Empfehlung begründet; nach einer Partnerrückmeldung überarbeiten sie einen Absatz. In der Fallberatung bringt die Lehrkraft zwei anonymisierte Textpaare und ihre Schlüsselfrage mit: „Wie ermögliche ich eigenständige Urteile, wenn meine Formulierungshilfen schon eine Position nahelegen?“ Danach erprobt sie offene Redemittel wie *selon…* und *cet argument suppose que…* und prüft am nächsten Text, ob ein Gegenargument fair wiedergegeben und vom eigenen Urteil unterschieden wird (siehe B5).
 
+**Unterrichtsnachbesprechung · Wem hat die letzte Nachricht geholfen?**
+
+Der fiktive Fall in „Best Practice Französisch“ zur Hospitation (siehe H2) endet mit einer sachlich korrekten Nachricht. Noé hatte keine Gelegenheit, vor dem Phasenwechsel zu reagieren. Für ein Beratungsgespräch von etwa 45 Minuten das Protokoll und den Wortlaut des Auftrags bereitlegen.
+
+**Minuten 0–10 · Sicht der Lehrkraft**
+
+Fachleitung „Welche Stelle würden Sie mir zeigen, wenn es um das Klären einer geänderten Vereinbarung geht?“
+
+Lehrkraft „Lou hat den falschen Eingang bemerkt. Inès hat die Zeit und den Eingang richtig aufgenommen.“
+
+Fachleitung „Das kann ich an zwei Stellen nachvollziehen. Was konnten Sie über Noés Verständnis erfahren?“
+
+Lehrkraft „Die Endnachricht war richtig. Ob er sie vor dem Wechsel gelesen hat, weiß ich nicht.“
+
+**Minuten 10–25 · Zwei Deutungen am Material prüfen**
+
+| Deutung | Was spricht dafür? | Welche Beobachtung würde sie einschränken? |
+| --- | --- | --- |
+| Die Gruppe hat indirekt geantwortet. | Der Beitrag enthält genau die korrigierten Angaben. Lou setzt an der Ortsfrage an. | Vielleicht war der Text schon vor Noés Beitrag nahezu fertig. Den ersten Entwurf danebenlegen. |
+| Das Abgabeziel hat die Rückversicherung verdrängt. | Der Auftrag verlangt eine Schlussnachricht. Kurz nach der Frage folgt die Aufforderung zum Absenden. | Wie reagierten Gruppen mit demselben Zeitfenster? Hatte Noé vor dem Signal bereits anderweitig bestätigt? |
+
+Eine fehlende Bestätigung erlaubt noch keine Aussage über mangelnde Bereitschaft oder fehlende Sprachmittel. Gemeinsam entscheiden, ob die Rückversicherung in dieser Stunde ein angestrebtes Lernziel oder erst eine sinnvolle Erweiterung war.
+
+**Minuten 25–38 · Eine Veränderung erproben**
+
+Gleiches Material, gleiche Rollen, gleiche Zeit. Nur den Arbeitsauftrag verändern. [Lisez la question de Noé. Répondez-lui et vérifiez ce qu’il a compris avant d’envoyer le message final.]{fr} Zwei Personen spielen eine mögliche Folge durch. Noé antwortet [Oui, dans la cour à trois heures.]{fr} Das vermeintliche Ja lässt die Uhrzeit weiter offen. Die Gruppe formuliert die nächste Klärung selbst.
+
+**Minuten 38–45 · Vereinbarung und Folgebeobachtung**
+
+Beim nächsten Besuch in zwei Gruppen die Frage, die Antwort und Noés Reaktion erfassen. Eine Woche später bei einem anderen Treffpunkt die ausdrückliche Aufforderung zur Rückversicherung weglassen. Wenn die Gruppe den Ort klärt, aber die falsche Zeit übernimmt, im nächsten Unterricht die beiden Angaben getrennt sichern. Wenn niemand Zugriff auf die neue Nachricht hatte, zunächst den Ablauf ändern.
+
+Für eine beurteilende Situation die angekündigten Kriterien und den tatsächlich beobachteten Anteil der Lehrkraft ausweisen. Die später vereinbarte Verbesserung ist kein rückwirkendes Kriterium. Die Qualität der Schülernachricht und die didaktische Entscheidung der Lehrkraft getrennt begründen.
+
+**Zweiter Fall · Alle zeigen das richtige Bild**
+
+In Klasse 7 wählen nach einer Hörübung fast alle die richtige Zeichnung. Beim Vorlesen deutet die Lehrkraft unbemerkt auf genau dieses Bild. Eine Lehramtsanwärterin erklärt den Erfolg mit den gut eingeführten Ortsangaben. Die Beobachterin hält die Geste für entscheidend. Beide Erklärungen passen zum ersten Befund. In einer zweiten Aufgabe werden gleich vertraute Ortsangaben mit neuen Bildern verwendet. Die Lehrkraft liest ohne deiktische Geste. Wenn das Ziel Hör-Sehverstehen war, die Geste hingegen als Teil des Materials beibehalten und ihre Funktion erfragen. Vor jeder Folgerung das Lernziel klären (siehe B1 und F6).
+
+
 ## Stolpersteine
 
 | Stolperstein | Woran man es erkennt | Beratungsimpuls |
@@ -214,7 +252,7 @@ Diese Signale betreffen auch die Fachleitung: Wer alle Themen setzt oder eine ge
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B5 Sprachmittlung, C2 Grammatikvermittlung, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H4 Professionelle Identität, H6 Fachseminardidaktik
+A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B5 Sprachmittlung, C2 Grammatikvermittlung, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H4 Professionelle Identität, H6 Fachseminardidaktik, E11 Klassenführung im Französischunterricht, F6 Schülerleistungen vergleichen und fördern
 
 ## Bibliografie
 

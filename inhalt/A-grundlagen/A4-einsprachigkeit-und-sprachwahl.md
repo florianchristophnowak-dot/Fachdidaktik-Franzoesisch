@@ -134,7 +134,7 @@ Eine Schülerin fragt im Planungsgespräch „Wie sagt man absagen?“ Die Lehrk
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, A6 Bilingualer Sachfachunterricht, A7 Spracherwerb und Lernersprache, B3 Sprechen, B5 Sprachmittlung, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C5 Pragmatik und Gesprächsstrategien, D9 Diversität und Repräsentation, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, E7 Anfangsunterricht, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung
+A3 Mehrsprachigkeitsdidaktik, A6 Bilingualer Sachfachunterricht, A7 Spracherwerb und Lernersprache, B3 Sprechen, B5 Sprachmittlung, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C5 Pragmatik und Gesprächsstrategien, D9 Diversität und Repräsentation, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, E7 Anfangsunterricht, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, E11 Klassenführung im Französischunterricht
 
 ## Bibliografie
 

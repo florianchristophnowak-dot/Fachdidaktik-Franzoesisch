@@ -97,6 +97,17 @@ Dreiergruppen erhalten die Situation „Treffpunkt klären“ aus der Lernaufgab
 
 Die Gruppe vergleicht, wann eine Zeigegeste genügte, wann die Ortsangabe ausdrücklich benannt werden musste und welche Rückfrage nötig wurde (5 Minuten). Nun verändert sie an einer eigenen Lehrwerkaufgabe genau eine Bedingung und formuliert ein passendes Beobachtungskriterium (8 Minuten). Zum Abschluss tauschen zwei Gruppen ihre Aufträge und prüfen, ob man die Aufgabe auch ohne die angestrebte Handlung lösen kann (3 Minuten).
 
+**35 Minuten · Dasselbe Material, verschiedene Urteile**
+
+- Minuten 0–5. Jeder Zweiergruppe einen Fall aus „Best Practice Französisch“ geben (siehe F6). Auftrag lesen und zwei entscheidende Merkmale formulieren. Die Lösung bleibt geschlossen.
+- Minuten 5–12. Beide bewerten alle drei Antworten unabhängig mit einem wörtlichen Beleg. Für die Oberstufe stattdessen die Texte A bis C aus der Schreibwerkstatt nutzen (siehe F1).
+- Minuten 12–20. Nur die größte Abweichung besprechen. Liegt sie am Ziel, an der Auslegung eines Kriteriums oder an einem übersehenen Hinweis? Die Ausgangsurteile sichtbar lassen.
+- Minuten 20–28. Vergleichsurteile unter „Beobachten und beraten“ öffnen. Eine begründete Gegenposition ist zulässig. Ein Merkmal so präzisieren, dass eine dritte Person danach entscheiden kann.
+- Minuten 28–35. Einen neuen Schülerbeitrag erfinden, der genau zwischen zwei Urteilen liegt. Gruppe wechseln, unabhängig einschätzen und eine Förderfrage formulieren.
+
+Nach dem nächsten Unterrichtsbesuch anonymisierte Beobachtungsnotizen mitbringen. Welches Merkmal war im tatsächlichen Verlauf beobachtbar? Eine zunächst ungeklärte Abweichung ist ein sinnvoller Ausgangspunkt für die nächste Sitzung.
+
+
 ## Stolpersteine
 
 | Stolperstein | Woran man es erkennt | Was hilft |
@@ -134,6 +145,11 @@ Hier geht es um die Auswertung von Seminarsitzungen: durch die Fachleitung selbs
 - **Für die eigene Seminarentwicklung:** Eine Kollegin oder ein Kollege, gern aus einem anderen Fach, hospitiert mit einer dieser Leitfragen. Zweimal im Halbjahr beantworten die Referendarinnen und Referendare anonym zwei Fragen: Was hat Ihnen beim Lernen geholfen? Was haben Sie im Unterricht erprobt? Für eine Bilanz die vier Ebenen trennen: Akzeptanz, Wahrnehmung und Wissen, Unterrichtshandeln, Lernen der Klassen.
 - **Beratung im Anschluss:** Was in einer Probe auffällt, ist kein Befund über den Unterricht der Person. Es kann Anlass für ein Gespräch sein, das auf Wunsch in einen Unterrichtsbesuch führt (siehe H3).
 - Leitfrage: "Was haben Sie heute geübt, das Sie in Ihrer nächsten Stunde brauchen?"
+
+**Drei Rollen für die Fallarbeit**
+
+Eine Person liest in der Hospitationsszene nur die mittlere Protokollspalte (siehe H2). Die zweite vertritt die Unterrichtsplanung und erklärt, welche Leistung der Auftrag auslösen sollte. Die dritte führt die Beratung und darf vor dem ersten Vorschlag nur Beobachtungen benennen oder Alternativerklärungen erfragen. Rollen wechseln, sobald zwei plausible Deutungen vorliegen. Die Gruppe vergleicht ihre Vereinbarung mit der Folgebeobachtung im Beratungsfall (siehe H3).
+
 
 ## Reflexionsfragen
 
@@ -180,7 +196,7 @@ Hier geht es um die Auswertung von Seminarsitzungen: durch die Fachleitung selbs
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, D1 Inter- und transkulturelle Kompetenz, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, F1 Leistungsfeststellung und Bewertung, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, H4 Professionelle Identität
+A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, D1 Inter- und transkulturelle Kompetenz, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, F1 Leistungsfeststellung und Bewertung, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, H4 Professionelle Identität, F6 Schülerleistungen vergleichen und fördern
 
 ## Bibliografie
 

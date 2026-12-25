@@ -73,6 +73,22 @@ Drei Karten geben dieselbe Absicht mit wachsendem Abstand zum Ausgangsbeitrag vo
 
 Im zweiten Lernjahr ordnen Lernende [J’ai raté le bus.]{fr} einem von drei Bildern zu. Später sehen sie eine neue Szene, in der der Zug gerade abfährt. Sie schicken dem Tandem eine Nachricht mit Grund und neuer Ankunftszeit. Bei einer Umschreibung wie [Le train est déjà parti.]{fr} ist die Erklärung gelungen. Ob [rater le train]{fr} abrufbar ist, bleibt offen. Eine kurze Zusatzprobe mit dem Satzanfang [J’ai raté…]{fr} klärt, ob die Verbindung mit dem Nomen gelingt. Um das Verb selbst zu prüfen, folgt später ein Bild ohne Satzanfang. Den nächsten Übungsschritt bestimmt die schwächste Stelle beim Verstehen, Abrufen oder Kombinieren.
 
+**Sprechabsichten über mehrere Lernjahre wieder aufnehmen**
+
+Die Tabelle bündelt Wortschatz, Grammatik, Lautung, Schrift und pragmatische Angemessenheit für eine Austauschgruppe. Ausgangspunkt ist die Entscheidung, die das Gegenüber treffen soll. Lernjahre markieren mögliche Einsatzzeitpunkte. Mehrteilige Wendungen können schon vor der vollständigen Systematisierung vorkommen.
+
+| Absicht und Anlass | Sprachliches Angebot | Was in einer neuen Situation gelingen soll |
+| --- | --- | --- |
+| 1. Lernjahr · nachfragen | [À quelle heure ? À deux heures ou à douze heures ?]{fr} | Aus einer pauschalen Bitte um Wiederholung eine gezielte Alternative machen. Die gehörte Zeit mit einer Uhr prüfen. |
+| 1.–2. Lernjahr · ablehnen und vorschlagen | [Je ne peux pas mardi. On se voit plutôt jeudi ?]{fr} | Den Ersatztermin so anbieten, dass die andere Person ablehnen kann. |
+| 2.–3. Lernjahr · Verantwortung klären | [Qui s’occupe des billets ? Je m’en occupe.]{fr} | Nach einem Themenwechsel das Bezugswort für [en]{fr} wieder einsetzen, wenn sonst eine Verwechslung droht. |
+| 3.–4. Lernjahr · höflich ändern | [Ça te va si on décale la visite ?]{fr} und [Serait-il possible de décaler la visite ?]{fr} | Beim Wechsel von Freundeskreis zu Museum Anrede, Form und Begründung anpassen. |
+| 4.–5. Lernjahr · eine Bedingung sichern | [Si le car a du retard, on vous prévient.]{fr} | Einen möglichen Fall von einer eingetretenen Verspätung unterscheiden. |
+| Sek II · Vorbehalt präzisieren | [Si je vous ai bien compris, vous seriez d’accord à condition que le trajet soit pris en charge.]{fr} | Eine bedingte Zustimmung rückversichern, bevor sie im Protokoll als Beschluss erscheint. |
+
+Für jede Zeile eine Hörprobe, einen spontanen Anschluss und eine kurze schriftliche Sicherung einplanen. Bei der Wiederaufnahme die Absicht beibehalten, den Wortlaut wechseln. Zum Zusammenspiel siehe C2, C3, C4 und C5.
+
+
 ## Best Practice Französisch
 
 **2. Lernjahr, A1+/A2: "Mon quotidien en photos-vocabulaire".** Material sind sechs bis acht Alltagsfotos oder eigene Fotos der Lernenden von Gegenständen und Situationen (ohne erkennbare Personen), eine digitale Pinnwand oder Papierkarten und eine kurze Sprachnachricht als Hörvorlage. Schwerpunkt ist der vernetzte Aufbau und die eigene Verwendung von Wendungen zu Freizeit und Alltag (*faire du sport, retrouver ses amis, traîner sur son portable, avoir la flemme de*), angelehnt an die *photos-vocabulaire* bei Lange (2022). Ablauf in etwa 40 Minuten und kurze Wiederholungen in den Folgestunden:

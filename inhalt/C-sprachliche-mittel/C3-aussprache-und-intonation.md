@@ -75,6 +75,11 @@ Zuerst zwei Aufnahmen im Kontext deuten. Danach bekommt die Küche nur eine Text
 
 Ein Tandem nimmt den Weg vom Bahnhof zum Treffpunkt auf. Zwei andere Personen zeichnen den Weg unabhängig voneinander ein und markieren, wo sie erneut hören mussten. An der Stelle [après le pont, prenez la première à gauche]{fr} lässt sich etwa die Gruppierung verändern. Eine neue Hörerin prüft die zweite Fassung. In die Rückmeldung gehören das tatsächlich erreichte Ziel, die Stelle mit hohem Verstehensaufwand und die hörbare Veränderung. Eine fehlerhafte Wegskizze kann auch an einer vertauschten Richtungsangabe liegen. Vor dem Aussprachetraining deshalb den Wortlaut prüfen.
 
+**Zwei Uhr oder zwölf Uhr?**
+
+Eine Person nennt [deux heures]{fr} oder [douze heures]{fr} im Satz. Die andere stellt die Uhr und fragt bei Unsicherheit nach. Bei beiden ist zwischen dem ersten Vokal und [heures]{fr} ein stimmhaftes /z/ hörbar. Bei [deux heures]{fr} entsteht es durch die Liaison, bei [douze]{fr} gehört es schon zum Wort. Den Unterschied der Vokale /ø/ und /u/ an wechselnden Beispielen hören, dann selbst verständlich machen. Weitere Sprechabsichten nach Lernjahren siehe C1.
+
+
 ## Best Practice Französisch
 
 **1. Lernjahr, A1: "Les rythmes et les ponts".** Material ist die Audiodatei eines kurzen, lebendigen Vorstellungsdialogs ohne Textblatt, dazu Bildkarten zu Personen und Hobbys sowie Tafelkarten mit Bindungsbögen und Rhythmuspunkten, bei denen ein Strich die betonte Endsilbe markiert. Schwerpunkt sind der Gruppenakzent am Ende der Wortgruppe, *enchaînement* ohne Knacklaut und erste Bindungen (*un‿ami, les‿amis, il‿a, ils‿ont*). Ablauf in etwa 20 bis 25 Minuten innerhalb einer Stunde:

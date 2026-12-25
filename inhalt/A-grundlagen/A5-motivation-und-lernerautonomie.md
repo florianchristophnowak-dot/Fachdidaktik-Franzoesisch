@@ -151,7 +151,7 @@ Im Beratungsgespräch unterscheiden, ob die Person über das Thema, das Anspruch
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B1 Hör- und Hör-Sehverstehen, B4 Schreiben, C5 Pragmatik und Gesprächsstrategien, D6 Austausch und Begegnung, E1 Differenzierung und Inklusion, E3 Feedback und Lernbegleitung, E6 Gamification und Lernspiele, E7 Anfangsunterricht, E10 Projektunterricht und Lernen durch Lehren, F2 Diagnose, F3 DELF scolaire und Zertifikate, G2 Künstliche Intelligenz, H4 Professionelle Identität, H5 Sprachenwahl und Fachprofil
+A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B1 Hör- und Hör-Sehverstehen, B4 Schreiben, C5 Pragmatik und Gesprächsstrategien, D6 Austausch und Begegnung, E1 Differenzierung und Inklusion, E3 Feedback und Lernbegleitung, E6 Gamification und Lernspiele, E7 Anfangsunterricht, E10 Projektunterricht und Lernen durch Lehren, F2 Diagnose, F3 DELF scolaire und Zertifikate, G2 Künstliche Intelligenz, H4 Professionelle Identität, H5 Sprachenwahl und Fachprofil, A9 Sprachlernkompetenz
 
 ## Bibliografie
 
