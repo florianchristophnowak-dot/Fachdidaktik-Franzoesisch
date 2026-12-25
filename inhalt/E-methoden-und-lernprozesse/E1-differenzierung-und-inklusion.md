@@ -17,7 +17,7 @@ Differenzierung heißt, Lernangebote begründet so zu variieren, dass Lernende m
 - **Begriffe:** différenciation pédagogique, pédagogie différenciée, étayage und désétayage, coups de pouce, tâche ouverte, conception universelle de l'apprentissage (CUA), besoins éducatifs particuliers (BEP), troubles dys, aménagements raisonnables, plan d'accompagnement personnalisé (PAP), école inclusive (frz.); differentiated instruction, within-class differentiation, adaptive teaching, scaffolding und fading, contingency, Universal Design for Learning (UDL), special educational needs, specific learning differences (SpLDs), accommodations und modifications, inclusive education (engl.)
 - **Abgrenzung:** Innere Differenzierung (in der Lerngruppe) und äußere Differenzierung (Kurse, Gruppen, Schulformen). Quantitativ heißt mehr oder weniger, qualitativ heißt anders: anderer Zugang, andere Komplexität, andere Hilfen. Zu trennen sind außerdem zielgleiche Förderung (die Anforderungen bleiben, Hilfen und Wege variieren), Nachteilsausgleich (ändert die Bedingungen des Leistungsnachweises, nicht die Anforderungen), Notenschutz (verändert die Bewertung, etwa durch zeitweisen Verzicht auf die Bewertung der Rechtschreibung) und zieldifferentes Lernen (abweichende Ziele nur auf geklärter rechtlicher Grundlage). Québec unterscheidet ähnlich zwischen *flexibilité pédagogique* für alle, *mesure d'adaptation*, die die Erwartungen nicht verändert, und der Ausnahme *modification des attentes* (MEQ 2021).
 - **Tags:** #Planung #Unterrichtsbesuch #Beratung #SekI #SekII #Prüfung #Praxiswissen
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 | Begriff | Kern |
 | --- | --- |
@@ -76,6 +76,10 @@ Differenzierung heißt, Lernangebote begründet so zu variieren, dass Lernende m
 - **Unterstützung und Überprüfung trennen:** Ein Hörtext ermöglicht die Teilhabe an einer Lektüre. Soll aber eigenständiges Lesen überprüft werden, verändert eine vollständige Vertonung die erhobene Leistung. Dasselbe gilt für Spracherkennung, wenn Rechtschreibung geprüft wird. Nachteilsausgleich nach Landesrecht klären (siehe Bezüge und F1).
 - **Förderschwerpunkt Lernen:** Im zieldifferenten Unterricht auf häufige *chunks* und alltagsnahe Routinen setzen (*Je m'appelle ...*, *J'aime ... / Je n'aime pas ...*, *Je voudrais ...*), stark visualisieren, kleinschrittig üben, sofort rückmelden und echte Teilhabe am gemeinsamen Thema sichern, etwa mit kurzen, gut geübten Sprechbeiträgen in einem Videoguide der Klasse.
 - **Weitere Unterstützungsbedarfe:** Bei Mühe mit Beginnen und Organisieren helfen Teilschritte und ein sichtbarer Ablauf (*plan de la séance*), bei Überforderung durch offene Gespräche feste Abläufe, Rituale (*rituel de début*) und vorbereitete Rollen. Bei Förderbedarf in der emotionalen und sozialen Entwicklung, bei ADHS oder im Autismus-Spektrum helfen außerdem klar begrenzte Arbeitsphasen mit sichtbarer Zeit, eindeutige statt ironisch mehrdeutiger Aufträge und reizarme Rückzugsmöglichkeiten in Gruppenphasen. Bei Hör- oder Sehbeeinträchtigung zählen gute Hörbedingungen, ein sichtbares Gesicht und zugängliche digitale Texte. Maßnahmen mit sonderpädagogischen Fachkräften abstimmen. Eine Assistenz sichert den Zugang, die fachliche Kommunikation läuft möglichst direkt mit den Lernenden.
+
+**Zugang, Zeit und Ausdrucksform getrennt wählen**
+
+In einer Videokonferenz verpasst eine Schülerin die Gelegenheit, ihre Idee einzubringen. Im Chat formuliert sie dieselbe Idee präzise. Als nächster Schritt kann die Gruppe mehr Wartezeit vereinbaren und Beiträge vor dem Gespräch in Stichworten sammeln. Liegt der Schwerpunkt auf der inhaltlichen Aushandlung, ist der Chat ein möglicher Zugang. Für die Beobachtung mündlicher Gesprächsführung braucht es zusätzlich einen erreichbaren mündlichen Gesprächsanlass. Die Beteiligung im Chat bleibt als eigene Leistung sichtbar (siehe B6 und F2).
 
 ## Best Practice Französisch
 
@@ -176,7 +180,7 @@ Differenzierung heißt, Lernangebote begründet so zu variieren, dass Lernende m
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B4 Schreiben, C1 Wortschatzarbeit, C3 Aussprache und Intonation, C4 Orthografie, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H3 Beratung und Nachbesprechung
+A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C3 Aussprache und Intonation, C4 Orthografie, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H3 Beratung und Nachbesprechung
 
 ## Bibliografie
 

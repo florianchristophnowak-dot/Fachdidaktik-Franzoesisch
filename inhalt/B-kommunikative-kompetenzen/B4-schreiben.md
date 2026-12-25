@@ -2,14 +2,14 @@
 
 ## Auf einen Blick
 
-Schreiben ist ein Prozess aus Planen, Formulieren und Überarbeiten, dessen Teilprozesse sich wiederholt abwechseln (Hayes & Flower). In der zweiten Fremdsprache ist Schreiben zugleich Ziel (*learning to write*) und ein verlangsamtes Lernmedium für Wortschatz, Grammatik und Textmuster (*writing to learn*). Sprachliche Engpässe, im Französischen nicht zuletzt die Orthografie, binden Kapazität, die für Inhalt und Aufbau fehlt.
+Schreiben ist ein Prozess aus Planen, Formulieren und Überarbeiten, dessen Teilprozesse sich wiederholt abwechseln (Hayes & Flower). In der zweiten Fremdsprache ist Schreiben zugleich Ziel (*learning to write*) und Lernmedium für Wortschatz, Grammatik und Textmuster (*writing to learn*). Beim Verfassen eines Textes lässt sich das Formulieren verlangsamen. Im laufenden Chat müssen Lernende zugleich lesen, ihre Antwort entwerfen und auf zwischenzeitlich eingetroffene Beiträge reagieren. Sprachliche Engpässe, im Französischen nicht zuletzt die Orthografie, binden Kapazität, die für Inhalt und Aufbau fehlt.
 
 Gute Schreibdidaktik entlastet deshalb gezielt: durch situierte Aufträge mit Adressat und Zweck, Modelltexte, Planungshilfen, gestufte Gerüste und Überarbeitungsschleifen mit Feedback nach Kriterien. Neu ist die Frage, wie generative KI in diesen Prozess gehört, ohne Autorschaft und eigenes Sprachlernen zu ersetzen.
 
-- **Begriffe:** production écrite, interaction écrite, compétence rédactionnelle, approche processuelle, brouillon, réécriture, genre textuel, écriture créative, écriture d'invention, évaluation par les pairs, commentaire (frz.); process writing, genre-based writing, revision, peer feedback, written corrective feedback, writing-to-learn, AI-assisted writing (engl.)
+- **Begriffe:** production écrite, interaction écrite, discussion de groupe, compétence rédactionnelle, approche processuelle, brouillon, réécriture, genre textuel, écriture créative, écriture d'invention, évaluation par les pairs, commentaire (frz.); process writing, genre-based writing, revision, peer feedback, written corrective feedback, writing-to-learn, AI-assisted writing (engl.)
 - **Abgrenzung:** prozessorientiert (Planen, Entwurf, Überarbeiten), textsortenorientiert (Konventionen des Produkts), kreativ (Ausdruck, Perspektivwechsel). Im Unterricht ergänzen sich die drei Zugänge. Übungen zur Sicherung von Orthografie und Grammatik (*exercices écrits*) bauen sprachliche Mittel auf, sind aber noch keine kommunikative Textproduktion (siehe C2 und C4). Bei der schriftlichen Sprachmittlung geht es um die adressatengerechte Übertragung fremder Inhalte, nicht um eigene Positionen (siehe B5).
 - **Tags:** #FKK #TMK #Prüfung #SekI #SekII #Abitur
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 **Wichtige Unterscheidungen**
 
@@ -64,6 +64,20 @@ Gute Schreibdidaktik entlastet deshalb gezielt: durch situierte Aufträge mit Ad
 - **Kollaboratives Schreiben** in geteilten Dokumenten, Versionen vergleichen.
 - **KI offen und kritisch einsetzen:** klären, wann sie helfen darf (Ideen, Feedback, Überarbeitung) und wann nicht; datenschutzkonforme Schulwerkzeuge nutzen (siehe G2). Drei Einsatzformen bieten sich an. Erstens KI als Feedbackinstanz nach einer eigenen Erstfassung, mit einem präzisen französischen Prompt ohne Komplettumschreibung (*Ne réécris pas mon texte. Donne-moi trois conseils précis pour améliorer la cohérence argumentative et signale les erreurs d'accord.*), kritischer Prüfung der Hinweise und dokumentierten Überarbeitungsentscheidungen. Zweitens KI-Texte als Analyseobjekt, untersucht auf Klischees, fehlende Textbelege, sprachliche Glätte ohne Originalität oder kulturelle Stereotype. Drittens prozessorientierte Leistungsnachweise außerhalb klassischer Klausuren wie Schreibportfolios, dokumentierte Überarbeitungsstufen (Erstfassung, Feedback, überarbeitete Fassung, Reflexion) oder eine mündliche Verteidigung der eigenen Textentscheidungen.
 
+**Dialogisches und polylogisches Schreiben**
+
+Drei Aufgaben mit derselben Chatansicht auseinanderhalten. Wer Nachrichten liest und in die richtige Reihenfolge bringt, rekonstruiert den Verlauf. Wer beide Seiten erfindet, gestaltet einen Dialogtext. Wer eine andere Person zu einer Entscheidung bewegen will und deren Antwort abwarten muss, führt ein schriftliches Gespräch. Im interaktionsorientierten Schreiben verteilt sich der Sinn auf mehrere Beiträge (Storrer 2018, siehe B6).
+
+| Konstellation | Was sich üben lässt |
+| --- | --- |
+| Zu zweit, nahezu gleichzeitig | Eine offene Angabe erfragen, den Anschluss erkennbar machen, eine Korrektur aufnehmen. |
+| Zu zweit, zeitversetzt | Nach einer Pause den Bezug erneuern, etwa [Pour ton idée de samedi, j’ai une question.]{fr} |
+| Gruppenchat mit mehreren Gesprächsfäden | Adressaten ansprechen, eine Nachricht zitieren, konkurrierende Anliegen auseinanderhalten und offene Zuständigkeiten klären. |
+| Öffentliches Forum | Eine fremde Position fair wiedergeben, begründet antworten und den Beitrag für Mitlesende einordnen. |
+| Gemeinsames Dokument | Im Kommentarbereich eine Unklarheit ansprechen, Formulierungen aushandeln und die Entscheidung im Zieltext umsetzen. |
+
+Eine Reaktion mit einem Symbol kann bedeuten, dass jemand eine Nachricht gesehen hat. Ob die Person auch eine Aufgabe übernommen hat, ist bei Bedarf zu klären. Für die Rückmeldung zuerst prüfen, welche Information durch den Zusammenhang gesichert ist. Länge, Antwortgeschwindigkeit und Zahl der Nachrichten sagen darüber wenig aus.
+
 ## Best Practice Französisch
 
 **2. Lernjahr, A1+/A2: "Mon weekend catastrophe !".** Lernziel ist ein zusammenhängender, unterhaltsamer Blog- oder Chat-Eintrag über ein erfundenes, misslungenes Wochenende im *passé composé*, der im Tandem nach Kriterien überarbeitet wird. Material sind sechs Bildkarten mit witzigen Pannen (verpasster Zug, Regen beim Camping, versalzenes Essen), ein Planungsbogen (*Qui ? Quand ? Où ? Quoi ? Quelle réaction ?*), eine differenzierte *boîte à outils* (Verben im *passé composé* mit *avoir* und *être*, Konnektoren wie *d'abord, puis, soudain, heureusement, finalement*, Ausrufe wie *Quelle catastrophe !*) und eine *grille de relecture* mit drei Kriterien. Ablauf in einer Doppelstunde:
@@ -101,6 +115,27 @@ Gute Schreibdidaktik entlastet deshalb gezielt: durch situierte Aufträge mit Ad
 - **3./4. Lernjahr, "Mail à la famille d'accueil":** Vor dem Austausch schreiben Lernende eine E-Mail an die Gastfamilie. Kriterienliste gemeinsam erstellen, zwei Feedbackrunden, dann tatsächlich verschicken (siehe D6).
 - **Sek II, "Commentaire en trois versions":** Thema aus der Reihe, z. B. *Faut-il interdire les réseaux sociaux aux moins de 15 ans ?* Version 1 nach gemeinsamer Planung. Peer-Feedback mit Kriterienbogen zu Aufbau und Argumentation, dann Version 2. Danach KI-Feedback mit vorgegebenem Prompt zu Konnektoren und Register. Die Lernenden halten in einer Tabelle fest, welche Vorschläge sie übernehmen, verändern oder verwerfen, jeweils mit Begründung. Abgegeben werden Version 3 und die Tabelle.
 
+**2./3. Lernjahr · Ça marche… mais quoi ?**
+
+Die ersten drei Beiträge im Kurschat oder auf Papierstreifen vorgeben. Die restlichen erst nach einem eigenen Versuch als mögliche Lösung zeigen. Alle Nachrichten sind für die Aufgabe erfunden.
+
+| Zeit und Person | Gruppenchat |
+| --- | --- |
+| 16.02 Uhr, Lina | [On se retrouve à 17 h devant la gare ?]{fr} |
+| 16.03 Uhr, Sami | [Quelqu’un peut acheter les billets ?]{fr} |
+| 16.03 Uhr, Zoé | [Ça marche !]{fr} |
+| 16.04 Uhr, Lina | [Zoé, tu parles du rendez-vous ou des billets ?]{fr} |
+| 16.05 Uhr, Zoé | [Du rendez-vous. Pour les billets, je peux pas, désolée.]{fr} |
+| 16.08 Uhr, Sami | [OK, je m’en occupe. Vous êtes combien ?]{fr} |
+
+Drei Lernende führen den Austausch ab 16.04 Uhr selbst weiter. Die Lehrkraft verteilt getrennte Rollenkarten. Zoé hat dem Treffpunkt zugestimmt und kann keine Karten kaufen. Sami hat Geld für vier Karten. Lina plant zunächst mit drei Personen und erfährt erst während des Schreibens, dass noch zwei Gäste mitkommen. Die Gruppe entscheidet, wer wie viele Karten kauft und wie sie die fünfte Karte bezahlt. Ein neu hinzukommendes Mitglied rekonstruiert die Absprache und prüft, ob noch etwas offen ist. Im nächsten Durchgang ist [Ça marche !]{fr} sichtbar mit genau einer Nachricht verknüpft. Welche Nachfrage erübrigt sich?
+
+Bei der Auswertung ist [Du rendez-vous.]{fr} als Antwort präzise. Das idiomatische [Ça marche !]{fr} ließ zuvor zwei Bezüge zu. Ein ganzer Satz erhält keinen automatischen Vorrang. Eine Nachfrage verdient Rückmeldung, wenn sie die weitere Planung ermöglicht.
+
+**Sek II · Du commentaire au texte commun**
+
+Eine Redaktion schreibt [Rendez-vous devant le collège à 17 h.]{fr} Eine zweite Gruppe kennt das Gebäude und kommentiert [Quelle entrée ? Il y en a deux.]{fr} Die Redaktion prüft die Lage und ergänzt die Einladung. Eine dritte Person kennt nur die Endfassung und zeigt den Treffpunkt auf einem Plan. Den Kommentar, die begründete Überarbeitung und die Verständlichkeit der Endfassung getrennt würdigen (siehe F1).
+
 ## Stolpersteine
 
 | Stolperstein | Woran man es erkennt | Was dahintersteckt |
@@ -115,6 +150,8 @@ Gute Schreibdidaktik entlastet deshalb gezielt: durch situierte Aufträge mit Ad
 | Keine zweite Fassung | Überarbeitung findet nie statt. | Schreiben gilt als einmalige Leistung; Überarbeitungszeit ist nicht eingeplant. |
 | KI verschwiegen oder pauschal verboten | Das Thema wird nicht besprochen. Hausaufgabentexte klingen plötzlich nach C1 bei einem Lernstand von B1, der Entstehungsprozess bleibt unsichtbar. | Lern- und Leistungsraum sind nicht getrennt, die Aufgaben nicht angepasst; ein Verbot ersetzt keine Regeln. |
 | KI ohne Lernzuwachs | KI wird im Unterricht eingesetzt, erzeugt aber komplette Texte, die die Lernenden übernehmen. | Prompt, kritische Prüfung und Überarbeitung stehen nicht im Mittelpunkt. |
+| Beide Seiten des Chats als Interaktionsnachweis | Eine Person kennt vor dem Schreiben schon alle Antworten. | Dialoggestaltung und spontanes Reagieren werden vermischt. |
+| Formale Vollständigkeit schlägt Eindeutigkeit | Eine treffende Kurzantwort wird beanstandet, eine mehrdeutige Zusage als fehlerfrei abgehakt. | Der vorangegangene Beitrag und die Wirkung fehlen im Bewertungsmaßstab. |
 
 ## Beobachten und beraten
 
@@ -126,6 +163,7 @@ Gute Schreibdidaktik entlastet deshalb gezielt: durch situierte Aufträge mit Ad
 - **Textsorten- und Sprachbewusstheit:** Wurden Modelltexte funktional erschlossen? Stehen geübte Mittel wie Konnektoren oder Tempora erkennbar im Dienst der Mitteilungsabsicht?
 - **Feedback und Überarbeitung:** Wie wurde Peer-Feedback eingeführt und begleitet, gab es Kriterien und Zeit zur Überarbeitung? Ist die zweite Fassung besser als die erste, und woran sieht man das?
 - **Hilfsmittel und KI:** Wurden Wörterbuch, Rechtschreibprüfung und KI strukturiert und offen eingesetzt? Gab es transparente Regeln, und stärkte das Werkzeug die eigene Denk- und Sprachleistung der Lernenden, statt sie zu ersetzen?
+- Welche fremde Nachricht hat die nächste Formulierung tatsächlich verändert? Wie hat jemand in einer verzweigten Diskussion den Anschluss wiederhergestellt?
 
 **Beraten**
 
@@ -148,6 +186,7 @@ Gute Schreibdidaktik entlastet deshalb gezielt: durch situierte Aufträge mit Ad
 - Wo schütze ich bewusst KI-freie Schreibphasen, und wo lehre ich, KI als kritisch zu prüfende Schreib- und Feedbackhilfe zu nutzen?
 - Welche Regeln für KI-Werkzeuge gelten in meinem Kurs, und kennen die Lernenden sie?
 - Passen die Kriterien, mit denen ich im Unterricht Schreibprozesse anleite und rückmelde, zu meinem Erwartungshorizont in Klassenarbeiten und Klausuren?
+- Wenn ich alle Beiträge des Gegenübers entfernen könnte, ohne dass sich der Text meiner Lernenden ändern müsste, welche Leistung verlangt meine Aufgabe dann?
 
 ## Bezüge
 
@@ -173,7 +212,7 @@ Gute Schreibdidaktik entlastet deshalb gezielt: durch situierte Aufträge mit Ad
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, B2 Leseverstehen, B5 Sprachmittlung, C2 Grammatikvermittlung, C4 Orthografie, D2 Literatur, D6 Austausch und Begegnung, D7 Bande dessinée, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz
+A3 Mehrsprachigkeitsdidaktik, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, C4 Orthografie, D2 Literatur, D6 Austausch und Begegnung, D7 Bande dessinée, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz
 
 ## Bibliografie
 
@@ -234,5 +273,7 @@ A3 Mehrsprachigkeitsdidaktik, B2 Leseverstehen, B5 Sprachmittlung, C2 Grammatikv
 - Institut français Deutschland: [Pädagogische Ressourcen für den Französischunterricht](https://www.institutfrancais.de/) mit Dossiers, Wettbewerben und Handreichungen.
 - Le Point du FLE: [Übungs- und Materialportal](https://www.lepointdufle.net/) für Französisch als Fremdsprache, auch mit Schreibanlässen und Übungen zu Konnektoren und Orthografie.
 - [Thüringer Schulportal](https://www.schulportal-thueringen.de/): Lehrpläne, Schulordnung und Festlegungen zur Abiturprüfung Französisch (aktuelle Fassung dort prüfen).
+- Storrer, A. (2018). [Interaktionsorientiertes Schreiben im Internet](https://doi.org/10.1515/9783110538601-010). Zur Unterscheidung von Textproduktion und Interaktion.
+- IQB. [Discussion en ligne](https://www.iqb.hu-berlin.de/media/exercise_files/Lernaufgaben_Franz%C3%B6sisch/Durabilite_Aufgabe.pdf). Französisch, Jahrgang 10. Lernaufgabe zur Beteiligung an einer Online-Diskussion über Nachhaltigkeit.
 
 *Hinweis: Eigener Entwurf, ergänzt um zwei Deep-Research-Berichte (Oktober und November 2026). Aus dem zweiten Bericht per Websuche geprüft und übernommen: Flower und Hayes (1981), De Pietro und Schneuwly (2003), Becker-Mrotzek und Böttcher (2006), Bucheton (2014), Philipp (2015), das Handbuch Fremdsprachenunterricht (2016), Yu und Lee (2016), Manchón und Polio (2022), Vuogan und Li (2023), Mao et al. (2024), Teng (2024), Korell et al. (2025), die Beiträge von Wengler (2023), die Friedrich-Hefte 157 und 198, das Themenheft von französisch heute (2025) und die KMK-Handlungsempfehlung zu KI (2024). Angaben in eckigen Klammern und die Hinweise in runden Klammern bei Becker-Mrotzek und Böttcher, beim Handbuch Fremdsprachenunterricht und bei der Meta-Analyse in Cogent Education stammen aus dem Bericht und markieren gekürzte oder nicht vollständig geprüfte Angaben; sie stehen unverändert da, nur die Code-Formatierung wurde entfernt. Manches ließ sich inzwischen klären: Bucheton (2014) ist als Buch bei Retz nachgewiesen, Mao et al. (2024) bei Cambridge University Press, und das Dossier von Ulrike C. Lange und Tim Rohmann steht laut Katalog von France Éducation international auf den Seiten 4 bis 35 (Jahrgang und Herausgeberschaft zeigt der Katalog nicht). Das Heft 157 trägt beim Verlag den Titel Savoir écrire; "Texte einfach schreiben können" ist dessen Basisartikel von Barbara Allwermann, die auch das Heft herausgegeben hat. Damit ist der Hinweis des Berichts zur Herausgeberschaft erledigt und der Eintrag entsprechend berichtigt. Für die Hefte 157 und 198 verweisen die Links auf die Verlagsseiten, weil sich die Links des Berichts nicht bestätigen ließen. Zu Cavalli und Egli Cuenat (2024) findet sich ein Beitrag mit dem Titel "Translanguaging – effet de mondialisation ou de domination ?", Band und Heft ließen sich aber nicht bestätigen. Nicht bestätigen ließen sich außerdem Kervyn und Faux (2014), Lafont-Terranova und Niwese (2016), Macaire und Yibokou (2024), Korell und Albrecht (2025), Bauer et al. (2026), die Meta-Analyse in Cogent Education (2026) und die IQB-Links; sie tragen den Vermerk "nicht verifiziert". Bestätigt sind inzwischen die Implementationsbroschüre der KMK (vom Schulausschuss am 16.06.2023 freigegeben) und das Material von QUA-LiS, ein Foliensatz mit Stand 01.11.2021; als Grundlage nennt er Becker-Mrotzek, Jost und Knopp (2010), der Bericht dagegen Becker-Mrotzek und Böttcher. Die Gewichtung von Inhalt und Sprache im Abitur nennt der Bericht ohne Beleg; sie ist als Angabe des Berichts gekennzeichnet. Kennwerte stehen in deutscher Schreibweise. Der Abschnitt des Berichts zu einem nicht festgelegten Bundesland wurde nicht übernommen; die Thüringer Angaben stützen sich auf den Lehrplan 2026 in der Erprobungsfassung.*

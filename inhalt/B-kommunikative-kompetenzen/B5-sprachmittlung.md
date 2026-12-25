@@ -9,7 +9,7 @@ Der GeR-Begleitband (Europarat 2020) fasst Mediation weiter, als vierten Modus d
 - **Begriffe:** médiation (linguistique, culturelle, cognitive, relationnelle), médiateur/médiatrice, médiation de textes / de concepts / de la communication, stratégies de médiation, acteur social, approche actionnelle, co-construction du sens, interprétation informelle (frz.); mediation, cross-linguistic mediation, cross-cultural mediation, mediating a text / concepts / communication, mediation strategies, social agent, action-oriented approach, translanguaging, plurilanguaging (engl.)
 - **Abgrenzung:** Übersetzen und Dolmetschen zielen auf eine möglichst vollständige und genaue Wiedergabe, Sprachmittlung auf eine für Zweck und Adressat angemessene Auswahl. Mediation im Sinne des GeR-Begleitbands reicht weiter: Sie umfasst auch das Erklären von Konzepten, das Moderieren von Gruppenarbeit und das Vermitteln bei Missverständnissen und Konflikten, auch innerhalb einer Sprache. Beim Sprechen und Schreiben vertreten Lernende eigene Inhalte und Positionen, beim Sprachmitteln geben sie fremde Inhalte für andere weiter (siehe B3, B4).
 - **Tags:** #FKK #IKK #Prüfung #Abitur #SekI #SekII
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 **Wichtige Unterscheidungen**
 
@@ -59,6 +59,14 @@ Der GeR-Begleitband (Europarat 2020) fasst Mediation weiter, als vierten Modus d
 - **Hilfsmittel und KI reflektieren:** die Arbeit mit ein- und zweisprachigem Wörterbuch schulen (Kontext, Kollokationen und Register prüfen, nicht den ersten Eintrag übernehmen). Außerhalb von Prüfungen neuronale Übersetzungswerkzeuge wie DeepL kritisch einbinden: Lernende vergleichen eine Rohübersetzung mit einer echten Sprachmittlung und untersuchen, was die Maschine nicht leistet, nämlich Auswahl für den Adressaten, kulturelle Einordnung, Textsortenkonventionen und Kürzung für die Situation (siehe G2).
 - **Bewertung:** Bewertet wird, ob das Wesentliche treffsicher und adressatengerecht vermittelt ist, nicht Wort-für-Wort-Treue. Kriterien transparent machen: Inhalt (relevant für den Zweck), Adressaten- und Situationsbezug, Textsorte, Kulturmittlung, sprachliche Mittel (siehe F1).
 
+**Wenn die Adressaten zurückfragen**
+
+Bei einer einmaligen Sprachmittlung bleibt oft offen, wie die Zielperson die Information verstanden hat. Die Empfängerin nennt deshalb nach dem ersten Beitrag ihren geplanten nächsten Schritt. Erst jetzt erfährt die mittelnde Person, welche Erklärung noch fehlt. Als nächste Anforderung kann die Sprachrichtung wechseln. Die französische Rückfrage muss zunächst an die deutschsprachige Kontaktperson und deren Auskunft wieder an die französische Gruppe gelangen.
+
+**Von der privaten Bitte zur Gruppenentscheidung**
+
+Ein Gast schreibt [C’est trop cher pour moi. Tu peux garder ça pour toi ?]{fr} Die organisierende Person fragt privat, welche Unterstützung erwünscht ist. Im deutschsprachigen Organisationsteam kann sie eine günstigere Lösung anregen, ohne den Gast zu benennen. Anschließend erklärt sie ihm auf Französisch, was in der Alternative enthalten ist. Drei Leistungen unterscheiden. Wurde die Bitte verstanden? Blieb die Vertraulichkeit gewahrt? Liegt eine für den Gast nutzbare Auskunft vor? Eine Variante für den Austausch bietet der Eintrag zu den Kommunikationskonstellationen (siehe B6).
+
 ## Best Practice Französisch
 
 **2. Lernjahr, A1+/A2: "À la boulangerie".** Lernziel ist eine mündliche Sprachmittlung im Schüleraustausch (siehe D6): informelles Dolmetschen Deutsch ↔ Französisch bei einer Allergieberatung. Material sind Rollenkarten für drei Rollen: A ist ein deutscher Gastschüler mit Nussallergie, der kaum Französisch spricht; B ist Verkäuferin in einer *boulangerie-pâtisserie* und hat eine Auslagenkarte mit typischen Produkten wie *financier*, *macaron*, *pain aux raisins* und *galette des rois*; C mittelt. Dazu kommt eine Strategiekarte mit Redemitteln (*Excusez-moi, il ne peut pas manger de ...*, *Est-ce qu'il y a des noix ou des amandes dans ... ?*, *Un instant, je traduis ...*). Ablauf in 45 Minuten:
@@ -94,6 +102,14 @@ Der GeR-Begleitband (Europarat 2020) fasst Mediation weiter, als vierten Modus d
 - **4./5. Lernjahr, "Les malentendus" (IQB):** Erklären, warum eine Situation zwischen deutschen und französischen Jugendlichen missverstanden wurde (siehe A1).
 - **Sek II, "Le système scolaire allemand expliqué":** Ein deutscher Zeitungsartikel zu einer Bildungsreform. Lernende schreiben für eine französische Schülerzeitung einen kurzen Beitrag, der die Reform für ein Publikum ohne Kenntnis des deutschen Schulsystems verständlich macht.
 
+**Sek II · C’est garanti ?**
+
+In einer Aufgabe des IQB-Abiturpools 2024 erklären die Lernenden einem französischen Sportverein per E-Mail unter anderem die Unterstützung durch den Bürgerfonds. Im damaligen Ausgangstext ist von einer Förderung bis zu 80 Prozent die Rede. Der Betrag dient hier ausschließlich der Arbeit am Prüfungsmaterial.
+
+**Eigene Fortsetzung für den Unterricht.** Der Verein fragt als Sprachnachricht zurück. [Donc, si le projet coûte 1 000 euros, on est sûrs de recevoir 800 euros ?]{fr} Zu zweit am Ausgangstext prüfen, was belegt und was noch offen ist. Eine mögliche Antwort lautet [Pas forcément. D’après le texte, 800 euros, c’est le maximum. Il faut encore vérifier combien on pourrait obtenir.]{fr}
+
+Die französische Seite formuliert jetzt eine konkrete Rückfrage zum Vorhaben. Die mittelnde Person gibt diese auf Deutsch an die Kontaktstelle weiter. Für die letzte Runde erhält nur die Kontaktstelle eine erfundene Antwortkarte „Die Entscheidung steht noch aus. Bitte reichen Sie zuerst die Kostenaufstellung ein.“ Die Gruppe entscheidet nach der erneuten Vermittlung, was sie als Nächstes tun kann. Beobachten, ob Obergrenze, ausstehende Entscheidung und nächster Schritt beim Sprach- und Kanalwechsel erhalten bleiben.
+
 ## Stolpersteine
 
 | Stolperstein | Woran man es erkennt | Was dahintersteckt |
@@ -108,6 +124,7 @@ Der GeR-Begleitband (Europarat 2020) fasst Mediation weiter, als vierten Modus d
 | Nur schriftlich Deutsch → Französisch | Mündliche, interaktive und intralinguale Formen kommen im Unterricht kaum vor. | Einseitige Ausrichtung auf das Format von Klassenarbeit und Abitur. |
 | Bewertung wie bei einer Übersetzung | Rechtschreibung und Grammatik zählen mehr als gelungene Vermittlung; verständliche, zielgenaue Texte bekommen schlechte Noten. Der Erwartungshorizont enthält feste französische Musterübersetzungen statt Informationspunkten, gelungene Paraphrasen gelten als ungenau, kulturmittelnde Erklärungen werden nicht honoriert. | Äquivalenzlogik statt Adäquatheit im Erwartungshorizont. |
 | Doppelte Sanktion | Ein fehlendes Fachwort führt zu starkem Abzug sowohl beim Inhalt als auch bei der Sprachrichtigkeit; Textsorten- und Adressatenbezug fließen gar nicht in die Bewertung ein. | Inhaltliche und sprachliche Leistung sind nicht klar getrennt und gewichtet. |
+| Eine Möglichkeit wird zur Zusage | Nach der Weiterleitung von [prise en charge possible]{fr} glaubt eine Gruppe, die Kosten würden sicher übernommen. | Beim Kürzen ist der Grad der Verbindlichkeit verloren gegangen. Eine Rückfrage könnte das Missverständnis sichtbar machen. |
 
 ## Beobachten und beraten
 
@@ -120,6 +137,7 @@ Der GeR-Begleitband (Europarat 2020) fasst Mediation weiter, als vierten Modus d
 - **Sprachen als Ressource:** Durften Deutsch und andere Sprachen genutzt werden, und wofür?
 - **Produkt:** Passt es zur Textsorte (Anrede, *tu* oder *vous*, Register, Aufbau mit Quellenverweis)?
 - **Sicherung und Rückmeldung:** Galt das Feedback zuerst dem kommunikativen Erfolg (Verständlichkeit, Adressatenbezug, Vollständigkeit der Kerninformationen) und erst danach der sprachlichen Korrektheit?
+- Woran erkennt die mittelnde Person, was die Adressaten verstanden haben? Welche Richtigstellung verändert deren nächsten Schritt?
 
 **Beraten**
 
@@ -140,6 +158,7 @@ Der GeR-Begleitband (Europarat 2020) fasst Mediation weiter, als vierten Modus d
 - Wie oft kommt Sprachmittlung im Unterricht vor, nicht nur in Prüfungen, und wie oft mündlich?
 - Wo nutze ich die sprachliche Vielfalt meiner Lerngruppe (Deutsch, Französisch, Englisch, Herkunftssprachen) als Ressource für echte Mediation?
 - Was prüfen meine Aufgaben noch, wenn Übersetzungs-Apps und KI jederzeit verfügbar sind? Welche Teile könnte DeepL in drei Sekunden erledigen, und wie fordere ich durch mündliche Interaktion, Perspektiv- und Textsortenwechsel oder kulturelle Einordnung genuin menschliche Mediationskompetenz?
+- Wer darf welchen Teil der ursprünglichen Nachricht erfahren? Wo müsste ich vor der Weitergabe um Einverständnis bitten?
 
 ## Bezüge
 
@@ -163,7 +182,7 @@ Der GeR-Begleitband (Europarat 2020) fasst Mediation weiter, als vierten Modus d
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B3 Sprechen, B4 Schreiben, C5 Pragmatik und Gesprächsstrategien, D1 Inter- und transkulturelle Kompetenz, D6 Austausch und Begegnung, E2 Fehlerkultur und Korrektur, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz
+A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B3 Sprechen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C5 Pragmatik und Gesprächsstrategien, D1 Inter- und transkulturelle Kompetenz, D6 Austausch und Begegnung, E2 Fehlerkultur und Korrektur, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz
 
 ## Bibliografie
 
@@ -221,5 +240,6 @@ A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und S
 - Bildungsserver Berlin-Brandenburg: [Prüfungen Französisch](https://bildungsserver.berlin-brandenburg.de/franzoesisch/pruefungen), mit Hinweisen und Beispielaufgaben für die Sprachmittlung (LISUM 2020) und Beispielaufgaben für das Abitur.
 - Europarat: [Mediation](https://www.coe.int/en/web/common-european-framework-reference-languages/mediation). Themenportal zur Mediation im GeR mit Infoblatt, Praxisimpulsen und Einführungsvideos für den Unterricht.
 - [Thüringer Schulportal](https://www.schulportal-thueringen.de/): Lehrpläne, Schulordnung und Festlegungen zur Abiturprüfung Französisch (aktuelle Fassung dort prüfen).
+- IQB (2024). [Sport kennt keine Grenzen und hat seine eigene Sprache!](https://www.iqb.hu-berlin.de/media/exercise_files/Abituraufgaben_Franz%C3%B6sisch/2024FSprachmittlunggrundlegend2_Aufgabe.pdf). Abituraufgabenpool Französisch, Sprachmittlung, grundlegendes Niveau, S. 2–3. Anschlussdialog und Antwortkarte sind für diesen Eintrag ergänzt.
 
 *Hinweis: Eigener Entwurf, ergänzt um zwei Deep-Research-Berichte (Oktober und November 2026). Aus dem zweiten Bericht per Websuche geprüft und übernommen: Hallet (2008), Rössler (2009), die Beiträge von Pfeiffer, Schädlich und Ramisch sowie Michler im Band von Reimann und Rössler (2013), Coste und Cavalli (2015, 2018), Beacco et al. (2016), North und Piccardo (2016 in Language Teaching, 2019), Reimann (2016, 2019), Robin (2018), der DOI zu Piccardo und North (2019), Piccardo, North und Goodier (2019), Rössler und Schädlich (2019), Schädlich (2020), North et al. (2022), Marxl et al. (2024), der Basisartikel von Böing (2023), der METLA-Leitfaden, die Bewertungshinweise und Kriterien des Abiturpools (IQB 2021, 2023), die Implementationsbroschüre der KMK, das ProDaZ-Papier von Reimann sowie die Seiten des IQB, des Bildungsservers Berlin-Brandenburg und des Europarats. Die Hinweise in runden Klammern bei Hallet (2008), Reimann (2014) und Böing (2023) stammen aus dem Bericht und stehen unverändert da. Beim DOI von Böing (2023) wurde die Weiterleitung über eine Google-Suche entfernt; der DOI trägt das Testpräfix 10.5555 und ließ sich nicht bestätigen, der Artikel selbst ist beim Verlag als Basisartikel des Hefts 185 nachgewiesen. Nicht bestätigen ließen sich Kolb (2010), Pfeiffer (2014), Reimann (2014), Reimann und Franke (2018), das Themenheft von Huver und Lorilleux (2018) und Corbett (2021); sie tragen den Vermerk "nicht verifiziert". Beim Themenheft ist der Titel des Dossiers durch Beiträge des Hefts belegt, Herausgeberschaft und DOI aber nicht. Für Schädlich und Ramisch (2013) bestätigt das Inhaltsverzeichnis des Bandes Titel und Autorschaft; Schädlichs eigene Publikationsliste führt den Beitrag als "aus empirischer Perspektive" und ohne Mitautorin. Berichtigt wurden der Name von M. Egli Cuenat bei Beacco et al. (2016), im Bericht "Cuenat, M. E.", die Reihenfolge im deutschen Titel des Begleitbands ("lernen, lehren, beurteilen" statt "lehren, lernen, beurteilen"), das Jahr des ProDaZ-Papiers (laut Copyrightvermerk Oktober 2014, im Bericht ohne Jahr) sowie beim METLA-Leitfaden Jahr und Reihenfolge der Autorinnen (2023 statt 2024). Für North et al. (2022) und METLA führen die Links auf Seiten des Europarats und des Europäischen Fremdsprachenzentrums, weil sich die Links des Berichts nicht laden ließen. Die Obergrenze von 800 und 1.000 Wörtern für die Textgrundlage im Abiturpool ist in den Kriterien von 2023 belegt. Im Text des Berichts genannte Quellen ohne Eintrag in seiner Bibliografie (Kolb 2011, Kohl-Dietrich und Rudolf 2022, eine "ZIF-Diskussion" von 2025) wurden nicht als Belege übernommen; "Huver (2018)" ist auf das Themenheft bezogen. Die Pfeile für die Sprachrichtungen standen im Bericht als LaTeX-Formeln und sind jetzt als Zeichen gesetzt. Der Abschnitt des Berichts zu einem nicht festgelegten Bundesland wurde nicht übernommen, auch nicht sein Beispiel zur Gewichtung von Inhalt und Sprache; die Thüringer Angaben stützen sich auf den Lehrplan 2026 in der Erprobungsfassung.*

@@ -18,7 +18,7 @@ Pragmatik fragt, wie man mit Sprache handelt und wie Äußerungen in einer Situa
 - **Begriffe:** pragmatique, compétence pragmatique, compétence sociolinguistique, acte de langage, politesse, face, acte menaçant, adoucisseur, conditionnel de politesse, tutoiement, vouvoiement, formules de politesse, salutations, marqueurs discursifs, régulateurs, tour de parole, stratégies de communication, stratégies de compensation, reformulation, autocorrection, registre (frz.); pragmatics, pragmatic competence, sociolinguistic competence, speech act, politeness, face-threatening act, mitigation, address forms, discourse markers, backchannels, turn-taking, communication strategies, compensation strategies, circumlocution, self-repair, pragmatic failure, pragmatic awareness, instructed pragmatics (engl.)
 - **Abgrenzung:** Sprechen allgemein siehe B3, Register und regionale Varietäten siehe D5, interkulturelle Kompetenz siehe D1, E-Mail und Brief als Textsorten siehe B4, Austausch als Anwendungsfeld siehe D6, Rollenspiel und Szene siehe E9, Interaktion im Unterrichtsgespräch siehe E4, Spracherwerb allgemein siehe A7.
 - **Tags:** #Anfangsunterricht #SekI #SekII #FKK #IKK #SB #Planung #Unterrichtsbesuch #empirischGut #Praxiswissen
-- **Stand:** Entwurf Claude mit eigener Recherche (November 2026)
+- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 ## Haltung
 
@@ -40,6 +40,7 @@ Pragmatik fragt, wie man mit Sprache handelt und wie Äußerungen in einer Situa
 - **Schriftliche Konventionen vergleichen:** E-Mails an die Gastfamilie, an eine Lehrkraft der Partnerschule und an eine Einrichtung nebeneinanderlegen: Anrede, Grußformel, Ton. Für Klassenstufe 10 verlangt der Lehrplan Gruß- und Schlussformeln und die Unterscheidung von formellem und informellem Register (Abschnitt 3.5.2; siehe B4).
 - **Vergleichen statt belehren:** Wie bittet, dankt oder lehnt man auf Deutsch, Englisch oder in der Familiensprache ab? Was wäre in dieser Situation unhöflich? Die Lernenden in Filmszenen, in Videos oder beim Austausch selbst beobachten lassen (siehe D3 und D6).
 - **Wirkung zurückmelden und bewerten:** in Rollenspielen und mündlichen Prüfungen Situationsangemessenheit, Gesprächsinitiative und Strategien eigens beachten, wie es der Lehrplan vorsieht (Abschnitt 7.2; siehe F1). Rückmeldung zur Wirkung geben, nicht nur zur Korrektheit: "Das klang sehr direkt. Wie könntest du es freundlicher sagen?"
+- **Den Adressatenkreis wechseln, ohne den Anschluss zu verlieren.** Eine Bitte wird öffentlich gestellt, die Absage kommt privat. [Je préfère te répondre ici.]{fr} Wer muss nun erfahren, dass eine Aufgabe noch offen ist? Im Kurschat reicht mitunter [On cherche encore quelqu’un pour samedi.]{fr} Die Lernenden überlegen, welche Information sie weglassen und wie sie privat prüfen, ob die andere Person mit dem Vorgehen einverstanden ist. Im zweiten Durchgang erhalten zwei Personen verschiedene Rückfragen. Sie klären, wen [tu]{fr} oder [vous]{fr} an der jeweiligen Stelle bezeichnet (siehe B6).
 
 ## Best Practice Französisch
 
@@ -101,7 +102,7 @@ Pragmatik fragt, wie man mit Sprache handelt und wie Äußerungen in einer Situa
 
 ## Querverweise
 
-A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, D1 Inter- und transkulturelle Kompetenz, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, E4 Kooperatives Lernen und Unterrichtsgespräch, E6 Gamification und Lernspiele, E7 Anfangsunterricht, E9 Szenisches Lernen und Theater, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur
+A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, D1 Inter- und transkulturelle Kompetenz, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, E4 Kooperatives Lernen und Unterrichtsgespräch, E6 Gamification und Lernspiele, E7 Anfangsunterricht, E9 Szenisches Lernen und Theater, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur
 
 ## Bibliografie
 

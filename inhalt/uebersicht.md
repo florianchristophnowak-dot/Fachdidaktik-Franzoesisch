@@ -7,8 +7,9 @@ Angelegt von Florian am 29. Oktober 2026.
 Diese Enzyklopädie bündelt für die Französisch-Fachleitung zentrale Themen der Fremdsprachendidaktik als Arbeitsgrundlage für Fachseminare, Unterrichtsbesuche und Beratungsgespräche. Jeder Eintrag folgt derselben Vorlage, damit man schnell springen, vergleichen und ergänzen kann.
 
 - **Aufbau:** Diese Datei erklärt Vorlage, Systematik und Tags. Jeder Bereich (A bis H) hat einen eigenen Ordner mit einer Datei je Eintrag.
+- **Kommunikationskonstellationen im Wandel.** Wie verändern sich die sprachlichen Anforderungen, wenn eine Gruppe zeitversetzt antwortet, vom Sprechen zum Schreiben wechselt oder ein neues Publikum hinzukommt? Der Eintrag zum Vergleich aller kommunikativen Kompetenzen enthält eine Lernaufgabe in drei Varianten und einen Beobachtungsbogen (siehe B6).
 - **Bundesland:** Landesbezüge gelten für **Thüringen**: Lehrplan für das Gymnasium Französisch 2026 in der Erprobungsfassung, Thüringer Schulordnung und Vorbereitungsdienst nach ThürAZStPLVO. Sie stehen in jedem Eintrag unter Bezüge. Der Lehrplan tritt gestaffelt in Kraft (2026/27 für die Klassenstufen 6, 7, 11 und 12, danach jährlich für 8, 9 und 10 bis 2029/30); die Enzyklopädie legt ihn schon jetzt für alle Bereiche und Klassenstufen zugrunde. Abschnittsangaben beziehen sich, wo nicht anders vermerkt, auf Französisch als zweite Fremdsprache (Kapitel 3); die Kapitel zum bilingualen Zug und zur Oberstufe sind parallel aufgebaut. Was sich nicht am Originaltext prüfen ließ, etwa Abiturformate oder die neueste Lesefassung der ThürSchulO, ist mit *prüfen* gekennzeichnet.
-- **Bibliografie:** Quellen aus den Deep-Research-Berichten werden vor der Übernahme per Websuche geprüft. Was sich nicht bestätigen ließ, steht mit dem Vermerk "nicht verifiziert" da. Einträge ohne Deep Research beruhen auf Fachwissen und sind noch nicht einzeln geprüft. Einträge mit dem Stand „Entwurf Claude mit eigener Recherche“ hat Claude ohne Deep-Research-Bericht selbst recherchiert; am Ende jedes dieser Einträge steht, welche Quellen einzeln geprüft wurden.
+- **Bibliografie:** Quellen aus den Deep-Research-Berichten werden vor der Übernahme per Websuche geprüft. Was sich nicht bestätigen ließ, steht mit dem Vermerk "nicht verifiziert" da. Bei Entwürfen ist die Quellenprüfung im jeweiligen Eintrag ausgewiesen, sofern sie bereits erfolgt ist. Einträge mit dem Stand „Entwurf Claude mit eigener Recherche“ hat Claude ohne Deep-Research-Bericht selbst recherchiert; am Ende jedes dieser Einträge steht, welche Quellen einzeln geprüft wurden.
 - **Deep Research:** Ergebnisse aus ChatGPT werden pro Eintrag eingearbeitet. Der Status in der Systematik zeigt, wo das schon geschehen ist.
 - **Eigene Ergänzungen:** Direkt in der Datei auf GitHub ändern (auf der Website über „Auf GitHub bearbeiten“) oder Claude damit beauftragen. Gute Beispiele aus Unterrichtsbesuchen lassen sich unter "Best Practice" anhängen.
 
@@ -32,7 +33,7 @@ Jeder Eintrag hat dieselben elf Rubriken. Leere Rubriken bleiben stehen, damit L
 
 ## Systematik
 
-51 Einträge in acht Bereichen. Das Kürzel dient als Querverweis, der Status zeigt den Bearbeitungsstand.
+52 Einträge in acht Bereichen. Das Kürzel dient als Querverweis, der Status zeigt den Bearbeitungsstand.
 
 | Kürzel | Eintrag | Bereich | Status |
 | --- | --- | --- | --- |
@@ -49,6 +50,7 @@ Jeder Eintrag hat dieselben elf Rubriken. Leere Rubriken bleiben stehen, damit L
 | B3 | Sprechen | Kommunikative Kompetenzen | Deep Research eingearbeitet |
 | B4 | Schreiben | Kommunikative Kompetenzen | Deep Research eingearbeitet |
 | B5 | Sprachmittlung | Kommunikative Kompetenzen | Deep Research eingearbeitet |
+| B6 | Kommunikationskonstellationen im Wandel | Kommunikative Kompetenzen | Entwurf mit Quellenprüfung (Dezember 2026) |
 | C1 | Wortschatzarbeit | Sprachliche Mittel | Deep Research eingearbeitet |
 | C2 | Grammatikvermittlung | Sprachliche Mittel | Deep Research eingearbeitet |
 | C3 | Aussprache und Intonation | Sprachliche Mittel | Deep Research eingearbeitet |
@@ -132,6 +134,13 @@ Die Suche auf der Website findet neben dem eingegebenen Wort auch die gleichbede
 | LAA | Lehramtsanwärter, Referendar, Referendariat, Vorbereitungsdienst |
 | GeR | Gemeinsamer europäischer Referenzrahmen, CECRL, CEFR |
 | Sprachmittlung | Mediation |
+| Kommunikationskonstellationen | Kommunikationskonstellation, Gesprächskonstellation |
+| Dialogisches Schreiben | schriftliche Interaktion, interaction écrite, interaktionsorientiertes Schreiben |
+| Gruppenchat | Gruppen-Chat, discussion de groupe |
+| Polylog | polylogisch, Mehrpersonengespräch |
+| Sprachnachricht | Audionachricht, message vocal, voice message |
+| Online-Interaktion | interaction en ligne, online interaction |
+| Kanalwechsel | Medienwechsel, Wechsel des Kommunikationskanals |
 | Hörverstehen | Hör-Sehverstehen |
 | Vokabeln | Wortschatz, vocabulaire |
 | Feedback | Rückmeldung |

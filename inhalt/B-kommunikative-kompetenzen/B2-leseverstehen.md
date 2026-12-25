@@ -9,7 +9,7 @@ In der zweiten Fremdsprache sind auch basale Prozesse wie Worterkennung und Laut
 - **Begriffe:** compréhension de l'écrit, lecture globale / sélective / détaillée, lecture extensive, lectures graduées, décodage, mots transparents, document authentique (frz.); reading comprehension, decoding, reading fluency, skimming, scanning, extensive reading, graded readers, lexical coverage (engl.)
 - **Abgrenzung:** Ein Lesestil ist das vom Zweck bestimmte Gesamtvorgehen (global, selektiv, detailliert, inferierend). Eine Lesestrategie ist ein bewusst einsetzbares Verfahren bei einem Leseproblem (Vorwissen aktivieren, Wort erschließen, Verstehen überwachen). Der GeR-Begleitband ordnet nach Lesezwecken: Korrespondenz, Orientierung, Information und Argumentation, Anweisungen, Lesen als Freizeitbeschäftigung.
 - **Tags:** #FKK #TMK #SLK #SekI #SekII #Abitur #Unterrichtsbesuch #empirischGut
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 **Wichtige Unterscheidungen**
 
@@ -67,6 +67,12 @@ In der zweiten Fremdsprache sind auch basale Prozesse wie Worterkennung und Laut
 - **Wörterbücher und Übersetzungswerkzeuge:** statt pauschal zu verbieten üben, wann ein Werkzeug hilft, etwa bei Redewendungen oder fachsprachlichen Schlüsselbegriffen, und wie man Vorschläge im Kontext prüft (siehe G2).
 - Längere authentische oder adaptierte Werke frei oder teilgesteuert lesen. Ein Lesetagebuch soll Reaktionen sammeln, nicht kontrollieren (siehe D2).
 
+**Gesprächsfäden lesen und Quellen zeitlich einordnen**
+
+Einzelne Sätze können leicht verständlich sein, während ihr Zusammenhang offenbleibt. Im Gruppenchat eine Antwort markieren, die zu zwei Fragen passen würde. Erst in einer zweiten Fassung die zitierte Ausgangsnachricht zeigen. Die Lernenden ziehen Pfeile vom Beitrag zur Bezugsstelle und kennzeichnen offene Fragen. Wer einen früheren Beitrag im Verlauf erneut aufsucht, liest zielgerichtet (siehe B6).
+
+Bei weitergeleiteten Nachrichten die Daten der ursprünglichen Veröffentlichung, der Weiterleitung und des beschriebenen Ereignisses unterscheiden. Für eine literarische Passage die Reihenfolge umkehren. Erst eine eigene Lesart in Ruhe am Text entwickeln, anschließend die Kommentare anderer hinzunehmen und die eigene Deutung überprüfen (siehe D2).
+
 ## Best Practice Französisch
 
 **1./2. Lernjahr, A1/A1+: "Chasse au trésor".** Material ist ein authentisches Programmplakat oder ein Website-Auszug eines französischen Jugend- oder Kulturangebots, etwa zur *Fête de la Musique* oder zu einem Freizeitpark, dazu eine *fiche de mission* und eine kleine *boîte à stratégies*. Schwerpunkt ist globales und selektives Lesen eines Gebrauchstexts, verbunden mit Erschließungsstrategien und einem kurzen Blick auf die Laut-Schrift-Zuordnung. Ablauf in 45 Minuten:
@@ -100,6 +106,19 @@ In der zweiten Fremdsprache sind auch basale Prozesse wie Worterkennung und Laut
 - **1. Lernjahr, "Je trouve déjà beaucoup":** Ein echtes französisches Veranstaltungsplakat, eine Kinoseite oder ein Menü. Ohne Vorentlastung markieren die Lernenden in 30 Sekunden alles, was sie ohne Wörterbuch erkennen: Namen, Zahlen, Daten, Uhrzeiten, Internationalismen. Dann drei Fragen: *Où ? Quand ? Combien ?* Zweiter Durchgang: *Est-ce que cette activité convient à Léa ? Pourquoi ?* Erst jetzt dürfen zwei oder drei Schlüsselwörter nachgeschlagen werden. Abschluss: *Ce qui m'a aidé : l'image / les nombres / un mot international / le contexte.*
 - **Sek II, "Deux sources, une décision":** Zwei französische Webseiten zu einem Thema (z. B. *fast fashion*), eine journalistisch, eine von einer Institution oder NGO. Zuerst nur Überschrift, Quelle, Datum und Teaser: Welche Quelle ist nützlicher? Dann gezielt nach Informationen suchen (scanning), dann zwei Passagen genau lesen und in einer Matrix *fait / opinion / preuve / source* ordnen. Produkt: eine kurze deutsche Empfehlung für die Schülervertretung auf Grundlage beider Texte (siehe B5). Reflexion: Welche digitalen Funktionen haben geholfen, welche abgelenkt?
 
+**3./4. Lernjahr · On peut encore y aller demain ?**
+
+Am Montag möchte eine Austauschgruppe für Dienstag ein Museum besuchen. Vier Karten ungeordnet verteilen. [Léo a 16 ans. Qu’est-ce qui est gratuit ? Faut-il réserver ? Quand peut-on encore y aller ? Montrez vos indices.]{fr}
+
+| Quelle | Wortlaut |
+| --- | --- |
+| Reiseblog aus dem Vorjahr | [On est entrés sans réserver.]{fr} |
+| Aktuelle Museumsseite | [Entrée gratuite pour les moins de 18 ans. Réservation obligatoire pour tous.]{fr} |
+| Gruppenchat am Montag, 9.05 Uhr | [Il reste six places pour demain !]{fr} |
+| Buchungsseite am Montag, 9.30 Uhr | [Complet demain. Prochain créneau disponible jeudi à 14 h.]{fr} |
+
+Für jede Entscheidung einen Beleg markieren. Für Léo ist der Eintritt frei. Auch er muss reservieren. Sie kann Donnerstag um 14 Uhr vorschlagen. Nun leitet jemand um 9.45 Uhr ein Bildschirmfoto von 9.05 Uhr weiter. Verändert das die Entscheidung? Die Lernenden begründen, welche Zeit für die Verfügbarkeit zählt. Auch ein ursprünglich wahrer Hinweis kann inzwischen überholt sein.
+
 ## Stolpersteine
 
 | Stolperstein | Woran man es erkennt | Was dahintersteckt |
@@ -115,6 +134,7 @@ In der zweiten Fremdsprache sind auch basale Prozesse wie Worterkennung und Laut
 | Unbegleitetes digitales Lesen | "Lest mal auf der Webseite nach": Lernende verlieren sich in Menüs, Werbung und Links, kopieren ganze Absätze in Übersetzungs- oder KI-Werkzeuge und antworten oberflächlich. | Navigationsauftrag, Leseziel und Regeln für Hilfsmittel fehlen. |
 | Extensives Lesen mit Arbeitsblättern | Zehn Detailfragen pro Kapitel, das Lesetempo sinkt, die Wahl verliert ihren Sinn. | Extensives Lesen wird wie intensives behandelt; Kontrolle verdrängt Lesefluss und Lesefreude. |
 | Basale Schwierigkeiten als Unlust gedeutet | Zeilenverlust, sehr langsames Lesen und schnelle Ermüdung werden übersehen. | Dekodierprobleme und Lese-Rechtschreib-Schwierigkeiten werden nicht erkannt (siehe E1). |
+| Der letzte Beitrag gewinnt | Ein gerade weitergeleitetes Foto gilt als aktuellste Auskunft. | Die Reihenfolge im Chat ersetzt die Prüfung von Herkunft und Geltungszeitraum. |
 
 ## Beobachten und beraten
 
@@ -128,6 +148,7 @@ In der zweiten Fremdsprache sind auch basale Prozesse wie Worterkennung und Laut
 - **Digitale Texte und Hilfsmittel:** Gibt es einen klaren Navigationsauftrag? Navigieren die Lernenden gezielt, etwa mit der Seitensuche, oder springen sie planlos zwischen Tabs? Werden Quelle und Datum geprüft? Gibt es klare Regeln für Wörterbücher und Übersetzungswerkzeuge?
 - **Lesekultur:** Gibt es Raum für persönliche Reaktionen auf den Text (*lecture subjective*), nicht nur für Faktenabfrage?
 - Indikatoren: Lernende benennen die Leseabsicht, beginnen nicht automatisch mit Übersetzen, nutzen Layout, Namen, Zahlen, Konnektoren und Wortfamilien, markieren Belege, unterscheiden relevante von irrelevanter unbekannter Lexik und wechseln die Strategie, wenn eine Hypothese scheitert.
+- Welche Stelle suchte eine Person erneut auf, um eine knappe Reaktion zuzuordnen? Konnte sie belegen, warum sich ihre erste Lesart verändert hat?
 
 **Beraten**
 
@@ -151,6 +172,7 @@ In der zweiten Fremdsprache sind auch basale Prozesse wie Worterkennung und Laut
 - War mein authentischer Text für diese Gruppe zugänglich? Hätte eine adaptierte Fassung mehr Lesezeit und weniger Erklärzeit gebracht?
 - Lesen meine Lernenden genug, um vom Lesen zu profitieren? Wie viel zusammenhängenden Lesestoff jenseits zerstückelter Lehrwerkstexte lesen sie im Schuljahr, und wo konnten sie wählen, was sie lesen?
 - Nutze ich bei einem digitalen Text seine Merkmale wie Multimodalität, Links und Aktualität gezielt, oder wäre der Text auf Papier für mein Lernziel wirksamer?
+- Welche Leistung erfasse ich, wenn ich Zitate, Zeitstempel und Antworten schon in die richtige Reihenfolge gebracht habe?
 
 ## Bezüge
 
@@ -175,7 +197,7 @@ In der zweiten Fremdsprache sind auch basale Prozesse wie Worterkennung und Laut
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, B1 Hör- und Hör-Sehverstehen, B4 Schreiben, B5 Sprachmittlung, C1 Wortschatzarbeit, C3 Aussprache und Intonation, D2 Literatur, E1 Differenzierung und Inklusion, E7 Anfangsunterricht, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation
+A3 Mehrsprachigkeitsdidaktik, B1 Hör- und Hör-Sehverstehen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C3 Aussprache und Intonation, D2 Literatur, E1 Differenzierung und Inklusion, E7 Anfangsunterricht, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation
 
 ## Bibliografie
 

@@ -16,7 +16,7 @@ Digitale Medien sind Werkzeug und Gegenstand zugleich: Lernen mit Medien und Ler
 - **Begriffe:** numérique éducatif, enseignement-apprentissage des langues médiatisé par les technologies, TICE, ALAO, outils numériques, compétence numérique, littératie numérique, littératie actionnelle critique, formation hybride en langues, capsule vidéo, vidéo explicative, baladodiffusion, balado (frz.); computer-assisted language learning (CALL), technology-enhanced language learning (TELL), mobile-assisted language learning (MALL), digital task-based language teaching (digital TBLT), digital literacies, multimodality, blended learning, explainer video, TPACK, SAMR, ICAP (engl.)
 - **Abgrenzung:** Künstliche Intelligenz siehe G2, Film und Bildmedien siehe D3, Nachrichten und Desinformation siehe G4, Projekte mit digitalen Produkten siehe E10. Ein Erklärvideo (*capsule vidéo*) erklärt einen begrenzten Zusammenhang; ein authentischer Nachrichtenclip leistet das nicht automatisch. Auswahl und Gestaltung von Erklärvideos und den Flipped Classroom behandelt G3. Eine einzelne Schüleraufnahme ist ein *message vocal*, noch kein Podcast; Podcasts (in Québec *balados*) erscheinen als Serie.
 - **Tags:** #Planung #Unterrichtsbesuch #Beratung #TMK #kontrovers
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026, zwei Berichte)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026, zwei Berichte) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 | Modell | Kernidee | Nutzen und Grenze |
 | --- | --- | --- |
@@ -84,6 +84,10 @@ Digitale Medien sind Werkzeug und Gegenstand zugleich: Lernen mit Medien und Ler
 | Etherpad oder Nextcloud-Dokument der Schule | Gemeinsam in Echtzeit schreiben, Überarbeitung über den Versionsverlauf sichtbar machen | Beiträge Einzelner kenntlich machen; gleichzeitiges Schreiben braucht klare Rollen. |
 | Digipad (La Digitale) oder schulische Pinnwand | Quellen, Entwürfe und Rückmeldungen bündeln | Eine Sammlung einzelner Beiträge ist noch keine Zusammenarbeit. |
 | eTwinning, TwinSpace | Längerfristige Arbeit mit einer Partnerklasse | Braucht Terminabsprachen, Rollen und Rückmeldeaufträge; keine spontane Stundenlösung. |
+
+**Den Wechsel des Kanals zum Lerngegenstand machen**
+
+Zwei Schülergruppen erhalten denselben Konflikt. Eine Person hat einer Bildveröffentlichung zuerst zugestimmt und zieht ihre Zustimmung privat zurück. Die Gruppe soll die Veröffentlichung vorerst stoppen, die Absprache klären und der Redaktion mitteilen, was sie jetzt tun soll. Welcher Schritt erfordert eine direkte Nachricht und welche Information braucht die ganze Gruppe? Die Lernenden wählen zwischen einem kurzen Gespräch, einer Gruppennachricht und einem Kommentar am Entwurf. Nach dem Wechsel prüfen sie, ob die Zuständigkeit klar geblieben ist. Mit fiktiven Rollen ohne reale Fotos arbeiten (siehe B6 und D1).
 
 ## Best Practice Französisch
 
@@ -201,7 +205,7 @@ Digitale Medien sind Werkzeug und Gegenstand zugleich: Lernen mit Medien und Ler
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E5 Lehrwerk und Materialauswahl, E10 Projektunterricht und Lernen durch Lehren, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, G3 Erklärvideos und Flipped Classroom, G4 Nachrichten und Desinformation, H1 Unterrichtsplanung
+A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E5 Lehrwerk und Materialauswahl, E10 Projektunterricht und Lernen durch Lehren, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, G3 Erklärvideos und Flipped Classroom, G4 Nachrichten und Desinformation, H1 Unterrichtsplanung
 
 ## Bibliografie
 

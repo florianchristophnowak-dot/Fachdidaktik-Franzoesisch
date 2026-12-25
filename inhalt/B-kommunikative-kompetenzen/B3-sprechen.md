@@ -2,14 +2,14 @@
 
 ## Auf einen Blick
 
-Sprechen umfasst mündliche Produktion (zusammenhängend erzählen, beschreiben, präsentieren, Stellung nehmen) und mündliche Interaktion (an Gesprächen teilnehmen, nachfragen, reagieren, aushandeln, reparieren). Dabei greifen inhaltliche Planung, Wortwahl und Satzbau, Aussprache und Prosodie und die Kontrolle der eigenen Äußerung unter Echtzeitdruck ineinander. Interaktion ist eine eigene Kompetenz und nicht die Summe zweier Monologe; selbst ein Vortrag ist nach den KMK-Standards von 2023 interaktiv, weil er Reaktionen des Publikums vorwegnimmt und aufgreift. Mündliche Kommunikation findet heute von Angesicht zu Angesicht und im digitalen Raum statt.
+Sprechen umfasst mündliche Produktion (zusammenhängend erzählen, beschreiben, präsentieren, Stellung nehmen) und mündliche Interaktion (an Gesprächen teilnehmen, nachfragen, reagieren, aushandeln, reparieren). Dabei greifen inhaltliche Planung, Wortwahl und Satzbau, Aussprache und Prosodie und die Kontrolle der eigenen Äußerung ineinander. Im Livegespräch geschieht vieles gleichzeitig. Bei einer Aufnahme kann man planen, neu ansetzen und die Wirkung prüfen. Interaktion ist eine eigene Kompetenz und nicht die Summe zweier Monologe; selbst ein Vortrag ist nach den KMK-Standards von 2023 interaktiv, weil er Reaktionen des Publikums vorwegnimmt und aufgreift. Mündliche Kommunikation findet heute von Angesicht zu Angesicht und im digitalen Raum statt.
 
 In der zweiten Fremdsprache ist die Sprechzeit pro Person knapp und die Lücke zwischen Mitteilungsabsicht und Repertoire groß; Aussprachehürden wie Nasalvokale, liaison und der Abstand zwischen Schrift und Laut können Scham verstärken. Gute Sprechförderung schafft deshalb viele echte Gelegenheiten, stützt mit Gerüsten, die wieder abgebaut werden, und senkt die Hemmschwelle.
 
-- **Begriffe:** production orale en continu, monologue suivi, interaction orale, prise de parole, tour de parole, négociation du sens, étayage, aisance, correction, rétroaction corrective orale, anxiété langagière (frz.); spoken production, spoken interaction, interactional competence, fluency, accuracy, complexity, scaffolding, formulaic sequences, oral corrective feedback, willingness to communicate, speaking anxiety (engl.)
+- **Begriffe:** production orale en continu, monologue suivi, interaction orale, interaction à plusieurs, message vocal, prise de parole, tour de parole, négociation du sens, étayage, aisance, correction, rétroaction corrective orale, anxiété langagière (frz.); spoken production, spoken interaction, interactional competence, fluency, accuracy, complexity, scaffolding, formulaic sequences, oral corrective feedback, willingness to communicate, speaking anxiety (engl.)
 - **Abgrenzung:** Flüssigkeit (Redefluss, Pausen, Länge zusammenhängender Phasen) und Korrektheit (lexikalisch, grammatisch, phonologisch richtig) sind getrennte Qualitätsdimensionen. Der GeR nennt daneben Spektrum, Interaktion und Kohärenz. Gesprächsstrategien und angemessenes Sprechen siehe C5.
 - **Tags:** #FKK #Unterrichtsbesuch #Prüfung #SekI #SekII #Abitur
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 **Wichtige Unterscheidungen**
 
@@ -17,6 +17,7 @@ In der zweiten Fremdsprache ist die Sprechzeit pro Person knapp und die Lücke z
 | --- | --- |
 | Monologisches Sprechen (*production orale en continu*, *monologue suivi*) | Längerer, strukturierter Beitrag ohne unmittelbaren Sprecherwechsel, etwa Bildbeschreibung, Kurzpräsentation, *exposé* oder Stellungnahme. Erlaubt Vorplanung und eine stärkere Steuerung der Kohärenz. |
 | Dialogisches Sprechen (*interaction orale*) | Gemeinsam hervorgebrachte Kommunikation mit Sprecherwechsel (*tour de parole*), spontanem Aushandeln von Bedeutung (*négociation du sens*), enger Kopplung von Hören und Sprechen und Gesprächsstrategien. |
+| Polylogisches Sprechen ([interaction à plusieurs]{fr}) | Mehrere Beteiligte teilen sich das Wort. Sprecherwechsel, Adressierung, Moderation und die Rückkehr zu unterbrochenen Themen gehören zur Aufgabe. |
 | Gesprochene Sprache und Vorlesen (*français parlé*, *oralité*) | Konzeptionelle Mündlichkeit mit Dislokationen, *on* statt *nous*, Wegfall von *ne* und Diskursmarkern wie *bon*, *alors*, *du coup* ist etwas anderes als bloß mediale Mündlichkeit, also das Vorlesen verschriftlichter Texte. |
 | Gerüste und Redemittel (*étayage*, *expressions figées*; chunks) | Vorübergehende sprachliche, inhaltliche und prozedurale Hilfen, die systematisch abgebaut werden. Redemittel entlasten das Arbeitsgedächtnis und sichern Handlungsfähigkeit unter Zeitdruck. |
 | Komplexität, Korrektheit, Flüssigkeit (*complexité*, *correction*, *aisance*; CAF) | Drei Dimensionen mündlicher Leistung. Flüssigkeit umfasst Sprechtempo, Pausen und Selbstkorrekturen. |
@@ -64,6 +65,14 @@ In der zweiten Fremdsprache ist die Sprechzeit pro Person knapp und die Lücke z
 - **Prüfungsvorbereitung:** Aufgabenformate transparent machen, meist ein impulsgestützter zusammenhängender Kurzvortrag zu Bild, Karikatur, Statistik oder Kurztext und eine Partner- oder Gruppendiskussion mit Verhandlungsziel. Bewertungsraster vorab als Lerninstrument nutzen und an Musterbeispielen erproben (Inhalt und Aufgabenbewältigung, Interaktion, Strategien, Flüssigkeit und Aussprache, Spektrum und Korrektheit). Teilfähigkeiten einzeln üben (Zeitgewinn, Nachfrage, Widerspruch, Reparatur, Perspektivwechsel), erst dann kombinieren. Transparente Kriterien ja, auswendig gelernte Prüfungsskripte nein (siehe F1 und F4).
 - **Strategien für Notfälle:** umschreiben (*C'est un truc qui sert à ...*, *Je cherche le mot ...*), Zeit gewinnen (*C'est une bonne question, laisse-moi réfléchir ...*) und das Gespräch steuern (*Qu'est-ce que tu en penses ?*, *Si je te comprends bien ...*) (siehe C5).
 
+**Monologischer Beitrag, dialogischer Verlauf**
+
+Eine Sprachnachricht kann ein längerer Beitrag an Abwesende und zugleich der nächste Zug im Dialog sein. Für den Aufbau der Aufnahme zählen klare Orientierung, hörbare Gliederung und Verständlichkeit. Für den Gesprächsverlauf zählt auch, auf welche Frage die Person eingeht, worüber sie sich vergewissert und welche Fortsetzung sie ermöglicht. Beide Leistungen gezielt unterscheiden (siehe B6).
+
+**Mit mehreren Personen und Kanälen sprechen**
+
+Wenn im Videogespräch nach einer Verzögerung zwei Personen gleichzeitig beginnen, gehört auch das Zurückgeben des Wortes zur Interaktion. [Pardon, vas-y, je t’écoute.]{fr} Bei einem Tonausfall die Stelle eingrenzen. [Ça a coupé après « samedi ». Tu peux reprendre ?]{fr} Wer moderiert, bezieht auch schriftliche Beiträge in das Mehrpersonengespräch ein. [Inès propose dimanche dans le chat. Inès, tu veux expliquer pourquoi ?]{fr} Anschließend abwarten, ob die angesprochene Person sprechen oder lieber tippen möchte. Zu Verzögerungen in Videotandems vgl. Rusk und Pörn (2019).
+
 ## Best Practice Französisch
 
 **2. Lernjahr, A1+/A2: "On fait quoi samedi ?".** Lernziel ist, Freizeitvorschläge zu machen, anzunehmen oder begründet abzulehnen und einen Kompromiss auszuhandeln. Material ist pro Person eine laminierte Terminkarte für Samstag von 10 bis 20 Uhr mit drei festen Terminen, zwei Vorlieben und einem No-Go (*pas d'argent*, *déteste le sport*), die der Partner nicht sieht, dazu gestufte Redemittelkarten in der Tischmitte (*Proposer : On pourrait ... / Ça te dit de ... ?*, *Refuser poliment : Dommage, je ne peux pas parce que ...*, *Trouver un compromis : Alors, on se retrouve à ... ?*). Ablauf in etwa 35 Minuten:
@@ -99,6 +108,14 @@ In der zweiten Fremdsprache ist die Sprechzeit pro Person knapp und die Lücke z
 - **4./5. Lernjahr, "Une minute pour convaincre":** Altersgemäße Thesen (*Les portables devraient être interdits toute la journée à l'école.*). Notiert werden nur Position, zwei Argumente und ein Beispiel. 60 Sekunden Stellungnahme, der Partner stellt zwei Rückfragen, dann Wechsel. In Runde zwei mit neuem Partner muss ein Satz das Gegenargument aufgreifen: *Je comprends ton argument, mais ...* Ausgewertet werden beobachtete Interaktionsstrategien, nicht die besten Sprecher.
 - **Sek II, "Conseil citoyen":** *Faut-il limiter le surtourisme à Paris ?* Vier Rollen mit je einem kurzen Text, einer Grafik und einem Foto. Acht Minuten Erschließung mit fünf Stichpunkten, je 90 Sekunden Statement, vier bis sechs Minuten Aushandlung eines gemeinsamen Maßnahmenpakets. Beobachtende notieren *rebondir sur une idée*, Nachfragen, Widersprechen mit Begründung und Gespräch voranbringen. Nach kurzem Sprachfeedback wird die Diskussion mit veränderter Vorgabe wiederholt.
 
+**2./3. Lernjahr · Tu vois la porte bleue ?**
+
+Eine Person erklärt vor einem gemeinsamen Lageplan den Weg vom Bus zur Sporthalle. Sie darf zeigen. Eine zweite Person bekommt dieselbe Aufgabe für einen abwesenden Gast, der später an der Haltestelle steht. Sie nimmt die Erklärung auf. [Quand tu descends du bus, traverse la rue. L’entrée du gymnase est à gauche, juste après la pharmacie.]{fr} Der Gast zeichnet den Weg ein und stellt eine nicht abgesprochene Rückfrage. In der zweiten Aufnahme nur die missverständliche Stelle verbessern. Die Gruppe findet heraus, welches Wort eine Zeigegeste ersetzt hat.
+
+**Sek II · Une voix dans le chat**
+
+Vier Personen beraten über die Handynutzung an der Partnerschule. Die vierte schreibt nach der ersten Runde [Et ceux qui ont besoin de leur téléphone pour rentrer ?]{fr} Eine Person moderiert. Beobachten, ob der Einwand aufgegriffen wird, wer ihn präzisiert und ob er die Empfehlung verändert. Nach dem Rollenwechsel einen anderen Einwand einspielen. Der Wortlaut des Beschlusses vor und nach der Rückfrage belegt, was die Gruppe daraus gemacht hat.
+
 ## Stolpersteine
 
 | Stolperstein | Woran man es erkennt | Was dahintersteckt |
@@ -115,6 +132,7 @@ In der zweiten Fremdsprache ist die Sprechzeit pro Person knapp und die Lücke z
 | Präsentation ohne Hörauftrag | Drei Gruppen spielen nacheinander denselben Dialog vor, der Rest der Klasse schaltet ab, flüstert oder arbeitet an eigenen Notizen. | Zuhören hat keinen Zweck; es fehlt ein Beobachtungs- oder Feedbackauftrag. |
 | Teaching to the script | Auswendig gelernte Monologe. Bei spontaner Nachfrage bricht die Leistung ein. | Geübt wird das Prüfungsformat, nicht die Kompetenz. |
 | Übungsraum als Prüfungsraum | Mündliche Beiträge werden ständig wie Miniprüfungen bewertet, etwa mit sichtbaren Plus- und Minuszeichen während kooperativer Phasen. | Üben und Leisten sind nicht getrennt; Sprechangst steigt, Experimentierfreude sinkt (siehe F1). |
+| Aufnahme und Spontaneität werden gleichgesetzt | Eine nach vielen Versuchen bearbeitete Aufnahme gilt als Beleg für spontane Gesprächsfähigkeit. | Erst eine unvorbereitete Anschlussfrage gibt Gelegenheit zum spontanen Umformulieren. |
 
 ## Beobachten und beraten
 
@@ -128,6 +146,7 @@ In der zweiten Fremdsprache ist die Sprechzeit pro Person knapp und die Lücke z
 - **Zuhören und Sicherung:** Hatte das Plenum einen genauen Beobachtungs- oder Hörauftrag? Gab es Feedback nach Kriterien statt eines pauschalen *C'était bien !*?
 - **Flüssigkeit genauer ansehen:** Pausen an Satzgrenzen entsprechen normaler Planung, gehäufte Pausen mitten im Teilsatz zeigen Probleme beim Abruf von Wörtern und Strukturen (Tavakoli, Nakatsuhara & Hunter 2020).
 - **Sprechangst:** Wer kommt nicht zum Sprechen, und warum? Wer spricht nur nach vollständigem Aufschreiben, wer im Paar, aber nicht im Plenum?
+- Wer bringt den Beitrag eines stilleren oder zugeschalteten Mitglieds ins Gespräch zurück? Wer ermöglicht nach einer Unterbrechung die Fortsetzung?
 
 **Beraten**
 
@@ -151,6 +170,7 @@ In der zweiten Fremdsprache ist die Sprechzeit pro Person knapp und die Lücke z
 - Habe ich in dieser Phase Flüssigkeit oder Korrektheit gefördert, und wussten die Lernenden das?
 - Welche Routinen sorgen dafür, dass sich auch stille, ängstliche oder leistungsschwächere Lernende trauen, fehlerhaft Französisch zu sprechen?
 - Spiegelt mein Alltagsunterricht die Formate und Kriterien der mündlichen Prüfung, oder übe ich Sprechen erst kurz vor dem Prüfungstermin?
+- Wie viel von der Verständlichkeit meiner Sprechaufgabe hängt an einem gemeinsamen Blick auf das Material? Was müsste für eine abwesende Person versprachlicht werden?
 
 ## Bezüge
 
@@ -175,7 +195,7 @@ In der zweiten Fremdsprache ist die Sprechzeit pro Person knapp und die Lücke z
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A8 Demokratiebildung und Nachhaltigkeit, B1 Hör- und Hör-Sehverstehen, B5 Sprachmittlung, C3 Aussprache und Intonation, C5 Pragmatik und Gesprächsstrategien, D4 Chansons, Musik und Slam, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, E9 Szenisches Lernen und Theater, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz
+A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A8 Demokratiebildung und Nachhaltigkeit, B1 Hör- und Hör-Sehverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C3 Aussprache und Intonation, C5 Pragmatik und Gesprächsstrategien, D4 Chansons, Musik und Slam, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, E9 Szenisches Lernen und Theater, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz
 
 ## Bibliografie
 
@@ -229,5 +249,7 @@ A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A8 
 - Kultusministerkonferenz (2023). [Bildungsstandards für die erste Fremdsprache (Englisch/Französisch) für den Ersten Schulabschluss und den Mittleren Schulabschluss](https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2023/2023_06_22-Bista-ESA-MSA-ErsteFremdsprache.pdf).
 - Europarat (2020). *Gemeinsamer europäischer Referenzrahmen für Sprachen: lernen, lehren, beurteilen. Begleitband.* Klett.
 - [Thüringer Schulportal](https://www.schulportal-thueringen.de/): Lehrpläne, Schulordnung und Festlegungen zur Abiturprüfung Französisch (aktuelle Fassung dort prüfen).
+- Estade, L. & Le Maire, J. (2018). [Les messages vocaux sur WhatsApp](https://doi.org/10.26034/la.cdclsl.2018.285). Zur Verbindung von gesprochener Mitteilung und zeitversetztem Austausch.
+- Rusk, F. & Pörn, M. (2019). [Delay in L2 interaction in video-mediated environments in the context of virtual tandem language learning](https://doi.org/10.1016/j.linged.2019.02.003). Linguistics and Education, 50, 56–70.
 
 *Hinweis: Eigener Entwurf, ergänzt um zwei Deep-Research-Berichte (Oktober und November 2026). Aus dem zweiten Bericht per Websuche geprüft und übernommen: MacIntyre et al. (1998), Leupold (2007), das Handbuch von Hallet und Königs, Lyster, Saito und Sato (2013), Surkamp (2017), Ravazzolo et al. (2015), Dumais (2016), Lambert, Kormos und Minn (2017), Tavakoli und Hunter (2018), Li und Vuono (2019), Santiago (2019), Bailey (2020), Botes, Dewaele und Greiff (2020), Newton und Nation (2020), Tavakoli, Nakatsuhara und Hunter (2020), das Themenheft der Revue internationale d'éducation de Sèvres (2021), die Beiträge von Mischke (2018) und Bürgel (2023) in Der fremdsprachliche Unterricht Französisch und die Beispielaufgaben zum DELF B2. Angaben in eckigen Klammern und die Hinweise in runden Klammern bei Hallet und Königs und bei Li und Vuono stammen aus dem Bericht und markieren Teilangaben, die schon dort nicht vollständig geprüft werden konnten. Bei Bürgel (2023) wurde die Google-Weiterleitung um die DOI entfernt; die DOI selbst ließ sich nicht bestätigen, denn ihr Präfix 10.5555 verwendet Crossref für Testzwecke, der Beitrag ist über den Verlag nachgewiesen. Die TV5MONDE-Seite mit den genannten Serien, die Handreichung aus Nordrhein-Westfalen und die Adresse der Abitur-Aufgabensammlung des IQB ließen sich nicht bestätigen und tragen den Vermerk "nicht verifiziert". Kennwerte stehen in deutscher Schreibweise, die Pfeile des Berichts sind in Text aufgelöst. Für systematische Überblicksarbeiten zur Aufgabenorientierung, für Studien zur Freude am Fremdsprachenlernen und für erste Studien zu KI-Gesprächspartnern nennt der Bericht keine Einzelnachweise; das ist im Text vermerkt. Der Abschnitt des Berichts zu einem nicht festgelegten Bundesland wurde nicht übernommen, auch nicht seine Beispiele aus anderen Ländern; die Thüringer Angaben stützen sich auf den Lehrplan 2026 in der Erprobungsfassung.*

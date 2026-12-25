@@ -7,7 +7,7 @@ Interkulturelle kommunikative Kompetenz ist die Fähigkeit und Bereitschaft, in 
 - **Begriffe:** compétence interculturelle, compétence de communication interculturelle, compétence plurilingue et pluriculturelle, transculturalité, acteur social, stéréotypes, représentations, décentration, francophonie, incident critique (frz.); intercultural communicative competence, intercultural speaker, critical cultural awareness, intercultural citizenship, symbolic competence, critical interculturality, critical incident, othering (engl.)
 - **Abgrenzung:** Landeskunde liefert Wissen (savoirs). Interkulturelle Kompetenz umfasst zusätzlich Einstellungen, Deutung und Handeln. Kulturelle Aspekte der Sprachmittlung siehe B5, Literatur und Film als Zugänge siehe D2 und D3, Anrede, Höflichkeit und Gesprächsführung siehe C5, Frankophonie und Varietäten siehe D5, Austausch und Begegnung siehe D6, Erinnerungskultur siehe D8, Demokratiebildung und interkulturelle Bürgerschaft siehe A8, Diversität und Repräsentation in Material und Unterricht siehe D9.
 - **Tags:** #IKK #SekI #SekII #Abitur #kontrovers
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 | Konzept | Leitbegriffe | Akzent |
 | --- | --- | --- |
@@ -67,6 +67,10 @@ Interkulturelle kommunikative Kompetenz ist die Fähigkeit und Bereitschaft, in 
 - Transkulturelle Literatur und Filme nutzen: Romane, Kurzgeschichten, *bandes dessinées*, Chansons und Filme frankophoner Autorinnen und Autoren mit transnationalen Biografien, etwa zu Migration, Mehrsprachigkeit und dem *entre-deux*. Innerer Monolog, Perspektivwechsel und das Füllen von Leerstellen fördern den Wechsel zwischen Innen- und Außenperspektive (siehe D2 und D3).
 - Varietäten rezeptiv erschließen: *français québécois*, belgische und schweizerische Lexik, westafrikanisches Französisch und jugendsprachliche Register im Hör- und Hörsehverstehen, ohne sie produktiv zu verlangen (siehe D5).
 - Längere Begegnungsformate: Projekte mit gemeinsamem Produkt, Drittortbegegnungen, bei denen niemand Gäste aufnehmen muss, das Voltaire-Programm und Online-Debatten über eTwinning oder Tele-Tandem mit verpflichtender Reflexion im Lernjournal oder Portfolio (siehe D6).
+
+**Ein knappes Zeichen, mehrere Lesarten**
+
+Eine Austauschpartnerin antwortet auf einen langen Vorschlag mit [OK.]{fr} Ein Gruppenmitglied liest Verärgerung heraus. Die Lernenden nennen zwei weitere mögliche Erklärungen und formulieren eine möglichst offene Rückfrage. [Qu’est-ce qui te conviendrait le mieux ?]{fr} Erst danach wird die Fortsetzung gezeigt. [Désolée, je montais dans le bus. J’aime bien ta deuxième idée !]{fr} Welche Annahme hat sich verändert? Welchen Unterschied würde es machen, die Irritation vor der ganzen Gruppe anzusprechen? Die Übung trennt die beobachtete Form von einer vorschnellen kulturellen Zuschreibung (siehe B6).
 
 ## Best Practice Französisch
 
@@ -144,7 +148,7 @@ Interkulturelle kommunikative Kompetenz ist die Fähigkeit und Bereitschaft, in 
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A8 Demokratiebildung und Nachhaltigkeit, B5 Sprachmittlung, C5 Pragmatik und Gesprächsstrategien, D2 Literatur, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, D8 Erinnerungskultur und deutsch-französische Beziehungen, D9 Diversität und Repräsentation, E5 Lehrwerk und Materialauswahl, G1 Digitale Medien, G2 Künstliche Intelligenz
+A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A8 Demokratiebildung und Nachhaltigkeit, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C5 Pragmatik und Gesprächsstrategien, D2 Literatur, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, D8 Erinnerungskultur und deutsch-französische Beziehungen, D9 Diversität und Repräsentation, E5 Lehrwerk und Materialauswahl, G1 Digitale Medien, G2 Künstliche Intelligenz
 
 ## Bibliografie
 

@@ -18,7 +18,7 @@ Rechtschreibung dient der Verständlichkeit und gehört zur sprachlichen Korrekt
 - **Begriffe:** orthographe lexicale, orthographe grammaticale, plurisystème, phonogramme, morphogramme, logogramme, lettres muettes, accents, cédille, tréma, homophones grammaticaux, accord, donneur et receveur d'accord, accord du participe passé, vigilance orthographique, réflexes orthographiques, dictée, dictée négociée, atelier de négociation graphique, phrase dictée du jour, dictée dialoguée, dictée sans erreur, autodictée, correcteur orthographique, rectifications orthographiques de 1990, nouvelle orthographe, écriture inclusive, point médian (frz.); spelling, orthography, spelling-sound consistency, silent morphology, homophones, agreement, orthographic control, spell checker, grammar checker, dictation, dictogloss, text reconstruction (engl.)
 - **Abgrenzung:** Aussprache und Laut-Schrift-Beziehungen beim Hören und Sprechen siehe C3, die ersten Wochen mit Lautbild und Schriftbild siehe E7, Wortschatz siehe C1, Grammatik einschließlich Kongruenz siehe C2, Schreiben als kommunikative Kompetenz siehe B4, Fehlerkultur und Fehlerprotokoll siehe E2, Lese-Rechtschreib-Schwierigkeiten und Nachteilsausgleich siehe E1, Bewertung siehe F1 und F4, Rechtschreibprüfung und KI siehe G2.
 - **Tags:** #Anfangsunterricht #SekI #SekII #SB #SLK #Planung #Unterrichtsbesuch #Prüfung #Praxiswissen #kontrovers
-- **Stand:** Entwurf Claude mit eigener Recherche (November 2026)
+- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 ## Haltung
 
@@ -70,6 +70,12 @@ Rechtschreibung dient der Verständlichkeit und gehört zur sprachlichen Korrekt
 **Normen im Wandel**
 
 - **Geschlechtergerechte Schreibungen einordnen:** In französischen Schulen ist der Mediopunkt (*les étudiant·es*) seit einem Rundschreiben vom 5. Mai 2021 untersagt; verlangt werden feminisierte Funktionsbezeichnungen und Doppelformen wie *le candidat ou la candidate* (MEN 2021). Der Conseil d'État hat das Rundschreiben 2024 bestätigt (Conseil d'État 2024). In authentischen Texten begegnen Lernende dem Mediopunkt trotzdem; sie sollten ihn verstehen und einordnen können. Eine Thüringer Vorgabe für den Französischunterricht fand sich nicht; die Fachschaft sollte offenlegen, welche Formen sie in Schülertexten akzeptiert. Zur *écriture inclusive* als Gesprächsgegenstand und zu nichtbinären Formen siehe D9.
+
+**Was muss in der Schrift ausdrücklich werden?**
+
+Die Lerngruppe hört die am Satzende unterschiedlich gesprochenen Varianten von [J’en veux plus.]{fr} und vergleicht sie mit einer Chatnachricht ohne Kontext (siehe C3). Die Gruppe soll beide Absichten eindeutig verschriftlichen. Beim Verneinen kann das Ergänzen von [ne]{fr} den Sinn sichern. Für die andere Bedeutung hilft [encore]{fr}.
+
+Auch die umgekehrte Richtung ist ergiebig. [Il arrive.]{fr} und [Ils arrivent.]{fr} unterscheiden sich hörbar durch die Liaison im Plural vor dem Vokal. Bei [Il parle.]{fr} und [Ils parlent.]{fr} fehlt dieser Hinweis. Eine Nachricht soll nun festhalten, ob ein Gast oder mehrere Gäste sprechen. Woran erkennt man die Zahl im Verlauf und in der Schreibung (siehe B6)?
 
 ## Best Practice Französisch
 
@@ -141,7 +147,7 @@ Rechtschreibung dient der Verständlichkeit und gehört zur sprachlichen Korrekt
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, A7 Spracherwerb und Lernersprache, B4 Schreiben, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, D5 Frankophonie und Varietäten, D9 Diversität und Repräsentation, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E7 Anfangsunterricht, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz
+A3 Mehrsprachigkeitsdidaktik, A7 Spracherwerb und Lernersprache, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, D5 Frankophonie und Varietäten, D9 Diversität und Repräsentation, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E7 Anfangsunterricht, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz
 
 ## Bibliografie
 

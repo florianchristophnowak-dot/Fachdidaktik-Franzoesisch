@@ -16,7 +16,7 @@ Austausch und Begegnung machen Französisch zur Sprache echter Beziehungen. Die 
 - **Begriffe:** échange scolaire, échange réciproque, appariement, jumelage, correspondant(e), famille d'accueil, séjour linguistique, rencontre, rencontre en tiers-lieu, animation linguistique, tandem (réciprocité, autonomie), échange virtuel, télécollaboration, mobilité hybride (frz.); virtual exchange, telecollaboration, blended mobility, study abroad, intercultural learning, tandem language learning (engl.)
 - **Abgrenzung:** Interkulturelle Kompetenz als Ziel siehe D1, Frankophonie außerhalb Frankreichs siehe D5, digitale Werkzeuge siehe G1, Werbung für das Fach bei der Sprachenwahl siehe H5, Projektarbeit allgemein siehe E10.
 - **Tags:** #IKK #FKK #SekI #SekII #Fachseminar #Praxiswissen
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 ## Haltung
 
@@ -45,6 +45,7 @@ Austausch und Begegnung machen Französisch zur Sprache echter Beziehungen. Die 
 - **Digital und vor Ort verbinden:** Erasmus+ erlaubt Blended Mobility, also eine Begegnung vor Ort mit digitaler Zusammenarbeit davor, währenddessen und danach, etwa im TwinSpace von eTwinning. Auch wer nicht mitreist, kann online mitarbeiten (PAD).
 - **Begegnung im Klassenzimmer:** FranceMobil bringt französische Lektorinnen und Lektoren kostenlos für eine Animationsstunde von 45 bis 90 Minuten in die Schule, präsent oder online. Der Besuch eignet sich als Einstieg ins Französische oder als Auftakt zu einem Austausch; in der Nachbereitung die positive Erfahrung in konkrete Lernziele überführen, statt sie als einzelnes Erlebnis stehen zu lassen.
 - **Auch Lehrkräfte reisen:** Der PAD vermittelt Hospitationen in Frankreich (ein bis drei Wochen) und Fremdsprachenassistenzen, das DFJW fördert Praktika angehender Lehrkräfte. Im Fachseminar lohnt der Hinweis auf diese Wege.
+- **Den Übergang vom Videotreffen zur Gruppenentscheidung planen.** Eine Hälfte der Partnerklasse kann erst später teilnehmen. Die erste Gruppe hält nach der Videokonferenz auf Französisch fest, was beschlossen und was nur vorgeschlagen wurde. Die zweite prüft eine offene Frage und ergänzt eine Bedingung, die dem ersten Team unbekannt war. Beim nächsten Treffen beginnt die erste Gruppe mit [On a changé notre proposition parce que vous avez signalé que…]{fr} Auf dem gemeinsamen Plan ist erkennbar, welchen Einfluss die zeitversetzte Beteiligung hatte (siehe B6).
 
 ## Best Practice Französisch
 
@@ -131,7 +132,7 @@ Austausch und Begegnung machen Französisch zur Sprache echter Beziehungen. Die 
 
 ## Querverweise
 
-A5 Motivation und Lernerautonomie, A8 Demokratiebildung und Nachhaltigkeit, B3 Sprechen, B5 Sprachmittlung, D1 Inter- und transkulturelle Kompetenz, D5 Frankophonie und Varietäten, D8 Erinnerungskultur und deutsch-französische Beziehungen, E2 Fehlerkultur und Korrektur, E10 Projektunterricht und Lernen durch Lehren, G1 Digitale Medien, H5 Sprachenwahl und Fachprofil
+A5 Motivation und Lernerautonomie, A8 Demokratiebildung und Nachhaltigkeit, B3 Sprechen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, D1 Inter- und transkulturelle Kompetenz, D5 Frankophonie und Varietäten, D8 Erinnerungskultur und deutsch-französische Beziehungen, E2 Fehlerkultur und Korrektur, E10 Projektunterricht und Lernen durch Lehren, G1 Digitale Medien, H5 Sprachenwahl und Fachprofil
 
 ## Bibliografie
 

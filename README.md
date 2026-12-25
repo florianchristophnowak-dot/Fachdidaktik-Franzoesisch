@@ -1,8 +1,10 @@
 # Enzyklopädie Fachdidaktik Französisch
 
-Arbeitsgrundlage der Französisch-Fachleitung für Fachseminare, Unterrichtsbesuche und Beratungsgespräche: 51 Einträge in acht Bereichen, jeder nach derselben Vorlage mit elf Rubriken und mit Querverweisen untereinander.
+Arbeitsgrundlage der Französisch-Fachleitung für Fachseminare, Unterrichtsbesuche und Beratungsgespräche: 52 Einträge in acht Bereichen, jeder nach derselben Vorlage mit elf Rubriken und mit Querverweisen untereinander.
 
 **Website:** https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/ (dort auch die Offline-Fassung zum Herunterladen)
+
+Eine Lernaufgabe mit Gruppenchat, Sprachnachricht und Sprachmittlung sowie einen Beobachtungsbogen für das Fachseminar enthält [B6 Kommunikationskonstellationen im Wandel](inhalt/B-kommunikative-kompetenzen/B6-kommunikationskonstellationen-im-wandel.md).
 
 ## Aufbau
 

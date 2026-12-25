@@ -30,7 +30,7 @@ Im Vorbereitungsdienst ist die schriftliche Planung zugleich Ausbildungs- und Pr
 - **Begriffe:** planification, séquence didactique, séquence pédagogique, unité didactique, séance, scénario de séance, déroulé de séance, fiche de préparation, objectif d'apprentissage, compétence visée, tâche finale, tâche cible, tâche complexe, planification à rebours, conception inversée, alignement pédagogique, progression des apprentissages, progression spiralaire, allègement didactique, productions attendues, critères de réussite, scénario pédagogique (frz.); lesson planning, lesson plan, unit of work, scheme of work, backward design, learning objectives, success criteria, target task, constructive alignment, learning progression, task-based und task-supported teaching (engl.)
 - **Abgrenzung:** Lernaufgaben siehe A2, Projekte siehe E10, Lehrwerksarbeit siehe E5, Beobachtung von Unterricht siehe H2, Nachbesprechung siehe H3.
 - **Tags:** #Planung #Unterrichtsbesuch #Prüfung #Praxiswissen
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 ## Haltung
 
@@ -120,6 +120,10 @@ Schriftliche Planungen für Unterrichtsbesuche knapp halten. Kern sind Ziel, Ler
 
 - **Selbst prüfen:** die eigene Planung an den sechs Anforderungen des CODE-PLAN-Modells prüfen: Inhalt aufbereiten, Aufgaben entwickeln, an die Lernvoraussetzungen anpassen, Ziele klären, die Stunde in die Reihe einbetten, Phasen strukturieren (König et al. 2021). Formale Anforderungen an schriftliche Planungen beim Studienseminar erfragen.
 - **Im Austausch planen lernen:** Planungen vor und nach dem Unterricht gemeinsam besprechen. Planen lernt man im Wechsel von Planen, Unterrichten und Nachdenken, auch über den Vorbereitungsdienst hinaus (Mutton, Hagger & Burn 2011). Zur Selbsteinschätzung eignet sich der Abschnitt Unterrichtsplanung im Europäischen Portfolio für Sprachlehrende in Ausbildung (EPOSA) mit den Bereichen Lernziele identifizieren, Unterrichtsinhalt und Organisation.
+
+**Die Konstellation im Lernziel präzisieren**
+
+Ein Planungsbeispiel für das dritte Lernjahr lautet „Die Lernenden können in einem zeitversetzten Austausch eine geänderte Treffzeit mit einer früheren Verabredung abgleichen und einem später hinzugekommenen Gast mitteilen, wann und wo die Gruppe wartet.“ Die Lehrkraft entscheidet, ob sie das Verstehen, die schriftliche Klärung oder das zusammenhängende Sprechen vertieft. Als Beleg dient entsprechend eine Markierung auf der Uhr, eine klärende Antwort im Verlauf oder eine Aufnahme, mit der sich der Gast orientieren kann. Eine ausgearbeitete Variante mit Rollen und Hilfen steht im Eintrag zu Kommunikationskonstellationen (siehe B6).
 
 ## Best Practice Französisch
 
@@ -276,7 +280,7 @@ Standards und Lehrpläne begründen Zielrichtungen und Anforderungen. Eine besti
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A6 Bilingualer Sachfachunterricht, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B4 Schreiben, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, D3 Film und Bildmedien, D4 Chansons, Musik und Slam, E1 Differenzierung und Inklusion, E3 Feedback und Lernbegleitung, E5 Lehrwerk und Materialauswahl, E10 Projektunterricht und Lernen durch Lehren, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung
+A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A6 Bilingualer Sachfachunterricht, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, D3 Film und Bildmedien, D4 Chansons, Musik und Slam, E1 Differenzierung und Inklusion, E3 Feedback und Lernbegleitung, E5 Lehrwerk und Materialauswahl, E10 Projektunterricht und Lernen durch Lehren, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung
 
 ## Bibliografie
 

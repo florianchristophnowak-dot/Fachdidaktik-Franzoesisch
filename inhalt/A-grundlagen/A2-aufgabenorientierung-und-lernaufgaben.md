@@ -22,7 +22,7 @@ Eine Aufgabe (task, tâche) ist eine Sprachhandlung mit einem außersprachlichen
 - **Begriffe:** tâche, tâche cible, tâche finale, approche par tâches, perspective actionnelle, perspective co-actionnelle, approche socio-interactionnelle (frz.); task-based / task-supported language teaching, focused / unfocused task, input-based task, task repetition, taskifying, focus on form, modular curriculum (engl.)
 - **Varianten:** starkes TBLT (Long: Bedarfsanalyse, Aufgaben als Curriculum) · Willis-Zyklus (pre-task, task cycle, language focus) · TSLT (Aufgaben im lehrwerk- und progressionsgestützten Unterricht) · modulares Curriculum (Ellis: ein Aufgabenmodul neben einem Strukturmodul) · komplexe Kompetenzaufgabe (Hallet) · *perspective co-actionnelle* (Puren: gemeinsames Handeln an einem Projekt). Für die deutsche Schule beschreibt TSLT die Realität meist am besten. Längere Vorhaben mit einem Produkt für ein Publikum siehe E10.
 - **Tags:** #Planung #Unterrichtsbesuch #FKK #empirischGut
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 ## Haltung
 
@@ -68,6 +68,10 @@ Eine Aufgabe (task, tâche) ist eine Sprachhandlung mit einem außersprachlichen
 - Den Sprachfokus auf den Text verlagern: Diskursmarker, Konzession, Register, Nominalisierung und *subjonctif* im Zusammenhang des Zielprodukts.
 - Digitale Wörterbücher, Korpora und KI-Werkzeuge nicht pauschal verbieten, sondern ihren reflektierten Einsatz zum Teil der Aufgabe machen, etwa beim Überarbeiten eigener Entwürfe oder beim Vergleich einer KI-Antwort mit den eigenen Argumenten (siehe G2).
 - Arbeitsaufträge mit Situation, Rolle, Adressat und Produkt. Kleinteilige Steuerung vermeiden. Lern- und Prüfungsaufgaben transparent trennen, aber so verzahnen, dass Lernaufgaben die Text-, Medien- und Diskurskompetenz aufbauen, die Klausuren und Abitur verlangen (siehe F4).
+
+**Die Aufgabe auf echte Abhängigkeit prüfen**
+
+Eine Person wählt aus drei Freizeitangeboten und schreibt eine Empfehlung. Im zweiten Durchgang bekommt nur das Gegenüber eine neue Bedingung, etwa [J’ai déjà vu le film.]{fr} Es entscheidet selbst, wie es reagiert. Welche nächste Äußerung muss sich jetzt ändern? So lässt sich schon beim Entwerfen prüfen, ob der Beitrag des Partners für die Lösung gebraucht wird. Eine Übung am Modell darf der offenen Fortsetzung vorausgehen. Die Unterscheidung ist für den Chat ebenso wichtig wie für das Rollenspiel (siehe B4 und B6).
 
 ## Best Practice Französisch
 
@@ -147,7 +151,7 @@ Eine Aufgabe (task, tâche) ist eine Sprachhandlung mit einem außersprachlichen
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B3 Sprechen, B5 Sprachmittlung, C2 Grammatikvermittlung, D6 Austausch und Begegnung, E1 Differenzierung und Inklusion, E4 Kooperatives Lernen und Unterrichtsgespräch, E5 Lehrwerk und Materialauswahl, E7 Anfangsunterricht, E8 Üben und Wiederholen, E10 Projektunterricht und Lernen durch Lehren, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H1 Unterrichtsplanung
+A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B3 Sprechen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, D6 Austausch und Begegnung, E1 Differenzierung und Inklusion, E4 Kooperatives Lernen und Unterrichtsgespräch, E5 Lehrwerk und Materialauswahl, E7 Anfangsunterricht, E8 Üben und Wiederholen, E10 Projektunterricht und Lernen durch Lehren, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H1 Unterrichtsplanung
 
 ## Bibliografie
 

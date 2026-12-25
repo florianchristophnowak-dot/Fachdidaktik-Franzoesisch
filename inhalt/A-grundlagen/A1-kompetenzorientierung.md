@@ -7,7 +7,7 @@ Kompetenzorientierter Unterricht plant vom Ende her: Was können die Lernenden n
 - **Begriffe:** approche par compétences (APC), perspective actionnelle, perspective co-actionnelle, tâche complexe, tâche finale, acteur social, situation-problème (frz.); competency-based language teaching, action-oriented approach, task-supported language teaching (TSLT), backward design, constructive alignment, washback (engl.)
 - **Abgrenzung:** Aufgaben und Lernaufgaben siehe A2, Spracherwerb und Lernersprache siehe A7, Bewertung siehe F1, Abiturformate siehe F4, Planung von Stunden und Reihen siehe H1
 - **Tags:** #Planung #Unterrichtsbesuch #FKK #kontrovers
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 | Tradition | Leitbegriffe | Akzent |
 | --- | --- | --- |
@@ -59,6 +59,10 @@ Kompetenzorientierter Unterricht plant vom Ende her: Was können die Lernenden n
 - Diagnosebögen und Rückmeldungen im Unterricht klar von der Klausur trennen; transparent machen, wie Inhalt und Sprache gewichtet werden.
 
 **Prüfschema für Entwürfe:** KMK = abschlussbezogene Zielstandards · GeR = Referenzrahmen und Deskriptoren · Thüringer Lehrplan = verbindliche Konkretisierung · Lehrwerk = Angebot, keine Normquelle.
+
+**Die Bedingungen der Handlung mitdenken**
+
+Der Satz „Die Lernenden können eine Verabredung treffen“ lässt zentrale Bedingungen offen. Besprechen sich zwei Personen unmittelbar oder schreiben drei zeitversetzt? Ist ein gemeinsamer Plan sichtbar? Eine beobachtbare Erweiterung lautet „Die Lernenden können in einem Gruppenchat eine inzwischen überholte Verabredung erkennen, den neuen Vorschlag klären und ihn für ein fehlendes Mitglied festhalten.“ Der Plan dieses Mitglieds zeigt, was angekommen ist. Für eine Progression kann bei gleicher sprachlicher Absicht ein weiterer Gesprächsfaden hinzukommen (siehe B6).
 
 ## Best Practice Französisch
 
@@ -139,7 +143,7 @@ Kompetenzorientierter Unterricht plant vom Ende her: Was können die Lernenden n
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A7 Spracherwerb und Lernersprache, A8 Demokratiebildung und Nachhaltigkeit, B3 Sprechen, B5 Sprachmittlung, C2 Grammatikvermittlung, D2 Literatur, D5 Frankophonie und Varietäten, E2 Fehlerkultur und Korrektur, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H1 Unterrichtsplanung
+A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A7 Spracherwerb und Lernersprache, A8 Demokratiebildung und Nachhaltigkeit, B3 Sprechen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, D2 Literatur, D5 Frankophonie und Varietäten, E2 Fehlerkultur und Korrektur, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H1 Unterrichtsplanung
 
 ## Bibliografie
 

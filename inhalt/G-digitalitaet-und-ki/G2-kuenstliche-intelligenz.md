@@ -14,7 +14,7 @@ Generative KI und maschinelle Übersetzung verändern das Fremdsprachenlernen gr
 - **Begriffe:** intelligence artificielle générative (IAG), grand modèle de langage, invite ou requête (prompt), traduction automatique (TA), traduction automatique neuronale (TAN), post-édition, outil d'aide à la rédaction, agent conversationnel, littératie en IA, littératie de la rétroaction (frz.); generative AI, large language model (LLM), prompt, machine translation (MT), neural machine translation (NMT), post-editing, automated writing evaluation (AWE), intelligent tutoring system (ITS), chatbot, AI literacy, prompt literacy, critical digital literacy, feedback literacy (engl.)
 - **Abgrenzung:** Digitale Medien allgemein siehe G1, Erklärvideos siehe G3; KI-Feedback zu Schülertexten siehe B4 und E3, Rechtschreibprüfung siehe C4; Deepfakes und Desinformation siehe G4. Übersetzen ist nicht Sprachmitteln: Sprachmittlung wählt adressaten- und situationsgerecht aus und erklärt, statt Satz für Satz zu übertragen (siehe B5). KI-Kompetenz umfasst Verständnis, begründete Werkzeugwahl, Prüfung von Ergebnissen und den Umgang mit Daten und Grenzen; gutes Prompten ist nur ein Teil davon. Fachdidaktisch werden AI Literacy, Prompt Literacy und Critical Digital Literacy unterschieden (siehe Tabelle).
 - **Tags:** #Planung #Fachseminar #TMK #kontrovers
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Kommunikationskonstellationen ergänzt (Dezember 2026)
 
 | Begriff | Kern |
 | --- | --- |
@@ -76,6 +76,14 @@ Generative KI und maschinelle Übersetzung verändern das Fremdsprachenlernen gr
 | Integrierte KI-Nutzung | verantwortliches Herstellen eines adressatengerechten Produkts | Produkt, ausgewählte Prozessbelege, Quellenprüfung, Erläuterung eigener Entscheidungen |
 
 KI-Detektoren taugen nicht als alleiniger Täuschungsnachweis: Sie stuften Texte nichtmuttersprachlicher Schreibender im Englischen häufig fälschlich als KI-generiert ein (Liang et al. 2023). Bei einem unerwartet guten Text nach Entstehung und Verständnis fragen und mehrere Belege heranziehen.
+
+**Eine KI-Antwort verändert die Zusage**
+
+Die Lernenden prüfen eine für die Übung erfundene Überarbeitung. Aus [Je vais essayer de venir.]{fr} wird [Je viendrai.]{fr} Zwei Adressaten erhalten getrennt je eine Fassung und entscheiden, ob sie für die Person verbindlich einen Platz buchen würden. Erst danach vergleichen die Schreibenden beide Fassungen mit ihrer Absicht. Welche Änderung sollten sie annehmen, abwandeln oder verwerfen? Als eigenständigen Transfer eine neue Anfrage mit unsicherer Teilnahme beantworten. Die begründete Überarbeitung und die selbst formulierte Antwort liefern unterschiedliche Belege (siehe B4 und B6).
+
+**Mit einem automatisierten Gegenüber verhandeln**
+
+Ein simulierter Buchungsassistent bietet auf eine Bitte um Stornierung nur einen Link zum Umbuchen an. Die Lernenden grenzen das Anliegen ein. [Je souhaite annuler ma réservation. Comment demander un remboursement ?]{fr} Wer anschließend an einen Menschen verwiesen wird, entscheidet, welche Angaben dieser bereits kennt und was neu erklärt werden muss. Die Antwortkarte kann eine Mitschülerin vorlesen. Für die Übung genügen erfundene Buchungsdaten.
 
 ## Best Practice Französisch
 
@@ -196,7 +204,7 @@ KI-Detektoren taugen nicht als alleiniger Täuschungsnachweis: Sie stuften Texte
 
 ## Querverweise
 
-B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, C4 Orthografie, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, G1 Digitale Medien, G3 Erklärvideos und Flipped Classroom, G4 Nachrichten und Desinformation
+B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C4 Orthografie, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, G1 Digitale Medien, G3 Erklärvideos und Flipped Classroom, G4 Nachrichten und Desinformation
 
 ## Bibliografie
 
