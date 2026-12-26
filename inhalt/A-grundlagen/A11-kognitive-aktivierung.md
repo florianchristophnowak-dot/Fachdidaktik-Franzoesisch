@@ -8,7 +8,7 @@ Kognitive Aktivierung bezeichnet hier das Potenzial einer Lerngelegenheit, eine 
 
 - **Begriffe:** activation cognitive, engagement cognitif, traitement approfondi (frz.); cognitive activation, cognitive engagement, depth of processing (engl.)
 - **Tags:** #FKK #SB #SekI #SekII #Unterrichtsbesuch #Fachseminar #Beratung
-- **Stand:** Entwurf mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 
 ## Haltung
@@ -58,7 +58,7 @@ Eine fiktive Nachricht lautet [La mairie annonce la fermeture de deux rues le di
 | Trügerischer Einzelindikator | Zusätzliche Beobachtung |
 | --- | --- |
 | Hohe Sprechzeit | Reagiert jemand auf einen neuen Gedanken oder werden bekannte Sätze wiederholt? |
-| Schwieriger Text | Welche Stelle müssen die Lernenden wirklich verknüpfen, um die Aufgabe zu lösen? |
+| Schwieriger Text | Welche zwei Aussagen müssen zusammengeführt werden? Was würde jemand antworten, der nur einen passenden Satz abschreibt? |
 | Viele Methodenwechsel | Wird ein Gedanke beim Wechsel weiterbearbeitet? |
 | Richtige Antwort | Passt sie auch unter einer leicht veränderten Bedingung? |
 | Falsche Antwort | Welche plausible Regel wurde zu weit übertragen? |
@@ -71,6 +71,14 @@ Eine fiktive Nachricht lautet [La mairie annonce la fermeture de deux rues le di
 Im Protokoll zunächst fünf Felder ausfüllen. Den Auftrag festhalten, die erste Lösung notieren, den neuen Impuls wörtlich erfassen, die Folgehandlung beschreiben und eine alternative Erklärung ergänzen. Beispiel für die letzte Spalte. Die Gruppe verbessert [demain]{fr} nach dem Zeigen auf das Datum. Möglicherweise hat sie den Hinweis lediglich kopiert.
 
 Im Beratungsgespräch fragen „Welche Aufgabe könnten dieselben Lernenden morgen lösen, wenn sie den Zusammenhang selbst hergestellt haben?“ Eine neue Nachricht ohne den bisherigen Zeigehinweis anbieten. Wenn eine Person in der beobachteten Phase keinen Beitrag leisten konnte, bleibt ihre Verarbeitung offen.
+
+**Der Unterschied zwischen einer Begründung und einem zweiten Zitat**
+
+An der Tafel stehen [Nora a pris son parapluie. En rentrant, elle était trempée.]{fr} Eine erste Antwort lautet [Il pleuvait.]{fr} Die Klasse sammelt, was zusätzlich gelten müsste, damit beide Sätze zusammenpassen. [Le parapluie était cassé.]{fr} ist eine mögliche Brücke. Sie ist im Text nicht belegt.
+
+Nun kommt eine dritte Spur hinzu. [Elle l’avait prêté à Samir devant le collège.]{fr} Wer eine Erklärung wiederholt, erhält die Frage [Qui avait le parapluie sur le chemin du retour ?]{fr} Wer eine neue anbietet, zeigt, welche Spur den Wechsel ausgelöst hat. Auch die Möglichkeit eines defekten Schirms ist logisch noch offen.
+
+Für die Hospitation den Schülerbeitrag vor und nach der Nachfrage festhalten. Fügt die Lehrkraft selbst die entscheidende Beziehung ein, kann eine korrekte Wiederholung das Denken der Lernenden verdecken. Eine knappe Skizze mit zwei Personen und einem Schirm kann die eigenständige Schlussfolgerung zeigen.
 
 
 ## Reflexionsfragen
@@ -92,6 +100,8 @@ Für die Einbettung in eine Lernaufgabe siehe A2, zur Sicherung durch erneute Be
 Guttke (2023) fand in 29 deutschsprachigen Forschungsarbeiten unterschiedliche Begriffe und überwiegend allgemeine Fragebogenverfahren. Für fachspezifische Wirkungen ist die Befundlage begrenzt. Deshalb sind die fünf Beobachtungsfragen hier Gesprächsanlässe und keine validierte Bewertungsskala.
 
 Guttke und Kollegen (2026) berichten für eine Schülerbefragung im Englischunterricht der vierten Klasse sechs unterscheidbare Dimensionen kommunikativ-kognitiver Aktivierung. Diese Untersuchung präzisiert die Erfassung aus Sicht der Lernenden. Sie liefert keine Grenzwerte für eine Französischlehrprobe in Klasse 9. Für das Seminar lohnt es, eine Schülerauskunft zu einem konkreten Denkproblem mit dem Verlauf derselben Szene zu vergleichen.
+
+**Was Selbsterklärungen leisten können.** Die [Metaanalyse von Bisra und Kollegium (2018)](https://eric.ed.gov/?id=EJ1186664) berichtet über verschiedene Fächer und Lernaufgaben hinweg einen mittleren Vorteil angeregter Selbsterklärungen (Hedges' g = 0,55). Die zusätzliche fremdsprachliche Formulierung ist eine eigene Anforderung. Der Mittelwert gibt weder eine optimale Zahl von Warum-Fragen noch die Wirkung einer bestimmten französischen Formulierung an.
 
 
 ## Querverweise

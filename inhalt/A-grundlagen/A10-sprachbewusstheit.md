@@ -8,13 +8,13 @@ Sprachbewusstheit umfasst die Aufmerksamkeit für Formen, Bedeutungen, Varietät
 
 - **Begriffe:** conscience linguistique, réflexion métalinguistique, éveil aux langues (frz.); language awareness, metalinguistic awareness (engl.)
 - **Tags:** #SB #SLK #IKK #FKK #SekI #SekII #Fachseminar #Unterrichtsbesuch
-- **Stand:** Entwurf mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 
 ## Haltung
 
 1. **An einer Verständigungsfrage beginnen.** Wenn ein Beitrag zwei Deutungen zulässt, hat der Vergleich von Formen einen erkennbaren Zweck.
-2. **Sprachliche Vielfalt als Material nutzen.** Unterschiede zwischen Sprachen, Regionen und Registern liefern Hypothesen. Niemand muss für eine Herkunftssprache oder eine ganze Gruppe sprechen.
+2. **Sprachliche Vielfalt als Material nutzen.** Ein Vorkommen zeigt, was in dieser Situation gesagt wurde. Um eine Erklärung zu prüfen, braucht die Klasse einen Gegenfall. Niemand muss für eine Herkunftssprache oder eine ganze Gruppe sprechen.
 3. **Eine Vermutung mit einem Gegenbeispiel belasten.** Ein einzelnes Satzpaar kann eine Regel nahelegen, die in einem anderen Kontext versagt.
 4. **Die Wirkung erneut erproben.** Nach der Erklärung folgt eine andere Situation mit einem neuen Adressaten. Erst dort wird die sprachliche Entscheidung wieder gebraucht.
 
@@ -38,6 +38,14 @@ Sprachbewusstheit umfasst die Aufmerksamkeit für Formen, Bedeutungen, Varietät
 - [Comment le dirais-tu à quelqu’un qui n’a pas lu le premier message ?]{fr}
 
 Lehrkräfte können die Frage anfangs durch zwei vorgespielte Reaktionen ersetzen. Eine korrekte grammatische Benennung ist nur dann ein eigenes Kriterium, wenn sie ausdrücklich Lernziel war.
+
+**„Im Chat fällt das ne weg“ als prüfbare Behauptung**
+
+Für vier konstruierte Belege zunächst den Kommunikationsweg abdecken. [Je sais pas.]{fr} steht in der Transkription eines Gesprächs unter Freunden. [Je ne sais pas encore.]{fr} steht im Familienchat. [On a pas reçu la réponse.]{fr} sagt jemand spontan im Interview. [Nous n’avons pas reçu votre réponse.]{fr} steht in einer vorbereiteten Mail.
+
+Nach Aufdecken der Kontexte den Satz „Im Chat fehlt immer das *ne*“ anhand des Gegenfalls prüfen. Dann die schwierigere Frage stellen. Welche Unterschiede könnten ebenso gut am Verhältnis der Beteiligten, an der Vorbereitung oder am Ausdruck [je sais pas]{fr} liegen? Vier erfundene Beispiele liefern keine Häufigkeiten.
+
+Für eine kleine Untersuchung zwei gleich lange Ausschnitte derselben Person vergleichen. Als Nenner alle vergleichbaren Verneinungen mit finitem Verb und [pas]{fr} zählen. [Pas maintenant.]{fr} separat erfassen. Hier fehlt das Verb und damit eine vergleichbare Einsetzstelle für [ne]{fr}.
 
 
 ## Best Practice Französisch
@@ -93,6 +101,8 @@ Die KMK behandelt Sprachbewusstheit in den Bildungsstandards zur ersten Fremdspr
 Der Referenzrahmen CARAP unterscheidet beim Umgang mit mehreren Sprachen unter anderem Beobachten und Analysieren, Identifizieren und Vergleichen (S 1 bis S 3). Diese Beschreibungen geben Hinweise auf mögliche Aufgaben. Sie schreiben keine Abfolge nach Schuljahren vor.
 
 Swain und Lapkin (1998) untersuchten Gesprächsepisoden von zwei Jugendlichen in einer kanadischen Französisch-Immersionsklasse bei einer arbeitsteiligen Aufgabe. Im gemeinsamen Formulieren wurden sprachliche Probleme zum Gegenstand des Gesprächs. Die Fallanalyse begründet, warum man sich im Unterricht eine solche Episode genauer ansehen kann. Die Übertragbarkeit auf ganze Klassen im deutschen Französischunterricht bleibt begrenzt.
+
+**Variation innerhalb einer Person.** [Dewaele und Regan (2002)](https://www.cambridge.org/core/journals/journal-of-french-language-studies/article/abs/maitriser-la-norme-sociolinguistique-en-interlangue-francaise-le-cas-de-lomission-variable-de-ne/75DB02745E5A3AA1F9C1C6BFB0581802) untersuchten 27 fortgeschrittene niederländischsprachige Französischlernende in formellen und informellen Interviews. Die Analyse verbindet die Verwendung von *ne* mit Erfahrungs- und Situationsmerkmalen. Die Daten stammen aus Gesprächen. Ob Jugendliche in einem Gruppenchat dieselben Varianten wählen, ist eine neue Frage für ein eigenes Korpus.
 
 
 ## Querverweise

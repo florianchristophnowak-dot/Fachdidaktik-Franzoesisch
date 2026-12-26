@@ -15,11 +15,11 @@ Aufgeklärte Einsprachigkeit (Butzkamm 1973), in manchen Lehrplänen funktionale
 - **Begriffe:** emploi de la langue cible, recours à la langue première, langue maternelle, alternance codique, translangage, langue de la classe, discours de l'enseignant, phrases utiles (frz.); target-language use, L1 use, principled use of the L1, code-switching, (pedagogical) translanguaging, teacher talk, classroom language (engl.)
 - **Abgrenzung:** Wie alle Sprachen der Lernenden systematisch für das Französischlernen genutzt werden, siehe A3; geplanter Sprachwechsel im bilingualen Sachfachunterricht siehe A6.
 - **Tags:** #Unterrichtsbesuch #Beratung #Anfangsunterricht #SekII #kontrovers
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
-1. Französisch ist Regelsprache, nicht Dogma. Für eine zweite Fremdsprache mit wenig Kontakt außerhalb der Schule ist der Unterricht der wichtigste Ort für Input, und die Lehrkraft ist das wichtigste sprachliche Vorbild. Ein kategorisches Deutsch-Verbot lässt sich empirisch aber nicht begründen.
+1. **Französisch als gemeinsame Arbeitssprache sichern.** Den Anteil der Lehrkraft und die Handlungsmöglichkeiten der Lernenden getrennt betrachten. Eine vollständig französische Erklärung kann alle Entscheidungen vorwegnehmen. Ein kurzer Sprachvergleich kann eine längere eigenständige Aushandlung ermöglichen.
 2. Die Erstsprache ist Fundament, kein Störfaktor. Über sie haben Lernende Begriffe und Weltwissen längst erworben; das lässt sich für die Bedeutungssicherung nutzen, statt es auszusperren (Butzkamm & Caldwell 2009). Ein striktes Verbot kann komplexe Aufgaben zusätzlich erschweren.
 3. Ein Wechsel in eine andere Sprache braucht einen erkennbaren Mehrwert und klare Grenzen: schnelle Bedeutungssicherung, anspruchsvolle Sprachreflexion, Sprachvergleich, emotional oder organisatorisch heikle Situationen. Danach geht es hörbar auf Französisch weiter.
 4. Qualitätskriterium ist die Funktion, nicht der Anteil. 90 Prozent Französisch nützen wenig, wenn fast nur die Lehrkraft spricht.
@@ -100,6 +100,15 @@ Eine Schülerin fragt im Planungsgespräch „Wie sagt man absagen?“ Die Lehrk
 - **Schülersprache:** Ihr eigenes Französisch war gut verständlich, in der Gruppenarbeit wechselten die Lernenden aber schnell ins Deutsche. Welche Redemittel oder verbindlichen Anlässe hätten ihnen geholfen, im Französischen zu bleiben?
 - **Krisenmomente:** Bei Unruhe sind Sie ins Deutsche gewechselt und dort geblieben. Welche zwei, drei französischen Routinen helfen Ihnen künftig, und wie setzen Sie nach einer bewusst deutschen Klärung einen klaren Neustart?
 
+**Eine Minute vor und nach dem Sprachwechsel protokollieren**
+
+Eine Gruppe soll einen Treffpunkt wählen. Auf [Il reste deux places.]{fr} schlägt sie einen Bus für vier Personen vor. Bevor die Lehrkraft übersetzt, prüft sie mit vier Figuren und zwei freien Sitzen, woran die Entscheidung hängt. [Montrez-moi qui peut monter. Et les autres ?]{fr} Wer zwei Figuren zurücklässt, hat die Begrenzung wahrscheinlich erfasst. Jetzt fehlt eher ein sprachliches Mittel zum Widerspruch.
+
+Steigen wieder alle ein, kann eine knappe Brücke helfen. „Es sind noch zwei Plätze frei.“ Die Figuren verschwinden. [Dans le prochain bus, il reste cinq places. Lequel on prend ?]{fr} Jetzt muss die Gruppe selbst entscheiden und erklären.
+
+Für die Nachbesprechung drei Äußerungen wörtlich festhalten. Was löste den Wechsel aus? Wer lieferte die Lösung? Welchen neuen Fall haben die Lernenden anschließend auf Französisch bewältigt? Eine Übersetzung, nach der die Lehrkraft auch die Entscheidung trifft, lässt die Wirkung der Hilfe offen.
+
+
 ## Reflexionsfragen
 
 - In welchen Phasen war Französisch heute Kommunikationsmittel und nicht nur Lerngegenstand?
@@ -131,6 +140,9 @@ Eine Schülerin fragt im Planungsgespräch „Wie sagt man absagen?“ Die Lehrk
 - **Offen:** Es gibt keinen belegten "optimalen Prozentsatz" und kaum Längsschnittstudien zu Französisch als zweiter Fremdsprache in Deutschland. Befunde aus dem Englischunterricht oder aus Universitätskursen lassen sich nicht einfach übertragen. Wenig erforscht ist auch, wie Lernende ihre Sprachwahl in Partner- und Gruppenarbeit selbst steuern lernen und wie mehrsprachig gestützte Lernprozesse zu weitgehend einsprachigen Prüfungen passen.
 
 **Wie der Zeitanteil zu lesen ist.** Der Mittelwert einer ganzen Klasse für Schülerrede ist kein Wert für die Sprechzeit einer einzelnen Person. Auch ist eine Videobeobachtung kein experimenteller Beleg dafür, dass ein bestimmter Umfang von Sprachwechseln mehr Beteiligung verursacht. Für die Beratung ist die zeitliche Folge interessant. Hat eine kurze Verständnishilfe eine längere eigenständige Äußerung ermöglicht oder übernimmt danach wieder die Lehrkraft?
+
+**Was wurde beim Sprachwechsel gemessen?** [Tian und Macaro (2012)](https://journals.sagepub.com/doi/10.1177/1362168812436909) verglichen bei chinesischen Studierenden englische und sprachwechselnde Worterklärungen während einer Höraufgabe mit beiläufigem Wortkontakt. Gezielte Wortarbeit half beim Wortlernen. Für den Sprachwechsel gab es Hinweise auf einen zusätzlichen Vorteil. Die Untersuchung prüfte weder Gesprächsinitiative noch langfristige Unterrichtsroutinen. Eine ideale Quote für Deutsch lässt sich daraus nicht ableiten.
+
 
 ## Querverweise
 

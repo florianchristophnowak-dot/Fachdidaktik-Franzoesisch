@@ -8,7 +8,7 @@ Sprachlernkompetenz umfasst das Planen, Steuern und Auswerten des eigenen Sprach
 
 - **Begriffe:** apprendre à apprendre, stratégies d’apprentissage, autorégulation (frz.); learning to learn, self-regulation, metacognition (engl.)
 - **Tags:** #SLK #FKK #Anfangsunterricht #SekI #SekII #Unterrichtsbesuch #Fachseminar
-- **Stand:** Entwurf mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 
 ## Haltung
@@ -38,6 +38,14 @@ Sprachlernkompetenz umfasst das Planen, Steuern und Auswerten des eigenen Sprach
 
 Für den Einstieg genügt es, auf die Problemstelle zu zeigen und eine Hilfekarte zu wählen. Eine ausführliche Reflexion auf Französisch kann das Urteil über den Strategiegebrauch verzerren. Bei Bedarf die Begründung auf Deutsch zulassen.
 
+**Hörprotokoll mit einer widerlegbaren Vorhersage**
+
+Im zweiten Lernjahr hören alle eine Nachricht. [Pour samedi, on avait prévu le cinéma. Finalement, on se retrouve au parc. S’il pleut, on ira chez moi.]{fr} Vor dem Austausch notiert jede Person Zielort bei Sonne, Sicherheit und ein gehörtes Signal. Anschließend vergleichen zwei Lernende nur ihre Belege, ohne sich auf eine Lösung einigen zu müssen.
+
+Die nächste Hörabsicht hängt von der ersten Spur ab. Wer drei Orte nennt, markiert alten Plan, geltenden Plan und Bedingung auf einer Zeit- und Entscheidungslinie. Wer nur [cinéma]{fr} erkannt hat, sucht zunächst, wo die Stimme den nächsten Sinnabschnitt beginnt. Wer bereits sicher ist, sucht gezielt nach einer Stelle, die der eigenen Deutung widersprechen könnte.
+
+Im nächsten Hörtext wird die Planänderung anders markiert. [On laisse tomber la piscine.]{fr} Die Lehrkraft beobachtet, wer von sich aus revidiert. Eine unveränderte richtige Lösung kann mit besserer Begründung ebenfalls einen Fortschritt zeigen.
+
 
 ## Best Practice Französisch
 
@@ -58,7 +66,7 @@ Jede Person schreibt eine erste Überschrift, markiert ihr unsicherstes Wort und
 
 | Beobachtung | Mögliche Fehlinterpretation | Nächster Schritt |
 | --- | --- | --- |
-| Das Heft enthält viele Strategien. | Die Person kann sie situationsgerecht auswählen. | Bei einer neuen Hürde zwei Wege anbieten und die Wahl beobachten. |
+| Das Heft enthält viele Strategien. | Die Person erkennt, wann ein Vorgehen versagt. | Eine zunächst plausible Lösung durch eine zweite Information infrage stellen. Festhalten, ob und warum die Person ihr Vorgehen ändert. |
 | Die Gruppe nutzt keine Hilfekarte. | Sie ist besonders selbstständig. | Fragen, wann sie Hilfe gebraucht hätte und wie sie die Lösung geprüft hat. |
 | Ein Schüler benennt die Strategie auf Deutsch. | Ihm fehlt die Kompetenz. | Seine Entscheidung am Ergebnis und die französische Formulierung getrennt betrachten. |
 | Die zweite Bearbeitung gelingt. | Das Verfahren ist dauerhaft verfügbar. | Eine neue Aufgabe mit ähnlicher Hürde später ohne Erinnerung geben. |
@@ -92,6 +100,8 @@ Die KMK führt Sprachlernkompetenz in den Standards für die erste Fremdsprache 
 Plonsky (2011) bündelt 61 Primärstudien zur Strategievermittlung. Der mittlere Effekt von d = 0,49 variiert unter anderem mit Kontext, Dauer sowie Zahl und Art der Strategien. Daraus lässt sich keine für jede Klasse geeignete Strategieliste ableiten.
 
 Graham und Macaro (2008) untersuchten in England mit 68 Französischlernenden ein Training von Hörstrategien. Die Ergebnisse im Vergleich mit einer Kontrollgruppe weisen auf Fortschritte beim Hörverstehen und beim Vertrauen in das eigene Hören hin. Für das Seminar beide Aspekte getrennt erfragen. Eine sicherere Selbsteinschätzung und eine richtig zugeordnete Zeit sind verschiedene Befunde. Die Beispiele oben sind eigene Übertragungen.
+
+**Was leistete die Anleitung?** Bei [Vandergrift und Tafaghodtari (2010)](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1467-9922.2009.00559.x#page=1) hörten 106 Französischlernende in sechs Kursgruppen dieselben Texte gleich oft. Nach Berücksichtigung der Ausgangsunterschiede schnitt die prozessorientiert angeleitete Gruppe am Ende besser ab. Verglichen wurde ein ganzes Verfahren über ein Semester. Der Beitrag einer einzelnen Vorhersagefrage oder eines Protokollbogens bleibt offen.
 
 
 ## Querverweise

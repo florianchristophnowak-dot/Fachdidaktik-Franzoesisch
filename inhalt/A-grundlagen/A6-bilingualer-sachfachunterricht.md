@@ -18,7 +18,7 @@ Für das Fachseminar Französisch zählt das Thema dreifach. Der Französischunt
 - **Begriffe:** enseignement bilingue, enseignement d'une matière intégré à une langue étrangère (EMILE), discipline non linguistique (DNL), section européenne, section binationale, AbiBac, langue de scolarisation, alternance des langues, macro-alternance, méso-alternance, micro-alternance, étayage, immersion (frz.); content and language integrated learning (CLIL), content-based instruction, immersion, 4Cs framework, language triptych, cognitive discourse functions, scaffolding, translanguaging, pluriliteracies (engl.)
 - **Abgrenzung:** Einsprachigkeit und Sprachwahl im Französischunterricht siehe A4, Mehrsprachigkeitsdidaktik und Translanguaging siehe A3, Erwerbstheorien und Befunde aus der Immersion siehe A7, Sprachmittlung siehe B5, Wortschatzarbeit siehe C1, Geschichte und deutsch-französische Beziehungen als Thema siehe D8, Zertifikate und CertiLingua siehe F3, Oberstufe und Abitur siehe F4. Bilingualer Unterricht in Kita und Grundschule und die Zweiwegimmersion an Europaschulen sind nicht Gegenstand des Eintrags.
 - **Tags:** #SekI #SekII #Abitur #Planung #Unterrichtsbesuch #FKK #IKK #kontrovers
-- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -73,12 +73,21 @@ Wer die Daten richtig verknüpft, sprachlich aber bei [il fait chaud]{fr} stehen
 
 **Bilinguales Modul ohne Zug, Klassenstufe 10: "Climats de la francophonie".** Drei Stunden, gemeinsam mit Geografie geplant. Die Lernenden lesen Klimadiagramme (*diagrammes ombrothermiques*) von Montréal, Dakar und Erfurt, beschreiben Temperatur und Niederschlag (*les précipitations*, *la saison sèche*, *la saison des pluies*) und vergleichen (*Il fait plus chaud à Dakar qu'à Montréal, mais…*). Ergebnis ist ein kurzer Klimabericht als Vortrag oder Video. Das Modul knüpft an das Themenfeld Natur und Umwelt mit Jahreszeiten und Wetter an (Abschnitt 3.5.1, Französisch als zweite Fremdsprache) und übt, was der GeR-Begleitband als Erklären von Daten beschreibt (siehe Bezüge).
 
+**Geographie · Kann die Klasse eine Karte kritisch auswerten?**
+
+Eine didaktische Modellkarte zeigt in zwei Gemeinden je 100 unbesetzte Wohnungen. Eine Tabelle nennt 1 000 bzw. 5 000 Wohnungen insgesamt. Die Redaktion schlägt vor [Les deux communes sont autant touchées par la vacance.]{fr} Als Erstes markieren alle, was auf der Karte tatsächlich gleich ist. Danach wählen sie für einen Vergleich zwischen absoluten Zahlen und Anteilen und beschriften die Legende neu.
+
+Wer 10 % und 2 % korrekt einträgt, aber nur [cent et cent]{fr} sagt, erhält [En nombre …, alors qu’en proportion …]{fr} Wer flüssig von einem gleich großen Problem spricht, braucht eine fachliche Rückfrage. [Dix logements vides sur vingt, est-ce la même situation que dix sur mille ?]{fr}
+
+Im Abschluss getrennt sichern, welche Bezugsgröße gewählt wurde und wie der Kontrast versprachlicht wurde. Auch die Quote allein erklärt die Ursachen des Leerstands nicht.
+
+
 ## Stolpersteine
 
 | Stolperstein | Woran man es erkennt | Was hilft |
 | --- | --- | --- |
 | Sprachkurs statt Sachfach | Die Stunde kreist um Vokabeln und Grammatik; ein fachliches Ziel ist nicht erkennbar oder wird nicht erreicht. | das fachliche Ziel zuerst formulieren, die Sprache aus der fachlichen Aufgabe ableiten |
-| Sachfach ohne Sprachhilfen | Lernende verstehen die Quelle nicht, antworten mit Einzelwörtern oder auf Deutsch; nur wenige Starke beteiligen sich. | Diskursfunktion bestimmen, Redemittel und Wortschatz bereitstellen, Texte stützen |
+| Fachliches Denken bleibt unsichtbar | Die Person nennt Daten auf Französisch, kann aber die Deutung nicht erklären. Ob Begriffe oder Schlussfolgerungen fehlen, ist offen. | Erst eine Beziehung ordnen oder zeigen lassen, dann eine sprachliche Hilfe für genau diese Beziehung anbieten. |
 | Einsprachigkeit um jeden Preis | Komplexe Zusammenhänge werden verkürzt oder bleiben unverstanden; deutsche Fachbegriffe fehlen später. | Phasen mit Deutsch planen, etwa zur Sicherung und zum Begriffsvergleich; Glossar in beiden Sprachen |
 | Ungeplanter Sprachwechsel | Die Lehrkraft wechselt bei jeder Schwierigkeit ins Deutsche; die Lernenden warten darauf. | Wechsel an Phasen binden, ankündigen und danach ins Französische zurückkehren |
 | Überladene Originalquellen | Lange, unbearbeitete Texte; die Lernenden übersetzen Wort für Wort, die Zeit läuft davon. | kürzen, annotieren, Leseauftrag mit klarem Ziel, Bilder und Karten |
@@ -133,6 +142,9 @@ Wer die Daten richtig verknüpft, sprachlich aber bei [il fait chaud]{fr} stehen
 - **Offen:** wie bilingualer Sachfachunterricht mit Französisch an deutschen Schulen auf Sprach- und Fachkompetenz wirkt, wenn man Selektion kontrolliert; was kurze bilinguale Module bewirken; wie sich die verbundene Kompetenz in Fach und Sprache beurteilen lässt. Der Pluriliteracies-Ansatz skizziert dazu Lernfortschritte beim Aufbau und beim Ausdruck von Fachwissen (Meyer et al. 2015).
 
 **Fachlernen im Gruppenvergleich.** Eine [Metaanalyse in System (2025)](https://doi.org/10.1016/j.system.2024.103580) bündelte 21 Studien mit 29 unabhängigen Stichproben und insgesamt 36.905 Schülerinnen und Schülern der Sekundarstufe. Der geschätzte mittlere Unterschied beim fachlichen Lernen lag bei 0,09, das 95-Prozent-Konfidenzintervall reichte von −0,11 bis 0,28. Damit bleibt sowohl ein kleiner Nachteil als auch ein Vorteil mit den Daten vereinbar. Fach und Vergleichbarkeit der Gruppen spielten eine Rolle. Das Ergebnis ist weder ein Gleichwertigkeitsnachweis für jedes Fach noch eine spezifische Schätzung für bilinguales Französisch.
+
+**Unterschiedliche Lernverläufe.** In einer [Längsschnittuntersuchung zu bilingualem Geschichtsunterricht](https://phbl-opus.phlb.de/frontdoor/index/index/docId/67) entwickelten sich englisches Hörverstehen, allgemeine Sprachfähigkeit und historisches Sachwissen unterschiedlich. Ein stärkerer Zuwachs zeigte sich beim Hören, bei den beiden anderen Maßen verlief die Entwicklung vergleichbar. Die Trennung der Zielgrößen ist für ein französisches Geographiemodul aufschlussreich. Die Effektstärke lässt sich nicht übertragen.
+
 
 ## Querverweise
 
