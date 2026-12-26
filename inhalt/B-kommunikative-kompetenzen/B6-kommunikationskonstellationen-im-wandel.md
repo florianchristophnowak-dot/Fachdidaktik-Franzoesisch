@@ -8,7 +8,7 @@ Eine Schülerin schreibt im Gruppenchat [Ça marche !]{fr} Zwei Fragen sind no
 
 - **Begriffe:** situation de communication, interaction écrite, interaction en ligne, échange à plusieurs, message vocal, prise de tour, négociation du sens, médiation (frz.); participation framework, written interaction, online interaction, turn-taking, repair, multimodality, collaborative writing (engl.)
 - **Tags:** #FKK #TMK #IKK #SB #SLK #SekI #SekII #Planung #Unterrichtsbesuch #Fachseminar #Praxiswissen
-- **Stand:** Entwurf und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 **Was sich unabhängig voneinander verändert**
 
@@ -17,7 +17,7 @@ Eine Schülerin schreibt im Gruppenchat [Ça marche !]{fr} Zwei Fragen sind no
 | Beteiligte und Rollen | Wer eröffnet den Austausch, wer antwortet, wer liest still mit? Wer kommt später dazu oder vermittelt? |
 | Zeit und Verlauf | Entsteht die Antwort sofort, beim Tippen zeitlich leicht versetzt oder erst am nächsten Tag? Laufen mehrere Gespräche parallel? |
 | Raum und gemeinsames Wissen | Sehen alle denselben Ort, denselben Bildschirm und dieselbe Vorgeschichte? Worauf zeigt [là-bas]{fr}? |
-| Ausdrucksmittel und Medienwechsel | Was leisten Stimme, Schrift, Bild, Blick, Geste, Satzzeichen oder Reaktionssymbol? Welche Information geht beim Kanalwechsel verloren? |
+| Ausdrucksmittel und Medienwechsel | Welche Handlung beginnt in einem Beitrag und wird in einem anderen Medium abgeschlossen? Welche Angaben müssen für andere auffindbar bleiben? Wer kann im Augenblick hören, lesen, sprechen oder tippen? |
 | Öffentlichkeit | Wer darf eine Äußerung hören oder lesen? Wie verändert eine Weiterleitung ihren Sinn oder ihre Wirkung? |
 | Verfügbarkeit und Planung | Kann ich anhalten, zurückspringen, überarbeiten oder nachfragen? Welche dieser Möglichkeiten brauche ich? |
 | Autorschaft und Hilfen | Wer formuliert, wer kommentiert und wer übernimmt die letzte Fassung? Was tragen die Beteiligten selbst bei, was leisten Untertitel, Übersetzung oder KI? |
@@ -103,6 +103,16 @@ Ein roter Faden für die Reihe ist die Frage [Qu’est-ce qui a changé et qui d
 4. Eine Woche später das Kommunikationsproblem mit anderem Wortschatz wieder aufnehmen. Für jede Probe Datum, Aufgabe, verfügbare Hilfe, belegte Handlung und die nächste offene Frage vermerken. Ein kürzerer, eindeutig adressierter Beitrag kann einen Fortschritt zeigen.
 
 Zur Aufgabenanalyse an sechs veröffentlichten Beispielen siehe E5. Für Stundenbeobachtungen Aufgabe, tatsächlichen Verlauf und bewertete Leistung auseinanderhalten (siehe H2).
+
+**Wer schuldet wem nach dem Medienwechsel noch eine Antwort?**
+
+Eine Austauschgruppe plant den Einlass für ein Schulfest. Im Gruppenchat steht [Qui peut ouvrir la salle à huit heures ?]{fr} Eine private Sprachnachricht an Zoé lautet [Moi, je peux prendre la clé, mais j’arrive à huit heures et demie. J’ai un rendez-vous médical avant.]{fr} Zoé reagiert privat mit einem Daumen. Im Gruppenchat bleibt es still.
+
+Drei Perspektiven rekonstruieren. Die Absenderin weiß, dass Zoé reagiert hat. Zoé kennt Angebot und Einschränkung. Die Gruppe kennt beides noch nicht. Die private Reaktion regelt weder die Öffnung um acht noch die Weitergabe des persönlichen Grundes.
+
+Zoé fragt privat [Je peux dire au groupe que tu arrives à huit heures et demie avec la clé ?]{fr} Nach Zustimmung schreibt sie öffentlich [La clé arrive à huit heures et demie. Pour huit heures, il nous manque encore quelqu’un. Qui a le double ?]{fr} Eine spätere Antwort muss auch klären, wer den zweiten Schlüssel holt.
+
+Als Gegenprobe mit einem neuen, ausdrücklich für alle bestimmten Hörbeitrag ohne privaten Grund arbeiten. Einer Rolle ist nur Text zugänglich. Jetzt fehlt der Gruppe eine auffindbare schriftliche Vereinbarung. Die Lernenden vergleichen, welche Information sie jeweils zusammenfassen, zurückhalten und rückbestätigen müssen.
 
 
 ## Best Practice Französisch
@@ -239,11 +249,16 @@ Ist eine als Lernziel ausgewiesene Handlung für die Lösung entbehrlich, verdie
 
 **Gespräch und Transaktion.** Der [Europarat zur Online-Interaktion](https://www.coe.int/en/web/common-european-framework-reference-languages/online-interaction) trennt Online-Gespräche und Diskussionen von zielorientierten Online-Transaktionen und Kooperation. Im selben Nachrichtenverlauf kann die Anforderung wechseln. Beim Abwägen zweier Angebote zählt, wie die Beteiligten aufeinander eingehen. Bei der anschließenden Buchung müssen sie den Verfahrensstand erkennen, fehlende Angaben ergänzen und prüfen, ob der nächste Schritt gelungen ist. Das ist eine Unterscheidung im Referenzrahmen, keine Aussage über Unterrichtshäufigkeiten.
 
+**Nachrichten und Handlungen zählen verschieden.** Eine [Gesprächsanalyse von WhatsApp-Verläufen mit Text und Audio](https://doi.org/10.1016/j.dcm.2024.100818) untersucht, wie Teilnehmende Anschluss und Wahl der Ausdrucksform organisieren. Eine Handlung kann über mehrere Nachrichten verteilt sein. Für die Didaktik folgt daraus eine andere Beobachtungseinheit. Vom ersten Angebot bis zur geklärten Übernahme lesen und anhören, auch wenn dabei die Beteiligten oder der Kanal wechseln. Das ist eine Auswertungsidee, keine empirisch normierte Skala.
+
+
 ## Querverweise
 
 A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, C5 Pragmatik und Gesprächsstrategien, D1 Inter- und transkulturelle Kompetenz, D2 Literatur, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, E1 Differenzierung und Inklusion, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, G1 Digitale Medien, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H6 Fachseminardidaktik, F6 Schülerleistungen vergleichen und fördern, A11 Kognitive Aktivierung im Französischunterricht
 
 ## Bibliografie
+
+- König (2024). [Transmodal messenger interaction–Analysing the sequentiality of text and audio postings in WhatsApp chats](https://doi.org/10.1016/j.dcm.2024.100818). *Discourse, Context & Media*.
 
 **Grundlagen und Forschung zur Interaktion**
 

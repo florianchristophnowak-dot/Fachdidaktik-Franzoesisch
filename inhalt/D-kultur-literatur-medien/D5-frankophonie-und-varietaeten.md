@@ -6,7 +6,7 @@ Französisch ist eine Weltsprache mit mehreren Zentren. Nach dem Bericht *La lan
 
 | Dimension | Französisch | Beispiele |
 | --- | --- | --- |
-| Region | *variation diatopique* | *septante, nonante* in Belgien und der Schweiz, *huitante* in Teilen der Westschweiz; *courriel, magasiner, fin de semaine* in Québec; *essencerie* (Tankstelle) im Senegal |
+| Region | *variation diatopique* | *septante* und *nonante* sind unter anderem in Belgien und der Schweiz gebräuchlich, *huitante* in Teilen der Westschweiz. Eine regionale Markierung bezeichnet einen Verbreitungsschwerpunkt. Sie identifiziert weder Herkunft noch individuelle Sprachpraxis. |
 | Soziale Gruppe | *variation diastratique* | Jugendsprache und Verlan: *meuf* (femme), *relou* (lourd), *chelou* (louche) |
 | Situation | *variation diaphasique, registres* | *Je ne sais pas.* / *Je sais pas.* / *J'sais pas.*; *voiture* / *bagnole* |
 | Medium | *variation diamésique* | gesprochen *on* statt *nous* und die Intonationsfrage *Tu viens ?*; im Chat *slt, mdr, stp* |
@@ -14,7 +14,7 @@ Französisch ist eine Weltsprache mit mehreren Zentren. Nach dem Bericht *La lan
 - **Begriffe:** francophonie, Francophonie (als Institution, OIF), norme, français standard, français de référence, français parlé, variété, variation diatopique / diastratique / diaphasique / diamésique / diachronique, registre soutenu / courant / familier, belgicisme, helvétisme, québécisme, africanisme, parler jeune, verlan, argot, alternance codique (frz.); pluricentric language, standard language ideology, sociolinguistic competence, stylistic variation, register, code-switching, translanguaging, accent familiarity (engl.)
 - **Abgrenzung:** Frankophonie als Thema und Varietäten als Sprachgebrauch hängen zusammen, sind aber nicht dasselbe. Eine Stunde über Sehenswürdigkeiten in Montréal ist noch keine Arbeit an Varietäten; eine Höraufgabe mit einer Sprecherin aus Montréal kann es sein, wenn die Lernenden dabei Verstehensstrategien aufbauen und Besonderheiten einordnen. Interkulturelles Lernen allgemein siehe D1, Aussprache siehe C3, Rechtschreibnormen siehe C4, Lieder aus der Frankophonie siehe D4, Begegnung und Austausch siehe D6, Korrektur siehe E2, Sprachbiografie und Akzent der Lehrkraft siehe H4, Diversität und Repräsentation siehe D9.
 - **Tags:** #IKK #FKK #SB #SekI #SekII #Abitur
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -44,6 +44,15 @@ Französisch ist eine Weltsprache mit mehreren Zentren. Nach dem Bericht *La lan
 **Wie viel Variation steckt in einer einzigen Stimme?**
 
 Aus einem zugänglichen [Teilkorpus von PFC](https://www.projet-pfc.net/) wählt die Lehrkraft zwei Ausschnitte derselben Person aus unterschiedlichen Gesprächssituationen. Die Klasse sucht verneinte Aussagen, notiert auch die Fälle mit hörbarem [ne]{fr} und kennzeichnet unklare Stellen. Wenn genug vergleichbare Belege vorliegen, folgt ein weiterer Sprecher in ähnlicher Situation. [Dans cet extrait, j’entends…]{fr} ist ein tragfähiger Einstieg in den Befund. Für eine Behauptung über eine Region wären deutlich mehr Personen und vergleichbare Äußerungen nötig. Bei fehlendem Audiozugang lässt sich an Transkripten die Formwahl, jedoch keine tatsächliche Lautrealisierung untersuchen.
+
+**Wessen Standard steht im Wörterbuch?**
+
+Eine Partnerschule aus Québec schreibt [Bonne fin de semaine !]{fr} Die Redaktion des Austauschblogs setzt dafür [Bon week-end !]{fr} ein. Bevor die Klasse „korrigiert“ oder zurückändert, hält sie fest, ob sie eine Originalnachricht zitiert, eine eigene Einladung schreibt oder einen Ausdruck erläutert.
+
+Im Québecer Wörterbuch Usito den Artikel [weekend]{fr} öffnen. Die Klasse trennt Bedeutungsangabe, beobachteten Gebrauch und sprachkritischen Hinweis. Dass ein Ausdruck kommentiert wird, setzt voraus, dass er vorkommt. Die Kennzeichnung sagt nichts darüber, welche Form die einzelne Partnerin wählen wird.
+
+Für den Blog die Originalform beibehalten und bei Bedarf eine kurze Glosse anbieten. Für einen genauen Fahrplan beide Grüße durch Datum und Uhrzeit ergänzen. Damit lösen die Lernenden zwei verschiedene Probleme, die Anerkennung einer gebräuchlichen Variante und die eindeutige Terminangabe.
+
 
 ## Best Practice Französisch
 
@@ -126,11 +135,16 @@ Aus einem zugänglichen [Teilkorpus von PFC](https://www.projet-pfc.net/) wählt
 
 **Aufnahmesituation als Vergleichsgröße.** Das [Erhebungsverfahren des Projekts PFC](https://www.projet-pfc.net/wp-content/uploads/2017/11/2016_PFC_Navarro.pdf#page=15) umfasst unter anderem die Lektüre eines Textes, ein gelenktes und ein freies Gespräch. Dadurch kann man zunächst innerhalb eines Sprecherprofils vergleichen. Wer ausschließlich eine vorgelesene französische Nachricht und ein spontanes Gespräch aus Québec gegenüberstellt, verändert Region, Sprechsituation und Vorbereitung zugleich. Ein einzelner Unterschied lässt sich dann keiner dieser Größen eindeutig zuordnen.
 
+**Lexikografische Evidenz.** [Usito, Eintrag „weekend“](https://usito.usherbrooke.ca/lexies/mots/weekend), dokumentiert den Gebrauch und die Kritik an der Entlehnung im Québecer Kontext. Eine Gebrauchsbeschreibung, ein normativer Kommentar und eine Häufigkeitsmessung haben unterschiedlichen Aussagewert. Wer „In Québec sagt man immer …“ prüfen möchte, braucht zusätzlich vergleichbare Sprachdaten aus unterschiedlichen Situationen.
+
+
 ## Querverweise
 
 B1 Hör- und Hör-Sehverstehen, B6 Kommunikationskonstellationen im Wandel, C3 Aussprache und Intonation, C4 Orthografie, C5 Pragmatik und Gesprächsstrategien, D1 Inter- und transkulturelle Kompetenz, D3 Film und Bildmedien, D4 Chansons, Musik und Slam, D6 Austausch und Begegnung, D9 Diversität und Repräsentation, E2 Fehlerkultur und Korrektur, H4 Professionelle Identität
 
 ## Bibliografie
+
+- Université de Sherbrooke. [Usito, Stichwort „weekend“](https://usito.usherbrooke.ca/lexies/mots/weekend). Bedeutungsangabe und Gebrauchshinweis für Québec.
 
 **Grundlagen**
 

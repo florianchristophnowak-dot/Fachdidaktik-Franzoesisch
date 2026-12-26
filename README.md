@@ -4,6 +4,8 @@ Arbeitsgrundlage der Französisch-Fachleitung für Fachseminare, Unterrichtsbesu
 
 **Website:** https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/ (dort auch die Offline-Fassung zum Herunterladen)
 
+[Alle 58 Unterrichts- und Beratungsfälle der zweiten Durchsicht](inhalt/uebersicht.md#fallverzeichnis) lassen sich von der Übersicht aus direkt in der Enzyklopädie öffnen. Die Quellen und Hinweise zur Übertragbarkeit stehen jeweils unter „Forschungslage“.
+
 ## Einstieg für Unterrichtsbesuch und Fachseminar
 
 - [F5 Thüringen](inhalt/F-leistung-und-bewertung/F5-thueringen-lehrplan-und-pruefungen.md) unterscheidet Sprachenfolge und Bewertungsanlass. Grundlage ist die Lesefassung der ThürSchulO ab August 2025. Die Geltung der Erprobungsfassung des Französischlehrplans für den einzelnen Jahrgang bleibt gesondert zu klären.

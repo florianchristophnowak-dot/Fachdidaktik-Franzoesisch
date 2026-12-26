@@ -8,7 +8,7 @@ Differenzierung heißt, Lernangebote begründet so zu variieren, dass Lernende m
 | --- | --- | --- |
 | Niveau und Komplexität | Mindest- und Erweiterungserwartung (*Je dois ... · Je peux aussi ...*), unterschiedlich komplexe Ausgangstexte | Haben alle Zugang zu anspruchsvollen Denkhandlungen? |
 | Zugang und Material | Bild, Gegenstand, Audio oder Text; Text in zwei Fassungen, Hörtext mit Transkript | Stützt der Zugang die Zielkompetenz? |
-| Unterstützung | Hilfekarten, Wortgeländer, Redemittel, Modelltext, Glossar | Bleibt die eigentliche Lernhandlung bei den Lernenden? |
+| Unterstützung | Layout, Abspielsteuerung, Worterklärung und Modellantwort greifen unterschiedlich weit in die Aufgabe ein. | Welche Entscheidung trifft die Person mit dieser Hilfe noch selbst? Welcher Teil der Leistung wird dadurch zugänglich, welcher bereits vorweggenommen? |
 | Lernweg | erst mündlich planen, dann schreiben; erst gliedern, dann zusammenfassen | Wird besprochen, ob der Weg passt? |
 | Interesse und Wahl | Wahl zwischen vergleichbaren Themen, Situationen oder Rollen | Sind alle Optionen wirklich bearbeitbar? |
 | Sozialform | wechselnde Tandems, zeitweilige Fördergruppen, Einzelvorbereitung vor Kooperation | Sind Eigenanteile und Hilferegeln geklärt? |
@@ -17,7 +17,7 @@ Differenzierung heißt, Lernangebote begründet so zu variieren, dass Lernende m
 - **Begriffe:** différenciation pédagogique, pédagogie différenciée, étayage und désétayage, coups de pouce, tâche ouverte, conception universelle de l'apprentissage (CUA), besoins éducatifs particuliers (BEP), troubles dys, aménagements raisonnables, plan d'accompagnement personnalisé (PAP), école inclusive (frz.); differentiated instruction, within-class differentiation, adaptive teaching, scaffolding und fading, contingency, Universal Design for Learning (UDL), special educational needs, specific learning differences (SpLDs), accommodations und modifications, inclusive education (engl.)
 - **Abgrenzung:** Innere Differenzierung (in der Lerngruppe) und äußere Differenzierung (Kurse, Gruppen, Schulformen). Quantitativ heißt mehr oder weniger, qualitativ heißt anders: anderer Zugang, andere Komplexität, andere Hilfen. Zu trennen sind außerdem zielgleiche Förderung (die Anforderungen bleiben, Hilfen und Wege variieren), Nachteilsausgleich (ändert die Bedingungen des Leistungsnachweises, nicht die Anforderungen), Notenschutz (verändert die Bewertung, etwa durch zeitweisen Verzicht auf die Bewertung der Rechtschreibung) und zieldifferentes Lernen (abweichende Ziele nur auf geklärter rechtlicher Grundlage). Québec unterscheidet ähnlich zwischen *flexibilité pédagogique* für alle, *mesure d'adaptation*, die die Erwartungen nicht verändert, und der Ausnahme *modification des attentes* (MEQ 2021).
 - **Tags:** #Planung #Unterrichtsbesuch #Beratung #SekI #SekII #Prüfung #Praxiswissen
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 | Begriff | Kern |
 | --- | --- |
@@ -117,6 +117,15 @@ Die Nummern verweisen auf die Beispiele und Vergleichsurteile unter „Best Prac
 
 **Sek II, B1+/B2: "Agir en local".** Eine Doppelstunde zur nachhaltigen Stadt. Zum Einstieg stehen zwei Fotos nebeneinander, eine verkehrsberuhigte *rue scolaire* und eine mehrspurige Innenstadtstraße; die Lernenden positionieren sich spontan. Expertengruppen erschließen nach diagnostisch begleiteter Wahl drei Dossiers, abgestuft nach Länge und Wortschatz, etwa zur *ville du quart d'heure* in Paris, zu den *ruelles vertes* in Montréal und einen deutschen Zeitungsartikel zur Mobilitätswende als Sprachmittlungsauftrag: vom zugänglichen Infotext mit Glossar über einen regulären Zeitungsartikel bis zum komplexeren Meinungsartikel. Wer Hilfe beim Strukturieren braucht, zieht *Aide 1* mit Leitfragen zur Textstruktur oder *Aide 2* mit *mots-clés* und Formulierungen für die Zusammenfassung. In Stammgruppen entwickeln die Lernenden auf Französisch ein Konzept mit drei Punkten für die eigene Stadt (*Notre projet pour une ville plus verte*); eine Checkliste macht sichtbar, welchen Beitrag jede Person geleistet hat. Dann schreibt jede Person eine kurze *prise de position* und markiert farbig, welche *connecteurs* sie aus der Hilfekarte übernommen und welche sie frei formuliert hat; das zeigt, welche Hilfen beim nächsten Mal wegfallen können. Zum Schluss klärt der Kurs, welche Hilfen genützt haben. In einer Variante arbeiten Expertengruppen nach Interesse zu Mobilität, Ernährung oder Energie mit Material in zwei Fassungen (zugänglicher Infotext mit Glossar oder authentischer Zeitungsartikel) und gestalten ein Produkt nach Wahl (Flyer, Kurzvideo, Radiobeitrag); in der gemeinsamen Abschlussdiskussion tragen alle Gruppen bei.
 
+**Drei Zugänge zu derselben Durchsage**
+
+Eine Klasse soll herausfinden, welcher Zug trotz einer Sperrung bis ans Ziel fährt. Die selbst eingesprochene Durchsage nennt einen Zugausfall, eine Umleitung und einen Zug ohne Umstieg. Vor der Materialwahl festlegen, ob die Reiseentscheidung über beliebige Quellen oder das Erkennen der Einschränkung im Hörstrom im Mittelpunkt steht.
+
+Eine Person erhält einen kontrastreichen, unmarkierten Fahrplan. Eine zweite steuert Pausen selbst. Eine dritte arbeitet mit vollständigem Transkript. Alle können die Verbindung auswählen und die Entscheidung begründen. Bei der zweiten Person die Unterbrechungen mitdenken, bei der dritten nachfragen, welche Information aus der Schrift kam. Die richtige Auswahl allein unterscheidet die Zugänge nicht.
+
+Im Gespräch mit der Lerngruppe herausfinden, welche Unterstützung nur die Bedienung erleichterte. Diese darf bleiben. Falls ein eigenständiges Hörziel sinnvoll und zugänglich ist, eine gesonderte kleine Hörprobe vereinbaren. Für eine Prüfung sind die individuellen Festlegungen gesondert zu beachten (siehe F5).
+
+
 ## Stolpersteine
 
 | Stolperstein | Woran man es erkennt |
@@ -200,11 +209,16 @@ Die Nummern verweisen auf die Beispiele und Vergleichsurteile unter „Best Prac
 
 **Hilfe und Lernziel.** Ein [Forschungsüberblick zu spezifischen Lernschwierigkeiten im Fremdsprachenlernen](https://www.cambridge.org/core/journals/language-teaching/article/specific-learning-differences-in-learning-teaching-and-assessing-additional-languages/0C9E668335349E90C19D16F6B0F27D69) berichtet von einer Untersuchung mit slowenischen Kindern im Englischunterricht. Bei gleichzeitiger Darbietung von Schrift und Ton erreichten Kinder mit Dyslexie beim Textverstehen das Niveau der Vergleichsgruppe. Der Zugewinn mit Vorlesehilfe war bei schwierigeren Texten ausgeprägter. Damit ist der Nutzen für den Zugang zu Inhalten plausibel. Das eigenständige Dekodieren französischer Schrift muss gesondert beobachtet werden.
 
+**Wo die zusammengefasste Wirkung endet.** Eine [Metaanalyse zu Universal Design for Learning](https://doi.org/10.1016/j.tate.2022.103956) berichtet für fachliche Lernergebnisse einen mittleren standardisierten Unterschied von g = 0,43 gegenüber den jeweiligen Vergleichsbedingungen. Die untersuchten Unterrichtsarrangements bündeln mehrere Veränderungen. Der Wert sagt weder etwas über die Wirkung eines einzelnen Transkripts noch über die Vergleichbarkeit zweier Leistungsnachweise.
+
+
 ## Querverweise
 
 A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C3 Aussprache und Intonation, C4 Orthografie, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H3 Beratung und Nachbesprechung, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern, E11 Klassenführung im Französischunterricht
 
 ## Bibliografie
+
+- King-Sears et al. (2023). [Achievement of learners receiving UDL instruction: A meta-analysis](https://doi.org/10.1016/j.tate.2022.103956). *Teaching and Teacher Education*.
 
 **Grundlagen**
 

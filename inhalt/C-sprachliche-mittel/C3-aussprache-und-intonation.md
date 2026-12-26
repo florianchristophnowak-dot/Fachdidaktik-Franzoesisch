@@ -10,7 +10,7 @@ Für deutschsprachige Lernende, die Französisch meist nach Englisch lernen, sin
 | --- | --- | --- |
 | Nasalvokale (/ɑ̃/, /ɔ̃/, /ɛ̃/, regional /œ̃/) | angehängter Nasalkonsonant [ŋ] (*bon* als *[bɔŋ]* statt [bɔ̃]), Entnasalierung, Verwechslung von *sans* und *son* | Minimalpaare hören und sprechen (*bon / beau*), Nase zuhalten als Kontrolltest |
 | *u* und *ou* | *vu / vous* verwechselt | Lippen runden, Geste |
-| Stumme Endungen | stumme Endkonsonanten mitgesprochen (*petit, les, parlent*), weil die Schrift früh und dominant ist; *ils parlent* gegenüber *en parlant* | erst hören, dann lesen; Schrift-Laut-Regeln ausdrücklich machen |
+| Schrift und Wortgrenze | Der Endkonsonant in *petit* kann vor einem Vokal als Bindungslaut hörbar werden (*un petit ami*). Die Verbendung *-ent* in *ils parlent* bleibt stumm. | Kurze Wortgruppen kontrastieren. Vor einer Korrektur klären, welche Umgebung und welche Wortart vorliegen. |
 | *liaison* | Unsicherheit zwischen obligatorischer (*les amis, ils ont, dans un*), fakultativer und verbotener *liaison* (nach *et*, vor *h aspiré* wie *les héros*, nach Eigennamen); beim Vorlesen falsche Bindungskonsonanten ([d] statt [t] in *grand ami*) | obligatorische *liaisons* als feste Klangeinheiten lernen, Bögen im Text markieren (*les‿amis*) |
 | *enchaînement* | Der deutsche Knacklaut [ʔ] vor vokalischem Wortanfang zerhackt die offenen Silben und den gebundenen Sprachfluss (*il a un ami* statt [i.la.œ̃.na.mi]). | weich verbinden, Bögen zeichnen, im Chor sprechen |
 | Gruppenakzent und Rhythmus | deutsche Erstsilbenbetonung (*ˈtéléphone* statt *téléˈphone*), abgehackte Aussprache Wort für Wort | Wortgruppen rhythmisch sprechen, die letzte Silbe dehnen oder klatschen (*un petit café*) |
@@ -25,7 +25,7 @@ Für deutschsprachige Lernende, die Französisch meist nach Englisch lernen, sin
 - **Begriffe:** prononciation, phonétique corrective, intonation, liaison, enchaînement, graphie-phonie, groupe rythmique, crible phonologique, méthode verbo-tonale (frz.); intelligibility, comprehensibility, accentedness, prosody, functional load, segmentals and suprasegmentals, perception training (engl.)
 - **Abgrenzung:** Aussprache im Hörverstehen siehe B1, beim Sprechen siehe B3, Korrektur siehe E2, Rechtschreibung siehe C4.
 - **Tags:** #FKK #Anfangsunterricht #SekI #SekII #Unterrichtsbesuch #empirischGut
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -78,6 +78,14 @@ Ein Tandem nimmt den Weg vom Bahnhof zum Treffpunkt auf. Zwei andere Personen ze
 **Zwei Uhr oder zwölf Uhr?**
 
 Eine Person nennt [deux heures]{fr} oder [douze heures]{fr} im Satz. Die andere stellt die Uhr und fragt bei Unsicherheit nach. Bei beiden ist zwischen dem ersten Vokal und [heures]{fr} ein stimmhaftes /z/ hörbar. Bei [deux heures]{fr} entsteht es durch die Liaison, bei [douze]{fr} gehört es schon zum Wort. Den Unterschied der Vokale /ø/ und /u/ an wechselnden Beispielen hören, dann selbst verständlich machen. Weitere Sprechabsichten nach Lernjahren siehe C1.
+
+**[Roue]{fr} oder [rue]{fr} – wo beginnt die Verwechslung?**
+
+Zwei Bildkarten für Rad und Straße liegen bereit. Zuerst klären, ob beide Wörter bekannt sind. Dann ohne sichtbares Mundbild in zufälliger Folge kurze Aufnahmen von [roue]{fr} und [rue]{fr} abspielen. Die Lernenden zeigen verdeckt auf ein Bild. Mit einer zweiten Stimme und anschließend mit [tout]{fr} und [tu]{fr} prüfen, ob der Unterschied auch in anderer Umgebung hörbar bleibt.
+
+Wird zuverlässig unterschieden, aber eine Partnerin erkennt die selbst gesprochenen Wörter nicht, lohnt gezielte Artikulationshilfe. Für /y/ von /i/ ausgehen, die Zunge vorn halten und die Lippen runden. Für /u/ die Zunge bei gerundeten Lippen weiter hinten positionieren. Ein Gegenüber ohne Sicht auf die gewählte Karte ordnet neu zu.
+
+Erst jetzt die Schreibungen einblenden. Treten Fehler erst beim Vorlesen auf, gehört die nächste Übung der Zuordnung von *u* und *ou*. Ein geglücktes Nachsprechen allein trennt diese drei Ursachen kaum.
 
 
 ## Best Practice Französisch
@@ -188,11 +196,16 @@ Eine Person nennt [deux heures]{fr} oder [douze heures]{fr} im Satz. Die andere 
 
 **Wie hören Laien Französisch?** In einer [Untersuchung zu französischen Vorleseproben](https://doi.org/10.1075/jslp.00005.lap) beurteilten 40 Personen aus Frankreich die Aufnahmen von zehn englischsprachigen kanadischen Studierenden. Die Urteile über Akzent und Verstehensaufwand hingen hier eng zusammen. Lautabweichungen und Sprechtempo fielen den Hörenden besonders auf. Diese kleine Stichprobe aus einer Vorleseaufgabe liefert keine allgemeine Rangfolge der Ausspracheziele für spontane Gespräche.
 
+**Kontrast und Lautumgebung.** [Levy und Strange (2008)](https://doi.org/10.1016/j.wocn.2007.03.001) ließen US-amerikanische Erwachsene französische Vokale in Kunstwörtern unterscheiden. Mehr Französischerfahrung ging bei mehreren Kontrasten mit besseren Ergebnissen einher, bei /u/ und /y/ zeigte sich dieser Gruppenunterschied nicht. Auch die lautliche Umgebung spielte eine Rolle. Das begründet die Variation der Hörprobe. Deutschsprachige Lernende haben teils andere Vorerfahrungen mit gerundeten Vorderzungenvokalen.
+
+
 ## Querverweise
 
 B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C4 Orthografie, D4 Chansons, Musik und Slam, D5 Frankophonie und Varietäten, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E7 Anfangsunterricht, E9 Szenisches Lernen und Theater, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz
 
 ## Bibliografie
+
+- Levy & Strange (2008). [Perception of French vowels by American English adults with and without French language experience](https://doi.org/10.1016/j.wocn.2007.03.001). *Journal of Phonetics*.
 
 **Grundlagen**
 

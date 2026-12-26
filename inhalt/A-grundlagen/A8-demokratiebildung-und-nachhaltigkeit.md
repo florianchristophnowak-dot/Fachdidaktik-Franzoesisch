@@ -8,7 +8,7 @@ Drei Bezugsrahmen helfen bei der Planung. Byrams Konzept der interkulturellen B�
 
 | Ziel | Beitrag des Französischunterrichts | Beispiel |
 | --- | --- | --- |
-| Urteilen und begründen | Redemittel für Meinung, Begründung, Einwand und Kompromiss | ein *débat réglé* zum Wahlalter in Frankreich und Deutschland |
+| Urteilen und Einfluss nehmen | Interesse benennen, Beleg prüfen, einen Einwand abwägen und den Antrag an eine zuständige Stelle richten | Welche Änderung an der geplanten Austauschfahrt soll die Schülervertretung beantragen? |
 | Perspektiven wechseln | Texte und Stimmen aus Frankreich, Belgien, Québec, West- und Nordafrika | Folgen des Klimawandels im Sahel und in Québec vergleichen |
 | Gemeinsam handeln | Austausch, eTwinning, Projekte mit Partnerklassen | gemeinsame Vorschläge für eine nachhaltigere Schule (siehe D6) |
 | Institutionen verstehen | politisches System, *laïcité*, Mitbestimmung in der Schule, Europäische Union | die *Charte de la laïcité à l'École* lesen und mit Regelungen in Deutschland vergleichen |
@@ -16,7 +16,7 @@ Drei Bezugsrahmen helfen bei der Planung. Byrams Konzept der interkulturellen B�
 - **Begriffe:** éducation à la citoyenneté, citoyenneté interculturelle, compétences pour une culture de la démocratie, enseignement moral et civique (EMC), valeurs de la République, laïcité, droits de l'Homme, engagement, débat réglé, débat argumenté, éducation au développement durable (EDD), objectifs de développement durable (ODD), éco-délégué (frz.); education for democratic citizenship, intercultural citizenship, competences for democratic culture, global citizenship education, education for sustainable development (ESD), sustainable development goals (SDGs), controversial issues, open classroom climate (engl.)
 - **Abgrenzung:** Interkulturelle Kompetenz siehe D1, Erinnerungskultur und deutsch-französische Beziehungen siehe D8, Nachrichten und Desinformation siehe G4, Austausch und Begegnung siehe D6, Gesprächsstrategien und angemessenes Widersprechen siehe C5, Diversität und Repräsentation siehe D9, Kompetenzbegriff und seine Grenzen siehe A1. Demokratiebildung im Französischunterricht ergänzt den Politik- und Geschichtsunterricht, ersetzt ihn aber nicht.
 - **Tags:** #SekI #SekII #Abitur #Planung #IKK #FKK #kontrovers
-- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -64,6 +64,15 @@ Im zweiten Durchgang beginnt jede Erwiderung mit einer fairen Wiedergabe. [Si je
 **Qualifikationsphase, Themenfeld *Valeurs*: "Débat réglé : voter à 16 ans ?".** Doppelstunde und vorbereitende Hausaufgabe. In Deutschland durften bei der Europawahl 2024 erstmals 16-Jährige wählen, in Frankreich liegt das Wahlalter bei 18 Jahren. Die Lernenden lesen je einen französischen und einen deutschen Text mit unterschiedlichen Positionen, bereiten in Gruppen Argumente und Gegenargumente vor und debattieren nach den Regeln des *débat réglé*; zwei Beobachtende notieren, wie Argumente aufgegriffen und entkräftet werden (*Je reprends l'argument de… Certes…, mais…*). Die Positionen werden zugelost. In der Bilanz trennt die Klasse, was sich belegen lässt, von dem, was eine Wertentscheidung ist. Als Hausaufgabe schreiben alle einen Kommentar mit eigener Position.
 
 **Qualifikationsphase, Themenfeld *Les enjeux de la mondialisation*: "Le climat vu d'ailleurs".** Drei Stunden. Expertengruppen untersuchen je eine Region, etwa den Sahel, Québec oder Belgien, mit kurzen Texten und Videos frankophoner Medien zu Folgen des Klimawandels und zu Maßnahmen. In gemischten Gruppen tauschen sie sich aus (siehe E4) und erarbeiten Antworten auf drei Fragen: *Qui est le plus touché ? Qui est responsable ? Que pouvons-nous faire ici ?* Ergebnis ist ein offener Brief an die Partnerschule oder eine Stellungnahme für die Schülervertretung. Bewertet werden Sprache und Begründung, nicht die Position. Der Ablauf deckt die Kernkompetenzen Perspektivenwechsel und Empathie sowie kritische Reflexion und Stellungnahme ab (Becker et al. 2017).
+
+**Wer fehlt bei der Abstimmung über die Austauschfahrt?**
+
+Die Lerngruppe berät über zwei fiktive Verbindungen. Der direkte Bus kostet 68 Euro. Der Zug kostet 94 Euro und erfordert zweimaliges Umsteigen. Ein Post behauptet [Le train est toujours le meilleur choix.]{fr} In Tandems die Behauptung in prüfbare Aussagen und Wertungen zerlegen. Für den Klimavergleich fehlen etwa Strecken und Auslastung. Ob ein höherer Preis vertretbar ist, hängt auch von Interessen und Finanzierung ab.
+
+Jede Gruppe erhält einen anonymen Einwand, etwa [Avec le dernier bus, je ne peux plus rentrer chez moi.]{fr} Niemand legt private Finanzen offen. Die Gruppe überarbeitet ihren Vorschlag und nennt eine Stelle, die etwas ändern kann. [Nous demandons au comité de vérifier … avant de …]{fr}
+
+Zum Schluss die Minderheitenposition in das Protokoll aufnehmen und festlegen, welche Auskunft eine erneute Beratung auslösen würde. Bewertbar sind Beleg, Abwägung und adressatengerechter Antrag. Auch ein begründetes Vertagen kann überzeugen.
+
 
 ## Stolpersteine
 
@@ -123,11 +132,16 @@ Im zweiten Durchgang beginnt jede Erwiderung mit einer fairen Wiedergabe. [Si je
 
 **Was offene Diskussion voraussetzt.** Der [Europarat zur Arbeit mit kontroversen Themen](https://www.coe.int/en/web/campaign-free-to-speak-safe-to-learn/addressing-controversial-issues) betont den Schutz vor Herabsetzung und die Verantwortung der Lehrkraft für die Gesprächsbedingungen. Die ICCS-Befunde betreffen Zusammenhänge auf der Grundlage wahrgenommener Diskussionsgelegenheiten. Ob jemand in der Fremdsprache widersprechen kann, hängt außerdem davon ab, ob sprachliche Mittel, Denkzeit und ein risikoarmer Einstieg zur Verfügung stehen.
 
+**Der dritte Grundsatz.** Die [Dokumentation des Beutelsbacher Konsenses bei der bpb](https://www.bpb.de/lernen/inklusiv-politisch-bilden/505269/der-beutelsbacher-konsens/) verbindet Urteilsbildung mit der Analyse eigener Interessen und möglicher Einflussnahme. Das ist eine didaktische Orientierung. Ein flüssiges Rollenspiel belegt zunächst die sprachliche Darstellung einer zugewiesenen Position. Wo Lernende einen eigenen Prüfauftrag entwickeln oder einen Antrag ändern dürfen, wird ein weiterer Teil dieses Anspruchs beobachtbar.
+
+
 ## Querverweise
 
 A1 Kompetenzorientierung, A4 Einsprachigkeit und Sprachwahl, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, C5 Pragmatik und Gesprächsstrategien, D1 Inter- und transkulturelle Kompetenz, D2 Literatur, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, D8 Erinnerungskultur und deutsch-französische Beziehungen, D9 Diversität und Repräsentation, E4 Kooperatives Lernen und Unterrichtsgespräch, F4 Oberstufe und Abitur, G4 Nachrichten und Desinformation
 
 ## Bibliografie
+
+- Bundeszentrale für politische Bildung (2022). [Der Beutelsbacher Konsens](https://www.bpb.de/lernen/inklusiv-politisch-bilden/505269/der-beutelsbacher-konsens/). Dokumentation und Einordnung der drei Grundsätze.
 
 **Grundlagen**
 

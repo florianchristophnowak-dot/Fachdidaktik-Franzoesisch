@@ -16,12 +16,12 @@ Ohne Üben keine Sprachkompetenz: Wörter, Formen und Wendungen müssen so oft a
 - **Begriffe:** exercice, exercice fermé, exercice semi-ouvert, exercice ouvert, entraînement, répétition, répétition espacée, pratique distribuée, rappel actif, pratique de récupération, pratique entrelacée, pratique bloquée, révision, devoirs, réemploi, automatisation, exercice structural, exercice à trous, fiche de révision (frz.); practice, spaced practice, distributed practice, retrieval practice, testing effect, interleaving, blocked practice, desirable difficulties, automatization, proceduralization, homework, skill acquisition (engl.)
 - **Abgrenzung:** Lernaufgaben siehe A2, Wortschatz siehe C1, Grammatik siehe C2, Feedback siehe E3, Spiele siehe E6, Diagnose siehe F2, Erklärvideos zur Vorbereitung im Flipped Classroom siehe G3.
 - **Tags:** #FKK #SLK #SekI #SekII #Planung #empirischGut
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
 1. Üben ist kein Selbstzweck und kein Strafprogramm. Es dient dem Ziel, Sprache flüssig und richtig zu verwenden. Geschlossene Übungen haben ihren Platz bei der ersten Festigung und in der Diagnose; sie sollen in Situationen münden, in denen die Lernenden selbst entscheiden, was sie sagen und welche Mittel sie dafür brauchen.
-2. Wiederholung gehört in die Planung. Was wochenlang nicht abgerufen wird, ist bald vergessen; Wiederholungsphasen stehen deshalb im Jahresplan, nicht nur vor Klassenarbeiten. Dass eine Übung in der Stunde flüssig läuft, zeigt noch nicht, was nach Wochen verfügbar ist; das klärt erst ein späterer Abruf.
+2. **Vom gewünschten Behaltenszeitpunkt aus planen.** Flüssige Antworten direkt nach dem Modell können auf kurzfristige Verfügbarkeit zurückgehen. Eine spätere Probe vor jeder erneuten Erklärung zeigt, was geblieben ist. Den Abstand an den Erfolg dieser Probe anpassen.
 3. Abrufen schlägt Wiederlesen. Wer sich selbst testet, behält mehr als jemand, der den Stoff noch einmal durchliest (Dunlosky et al. 2013; Rowland 2014). Abrufen hilft, wenn es gelingen kann oder die richtige Lösung gleich folgt; wer nur rät, wiederholt oft die eigenen Fehler (Strong & Boers 2019).
 4. Vom Gebundenen zum Freien: Übungen führen von der Form zur Bedeutung und schließlich in Lernaufgaben, in denen das Geübte frei verwendet wird. Automatisierung zeigt sich nicht an schnellen Lückenantworten, sondern daran, dass eine Form genau, flüssig und passend in neuen Situationen verfügbar ist.
 5. Hausaufgaben wirken über Qualität und Anstrengung, nicht über Dauer. Die Lehrkraft gestaltet sie sinnvoll, machbar und selbstständig lösbar (Niggli, Trautwein & Schnyder 2010).
@@ -45,6 +45,15 @@ Ohne Üben keine Sprachkompetenz: Wörter, Formen und Wendungen müssen so oft a
 **Genauer oder flüssiger mit y?**
 
 Zunächst antwortet das Tandem zu mehreren bekannten Zielen in derselben Zeitform. [Tu vas à la piscine ? Oui, j’y vais.]{fr} Danach wechseln die Zeitangaben auf den Karten. [Hier ? J’y suis allé. Demain ? Je vais y aller.]{fr} In der folgenden Stunde dient ein anderer Stadtplan als Anlass. Für die Auswertung zwei Fragen stellen. Stand [y]{fr} jeweils vor dem passenden Verb? Wo geriet der Satz innerhalb einer Wortgruppe ins Stocken? Bei sicherer Stellung und häufigen Pausen lohnt eine kurze Wiederholungsrunde. Bei flüssigen Fehlplatzierungen hilft der direkte Vergleich zweier Formen.
+
+**Eine Wendung über drei Wochen verfolgen**
+
+Lernziel ist ein spontaner Gegenvorschlag mit [Et si on… ?]{fr} Nach einer ersten Tagesplanung schließen alle das Buch und reagieren auf [Le musée est fermé.]{fr} Am nächsten Unterrichtstag folgt vor der Wiederholung [Il pleut.]{fr} In der folgenden Woche blockiert eine Fahrplanänderung die ursprüngliche Idee. In Woche drei geraten zwei Vorschläge im Gruppenchat in Konflikt.
+
+Für jede Probe getrennt notieren, ob die kommunikative Absicht gelingt und welche Hilfe die Zielform brauchte. [On peut aller au cinéma.]{fr} löst möglicherweise die Situation. Soll zusätzlich [Et si on allait… ?]{fr} verfügbar werden, nach der freien Antwort einen zweiten Ausdruck erbitten.
+
+Bei einer langen Pause kurz anstoßen, das Modell bei Bedarf geben und später in derselben Stunde erneut ohne Vorgabe abrufen. Bei flüssigem Abruf den Abstand erweitern. Ein überraschender Einbruch erst im Gruppenchat kann an den parallelen Gesprächsfäden liegen. Dann noch einmal mündlich prüfen.
+
 
 ## Best Practice Französisch
 
@@ -115,7 +124,6 @@ Zunächst antwortet das Tandem zu mehreren bekannten Zielen in derselben Zeitfor
 ## Forschungslage
 
 - **Verteiltes Lernen:** Eine Synthese von 839 Befunden aus 317 Experimenten zu verbalen Lernaufgaben zeigt, dass Abstand und Behaltensdauer zusammenwirken: Je länger etwas behalten werden soll, desto größer sollte der Abstand zwischen den Lerndurchgängen sein (Cepeda et al. 2006).
-- **Fremdsprache:** Eine Meta-Analyse mit 48 Experimenten und 3.411 Teilnehmenden fand für verteiltes Üben beim Fremdsprachenlernen einen mittleren bis großen Effekt. In späteren Tests wirkten längere Abstände besser; gleichbleibende und wachsende Abstände unterschieden sich nicht (Kim & Webb 2022).
 - **Abstände bei jungen Französischlernenden:** Bei 8- bis 11-jährigen Kindern mit Englisch als Erstsprache machte es für das Lernen französischer Verbendungen kaum einen Unterschied, ob die Übungen 3,5 oder 7 Tage auseinanderlagen. Die Gruppen lernten im Mittel wenig, die Unterschiede zwischen den Kindern waren groß; wichtig waren die Genauigkeit beim Üben und die sprachanalytische Fähigkeit (Kasprowicz, Marsden & Sephton 2019).
 - **Lerntechniken:** Selbsttesten und verteiltes Lernen wurden in einem großen Überblick über zehn Techniken als besonders nützlich bewertet, gemischtes Üben als mäßig nützlich, Markieren und Wiederlesen als wenig nützlich (Dunlosky et al. 2013). Abrufübungen mit freiem Erinnern bringen mehr als Wiedererkennen (Rowland 2014). Beim Lernen fremdsprachiger Vokabeln verbesserte wiederholtes Abrufen das spätere Erinnern deutlich, erneutes Lernen nach einer richtigen Antwort dagegen nicht; die Vorhersagen der Lernenden zu ihrem eigenen Erfolg hingen mit dem tatsächlichen Ergebnis nicht zusammen (Karpicke & Roediger 2008). Raten mit anschließender Lösung brachte beim Lernen englischer Phrasal Verbs schlechte Ergebnisse; etwa 70 Prozent der Fehler wiederholten frühere falsche Antworten (Strong & Boers 2019).
 - **Mischen:** 115 japanische Englischlernende übten fünf Grammatikstrukturen geblockt oder gemischt. Gemischtes Üben führte während des Trainings zu mehr Fehlern, eine Woche später aber zu besseren Ergebnissen; Lernende mit geringerem Vorwissen profitierten besonders (Nakata & Suzuki 2019). Bei Erwachsenen mit Mandarin als Erstsprache und ohne Französischkenntnisse war gemischtes Üben französischer Morphologie und Syntax beim Lernen schwerer, führte im Test aber meist zu besseren Ergebnissen, vor allem direkt danach; wie lange der Vorteil hielt, hing davon ab, wie verlässlich die sprachlichen Hinweise waren (Xiong & Wu 2026).
@@ -126,6 +134,11 @@ Zunächst antwortet das Tandem zu mehreren bekannten Zielen in derselben Zeitfor
 - **Offen:** wie gut sich Befunde aus Laborstudien und dem Englischunterricht auf das Grammatiküben im schulischen Französischunterricht übertragen lassen. Ungeklärt ist auch, welche Abstände für welche französischen Strukturen günstig sind, wie viel Übung eine Struktur braucht, bis sie im spontanen Sprechen verfügbar ist, ob gemischtes Üben bei *passé composé* und *imparfait* langfristig hilft und wie Papier- und App-Karteien im fairen Vergleich abschneiden. Langzeitstudien zu Französisch als zweiter Fremdsprache in Deutschland fehlen.
 
 **Ein französischer Gegenstand, zwei Erfolgskriterien.** Eine [Studie zum Pronomen y](https://doi.org/10.1075/jsls.00047.buh) verglich zwei bestehende Lerngruppen mit 22 und 23 chinesischen Studierenden im ersten Jahr. Sie übten das Pronomen in drei Zeitformen geblockt oder abwechselnd. Die Gruppe mit wechselnden Kontexten verwendete es genauer. In der geblockten Gruppe gab es weniger Pausen innerhalb von Äußerungen. Die kleine Untersuchung spricht dafür, bei der Wahl der Übungsfolge Genauigkeit und Flüssigkeit getrennt zu berücksichtigen.
+
+**Abstand und Prüftermin.** [Kim und Webb](https://doi.org/10.1111/lang.12479) fanden in ihrer Metaanalyse zum Zweitsprachenlernen mit 48 Experimenten und 3.411 Teilnehmenden bei unmittelbaren Tests vergleichbare Ergebnisse für kürzere und längere Abstände. Bei verzögerten Tests waren längere Abstände im Vorteil. Gleichbleibende und wachsende Intervalle unterschieden sich statistisch nicht zuverlässig. Die Beispielwochen sind ein Planungsmodell, keine aus diesen Studien abgeleitete optimale Staffelung.
+
+**Wann darf eine richtige Karte aus dem Stapel?** Im [Wortpaarversuch von Karpicke und Roediger (2008)](https://doi.org/10.1126/science.1152408) hatte erneutes Testen nach der ersten richtigen Antwort einen deutlichen Vorteil für späteres Erinnern. Zusätzliches Betrachten nach dem ersten Erfolg ergab keinen entsprechenden Vorteil. Zwei Karten können also gleich oft erscheinen und dennoch verschieden wirksam bearbeitet werden. Im Lernprotokoll zwischen „Lösung angesehen“ und „vor dem Aufdecken selbst genannt“ unterscheiden.
+
 
 ## Querverweise
 

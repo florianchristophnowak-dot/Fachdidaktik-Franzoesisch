@@ -2,21 +2,21 @@
 
 ## Auf einen Blick
 
-Sprachmittlung heißt, Inhalte situations-, adressaten- und zweckgerecht von einer Sprache in eine andere zu übertragen, mündlich oder schriftlich, für Menschen ohne direkten Zugang zum Ausgangstext (KMK 2023b). Im Französischunterricht geht es meist um Deutsch und Französisch. Sprachmittlung ist keine Übersetzung: Maßstab ist die Angemessenheit für Zweck und Adressat, nicht die Äquivalenz (Skopostheorie nach Reiß & Vermeer 1984; Reimann 2016). Wer mittelt, wählt aus, verdichtet, paraphrasiert, passt Textsorte und Register an und erklärt kulturspezifische Begriffe und unausgesprochene Normen. Grundformen sind Zusammenfassen, Paraphrasieren und informelles Dolmetschen (Reimann).
+Schulische Sprachmittlung macht anderen Informationen aus einer sprachlich schwer zugänglichen Quelle für einen konkreten Zweck verfügbar. Im Französischunterricht geht es häufig um Deutsch und Französisch. Welche Inhalte unverzichtbar sind, welche erklärt werden müssen und was entfallen darf, entscheidet sich am Auftrag. Bei einer Nachricht an eine Gastfamilie kann eine einzige Bedingung wichtiger sein als der längste Abschnitt der Vorlage (KMK 2023b, Reimann 2016).
 
 Der GeR-Begleitband (Europarat 2020) fasst Mediation weiter, als vierten Modus der Kommunikation neben Rezeption, Produktion und Interaktion. Sprachverwendende handeln dort als soziale Akteure, die Bedeutung zugänglich machen oder gemeinsam konstruieren: zwischen Sprachen, innerhalb einer Sprache (etwa von der Fach- in die Alltagssprache) und zwischen Darstellungsformen (etwa von einer Grafik zur mündlichen Erklärung). Der Begleitband unterscheidet Mediation von Texten, von Konzepten und von Kommunikation und beschreibt dazu Mediationsstrategien. Die KMK-Standards 2023 sprechen von "Mediation / Sprachmittlung".
 
 - **Begriffe:** médiation (linguistique, culturelle, cognitive, relationnelle), médiateur/médiatrice, médiation de textes / de concepts / de la communication, stratégies de médiation, acteur social, approche actionnelle, co-construction du sens, interprétation informelle (frz.); mediation, cross-linguistic mediation, cross-cultural mediation, mediating a text / concepts / communication, mediation strategies, social agent, action-oriented approach, translanguaging, plurilanguaging (engl.)
-- **Abgrenzung:** Übersetzen und Dolmetschen zielen auf eine möglichst vollständige und genaue Wiedergabe, Sprachmittlung auf eine für Zweck und Adressat angemessene Auswahl. Mediation im Sinne des GeR-Begleitbands reicht weiter: Sie umfasst auch das Erklären von Konzepten, das Moderieren von Gruppenarbeit und das Vermitteln bei Missverständnissen und Konflikten, auch innerhalb einer Sprache. Beim Sprechen und Schreiben vertreten Lernende eigene Inhalte und Positionen, beim Sprachmitteln geben sie fremde Inhalte für andere weiter (siehe B3, B4).
+- **Abgrenzung:** Beim selektiven Weitergeben bestimmter Informationen bestimmt der Bedarf der Zielperson den Ausschnitt. Bei einer beauftragten Übersetzung kann der vollständige Wortlaut eines ganzen Dokuments relevant sein. Beide Tätigkeiten verlangen Kontextwissen und verantwortliche Entscheidungen. Der GeR ordnet auch das Übersetzen von Texten der Mediation zu. Innerhalb eines Gesprächs können eigene Vorschläge und vermittelte Auskünfte wechseln. Die Herkunft der Aussagen muss erkennbar bleiben (siehe B3, B4).
 - **Tags:** #FKK #IKK #Prüfung #Abitur #SekI #SekII
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 **Wichtige Unterscheidungen**
 
 | Begriff | Bedeutung für den Französischunterricht |
 | --- | --- |
-| Übersetzen und Dolmetschen (*traduction*, *interprétation*) | Möglichst vollständige, form- und sinngetreue Wiedergabe eines Ausgangstextes zwischen zwei Sprachen (Äquivalenz), eng am Original und oft ohne Situation. Wer übersetzt, ist neutraler Kanal; Kulturelles erscheint als Problem von Wortschatz und Pragmatik. Bewertet wird die Äquivalenz. |
-| Sprachmittlung im engeren Sinn (*médiation linguistique*; cross-linguistic mediation) | Sinngemäße Übertragung, ausgewählt nach Adressat und Zweck (Adäquatheit), meist zwischen Deutsch und Französisch, zunehmend unter Einbezug weiterer Sprachen. Erklären, Umschreiben und Kürzen sind erlaubt und nötig, Situation und Rolle sind vorgegeben. Wer mittelt, vermittelt aktiv zwischen Text, Kultur und Adressat und erklärt Realia, Höflichkeitskonventionen und Perspektiven. Bewertet werden Aufgabenerfüllung, Adressatenbezug und Sprache. |
+| Übersetzen und Dolmetschen (*traduction*, *interprétation*) | Sprachübergreifende Tätigkeiten mit eigenen professionellen Anforderungen. Auftrag, Textfunktion und Publikum bestimmen die Gestaltung. Beim Übertragen eines Bescheids können auch Einschränkungen und die genaue Reichweite des Wortlauts unverzichtbar sein. |
+| Selektive schulische Sprachmittlung | Für eine konkrete Entscheidung Informationen auswählen, erläutern und quellentreu wiedergeben. Kürzen kann helfen. Fällt dabei die einzige maßgebliche Ausnahme weg, ist die Aufgabe verfehlt. |
 | Mediation nach dem GeR-Begleitband (*médiation*; mediation) | Soziale und kognitive Brückenfunktion für die gemeinsame Bedeutungskonstruktion (*co-construction du sens*), interlingual, intralingual (Wechsel von Register oder Varietät) und plurilingual (*translanguaging*). Lernende handeln als *acteurs sociaux*: Sie moderieren, erklären, handeln Sinn und Beziehungen aus und gestalten plurikulturelle Räume (Coste & Cavalli 2015). |
 | Mediation von Texten (*médiation de textes*; mediating a text) | Bestimmte Informationen weitergeben, Daten erläutern, Texte verarbeiten, schriftliche Texte übersetzen, Notizen anfertigen, persönlich auf kreative und literarische Texte reagieren. |
 | Mediation von Konzepten (*médiation de concepts*; mediating concepts) | Gemeinsame Wissenskonstruktion in Gruppen ermöglichen: Interaktion moderieren, Gruppenarbeit anleiten, zum Austausch über Konzepte anregen. |
@@ -25,7 +25,7 @@ Der GeR-Begleitband (Europarat 2020) fasst Mediation weiter, als vierten Modus d
 
 ## Haltung
 
-1. Angemessenheit schlägt Äquivalenz. Sprachmittlung ist kein "Übersetzen light" und kein verdeckter Vokabel- oder Grammatiktest. Nach der funktionalen Translationstheorie entscheiden der Zweck (*skopos*) und die Bedürfnisse der Adressatinnen und Adressaten über Auswahl, Aufbau und sprachliche Gestaltung (Reiß & Vermeer 1984; Reimann 2016; Kolb 2016). Wer einen Sachverhalt verständlich umschreibt, handelt kompetenter als jemand, der an einer wörtlichen Entsprechung scheitert.
+1. **Auswahl und Genauigkeit gemeinsam prüfen.** Ein Aufenthalt ist „bis zu drei Monate“ möglich. Wer daraus eine garantierte Dauer von drei Monaten macht, verändert die Aussage auch in einer sehr flüssigen Nachricht. Welche Informationen erhalten bleiben müssen, richtet sich nach Zweck und Adressat (Reiß & Vermeer 1984, Reimann 2016, Kolb 2016).
 2. Sprachmittlung ist eine lebensnahe Sprachhandlung: Lernende helfen jemandem, der eine Sprache nicht versteht. Mehrsprachige Lernende tun das im Alltag oft schon. Die Aufgabe steht und fällt deshalb mit der Situation; ohne Adressat und Zweck wird sie zur verdeckten Übersetzung.
 3. Sprachmitteln heißt auch Kultur mitteln. Sprachliche Ausdrücke tragen kulturspezifische Konzepte, Wertungen und Diskurstraditionen, und Sprachmittlung ist ein besonderes Feld interkulturellen Lernens (Hallet 2008; Rössler 2008; Böing 2023; siehe D1). Lernende vermitteln nicht nur Wörter, sondern Bedeutungen und Hintergründe. Gelungene Mittlung sieht Verstehenshürden voraus, etwa bei Institutionen und Begriffen wie *laïcité*, *baccalauréat* oder duale Ausbildung oder bei Konventionen wie *tutoiement* und *vouvoiement*, und überbrückt sie für das Gegenüber (Schädlich & Ramisch 2013; Marxl et al. 2024).
 4. Lernende handeln als *acteurs sociaux* mit ihrem ganzen Repertoire. Der handlungsorientierte Ansatz (*approche actionnelle*) misst sie nicht an einer muttersprachlichen Norm, sondern sieht sie als soziale Akteure, die Deutsch, Französisch, Englisch, Herkunftssprachen sowie para- und nonverbale Mittel flexibel einsetzen (Piccardo & North 2019; Coste & Cavalli 2015; Melo-Pfeifer & Schröder-Sura 2018). Mehrsprachigkeit ist Ressource: Deutsch und andere Sprachen haben hier einen geplanten, legitimen Platz (siehe A3, A4).
@@ -130,6 +130,14 @@ Die Gruppe hat zwei Plätze für ein Austauschprojekt. A fordert [Les deux qui p
 
 Für die Beratung je eine Äußerung markieren, die einen Begriff geklärt hat, und eine, die einer Person die Beteiligung erleichtert hat. Woran zeigt der nächste Beitrag eine Wirkung? Ein bloßes Zusammenfassen der Standpunkte lässt diese Frage noch offen.
 
+**Eine Vorlage, zwei unterschiedliche richtige Lösungen**
+
+Fiktiver Hinweis der Schule. „Die Teilnahme ist kostenlos. Für die Materialkiste werden zehn Euro Pfand pro Gruppe erhoben. Bitte die Kiste bis Freitag im Sekretariat zurückgeben. Ab Montag wird das Pfand einbehalten.“
+
+Eine Gastschülerin fragt [Il faut payer dix euros chacun ?]{fr} Eine hilfreiche Antwort unterscheidet Kosten, Pfand und Gruppe. [L’activité est gratuite. On laisse dix euros pour tout le groupe et on les récupère si on rend la caisse au plus tard vendredi.]{fr} Wer die Kiste am Freitag betreut, fragt [Où est-ce que je la rapporte et quand ?]{fr} Hier werden Frist und Ort zentral.
+
+Die Rückgabefrist liegt vor dem Wochenende. Was bei einer verspäteten Abgabe am Samstag tatsächlich passiert, bleibt aber ungeregelt. Die Nachfrage [Et si je la rends samedi ?]{fr} verlangt eine kenntlich gemachte Lücke und einen Klärungsvorschlag. Eine erfundene Öffnungszeit wiegt schwerer als eine fehlende Nebeninformation. Beim Vergleich der Lösungen das jeweils begründete Weglassen markieren.
+
 
 ## Stolpersteine
 
@@ -143,7 +151,7 @@ Für die Beratung je eine Äußerung markieren, die einen Begriff geklärt hat, 
 | Testen statt Lehren | Sprachmittlung taucht erst in der Klassenarbeit auf. Oder der Text wird ausgeteilt und die Lernenden legen sofort los; Phasen zur Textauswahl, zur Aktivierung von Strategien wie dem Paraphrasieren und gezielte Hilfen fehlen. | Sprachmittlung gilt als Prüfungsformat und Produkt, nicht als Prozess, der Strategien braucht und angeleitet werden muss. |
 | Überkorrektur beim Dolmetschen | Die Lehrkraft unterbricht Rollenspiele wegen kleiner Grammatikfehler, obwohl die Verständigung gelingt; Nachfragen, Gestik und Umschreiben werden nicht gewürdigt. | Formfixierung; der kommunikative Erfolg ist nicht als vorrangiges Kriterium etabliert. |
 | Nur schriftlich Deutsch → Französisch | Mündliche, interaktive und intralinguale Formen kommen im Unterricht kaum vor. | Einseitige Ausrichtung auf das Format von Klassenarbeit und Abitur. |
-| Bewertung wie bei einer Übersetzung | Rechtschreibung und Grammatik zählen mehr als gelungene Vermittlung; verständliche, zielgenaue Texte bekommen schlechte Noten. Der Erwartungshorizont enthält feste französische Musterübersetzungen statt Informationspunkten, gelungene Paraphrasen gelten als ungenau, kulturmittelnde Erklärungen werden nicht honoriert. | Äquivalenzlogik statt Adäquatheit im Erwartungshorizont. |
+| Eine einzige Musterlösung dominiert | Eine zutreffende Paraphrase wird allein wegen ihres anderen Wortlauts abgewertet. Zugleich bleibt eine inhaltlich folgenreiche Verschiebung der Frist unbemerkt. | Erforderliche Information, zulässige Wiedergaben und kritische Bedeutungsänderung am selben Beispiel klären. |
 | Doppelte Sanktion | Ein fehlendes Fachwort führt zu starkem Abzug sowohl beim Inhalt als auch bei der Sprachrichtigkeit; Textsorten- und Adressatenbezug fließen gar nicht in die Bewertung ein. | Inhaltliche und sprachliche Leistung sind nicht klar getrennt und gewichtet. |
 | Eine Möglichkeit wird zur Zusage | Nach der Weiterleitung von [prise en charge possible]{fr} glaubt eine Gruppe, die Kosten würden sicher übernommen. | Beim Kürzen ist der Grad der Verbindlichkeit verloren gegangen. Eine Rückfrage könnte das Missverständnis sichtbar machen. |
 
@@ -152,7 +160,7 @@ Für die Beratung je eine Äußerung markieren, die einen Begriff geklärt hat, 
 **Beobachten**
 
 - **Aufgabe:** Wussten Lernende, für wen und wozu sie mitteln? Waren Situation, Adressat, Zweck und Textsorte lebensnah, und steuerten sie sichtbar die Auswahl der Informationen?
-- **Abgrenzung zur Übersetzung:** Haben die Lernenden ausgewählt und erklärt oder übersetzt? Lösen sie sich erkennbar von Satz- und Absatzstruktur des Ausgangstextes, bündeln sie Inhalte und paraphrasieren sie?
+- **Genauigkeit bei der Auswahl.** Welche Angabe musste für diesen Adressaten nahezu wörtlich erhalten bleiben? Wo war eine Erklärung hilfreicher? Welche Auslassung würde die nächste Handlung gefährden?
 - **Strategien und Hilfen:** Wurden Umschreibungs- und Erklärstrategien sichtbar geübt? Gab es eine Planungsphase? Standen Redemittel für Rückfragen, Umschreibungen und Gliederung differenziert zur Verfügung, und wurden Strategien ausdrücklich reflektiert?
 - **Kulturelle Dimension:** Wurden kulturspezifische Begriffe oder Konventionen problematisiert und adressatengerecht erläutert? Übernahmen die Lernenden Verantwortung für gelingende Verständigung?
 - **Sprachen als Ressource:** Durften Deutsch und andere Sprachen genutzt werden, und wofür?
@@ -174,7 +182,7 @@ Zur vertraulichen Anfrage mit zwei Adressaten siehe Fall 8 mit Auftrag, drei kon
 
 ## Reflexionsfragen
 
-- Unterscheiden meine Aufgaben und Kriterien klar zwischen Sprachmittlung und Übersetzung? Bewerte ich im Kopf noch nach "möglichst nah am Original" oder nach "möglichst hilfreich und verständlich für das Gegenüber"?
+- Erkennen Lernende am Auftrag, ob eine vollständige Wiedergabe oder eine Auswahl gefragt ist? Würde ich eine wortnahe und eine freie Lösung mit gleicher Funktion gleich sorgfältig prüfen?
 - Besteht meine Aufgabe den Realitätstest: Bräuchte eine reale Person in dieser Situation wirklich eine Sprachmittlung, und wäre der gewählte Zieltext dafür funktional?
 - Was wissen die Adressatinnen und Adressaten meines Szenarios nicht über Deutschland, Frankreich oder die Frankophonie, das beim Mitteln kurz erklärt werden muss?
 - Welche Strategien haben meine Lernenden für fehlende Wörter? Welchen Lernzuwachs beim Auswählen, Paraphrasieren, Nachfragen oder Registerwechsel ermöglicht meine Stunde über das bloße Absolvieren einer Aufgabe hinaus?
@@ -209,6 +217,8 @@ Zur vertraulichen Anfrage mit zwei Adressaten siehe Fall 8 mit Auftrag, drei kon
 **Zwei verschiedene Beobachtungsfragen**
 
 Der [Europarat zur Mediation](https://www.coe.int/en/web/common-european-framework-reference-languages/mediation) unterscheidet beim gemeinsamen Handeln unter anderem die Erarbeitung von Bedeutung und das Ermöglichen der Verständigung. Auch innerhalb des Französischen kann die Gruppe daran arbeiten, was etwa [équitable]{fr} bedeuten soll. Für eine Prüfung, die ausdrücklich das Übertragen bestimmter Textinformationen verlangt, bleibt die jeweilige Aufgabenanforderung maßgeblich. Die beiden Szenarien unter „Best Practice Französisch“ illustrieren einen breiteren Lernbereich.
+
+**Drei Bezugspunkte für die Abgrenzung.** Der [GeR-Begleitband zur Textmediation](https://rm.coe.int/common-european-framework-%20of-reference-for-languages-learning-teaching/168073ff31#page=28) beschreibt alltagsbezogene Tätigkeiten. Der [METLA-Leitfaden zur Aufgabenentwicklung, S. 47](https://www.ecml.at/Portals/1/documents/ECML-resources/METLA-teaching-guide-EN.pdf#page=47) verbindet die Auswahl aus dem Ausgangstext mit der konkreten Aufgabe. Auch die [Übersetzungsleitlinien der Europäischen Kommission](https://translation.ec.europa.eu/languages-and-translation-european-commission/translation-quality_en) beziehen Zweck und Zielpublikum ein. Die verbreitete Gegenüberstellung von „neutralem Kanal“ und „aktivem Mittler“ zeichnet deshalb ein unzutreffendes Bild professioneller Übersetzung.
 
 
 ## Querverweise

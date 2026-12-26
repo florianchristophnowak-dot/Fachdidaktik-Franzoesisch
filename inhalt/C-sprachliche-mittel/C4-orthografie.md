@@ -10,7 +10,7 @@ Rechtschreibung dient der Verständlichkeit und gehört zur sprachlichen Korrekt
 | --- | --- | --- |
 | Laut und Schrift | *o, au, eau*; *in, ain, ein*; *an, en*; *c* und *ç*; stumme Konsonanten in *temps* und *beaucoup* | schreiben, wie man hört (*bocou*), oder deutsche Laut-Buchstaben-Zuordnungen übertragen |
 | Akzente und Sonderzeichen | *é* für [e], *è* und *ê* für [ɛ]; *a* und *à*, *ou* und *où*, *sur* und *sûr*; *ça*, *garçon* | Akzente fehlen, werden nach Gefühl gesetzt oder verwechselt; Cedille vor *e* oder *i* |
-| Stumme grammatische Endungen | Plural *-s* und *-x*, Verbendung *-ent*, Femininum *-e*, Partizipien auf *-é, -i, -u* | Endungen fehlen, weil man sie nicht hört (*ils parle*, *des grand maisons*) |
+| Grammatische Markierungen | *il parle* und *ils parlent* können gleich klingen. Bei *petit / petite* wird dagegen häufig der Konsonant hörbar. | Fehlende Endungen können auf eine unklare Bezugsbeziehung, eine unsichere Wortform oder eine beim Schreiben unterbrochene Kontrolle zurückgehen. |
 | Homophone | *a/à, et/est, son/sont, ces/ses, on/ont*; Verbformen auf *-er, -é, -ez, -ait* | Nur die Grammatik entscheidet; ohne Ersatzprobe wird geraten. |
 | Groß- und Kleinschreibung | Nomen klein; *lundi*, *janvier*; *les Français* für die Einwohner, aber *le français* für die Sprache und *un livre français* | Großschreibung aus dem Deutschen (*le Lundi*, *un Livre*) |
 | Wortbilder aus anderen Sprachen | *adresse, appartement, littérature, développement* | Doppel- oder Einfachkonsonanten aus dem Deutschen oder Englischen (*adress*, *apartement*, *literature*) |
@@ -18,7 +18,7 @@ Rechtschreibung dient der Verständlichkeit und gehört zur sprachlichen Korrekt
 - **Begriffe:** orthographe lexicale, orthographe grammaticale, plurisystème, phonogramme, morphogramme, logogramme, lettres muettes, accents, cédille, tréma, homophones grammaticaux, accord, donneur et receveur d'accord, accord du participe passé, vigilance orthographique, réflexes orthographiques, dictée, dictée négociée, atelier de négociation graphique, phrase dictée du jour, dictée dialoguée, dictée sans erreur, autodictée, correcteur orthographique, rectifications orthographiques de 1990, nouvelle orthographe, écriture inclusive, point médian (frz.); spelling, orthography, spelling-sound consistency, silent morphology, homophones, agreement, orthographic control, spell checker, grammar checker, dictation, dictogloss, text reconstruction (engl.)
 - **Abgrenzung:** Aussprache und Laut-Schrift-Beziehungen beim Hören und Sprechen siehe C3, die ersten Wochen mit Lautbild und Schriftbild siehe E7, Wortschatz siehe C1, Grammatik einschließlich Kongruenz siehe C2, Schreiben als kommunikative Kompetenz siehe B4, Fehlerkultur und Fehlerprotokoll siehe E2, Lese-Rechtschreib-Schwierigkeiten und Nachteilsausgleich siehe E1, Bewertung siehe F1 und F4, Rechtschreibprüfung und KI siehe G2.
 - **Tags:** #Anfangsunterricht #SekI #SekII #SB #SLK #Planung #Unterrichtsbesuch #Prüfung #Praxiswissen #kontrovers
-- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -126,6 +126,15 @@ Zwei mögliche Helfergruppen stehen auf dem Plan. Eine Aufnahme mit [Elle arrive
 - In der Nachbesprechung an einem Schülertext zeigen, welche Fehler wiederkehren und welche Probe gefehlt hat; daraus einen Schwerpunkt für die nächsten Wochen ableiten.
 - **Leitfrage:** Woran haben die Lernenden in dieser Stunde gemerkt, warum ein Wort so geschrieben wird, und was können sie beim nächsten Text selbst prüfen?
 
+**Fehlt die Regel oder geht das Subjekt unterwegs verloren?**
+
+Drei kurze Bildunterschriften zunächst frei ergänzen lassen. [La fille arrive. Les filles arrivent. La fille de mes voisins arrive.]{fr} Dann die Anzahl der Bezugswörter umkehren. [Les filles de mon voisin arrivent.]{fr} Beim Vorlesen sind die beiden Verbendungen kein verlässliches Unterscheidungssignal.
+
+Stimmt die Schreibung nur in den kurzen Sätzen, im längeren Satz den Kern der Subjektgruppe markieren und die Ergänzung vorübergehend abdecken lassen. Hilft das, wird das Wiederfinden des Bezugswortes zur Übung. Wird das Subjekt korrekt angegeben, die Endung aber auch isoliert nicht produziert, helfen kontrastierende Verbformen.
+
+Ein zweiter Blick gilt einem eigenen Bericht. Die Lernenden überprüfen dort nur zwei selbst gewählte Verben und verbinden sie mit ihren Subjekten. Wer erst bei dieser getrennten Durchsicht sicher korrigiert, braucht eine abrufbare Prüfroutine. Die vier Sätze dienen zur Hypothesenbildung, ein einzelner Treffer entscheidet sie nicht.
+
+
 ## Reflexionsfragen
 
 - Wie viel Gewicht hat Rechtschreibung in meinen Noten, und passt das zum Lehrplan?
@@ -156,11 +165,16 @@ Zwei mögliche Helfergruppen stehen auf dem Plan. Eine Aufnahme mit [Elle arrive
 
 **Wenn das nächste Nomen ablenkt.** Der [französische Leitfaden zum Schreiben im cycle 3](https://sites.ac-nancy-metz.fr/ien57metz-nord/IMG/pdf/men-guide-ecriture-cycle-3-130201.pdf#page=50) erläutert Fehler der Kongruenz, bei denen ein benachbartes Nomen die Verbform beeinflusst. Das ist eine mögliche Erklärung für eine falsche Endung, die sich mit gezielt variierten Sätzen prüfen lässt. Der Leitfaden behandelt den Schriftspracherwerb in der Schulsprache Französisch. Über die Häufigkeit solcher Fehler bei Deutschsprachigen gibt er keine Auskunft.
 
+**Warum die benachbarte Mehrzahl stören kann.** [Fayol, Largy und Lemaire (1994)](https://doi.org/10.1080/14640749408401119) untersuchten schriftliche Satzwiedergaben unter unterschiedlicher Zusatzbelastung. Bei konkurrierenden Numerusmerkmalen traten Kongruenzfehler auf. Solche Aufgaben isolieren einen möglichen Mechanismus. Beim freien Schreiben auf Französisch kommen unbekannte Formen und unsichere Satzanalyse hinzu.
+
+
 ## Querverweise
 
 A3 Mehrsprachigkeitsdidaktik, A7 Spracherwerb und Lernersprache, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, D5 Frankophonie und Varietäten, D9 Diversität und Repräsentation, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E7 Anfangsunterricht, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen
 
 ## Bibliografie
+
+- Fayol, Largy & Lemaire (1994). [Cognitive Overload and Orthographic Errors: When Cognitive Overload Enhances Subject–Verb Agreement Errors. A Study in French Written Language](https://doi.org/10.1080/14640749408401119). *The Quarterly Journal of Experimental Psychology Section A*.
 
 **Grundlagen**
 

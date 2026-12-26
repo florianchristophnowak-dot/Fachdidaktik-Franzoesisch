@@ -10,14 +10,14 @@ Im Französischunterricht kommen fachspezifische Fragen hinzu: Wie verständlich
 | --- | --- |
 | Klassenführung | Routinen auf Französisch (*rituels de classe*), visuell gestützte Arbeitsaufträge, zügige Übergänge, wenig Leerlauf, klare Regeln für Partner- und Gruppenarbeit |
 | Konstruktive Unterstützung | Hilfen und Redemittel, wertschätzender Umgang mit Fehlern, Feedback, Wartezeit, angstfreies Sprechklima |
-| Kognitive Aktivierung | Offene Aufgaben mit Informationslücke, echte Fragen, Regeln selbst entdecken, Begründen und Aushandeln auf Französisch, Denkzeit |
+| Kognitive Aktivierung | Lernende verknüpfen Angaben, prüfen eine Lesart an einem Gegenbeleg oder ändern einen Vorschlag begründet. Aufgabe und Denkzeit eröffnen dafür Möglichkeiten. Wer den entscheidenden Denkschritt ausführt, bleibt eigens zu beobachten. |
 | Fachspezifische Qualität | Sprachlich korrekte Modelle, verständlicher und gehaltvoller Input, bedeutungsvolle Interaktion, gezielte Arbeit an Aussprache, Wortschatz und Grammatik, Nachdenken über Sprache (*conscience métalangagière*), kulturelle und literarische Bildungsgehalte |
 
 - **Begriffe:** qualité de l'enseignement, gestion de classe, activation cognitive, soutien pédagogique, soutien constructif, étayage, engagement cognitif, structures de surface et structures profondes, négociation de sens, rétroaction corrective, conscience métalangagière, observation de classe, grille d'observation (frz.); teaching quality, classroom management, cognitive activation, student support, scaffolding, cognitive engagement, Three Basic Dimensions, MAIN-TEACH model, surface and deep structures, negotiation of meaning, corrective feedback, language awareness, subject-specific instructional quality, classroom observation (engl.)
 - **Unterscheidungen:** Angebot, Nutzung und Ertrag; Sicht- und Tiefenstrukturen; "guter" Unterricht (normativ, etwa über Bildungsziele und respektvolle Beziehungen) und "wirksamer" Unterricht (empirisch feststellbare Wirkungen auf bestimmte Zielgrößen). Ein einzelner Leistungstest erfasst nicht alle legitimen Bildungsziele. Abzugrenzen sind außerdem Unterrichtseffektivität (Erreichen der Ziele), Unterrichtseffizienz (Ertrag im Verhältnis zur eingesetzten Lernzeit) und die Kompetenz der Lehrkraft, die Voraussetzung guten Unterrichts ist, aber nicht dasselbe wie das beobachtbare Unterrichtsgeschehen.
 - **Abgrenzung:** Planung siehe H1, Nachbesprechung siehe H3, Gestaltung von Fachseminarsitzungen siehe H6.
 - **Tags:** #Unterrichtsbesuch #Beratung #Fachseminar #empirischGut #kontrovers
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026, zwei Berichte) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026, zwei Berichte) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -192,6 +192,16 @@ Die Tabellen beschreiben typische Muster, keine empirisch gesicherte Rangfolge. 
 
 Eine beobachtende Person markiert die Stelle im Auftrag, die ein zweites Eingehen auf das Gegenüber erfordert. Eine zweite protokolliert drei aufeinander bezogene Beiträge. Beide vergleichen ihre Notizen mit dem Erwartungshorizont. Falls die Aufgabe den zweiten Bezug offenlässt, im Gespräch zuerst nach einer spontan entstandenen Nachfrage suchen. Eine leere Protokollzeile kann eine fehlende Beobachtungsgelegenheit bedeuten. Die Auswertungsvorlage und sechs Beispiele stehen unter „Forschungslage“ (siehe E5).
 
+**Beobachtungsfall Klassenfahrt · Wer hat zurückgerechnet?**
+
+Im Fall aus H1 lautet ein erster Protokolleintrag „Die Klasse kommt mit einer Hilfsfrage selbst auf die Lösung.“ Zwei mögliche Mitschriften zeigen, wie viel darin offenbleibt.
+
+**Szene A.** Lernender [À huit heures.]{fr} Lehrkraft [Vingt minutes avant huit heures, donc à sept heures quarante, d’accord ?]{fr} Drei Stimmen [Oui.]{fr} Belegt ist die Zustimmung zu einer vorgegebenen Lösung. Wer beide Angaben verknüpft hätte, bleibt offen.
+
+**Szene B.** Lernender [À huit heures.]{fr} Lehrkraft [À huit heures, qu’est-ce qui se passe ?]{fr} Lernender [Le car part. Ah, il faut être là avant. À sept heures quarante.]{fr} Hier lässt sich der veränderte Bezug im Beitrag derselben Person verfolgen.
+
+In beiden Szenen steht am Ende dieselbe Uhrzeit an der Tafel. Für eine Aussage über die Lerngruppe zusätzlich zwei individuelle Nachrichten vor der öffentlichen Lösung sichern. Für die Nachbesprechung in H3 einen Satz zur beobachteten Person und eine offene Frage zur übrigen Klasse mitbringen.
+
 
 ## Reflexionsfragen
 
@@ -229,7 +239,6 @@ Bildungsstandards und GeR beschreiben Ziele und Kompetenzprofile. Sie belegen ni
 - **Basisdimensionen:** Eine Übersicht zum Modell findet gute Befunde zur Reliabilität, aber gemischte Befunde zur Vorhersage von Lernergebnissen (Praetorius et al. 2018; zur Entstehung Klieme, Pauli & Reusser 2009). Eine Synthese von elf fachdidaktischen Positionen sieht viele Gemeinsamkeiten zwischen den Fächern, aber Ergänzungsbedarf, vor allem bei kognitiver Aktivierung und sozio-emotionaler Unterstützung (Praetorius & Gräsel 2021). Für Englisch beschreibt Wilden (2021) als fachspezifischen Kern, dass Lernende die Zielsprache in kommunikativen und interaktiven Situationen aktiv nutzen. Eine Übersicht über Qualitätsmodelle der Fachdidaktiken im deutschsprachigen Raum zeigt das Spannungsfeld zwischen generischen und fachspezifischen Merkmalen (Praetorius et al. 2020).
 - Sichtstrukturen erklären Lernerfolg kaum, Tiefenstrukturen deutlich mehr (Kunter & Trautwein 2013).
 - Eine Meta-Analyse der Unterrichtsforschung eines Jahrzehnts findet die größten Effekte für fachspezifische Komponenten des Unterrichts, die am nächsten an den Lernprozessen der Schülerinnen und Schüler ansetzen (Seidel & Shavelson 2007).
-- Klassenführung lässt sich schon an wenigen Stunden recht stabil einschätzen, kognitive Aktivierung schwankt stärker. Urteile darüber brauchen mehrere Stunden (Praetorius et al. 2014).
 - Unterrichtsbeobachtung ist nur begrenzt zuverlässig: Ein einzelner Besuch durch eine Person erreichte in der amerikanischen MET-Studie eine Reliabilität von nur .27 bis .45. Eine zweite beobachtende Person hob sie auf .59, weitere Besuche und Beobachtende auf bis zu .72 (Ho & Kane 2013).
 - In der OECD-Videostudie zum Mathematikunterricht in acht Ländern und Regionen war ein respektvolles Klima fast überall gegeben. Die Instruktionspraktiken erhielten die niedrigsten Bewertungen, kognitiv anspruchsvolle Aufgaben waren selten (OECD 2020).
 - **Kognitive Aktivierung im Fremdsprachenunterricht:** Ein systematisches Review von 29 Studien aus dem deutschsprachigen Raum findet uneinheitliche Begriffsbestimmungen, überwiegend generische Fragebögen und nur begrenzte Erkenntnisse zu Wirkungen; eine theoretisch fundierte Definition fehlt noch (Guttke 2023). Eine neue fachspezifische Schülerskala zur kommunikativ-kognitiven Aktivierung wurde im Englischunterricht der Grundschule psychometrisch geprüft; für Französisch in Sek I und II ist sie nicht validiert (Guttke et al. 2026).
@@ -245,11 +254,18 @@ Bildungsstandards und GeR beschreiben Ziele und Kompetenzprofile. Sie belegen ni
 
 **Die Reihenfolge der Beobachtungen.** In einer [Untersuchung mit 69 Studierenden](https://doi.org/10.1007/s11618-022-01121-z) sahen drei Gruppen je zwei zehnminütige Unterrichtsvideos. Die Bewertung derselben Sequenz mittlerer Qualität variierte je nach vorausgegangenem Video, besonders bei der Motivierung. Der Befund stammt aus einer kontrollierten Videostudie. Er begründet eine Prüfung möglicher Vergleichseffekte, ohne deren Größe für reale Unterrichtsbesuche festzulegen.
 
+**Wie belastbar ist ein einzelner Besuch?** [Praetorius und Kollegen (2014)](https://doi.org/10.1016/j.learninstruc.2013.12.002) fanden für Klassenführung und individuelle Unterstützung eine höhere Stabilität über Stunden hinweg als für kognitive Aktivierung. Die für zuverlässige Messungen erforderliche Zahl hing von der untersuchten Dimension ab. Eine kurze Szene kann präzise beschrieben werden. Für ein Urteil über die übliche Unterrichtspraxis braucht es weitere Situationen, gerade bei wechselnden Aufgabenarten.
+
+**Beraten und bilanzieren brauchen verschieden breite Belege.** [Van der Lans und Kollegen (2016)](https://doi.org/10.1016/j.stueduc.2016.08.001) untersuchten Unterrichtsbeobachtungen an acht Schulen. Für belastbare summative Entscheidungen ergab ihr Modell einen erheblich höheren Beobachtungsbedarf als für Rückmeldungen. Ihre Zahlen hängen vom Instrument, von der Verteilung der Beobachtenden und vom geforderten Genauigkeitsniveau ab. Sie sind keine Vorgabe für die Zahl der Thüringer Unterrichtsbesuche. In den Beratungsvermerk gehört daher die Reichweite der Aussage, etwa „in den beiden beobachteten Sicherungsphasen“.
+
+
 ## Querverweise
 
 A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, C3 Aussprache und Intonation, D1 Inter- und transkulturelle Kompetenz, D2 Literatur, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E5 Lehrwerk und Materialauswahl, E7 Anfangsunterricht, E8 Üben und Wiederholen, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, H3 Beratung und Nachbesprechung, H5 Sprachenwahl und Fachprofil, H6 Fachseminardidaktik, A11 Kognitive Aktivierung im Französischunterricht, E11 Klassenführung im Französischunterricht
 
 ## Bibliografie
+
+- van der Lans et al. (2016). [Once is not enough: Establishing reliability criteria for feedback and evaluation decisions based on classroom observations](https://doi.org/10.1016/j.stueduc.2016.08.001). *Studies in Educational Evaluation*.
 
 **Grundlagen**
 

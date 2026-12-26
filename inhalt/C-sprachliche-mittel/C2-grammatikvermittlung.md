@@ -11,7 +11,7 @@ Explizite Vermittlung ist wirksam, wenn sie mit bedeutungsvoller Verwendung verb
 | Focus on FormS (*enseignement centré sur les formes*) | Grammatik als Progression, Struktur für Struktur, dann Übung; klassisch nach dem Muster Präsentation, Übung, Produktion |
 | Focus on Form (*focalisation sur la forme*) | kurze, gezielte Aufmerksamkeit auf die Form während bedeutungsorientierter Kommunikation, geplant oder spontan aus einem Kommunikationsproblem heraus |
 | Focus on Meaning | rein inhaltsorientierter Unterricht ohne systematischen Formfokus |
-| Induktiv, entdeckend (*démarche inductive, conceptualisation*) | Lernende erschließen die Regel aus Beispielen: vom Gebrauch zur Regel |
+| Induktiv, entdeckend (*démarche inductive, conceptualisation*) | Lernende erschließen an kontrastierenden Beispielen eine Regel und prüfen sie an einem Gegenfall. Ob sie eine Form beim Verstehen tatsächlich auswerten, wird getrennt geprüft. |
 | Deduktiv (*démarche déductive*) | Regel zuerst, dann Anwendung: von der Regel zum Gebrauch |
 | Processing Instruction | Input so gestalten, dass die Form für das Verstehen nötig ist (VanPatten) |
 | Funktionale Grammatik (*grammaire en usage*) | Strukturen von der Sprechabsicht und ihrer Häufigkeit her denken, nicht von der Systematik der Linguistik |
@@ -22,7 +22,7 @@ Explizite Vermittlung ist wirksam, wenn sie mit bedeutungsvoller Verwendung verb
 - **Begriffe:** grammaire inductive / déductive, démarche de découverte, conceptualisation, grammaire fonctionnelle, grammaire en usage, tâche finale (frz.); focus on form, focus on forms, noticing, input enhancement, explicit / implicit instruction, processability, task-based language teaching (engl.)
 - **Abgrenzung:** Korrektur von Grammatikfehlern siehe E2, Grammatik in Lernaufgaben siehe A2, Erwerbsreihenfolgen und Lernersprache siehe A7, Erklärvideos und Flipped Classroom siehe G3.
 - **Tags:** #SB #Planung #Unterrichtsbesuch #SekI #SekII #kontrovers
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -119,6 +119,15 @@ A sagt [Si le bus arrive à temps, on vient.]{fr} B protokolliert [Ils viennent.
 - **3./4. Lernjahr, "Passé composé ou imparfait ?":** Ein Filmausschnitt ohne Ton; die Lernenden beschreiben den Hintergrund (*Il faisait nuit…*) und die Ereignisse (*Soudain, quelqu'un a frappé…*). Visualisierung als Zeitstrahl, dann eine eigene Erzählung.
 - **3./4. Lernjahr, "Rallye des pronoms":** An Stationen ersetzen Gruppen markierte Satzglieder durch Pronomen, ergänzen Relativpronomen in kurzen Geschichten und spielen kleine Übergabeszenen (*Tu me le donnes ? Oui, je te le donne.*). An jeder Station begründen sie ihre Wahl und notieren die Regel. Abschluss: ein eigener Dialog mit möglichst vielen Pronomen.
 
+**Wer erledigt die Arbeit? Eine Struktur, drei verschiedene Nachweise**
+
+Zwei Fotos zeigen dieselbe Person einmal bei der Fahrradreparatur, einmal beim Abholen ihres reparierten Fahrrads. Die Klasse hört [Léa répare son vélo.]{fr} und [Léa fait réparer son vélo.]{fr} Beide Szenen sind plausibel. Das Subjekt allein verrät nicht, wer repariert. Die Lernenden ordnen zu und nennen das sprachliche Signal.
+
+Nun folgt [Léa fait réparer son vélo par sa sœur.]{fr} Wer zuvor „in einer Werkstatt“ als Bedeutung von [faire]{fr} festgehalten hat, muss die Hypothese ändern. Die Person veranlasst die Handlung. Der Ort ist offen.
+
+In einer zweiten Aufgabe entscheidet ein Tandem anhand von Preiszetteln, was es selbst erledigt und wofür es jemanden beauftragt. [Je vais chez le garagiste.]{fr} kann das Problem kommunikativ lösen, lässt die Zielstruktur aber offen. Zur Diagnose mit einem neuen Verb gezielt zwei Bildunterschriften kontrastieren lassen. Verstehen, Regelerklärung und Gebrauch separat festhalten.
+
+
 ## Stolpersteine
 
 | Stolperstein | Woran man es erkennt | Was dahintersteckt |
@@ -185,11 +194,16 @@ A sagt [Si le bus arrive à temps, on vient.]{fr} B protokolliert [Ils viennent.
 
 **Grammatik im Verstehen und Produzieren.** [Shintani (2015)](https://doi.org/10.1093/applin/amu067) verglich in 42 Experimenten aus 33 Studien gezieltes Verarbeiten des Inputs mit produktionsorientierter Instruktion. Beim Verstehen hatte das Verarbeitungstraining Vorteile. Beim Produzieren waren beide Ansätze insgesamt vergleichbar. Erhielten beide Gruppen die gleichen expliziten Informationen, hatte das produktive Üben bei Produktivtests Vorteile. Das Prüfverfahren gehört damit zur Interpretation des Lernerfolgs.
 
+**Ein Vergleich an genau dieser Konstruktion.** [Allen (2000)](https://doi.org/10.1017/S0272263100001030) verglich zwei explizite Unterrichtsformen zum französischen Kausativ. Bei der Interpretation waren sie vergleichbar erfolgreich. Bei der Produktion schnitt die traditionell unterrichtete Gruppe besser ab. Die Rangfolge hängt also vom geprüften Können ab. Der Befund entscheidet weder die allgemeine Methodenfrage noch den Vergleich von Induktion und Deduktion.
+
+
 ## Querverweise
 
 A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C4 Orthografie, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, G2 Künstliche Intelligenz, G3 Erklärvideos und Flipped Classroom
 
 ## Bibliografie
+
+- Allen (2000). [Form-meaning connections and the French causative](https://doi.org/10.1017/S0272263100001030). *Studies in Second Language Acquisition*.
 
 **Grundlagen**
 

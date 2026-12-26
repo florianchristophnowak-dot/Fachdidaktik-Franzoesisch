@@ -9,7 +9,7 @@ In der zweiten Fremdsprache sind auch basale Prozesse wie Worterkennung und Laut
 - **Begriffe:** compréhension de l'écrit, lecture globale / sélective / détaillée, lecture extensive, lectures graduées, décodage, mots transparents, document authentique (frz.); reading comprehension, decoding, reading fluency, skimming, scanning, extensive reading, graded readers, lexical coverage (engl.)
 - **Abgrenzung:** Ein Lesestil ist das vom Zweck bestimmte Gesamtvorgehen (global, selektiv, detailliert, inferierend). Eine Lesestrategie ist ein bewusst einsetzbares Verfahren bei einem Leseproblem (Vorwissen aktivieren, Wort erschließen, Verstehen überwachen). Der GeR-Begleitband ordnet nach Lesezwecken: Korrespondenz, Orientierung, Information und Argumentation, Anweisungen, Lesen als Freizeitbeschäftigung.
 - **Tags:** #FKK #TMK #SLK #SekI #SekII #Abitur #Unterrichtsbesuch #empirischGut
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 **Wichtige Unterscheidungen**
 
@@ -30,7 +30,7 @@ In der zweiten Fremdsprache sind auch basale Prozesse wie Worterkennung und Laut
 3. Die Aufgabe wird didaktisiert, nicht reflexhaft der Text (*didactiser la tâche, pas systématiquement le texte*). Moirand (1979) und Cicurel (1991) zeigen, dass Lernende authentische Texte weit über ihrem Produktionsniveau erschließen können, wenn Paratext, Weltwissen, *mots transparents* und gestufte Leseaufträge genutzt werden. Authentizität ist aber ein Mittel, kein Gütesiegel: Ohne ausreichendes Sprachwissen führt Überforderung zu Frustration, deshalb gehen Zugänglichkeit und kommunikative Funktion vor.
 4. Basale Prozesse und Strategien gehören zusammen. Die französische Orthografie ist wenig transparent (stumme Endkonsonanten, *eau*, *ain*, *eu*, Nasalvokale). Die britische FLEUR-Studie mit Französisch-Anfängern in der Sekundarstufe spricht dafür, explizites Laut-Schrift-Training, Strategieunterricht und motivierende Texte zu verbinden (Woore et al. 2018; Graham et al. 2020). Leseförderung nimmt außerdem unterschiedliche Lernvoraussetzungen ernst, etwa Lese-Rechtschreib-Schwierigkeiten (Engelen 2023).
 5. Viel leichtes Lesen (extensiv) und wenig schweres Lesen (intensiv) gehören zusammen. Wer nur kurze Lehrwerkstexte seziert, automatisiert die Worterkennung nicht und erlebt keinen Lesefluss. *Lectures graduées* sind keine minderwertige Ersatzliteratur, sondern eigenständige Lernerliteratur (*language learner literature*), die die Lücke zwischen Lehrwerk und authentischer Literatur schließt.
-6. Digitales Lesen ist eine eigene Kulturtechnik, nicht bloß Lesen am Bildschirm. Bei Sachtexten und unter Zeitdruck verstehen Lernende am Bildschirm im Mittel weniger als auf Papier (Delgado et al. 2018). Hypertexte, Social-Media-Formate, digitale Wörterbücher und Übersetzungswerkzeuge verlangen zusätzlich Navigation, Quellenprüfung und Werkzeugkompetenz, die eigens geübt werden müssen.
+6. Beim digitalen Lesen unterscheiden, ob dieselbe Seite auf einem anderen Träger erscheint oder ob die Lesenden ihren Text durch Navigation erst zusammenstellen. Der mittlere Papiervorteil bei bestimmten Sachtexten und unter Zeitdruck (Delgado et al. 2018) beantwortet die Frage nach dem Umgang mit mehreren, teils widersprüchlichen Dokumenten nur begrenzt.
 
 ## Handlungshinweise
 
@@ -128,6 +128,15 @@ Am Montag möchte eine Austauschgruppe für Dienstag ein Museum besuchen. Vier K
 
 Für jede Entscheidung einen Beleg markieren. Für Léo ist der Eintritt frei. Auch er muss reservieren. Sie kann Donnerstag um 14 Uhr vorschlagen. Nun leitet jemand um 9.45 Uhr ein Bildschirmfoto von 9.05 Uhr weiter. Verändert das die Entscheidung? Die Lernenden begründen, welche Zeit für die Verfügbarkeit zählt. Auch ein ursprünglich wahrer Hinweis kann inzwischen überholt sein.
 
+**Drei Fundstellen, zwei Geltungsbereiche**
+
+Eine Klasse plant für einen Mittwoch in den Ferien einen Besuch. Die Lerngruppe erhält drei fiktive Bildschirmkarten. Der Suchtreffer lautet [Entrée gratuite le mercredi.]{fr} Die aktuelle Museumsseite präzisiert [Hors vacances scolaires, entrée libre le mercredi après 15 h.]{fr} Auf der Seite für Gruppen steht [Réservation obligatoire pour les groupes, même en cas de gratuité.]{fr}
+
+Vor dem Austausch zu jedem Beleg festhalten, wer etwas worüber sagt, für wen es gilt und wo seine Reichweite endet. Dann zwei Fragen separat entscheiden. Ist kostenloser Eintritt gesichert? Darf die Klasse unangemeldet kommen? Aus der Ferienausnahme folgt noch kein bestimmter Preis. Die Gruppenregel auf der dritten Karte klärt die Reservierung unabhängig davon.
+
+Zur Fehlerklärung alle drei Texte auf einem Blatt anbieten. Wer jetzt sicher entscheidet, brauchte womöglich Hilfe bei der Navigation. Wer weiter [hors]{fr} übersieht, vergleicht zwei Mini-Kalender. Wer „kostenlos“ automatisch mit „ohne Anmeldung“ gleichsetzt, braucht einen Gegenfall aus der dritten Karte.
+
+
 ## Stolpersteine
 
 | Stolperstein | Woran man es erkennt | Was dahintersteckt |
@@ -209,11 +218,16 @@ Zu Quelle und Weiterleitung siehe Fall 3 mit Auftrag, drei konstruierten Leistun
 
 **Querlesen im Netz.** In der [Feldstudie von Wineburg et al.](https://eric.ed.gov/?id=EJ1372738) übten US-amerikanische Highschool-Klassen im Politikunterricht in sechs Unterrichtsstunden, eine zunächst unbekannte Website zu verlassen und sich anhand anderer Quellen über ihren Urheber zu informieren. Ihre Urteile über die Glaubwürdigkeit verbesserten sich im Vergleich zur Kontrollgruppe. Untersucht wurde Quellenprüfung. Wie weit französische Lesefähigkeit diese Strategie trägt, muss im Unterricht gesondert sichtbar werden.
 
+**Quellen und Aussagen zusammenhalten.** [Bråten und Kollegen (2014)](https://doi.org/10.1111/bjep.12005) untersuchten das Lesen widersprüchlicher Dokumente und anschließende Essays. Wer Aussagen stärker durch Abgleich mehrerer Quellen absicherte, verknüpfte Quellen und Inhalte auch im Text häufiger, selbst bei Berücksichtigung des Vorwissens. Der Zusammenhang beweist keinen Trainingseffekt. Für die Lesediagnose lohnt sich eine knappe Zuordnung vor dem Schreiben, damit die Textproduktion das Ergebnis weniger überlagert.
+
+
 ## Querverweise
 
 A3 Mehrsprachigkeitsdidaktik, B1 Hör- und Hör-Sehverstehen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C3 Aussprache und Intonation, D2 Literatur, E1 Differenzierung und Inklusion, E7 Anfangsunterricht, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, F6 Schülerleistungen vergleichen und fördern
 
 ## Bibliografie
+
+- Bråten et al. (2014). [Students working with multiple conflicting documents on a scientific issue: Relations between epistemic cognition while reading and sourcing and argumentation in essays](https://doi.org/10.1111/bjep.12005). *British Journal of Educational Psychology*.
 
 **Grundlagen**
 

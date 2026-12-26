@@ -6,7 +6,7 @@ Generative KI und maschinelle Übersetzung verändern das Fremdsprachenlernen gr
 
 | KI im Unterricht | Beispiele | Achtung |
 | --- | --- | --- |
-| Lernpartner | Rollenspiel mit Chatbot, Erklärungen, Feedback | Antworten können falsch sein und klingen trotzdem überzeugend. |
+| Lernpartner | Eine Figur spielen lassen, eine konkrete Textstelle prüfen oder zwei mögliche Lesarten anfordern. | Plausible Vorschläge können die Absicht, den Grad der Gewissheit oder eine Bedingung verändern. Am Auftrag und an der Quelle prüfen. |
 | Werkzeug | Übersetzung, Formulierungshilfe, Texte vereinfachen | Ersetzt leicht die eigene Sprachproduktion. |
 | Gegenstand | Funktionsweise, Grenzen, Verzerrungen, Urheberrecht | Braucht eigene Unterrichtszeit. |
 | Eigenständigkeit | Schreiben, Sprechen und Sprachmitteln, wenn KI nicht verfügbar oder nicht zugelassen ist | Braucht geplante KI-freie Phasen und Transferaufgaben. |
@@ -14,7 +14,7 @@ Generative KI und maschinelle Übersetzung verändern das Fremdsprachenlernen gr
 - **Begriffe:** intelligence artificielle générative (IAG), grand modèle de langage, invite ou requête (prompt), traduction automatique (TA), traduction automatique neuronale (TAN), post-édition, outil d'aide à la rédaction, agent conversationnel, littératie en IA, littératie de la rétroaction (frz.); generative AI, large language model (LLM), prompt, machine translation (MT), neural machine translation (NMT), post-editing, automated writing evaluation (AWE), intelligent tutoring system (ITS), chatbot, AI literacy, prompt literacy, critical digital literacy, feedback literacy (engl.)
 - **Abgrenzung:** Digitale Medien allgemein siehe G1, Erklärvideos siehe G3; KI-Feedback zu Schülertexten siehe B4 und E3, Rechtschreibprüfung siehe C4; Deepfakes und Desinformation siehe G4. Übersetzen ist nicht Sprachmitteln: Sprachmittlung wählt adressaten- und situationsgerecht aus und erklärt, statt Satz für Satz zu übertragen (siehe B5). KI-Kompetenz umfasst Verständnis, begründete Werkzeugwahl, Prüfung von Ergebnissen und den Umgang mit Daten und Grenzen; gutes Prompten ist nur ein Teil davon. Fachdidaktisch werden AI Literacy, Prompt Literacy und Critical Digital Literacy unterschieden (siehe Tabelle).
 - **Tags:** #Planung #Fachseminar #TMK #kontrovers
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 | Begriff | Kern |
 | --- | --- |
@@ -113,6 +113,16 @@ Drei Karten genügen, ein Konto ist entbehrlich. Als Quelle steht [Le gymnase es
 4. Eine Woche später ohne Entwurf eine neue Quelle bearbeiten. [Visite sur inscription. Entrée libre pour les moins de douze ans.]{fr} Eine 13-Jährige fragt nach einem kostenlosen spontanen Besuch. Anmeldung ist nötig. Eine Kostenfreiheit für die 13-Jährige ist aus dem Text nicht ableitbar.
 
 Im Anfangsbereich zwei Signalwörter zur Auswahl stellen, in der Oberstufe eine begründete Rückfrage an den Anbieter formulieren lassen. Zur Auswertung Quelle richtig gelesen, maschinellen Vorschlag begründet verändert und selbstständig übertragen getrennt dokumentieren. Ein Text, der perfekt klingt, beweist weder einen Regelverstoß noch Eigenständigkeit. Vor einer Benotung Aufgabe, erlaubte Hilfsmittel und schulische Vorgaben festlegen (siehe F1 und F5).
+
+**Ein flüssigerer Satz verspricht plötzlich zu viel**
+
+Die Partnerklasse fragt nach einem Ausflug. Im Protokoll steht „Der Besuch ist möglich, wenn bis Donnerstag zwölf Anmeldungen eingehen.“ Entwurf einer Lerngruppe. [On pourra visiter le musée si douze personnes s’inscrivent d’ici jeudi.]{fr} Die Klasse erhält einen konstruierten Änderungsvorschlag. [Bonne nouvelle, notre visite au musée est confirmée pour jeudi !]{fr}
+
+Vor jeder Stilentscheidung zwei Fragen schriftlich beantworten. Was ist bereits zugesagt? Worauf bezieht sich Donnerstag? Im Vorschlag werden Möglichkeit und Bestätigung vertauscht und die Anmeldefrist wird zum Besuchstag. Die freundliche Eröffnung kann trotzdem übernommen werden.
+
+Einen präziseren Arbeitsauftrag an das System formulieren. Es soll Zeitangabe und Bedingung in beiden Versionen gegenüberstellen und mögliche Bedeutungsverschiebungen markieren. Dessen Antwort selbst am Protokoll prüfen. Danach ohne System die nächste Änderung einarbeiten. Jetzt braucht es nur zehn Anmeldungen, der Besuchstag bleibt offen.
+
+Für die Beratung reichen Ausgangssatz, verworfene Änderung, Grund und eigenständige Neufassung. Der Fall funktioniert vollständig mit den vorgegebenen Texten, auch ohne Zugang zu einem Dienst.
 
 
 ## Stolpersteine
@@ -220,11 +230,16 @@ Im Anfangsbereich zwei Signalwörter zur Auswahl stellen, in der Oberstufe eine 
 
 **Evidenz für romanische Fremdsprachen.** [Korell und Albrecht (2025)](https://www.langedutech.com/letjournal/index.php/let/article/download/90/68/190) identifizierten für den Zeitraum 2018 bis 2025 insgesamt 14 empirische Untersuchungen zu KI im Französisch- und Spanischunterricht an Schulen und Hochschulen. Der Bestand umfasst unterschiedliche Werkzeuge und Lernkontexte. Er besteht damit keineswegs aus 14 schulischen Französischstudien zu generativen Chatbots. Die [Analyse von Praxisbeiträgen von Lachmund und Lackner](https://www.ibidem.eu/Fachgebiete/Literatur-Sprache/Zeitschrift-fuer-Romanische-Sprachen-und-ihre-Didaktik-oxid-5.html) behandelt das Risiko des Kompetenzabbaus auf einer anderen Ebene. Sie ist keine Längsschnittmessung individueller Lernverluste.
 
+**Akzeptanz und tatsächliche Überarbeitung.** Eine [Studie mit 25 Englischlernenden auf B1-Niveau an einer türkischen Universität](https://doi.org/10.1016/j.system.2025.103837) verband Textrevisionen mit Fragebogen und Interviews. Die Beteiligten bewerteten das Feedback vielfach positiv und berichteten zugleich Schwierigkeiten mit Länge, Spezifität, sprachlichem Anspruch und Missverständnissen. Solche Daten beschreiben die Nutzung in einer bestimmten Schreibaufgabe. Sie liefern keine Fehlerquote für aktuelle Systeme oder französische Schülertexte.
+
+
 ## Querverweise
 
 B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C4 Orthografie, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, G1 Digitale Medien, G3 Erklärvideos und Flipped Classroom, G4 Nachrichten und Desinformation, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen
 
 ## Bibliografie
+
+- Cengiz et al. (2025). [Exploring second language writers’ engagement with ChatGPT feedback: Revision behaviors and perceptions](https://doi.org/10.1016/j.system.2025.103837). *System*.
 
 **Grundlagen**
 

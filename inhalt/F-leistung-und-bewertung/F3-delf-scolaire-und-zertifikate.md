@@ -7,14 +7,14 @@ Das DELF (Diplôme d'études en langue française) ist das offizielle Sprachdipl
 | Niveau | Schriftliche Teile (Hören, Lesen, Schreiben) | Mündliche Prüfung | Schulischer Ort (Orientierung) |
 | --- | --- | --- | --- |
 | A1 | 80 Minuten | 5 bis 7 Minuten, 10 Minuten Vorbereitung | 1. und 2. Lernjahr |
-| A2 | 100 Minuten | 6 bis 8 Minuten, 10 Minuten Vorbereitung | etwa 3. Lernjahr; NRW und Hessen: Jahrgangsstufe 9 |
+| A2 | 100 Minuten | 6 bis 8 Minuten. Die zehn Minuten Vorbereitung gelten zusammen für die Teile 2 und 3. | Die Zuordnung zu einem Lernjahr bleibt eine Orientierung. Hör-, Lese-, Schreib- und Sprechproben einbeziehen. |
 | B1 | 115 Minuten | 15 Minuten, 10 Minuten Vorbereitung | etwa 4. Lernjahr; NRW: Jahrgangsstufe 10 |
 | B2 | 150 Minuten | 20 Minuten, 30 Minuten Vorbereitung | Oberstufe |
 
 - **Begriffe:** DELF, DALF, DELF scolaire, DELF junior, DELF Prim, DELF tout public, DELF scolaire intégré, épreuve, épreuves collectives, épreuve individuelle, compréhension de l'oral, compréhension des écrits, production écrite, production orale, grille d'évaluation, examinateur-correcteur, TCF, CECRL, AbiBac (frz.); proficiency test, certification, washback, backwash, high-stakes testing, teaching to the test, criterion-referenced assessment (engl.)
 - **Abgrenzung:** Noten und Bewertung siehe F1, Diagnose siehe F2, Austausch siehe D6, Fachprofil und Werbung siehe H5.
 - **Tags:** #FKK #SekI #SekII #Abitur #Prüfung #Planung #Praxiswissen
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -41,6 +41,15 @@ Das DELF (Diplôme d'études en langue française) ist das offizielle Sprachdipl
 **Vom vorbereiteten Standpunkt zur unerwarteten Wendung**
 
 In einer B1-Übung ist für den Fotokurs der falsche Termin gebucht. Die erste Bitte um Umbuchung scheitert an [Le groupe du mercredi est complet.]{fr} Das Gegenüber lässt mehrere Wege offen. Wer fragt nach einer Warteliste, schlägt einen anderen Kurs vor oder klärt die Bedingungen einer Erstattung? Anschließend melden die Lernenden der Projektgruppe schriftlich, was vereinbart wurde und was offen ist. Die mündliche Lösung wird anhand der Prüfungsanforderungen besprochen. Die Nachricht ist eine zusätzliche Lernaufgabe und erhält keine erfundenen DELF-Punkte.
+
+**A2 mündlich · Was darf vorbereitet werden?**
+
+Im [veröffentlichten Beispiel für Prüfende](https://www.france-education-international.fr/document/delf-sj-a2-indiv-examinateur#page=1) beginnt die Prüfung mit einem gelenkten Gespräch ohne Vorbereitung. Für den kurzen zusammenhängenden Beitrag und die Interaktion gibt es jeweils zwei Themen zur Auswahl. Die Vorbereitungszeit teilen die Prüflinge selbst auf. Das [Handbuch für Kandidatinnen und Kandidaten](https://www.france-education-international.fr/en/document/manuel-candidat-delf-a2#page=15) erlaubt einen Vergleich mit deren Perspektive.
+
+Für eine eigene Probe ein vertrautes Thema wie Schulsport durch alle drei Handlungen führen. Erst spontan eine Gewohnheit erläutern. Dann mit wenigen Stichpunkten einen Sportnachmittag zusammenhängend beschreiben. Schließlich am Empfang eines Vereins eine Schnupperstunde vereinbaren. Als neue Information kommt [Le mercredi, le groupe est complet.]{fr} hinzu.
+
+Nach der Probe drei unterschiedliche Beobachtungen rückmelden. Wie wurde eine unerwartete Frage verarbeitet? Wodurch blieb der Bericht verständlich? Welcher Vorschlag brachte die Buchung voran? Beim zweiten Versuch nur die unsichere Handlung an einem anderen Thema üben.
+
 
 ## Best Practice Französisch
 
@@ -118,11 +127,16 @@ In einer B1-Übung ist für den Fotokurs der falsche Termin gebucht. Die erste B
 
 **Was das DELF B1 über Interaktion zeigt.** Das [Kandidatenhandbuch von France Éducation international, Abschnitt 4.2.2](https://www.france-education-international.fr/document/manuel-candidat-delf-b1#page=15) beschreibt eine ungewohnte Alltagssituation, in der Prüflinge im Rollenspiel eine Meinung vertreten und Lösungen vorschlagen. Das ist eine Spezifikation der geforderten Handlung. Für schriftliche Interaktion im Gruppenchat oder den Umgang mit mehreren gleichzeitig Sprechenden liefert eine solche Leistung nur indirekte Hinweise.
 
+**Reichweite des Modellmaterials.** Die Durchführungshinweise von France Éducation international beschreiben Rollen, Vorbereitung und Ablauf. Die dreifache Verwendung desselben Themas oben ist eine didaktische Vereinfachung zum Vergleich der Sprechhandlungen. Weder Themenprognose noch Bestehensurteil lassen sich darauf stützen. Für die vollständige Simulation das unveränderte offizielle Beispiel mit den dazugehörigen Beurteilungsunterlagen nutzen.
+
+
 ## Querverweise
 
 A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A5 Motivation und Lernerautonomie, A6 Bilingualer Sachfachunterricht, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, D6 Austausch und Begegnung, E1 Differenzierung und Inklusion, E3 Feedback und Lernbegleitung, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, H5 Sprachenwahl und Fachprofil
 
 ## Bibliografie
+
+- France Éducation international. [DELF A2 junior / scolaire, Production orale, Document réservé aux examinateurs](https://www.france-education-international.fr/document/delf-sj-a2-indiv-examinateur#page=1). Ablauf und Vorbereitung. Ergänzend [Manuel du candidat, S. 15](https://www.france-education-international.fr/en/document/manuel-candidat-delf-a2#page=15).
 
 **Grundlagen**
 

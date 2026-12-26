@@ -13,7 +13,7 @@ Leistungsfeststellung umfasst alle Verfahren, mit denen fremdsprachliche Kompete
 - **Begriffe:** contrôle des acquis, évaluation des apprentissages, évaluation formative, évaluation sommative, évaluation certificative, évaluation diagnostique, notation, jugement professionnel, grille d'évaluation, critères, copie étalon, co-évaluation, littératie en évaluation (frz.); language testing, classroom-based assessment, formative assessment, assessment for learning, summative assessment, assessment of learning, diagnostic assessment, validity, reliability, washback, scoring rubric, rating scale, language assessment literacy (engl.)
 - **Abgrenzung:** Lernsituationen dienen dem Üben, Fehler sind dort erwünscht (siehe E2). Leistungssituationen dienen der Bewertung. Feedback (siehe E3) und Diagnose (siehe F2) bereiten Bewertung vor, ersetzen sie aber nicht. Zu Zertifikaten siehe F3, zum Abitur siehe F4.
 - **Tags:** #Planung #Unterrichtsbesuch #Beratung #Abitur #empirischGut
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 | Begriff | Bedeutung |
 | --- | --- |
@@ -31,7 +31,7 @@ Leistungsfeststellung umfasst alle Verfahren, mit denen fremdsprachliche Kompete
 2. Lern- und Leistungssituationen klar trennen und im Unterricht ausdrücklich rahmen. Lernen braucht einen angstfreien Raum, in dem Fehler als Übergangsformen der Lernersprache genutzt werden (Weinert 2014; siehe A7). Wer im Unterricht ständig bewertet wird, probiert nichts mehr aus und weicht auf sichere Minimalstrukturen aus. Im Anfangsunterricht, in dem Aussprache und Rechtschreibung viele Fehler mit sich bringen, ist diese Trennung Voraussetzung für Sprechbereitschaft.
 3. Bewertet wird die kommunikative Leistung insgesamt: Inhalt, Textgestaltung, Ausdruck und Richtigkeit, gemessen an Kann-Beschreibungen und an der sachlichen Bezugsnorm, nicht an der Zahl der Fehler oder am Vergleich in der Lerngruppe (zur Rechtschreibung siehe C4). Komplexe Kompetenzen lassen sich nicht durch das Addieren von Punkten für Einzelwissen abbilden, sondern durch ein begründetes Urteil anhand transparenter Kriterien (*jugement professionnel*; Mottier Lopez 2015; Scallon 2015).
 4. Kriterien vorher offenlegen und mit Beispielen veranschaulichen. Dann ist Bewertung nachvollziehbar und lernwirksam. Raster werden erst zu Lernwerkzeugen, wenn sie vorab mit den Lernenden erschlossen, in schülernahe Sprache übertragen und für Selbst- und Peer-Einschätzung genutzt werden (Khairallah & Adra 2022); in der frankophonen Didaktik heißt das *co-évaluation* und *régulation interactive* (Mottier Lopez 2015).
-5. Bewerten ist Urteilen, nicht Messen. Ohne Schulung urteilen Lehrkräfte stark subjektiv und nach impliziten Kriterien (Gan & Lam 2022; Vogt & Tsagari 2022). Erwartungshorizonte, Raster, Ankerbeispiele (*copies étalons*) und Korrekturabsprachen im Fachkollegium machen Urteile fairer, gerade bei offenen Schreib- und Sprechleistungen und bei der sonstigen Mitarbeit.
+5. **Urteilsqualität hat mehrere Seiten.** Zwei Lehrkräfte können die Rangfolge einer Gruppe gleich einschätzen und dennoch unterschiedlich streng bewerten. Ebenso können beide dasselbe ungeeignete Kriterium anwenden. Die Fachkonferenz prüft deshalb Übereinstimmung, Auftragsbezug und Begründung an konkreten Belegen getrennt.
 
 ## Handlungshinweise
 
@@ -189,6 +189,14 @@ Für diese Übung unterscheiden wir Position und Argumentation, Umgang mit dem E
 
 Zwei Personen beurteilen unabhängig und nennen pro Bereich eine Textstelle. Wer A gegenüber B bevorzugt, legt offen, welches Kriterium die Entscheidung trägt. Anschließend die Sprachurteile abdecken und nur die Bearbeitung der Regenfrage vergleichen. Bei Uneinigkeit eine Auslegung des Kriteriums notieren und an einem vierten, neuen Text erproben. Für die übrigen kommunikativen Kompetenzen siehe F6.
 
+**Gleiche Punktzahl, verschiedene Urteile**
+
+Auftrag der Übung ist eine begründete Empfehlung für ein Publikum mit wenig Zeit. Die Antwort nennt einen passenden Ort und erklärt die kurze Anfahrt, verschweigt aber eine Schließzeit. Zwei Lehrkräfte vergeben auf einer eigens für die Besprechung angelegten Skala je vier von sechs Punkten. A gibt einen von drei Punkten für die Aufgabenerfüllung und drei für Sprache. B verteilt die Punkte umgekehrt.
+
+Vor einer Mittelung beide die Stelle markieren lassen, an der der Besuch praktisch scheitern könnte. War die Öffnungszeit als notwendige Bedingung im Auftrag erkennbar? Liegt eine ausgelassene Information vor oder hat eine missverständliche Formulierung den Sinn verändert? Ist derselbe Befund zweimal eingegangen?
+
+Eine gemeinsame Grenzbeschreibung formulieren. Dann unabhängig eine zweite Lösung mit vollständigen Angaben, aber holpriger Sprache einschätzen. Erst dieser neue Fall zeigt, ob die Einigung über die erste Antwort hinaus trägt. Das Zahlenbeispiel ist ein Seminarinstrument.
+
 
 ## Reflexionsfragen
 
@@ -227,11 +235,16 @@ Zwei Personen beurteilen unabhängig und nennen pro Bereich eine Textstelle. Wer
 
 **Partnerwechsel und Aussagekraft.** [Davis (2009)](https://doi.org/10.1177/0265532209104667) ließ 20 Studierende einer chinesischen Universität zweimal auf Englisch mit unterschiedlich starken Partnern sprechen. Sprachlich schwächere Personen produzierten mit einem stärkeren Gegenüber mehr Wörter. Auf die statistisch geschätzte Fähigkeit zeigte sich kein erkennbarer Einfluss. Die kleine Untersuchung trennt Umfang und Bewertung der Leistung. Sie belegt keine generelle Unabhängigkeit vom Gegenüber in schulischen Paarprüfungen.
 
+**Strenge, Rangfolge und Übereinstimmung.** [Davis (2016, online 2015)](https://doi.org/10.1177/0265532215582282) ließ 20 erfahrene Lehrkräfte aufgezeichnete Sprechleistungen vor und nach einer Schulung beurteilen. Danach stiegen sowohl die Übereinstimmung untereinander als auch die mit Referenzurteilen. Die Referenzen gehörten zu einem standardisierten Englischtest. Für eine eigene Französischaufgabe müssen zunächst passende Kriterien und begründete Vergleichsleistungen vorliegen.
+
+
 ## Querverweise
 
 A1 Kompetenzorientierung, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C4 Orthografie, C5 Pragmatik und Gesprächsstrategien, D1 Inter- und transkulturelle Kompetenz, D2 Literatur, D6 Austausch und Begegnung, D8 Erinnerungskultur und deutsch-französische Beziehungen, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E10 Projektunterricht und Lernen durch Lehren, F2 Diagnose, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern
 
 ## Bibliografie
+
+- Davis (2016). [The influence of training and experience on rater performance in scoring spoken language](https://doi.org/10.1177/0265532215582282). *Language Testing*.
 
 **Grundlagen**
 

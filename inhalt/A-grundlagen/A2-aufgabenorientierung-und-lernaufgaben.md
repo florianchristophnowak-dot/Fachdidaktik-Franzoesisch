@@ -22,7 +22,7 @@ Eine Aufgabe (task, tâche) ist eine Sprachhandlung mit einem außersprachlichen
 - **Begriffe:** tâche, tâche cible, tâche finale, approche par tâches, perspective actionnelle, perspective co-actionnelle, approche socio-interactionnelle (frz.); task-based / task-supported language teaching, focused / unfocused task, input-based task, task repetition, taskifying, focus on form, modular curriculum (engl.)
 - **Varianten:** starkes TBLT (Long: Bedarfsanalyse, Aufgaben als Curriculum) · Willis-Zyklus (pre-task, task cycle, language focus) · TSLT (Aufgaben im lehrwerk- und progressionsgestützten Unterricht) · modulares Curriculum (Ellis: ein Aufgabenmodul neben einem Strukturmodul) · komplexe Kompetenzaufgabe (Hallet) · *perspective co-actionnelle* (Puren: gemeinsames Handeln an einem Projekt). Für die deutsche Schule beschreibt TSLT die Realität meist am besten. Längere Vorhaben mit einem Produkt für ein Publikum siehe E10.
 - **Tags:** #Planung #Unterrichtsbesuch #FKK #empirischGut
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -47,7 +47,7 @@ Eine Aufgabe (task, tâche) ist eine Sprachhandlung mit einem außersprachlichen
 
 **Sek I, 1. und 2. Lernjahr**
 
-- Strenges TBLT stößt hier an Grenzen: Der Wortschatz reicht für freie Interaktion noch nicht, und die Eigenheiten des Französischen (Abstand von Laut und Schrift, Objektpronomen, Angleichung, Verbformen) verlangen gezielte Arbeit an Aussprache und Form, die sich nicht nebenbei ergibt (siehe E7).
+- Schon mit kleinem produktivem Repertoire sind Aufgaben möglich. Bei einer rezeptiven Aufgabe fällt die Entscheidung durch Zeigen, Legen oder Handeln. Erst wenn die Lernenden selbst Anweisungen geben sollen, brauchen sie die entsprechenden Formen produktiv (siehe E7).
 - Vorentlastung vor allem inhaltlich und rezeptiv: Bilder, Gegenstände, kurze Hörimpulse, internationale Wörter, Modelle.
 - Input-basierte Aufgaben nutzen: *écoute et choisis*, *écoute et place*, Wege einzeichnen, einen Koffer packen, Auswahl- und Entscheidungsaufgaben. Sie verbinden echtes Verstehen mit einer nichtsprachlichen Handlung und funktionieren schon auf A1 (Ellis 2020).
 - Redemittel als abrufbare Hilfe bereitstellen, nicht vorab vollständig abprüfen. Häufige Wendungen (*Tu préfères … ?*, *À mon avis, c'est …*, *On pourrait …*) geben Sicherheit und bereiten die spätere Analyse vor.
@@ -90,6 +90,15 @@ Die Lehrkraft dokumentiert erstens, ob die Zuordnung gelang, zweitens, welche R�
 **Sek II, B1+/B2: "Conseil des jeunes : faut-il limiter les voitures en ville ?".** Pressetext, Grafik, Bewohnerstimmen und ein deutscher Ausgangstext, der sprachgemittelt werden muss. Interessengruppen bereiten Positionen vor und führen eine simulierte Sitzung. Ergebnis: ein Beschluss mit drei Maßnahmen und eine schriftliche Begründung für die Schulwebsite.
 
 **Sek II, B1+/B2: "Faut-il interdire les vols court-courriers en Europe ?".** Ausgangspunkt ist die französische Regelung von 2023, Inlandsflüge zu streichen, wenn es eine Bahnverbindung von weniger als zweieinhalb Stunden gibt. Die Lernenden werten einen französischen Fernsehbeitrag aus und mitteln zentrale Positionen aus einem deutschen Zeitungsartikel zur hiesigen Debatte über Kurzstreckenflüge und Bahn ins Französische, mit kulturellen Erläuterungen. An einem Modellkommentar erarbeiten sie Mittel der Einräumung (*bien que* mit *subjonctif*, *malgré*, *cependant*). Produkt ist ein dreiminütiger Kommentar als Podcast oder ein Forumsbeitrag für ein deutsch-französisches Jugendforum, mit Peer-Feedback zu Inhalt, Adressatenbezug und Kohärenz und einer Überarbeitung. Zum Schluss wird der Bezug zu den Abituranforderungen (*discuter*, *commenter*, Sprachmittlung) ausdrücklich hergestellt.
+
+**Anfangsunterricht · Wer hat den richtigen Schlüssel?**
+
+Drei fast gleiche Grundrisse zeigen einen Schlüssel unter dem kleinen Tisch, auf dem kleinen Tisch oder unter dem großen Tisch. Nur die Lehrkraft kennt den gesuchten Plan. Sie spricht hinter einem Sichtschutz. [La clé est sous la petite table.]{fr} Alle legen einzeln einen Chip auf den passenden Plan. Die Wahl wird vor dem Vergleich festgehalten.
+
+Der erste Fehlgriff ist informativ. Wer „auf dem kleinen Tisch“ wählt, braucht einen neuen Kontrast für die Lage. Wer „unter dem großen Tisch“ wählt, hat die Präposition möglicherweise schon verarbeitet. Beim zweiten Versuch variiert nur das fragliche Merkmal. Die Lehrkraft mischt die Karten und lässt eine Rückfrage zu, etwa [La grande ou la petite ?]{fr}
+
+Probe auf Abkürzungen vor der Stunde. Gibt es auf nur einem Plan überhaupt einen Tisch, genügt das Wort [table]{fr}. Dann muss das Material geändert werden. Ein längerer Arbeitsauftrag erhöht hier bloß die Hörlast.
+
 
 ## Stolpersteine
 
@@ -157,11 +166,16 @@ Die Lehrkraft dokumentiert erstens, ob die Zuordnung gelang, zweitens, welche R�
 
 **Gleicher Auftrag oder neues Problem?** Die [Metaanalyse zur mündlichen Aufgabenwiederholung](https://doi.org/10.1016/j.system.2025.103868) unterscheidet syntaktische Komplexität, Korrektheit, lexikalische Komplexität und Flüssigkeit. Art und Abstand der Wiederholung sowie der Aufgabentyp verändern die Befunde. Eine schnellere zweite Erzählung mit denselben Bildern ist ein sinnvoller Übungserfolg. Wie gut sich die Struktur auf eine andere Erzählung übertragen lässt, bleibt damit offen.
 
+**Aufgaben ohne Sprechpflicht.** [Ellis erläutert an Shintanis Untersuchung mit Kindern](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/896AFFA93A6703A70E22C0187E3C34CB/S026144482200012Xa.pdf/rod_elliss_essential_bookshelf_focus_on_form.pdf#page=12), wie rezeptiv angelegte Aufgaben selbst initiierte Beiträge auslösten. Beim Lernen der untersuchten Zielwörter waren beide Unterrichtsformen erfolgreich. Der Befund stützt die Machbarkeit solcher Aufgaben im Anfangsunterricht. Der Übergang zur freien Produktion bleibt ein eigenes Lernziel.
+
+
 ## Querverweise
 
 A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B3 Sprechen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, D6 Austausch und Begegnung, E1 Differenzierung und Inklusion, E4 Kooperatives Lernen und Unterrichtsgespräch, E5 Lehrwerk und Materialauswahl, E7 Anfangsunterricht, E8 Üben und Wiederholen, E10 Projektunterricht und Lernen durch Lehren, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, A11 Kognitive Aktivierung im Französischunterricht
 
 ## Bibliografie
+
+- Ellis (2024). [Rod Ellis's essential bookshelf: Focus on form](https://doi.org/10.1017/S026144482200012X). *Language Teaching*.
 
 **Grundlagen**
 

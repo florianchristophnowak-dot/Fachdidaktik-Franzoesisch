@@ -14,7 +14,7 @@ In der gymnasialen Oberstufe wird Französisch vom Lehrwerksfach zum Fach der Th
 - **Begriffe:** lycée, épreuve écrite, épreuve orale, compréhension de l'oral, production écrite, médiation, texte littéraire, texte non littéraire, extrait, œuvre intégrale, lecture suivie, analyse de texte, commentaire, prise de position, consigne, grille d'évaluation, dossier thématique, débat (frz.); upper secondary education, high-stakes exit examination, centralised examination, washback, reading-to-write task, integrated writing, standards-based assessment, paired speaking test, complexity accuracy fluency (CAF), late starters (engl.)
 - **Abgrenzung:** Leistungsbewertung allgemein siehe F1, Diagnose siehe F2, Sprachzertifikate siehe F3, Literatur siehe D2, Film siehe D3, Hörverstehen siehe B1, Schreiben siehe B4, Sprachmittlung siehe B5, Anfangsunterricht als Gegenstück siehe E7, Prüfungslehrprobe siehe H1, Fächerwahl und Belegungszahlen siehe H5.
 - **Tags:** #SekII #Abitur #Prüfung #Planung #Unterrichtsbesuch #FKK #TMK #IKK #Praxiswissen
-- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -44,6 +44,15 @@ In der gymnasialen Oberstufe wird Französisch vom Lehrwerksfach zum Fach der Th
 
 Der [IQB-Grundstock Französisch ab Prüfungsjahr 2027](https://www.iqb.hu-berlin.de/media/documents/F_Grundstock_von_Operatoren_-_neu.pdf#page=1) erlaubt es, die geforderte Denkhandlung an zwei Aufträgen zu verdeutlichen. Zu zwei Stellungnahmen über Handyregeln schreiben die Lernenden zunächst zu [Comparez les positions des deux auteurs.]{fr} Sie ordnen Gemeinsamkeiten und Unterschiede nach denselben Gesichtspunkten. Danach bearbeiten sie [Discutez la proposition d’interdire les portables pendant les récréations.]{fr} Jetzt wägen sie Vor- und Nachteile ab und ziehen einen begründeten Schluss. Eine Partnergruppe markiert den Satz, an dem aus der Gegenüberstellung eine Abwägung wird. Die Beispiele sind eigens formulierte Übungsaufträge.
 
+**Eine veröffentlichte Poolaufgabe rückwärts lesen**
+
+Im [IQB-Beispiel Französisch 2024, erhöhtes Niveau, Hörverstehen](https://www.iqb.hu-berlin.de/media/exercise_files/Abituraufgaben_Franz%C3%B6sisch/2024FH%C3%B6rverstehenerh%C3%B6ht2_Aufgabe.pdf#page=1) zunächst nur die Materialbeschreibung und anschließend den [Erwartungshorizont auf Seite 6](https://www.iqb.hu-berlin.de/media/exercise_files/Abituraufgaben_Franz%C3%B6sisch/2024FH%C3%B6rverstehenerh%C3%B6ht2_Aufgabe.pdf#page=6) öffnen. Bei der ersten Teilaufgabe steht eine Reihe von Auswahlentscheidungen. An anderer Stelle unterscheidet der Schlüssel zwischen Antwortalternativen und fakultativen Ergänzungen. Die Lerngruppe erklärt anhand der Zeichen, wie viele Aussagen eine einzelne Lösung tatsächlich enthalten muss.
+
+Für die Vorbereitung eine eigene Durchsage nutzen. [La visite est maintenue, mais elle commencera une demi-heure plus tard.]{fr} Auf die Frage nach der Änderung reichen „späterer Beginn“ und „30 Minuten später“ je nach geforderter Genauigkeit unterschiedlich weit. Auf die Frage nach der genauen Verzögerung reicht nur die zweite Aussage. Die Klasse entwirft zu beiden Fragen je eine knappe französische Lösung und einen plausiblen Grenzfall.
+
+Im Gespräch klären, ob der Unterschied im Hören, in der Präzision des Auftrags oder beim Verschriftlichen lag. Den selbst erstellten Schlüssel erst danach an einer fremden Antwort erproben.
+
+
 ## Best Practice Französisch
 
 **Einführungsphase, Klassenstufe 10: "Du manuel au dossier".** In den ersten Wochen arbeitet der Kurs mit einem Dossier *Les jeunes et les écrans*: ein kurzer Zeitungsartikel, eine Infografik, ein Videoausschnitt und ein Romanauszug. Jede Gruppe erschließt ein Dokument mit einer vorher geübten Lesestrategie und stellt es den anderen vor. Zum Schluss schreiben alle eine kurze *prise de position*, die sich auf zwei Dokumente stützt. An zwei anonymisierten Texten zeigt die Lehrkraft, was eine Stellungnahme von einer Nacherzählung unterscheidet.
@@ -70,7 +79,7 @@ Der [IQB-Grundstock Französisch ab Prüfungsjahr 2027](https://www.iqb.hu-berli
 | Sprechen nur als Referat | Abgelesene Präsentationen, keine Nachfragen, keine echte Diskussion. |
 | Fehlerzählen statt Bewerten | Der Rand ist voller Korrekturzeichen; zu Aufbau, Argumentation und Bandbreite steht nichts. |
 | Länge als Qualität | Lernende schreiben möglichst viel, weil sie glauben, die Wortzahl zähle. |
-| Hörverstehen nur vor der Klausur | Hörtexte kommen erst in der Prüfungsvorbereitung vor; Tempo und Varietäten überraschen die Lernenden. |
+| Hörverstehen nur vor der Klausur | Wer nach jedem Durchgang nur den Lösungsschlüssel sieht, erfährt wenig über die Ursache eines Fehlers. Auswahlentscheidung, akustischen Beleg und Formulierung einer Kurzantwort im Unterricht auch getrennt untersuchen. |
 | Unsichtbare Unterschiede | Lernende aus der Regelschule oder nach langer Pause kommen nicht mit, ohne dass es auffällt. |
 | KI ohne Absprache | Hausaufsätze sind auffällig fehlerfrei; Regeln und Gespräche über den Einsatz fehlen. |
 | Fächerwahl ohne Beratung | Lernende wählen Französisch auf grundlegendem Niveau und erfahren spät, dass dann keine schriftliche Prüfung möglich ist. |
@@ -133,11 +142,16 @@ Der Pool gibt den Rahmen für diese Schreibaufgaben vor. Welche Schwerpunkte der
 
 **Gesamtergebnis und Teilkompetenz.** Im [IQB-Bericht zum Prüfungsjahr 2022, Abschnitt 4.2](https://www.iqb.hu-berlin.de/media/documents/Pools_f%C3%BCr_das_Pr%C3%BCfungsjahr_2022_-_Ergebnisse_der_Evaluation_zur_Bew%C3%A4hrung_der_Aufgaben.pdf#page=3) lag der standardisierte Unterschied zwischen Pool- und Landesaufgaben in Französisch insgesamt bei g = 0,02. Bei Sprachmittlung ergab sich ein kleiner, statistisch signifikanter Vorteil für die Poolaufgaben (g = 0,20). Der Vergleich umfasste auf Landesseite Aufgaben zum Schreiben und zur Sprachmittlung. Daraus lässt sich keine allgemeine Rangfolge der Schwierigkeit einzelner Prüfungsformate ableiten.
 
+**Wofür eine Poolaufgabe steht.** Der Erwartungshorizont dokumentiert die Auswertungslogik einer konkreten Aufgabe. Er begründet keine pauschale Regel über notwendige Satzlänge oder die Zulässigkeit jeder sinngleichen Kurzantwort in anderen Prüfungen. Für das Schreiben kommt eine andere Frage hinzu. Nach welchem Turnus wechseln die Themenfelder? Die [IQB-Vereinbarungen, S. 1](https://www.iqb.hu-berlin.de/media/documents/F_Inhaltliche_Vereinbarungen_zur_Gestaltung_der_Aufgaben_y1JxF4k.pdf#page=1) beschreiben den Wechsel von jeweils zwei Feldern im Dreijahresabstand. Die Zuordnung zu den Prüfungsjahren steht unter „Bezüge“.
+
+
 ## Querverweise
 
 A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A6 Bilingualer Sachfachunterricht, A8 Demokratiebildung und Nachhaltigkeit, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C4 Orthografie, D2 Literatur, D3 Film und Bildmedien, D7 Bande dessinée, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E7 Anfangsunterricht, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, H1 Unterrichtsplanung, H5 Sprachenwahl und Fachprofil, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen
 
 ## Bibliografie
+
+- IQB (2024). [Französisch, erhöhtes Niveau, Hörverstehen, Aufgabe 2](https://www.iqb.hu-berlin.de/media/exercise_files/Abituraufgaben_Franz%C3%B6sisch/2024FH%C3%B6rverstehenerh%C3%B6ht2_Aufgabe.pdf#page=6). Materialbeschreibung und Erwartungshorizont, insbesondere S. 1 und 6.
 
 **Grundlagen**
 
@@ -165,6 +179,6 @@ A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A6 Bilingualer Sachfachu
 - Thüringer Landtag (2024). Antwort der Landesregierung auf die Kleine Anfrage 7/6046 zu Durchfallquoten bei der besonderen Leistungsfeststellung und beim Abitur. Drucksache 7/10464 vom 30.07.2024. [parldok.thueringer-landtag.de](https://parldok.thueringer-landtag.de/ParlDok/dokument/99133)
 - Thüringer Ministerium für Bildung, Wissenschaft und Kultur (2025). *Festlegungen zu den Abiturprüfungen Thüringens mit Anteilen aus den gemeinsamen Abituraufgabenpools der Länder in den folgenden Schuljahren*, Anlage 3 (Stand 25. Juli 2025). [schulportal-thueringen.de](https://www.schulportal-thueringen.de/get-data/195a49a1-267c-4dc3-baa5-aad49deee481/1034136_20250818_124534_Anlage_3_2025_07_25_Festlegungen_zu_den_Abiturpruefungen.pdf)
 - Thüringer Ministerium für Bildung, Wissenschaft und Kultur (2026). *Lehrplan für das Gymnasium Französisch*, Abschnitt 3.4 und Kapitel 4 bis 7.
-- Thüringer Schulordnung (ThürSchulO), Fassung ab 1. August 2024, § 76 und Anlage 13; rechtsverbindlich ist die aktuelle Fassung im Gesetz- und Verordnungsblatt.
+- [Thüringer Schulordnung (ThürSchulO), Lesefassung ab 1. August 2025](https://schulamt.thueringen.de/fileadmin/ministerium/publikationen/thueringer_schulordnung.pdf), §§ 76, 92 und 155 sowie Anlage 13. Zum Geltungsbereich siehe F5.
 
 *Hinweis: Eigener Entwurf auf Grundlage eigener Recherche im November 2026, ohne Deep-Research-Bericht. Geprüft: die Lehrplanangaben am Text des Lehrplans 2026 (Abschnitt 3.4, Kapitel 4 bis 7); die Abiturfestlegungen des Ministeriums vom 25. Juli 2025 im Original; Struktur, Arbeitszeiten, Gewichtung, Hilfsmittel und Bewertungshinweise des Pools in den IQB-Dokumenten; der Evaluationsbericht zum Prüfungsjahr 2022 (Ergebnisse für Französisch); die KMK-Pressemitteilung vom 17.03.2023; die Drucksache 7/10464; Maag Merki (2008, Volltext) und Maag Merki (2012, Verlagsangaben und Projektbeschreibung); Fäcke & Tesch (Verlagsangaben); Cheng (2026, Volltext); Plakans (bibliografische Angaben und Abstract); May (Autorenfassung); Muñoz (2006) über eine Rezension von Dooly (2008); Cheng et al. (2004), Housen & Kuiken (2009) und die KMK-Standards 2012 bibliografisch. Die Angaben zur neuen Oberstufe stützen sich auf einen Auszug der ThürSchulO in der Fassung ab 1. August 2024 und auf Informationsmaterial mehrerer Thüringer Gymnasien und einer Gesamtschule; die Dauer der mündlichen Prüfung und der Klausuren und der Geltungsbeginn stammen nur aus Schulmaterial. Die Unterrichtsbeispiele sind didaktische Entwürfe, keine erprobten Verfahren.*

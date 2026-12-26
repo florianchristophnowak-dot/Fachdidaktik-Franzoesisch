@@ -21,12 +21,12 @@ Im mentalen Lexikon sind Wörter nicht alphabetisch wie im Wörterbuch gespeiche
 | Chunks, Kollokationen, Mehrworteinheiten (*blocs lexicaux, collocations, séquences figées*) | Chunks sind als Ganzes gespeicherte Wortfolgen (*Ça te dit de… ?*, *Il s'agit de…*, *À mon avis*). Kollokationen sind übliche Verbindungen aus Basis und Kollokator, die sich nicht vorhersagen lassen: *prendre une décision*, *poser une question*, *faire la queue*, nicht *\*donner une décision* oder *\*demander une question*. |
 | Beiläufiges und gezieltes Lernen (*incidental, intentional learning*) | Erwerb nebenbei durch bedeutungsvollen Input beim Lesen, Hören und Sehen oder gezielte Arbeit mit Aufmerksamkeit auf den Wörtern selbst. |
 | Semantisierung (*sémantisation*) | Bedeutungserschließung neuer Wörter: einsprachig im Kontext, über Bild und Gestik, über den Vergleich mit anderen Sprachen oder zweisprachig. |
-| Verteiltes Wiederholen und Abrufen (*répétition espacée*, *retrieval practice*) | Wiederholung in Abständen mit aktivem Erinnern statt Pauken am Stück (*massed practice*), siehe E8. |
+| Verteiltes Üben und aktiver Abruf (*répétition espacée*, *retrieval practice*) | Zwei getrennte Entscheidungen. Wann taucht der Ausdruck wieder auf? Was muss aus dem Gedächtnis ergänzt werden? Eine verteilte Wiederbegegnung kann bloßes Wiederlesen bleiben (siehe E8). |
 
 - **Begriffe:** lexique, vocabulaire, lexique mental, compétence lexicale, collocations, blocs lexicaux, sémantisation, répétition espacée (frz.); vocabulary breadth and depth, mental lexicon, chunks, collocations, multiword units, spaced repetition, retrieval practice, incidental vs. intentional learning, involvement load (engl.)
 - **Abgrenzung:** Wortschatzarbeit umfasst Einführung (Semantisierung), Festigung (Üben, Wiederholen) und Anwendung in Aufgaben. Vokabeltests sind ein Teil davon, nicht das Ganze. Die Schreibung von Wörtern behandelt C4, Üben und Wiederholen allgemein E8.
 - **Tags:** #SB #SLK #Anfangsunterricht #SekI #SekII #Unterrichtsbesuch #empirischGut
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -87,6 +87,14 @@ Die Tabelle bündelt Wortschatz, Grammatik, Lautung, Schrift und pragmatische An
 | Sek II · Vorbehalt präzisieren | [Si je vous ai bien compris, vous seriez d’accord à condition que le trajet soit pris en charge.]{fr} | Eine bedingte Zustimmung rückversichern, bevor sie im Protokoll als Beschluss erscheint. |
 
 Für jede Zeile eine Hörprobe, einen spontanen Anschluss und eine kurze schriftliche Sicherung einplanen. Bei der Wiederaufnahme die Absicht beibehalten, den Wortlaut wechseln. Zum Zusammenspiel siehe C2, C3, C4 und C5.
+
+**Drei Karten für denselben Ausdruck**
+
+Für [rendre un livre à quelqu’un]{fr} zunächst eine Rückgabeszene und eine Ausleihszene zeigen. Wer zur gehörten Nachricht [Je dois rendre ce livre à Léa.]{fr} das richtige Bild wählt, kennt möglicherweise erst die Richtung der Handlung.
+
+Am Folgetag ohne Schrift eine Szene vorspielen. Ein geliehenes Buch geht an die Besitzerin zurück. Die Lernenden sagen, was gerade geschieht. Bei [Il donne le livre à Léa.]{fr} die kommunikativ brauchbare Lösung akzeptieren und nachfragen, wie man das frühere Ausleihen sprachlich mit ausdrücken könnte. Erst dann bei Bedarf [ren…]{fr} anbieten.
+
+Für einen verzögerten Abruf eine Jacke und eine andere Zielperson verwenden. Im Lernprotokoll „erkannt“, „mit Anlaut abgerufen“, „mit neuer Ergänzung selbstständig gebraucht“ getrennt datieren. Fehlt nur der Anschluss [à]{fr}, ist die nächste Karte ein Satz mit wechselndem Empfänger. Eine weitere Bildzuordnung würde die Lücke umgehen.
 
 
 ## Best Practice Französisch
@@ -193,11 +201,16 @@ Für jede Zeile eine Hörprobe, einen spontanen Anschluss und eine kurze schrift
 
 **Richtung des Abrufs.** In einem [Experiment zum rezeptiven und produktiven Wortabruf](https://www.jstage.jst.go.jp/article/katejournal/30/0/30_11/_article/-char/en) war die Gruppe, die selbst die Wortform abrief, beim späteren produktiven Test beiden anderen Bedingungen überlegen. Beim Abruf der Bedeutung schnitt das rezeptive Üben besser ab als bloßes Wiederholen mit Bild. Zwischen den beiden Abrufbedingungen zeigte sich hier kein gesicherter Unterschied. Eine erfolgreiche Bildzuordnung allein lässt offen, ob das Wort schon für eine spontane Mitteilung verfügbar ist.
 
+**Die Abrufrichtung verändert, was gelernt wird.** [Webb (2009)](https://eric.ed.gov/?id=EJ865637) prüfte bei Englischlernenden in Japan mehrere Wissensaspekte mit zehn Tests pro Zielwort. Produktives Lernen von Wortpaaren begünstigte unter anderem die produktive Form- und Bedeutungskenntnis. Beim rezeptiven Bedeutungswissen schnitt rezeptives Lernen besser ab. Die Studie erfasst Wortpaarlernen. Ob ein Ausdruck im freien Gespräch rechtzeitig verfügbar ist, verlangt eine weitere Probe.
+
+
 ## Querverweise
 
 A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B2 Leseverstehen, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, D5 Frankophonie und Varietäten, E2 Fehlerkultur und Korrektur, E6 Gamification und Lernspiele, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz
 
 ## Bibliografie
+
+- Webb, S. (2009). [The Effects of Receptive and Productive Learning of Word Pairs on Vocabulary Knowledge](https://eric.ed.gov/?id=EJ865637). *RELC Journal, 40*(3), 360–376.
 
 **Grundlagen**
 

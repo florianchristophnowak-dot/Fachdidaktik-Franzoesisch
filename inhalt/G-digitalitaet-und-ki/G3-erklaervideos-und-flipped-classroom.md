@@ -11,14 +11,14 @@ Eine Typologie aus der frankophonen Forschung unterscheidet drei Typen. Für Typ
 | Form | Vorab, meist zu Hause | In der Stunde | Beispiel Französisch |
 | --- | --- | --- | --- |
 | Video als Ergänzung | bei Bedarf wiederholen | Unterricht wie geplant | Video zu den Objektpronomen als Hilfe bei der Hausaufgabe |
-| Flipped Classroom, Typ 1 | Erklärvideo der Lehrkraft mit Auftrag | anwenden, sprechen, üben mit Rückmeldung | Video zum *passé composé* mit *être*, in der Stunde vom Wochenende erzählen |
+| Flipped Classroom, Typ 1 | Eine kurze Erklärung vorab mit einer Aufgabe, die das erste Verständnis sichtbar macht. Gleichwertigen Zugang in der Schule vorsehen. | Die beobachteten Lösungswege bestimmen, wer noch ein Modell braucht und wer bereits anwenden kann. | Zwei Vergangenheitsformen in einer Zeugenaussage unterscheiden. |
 | Flipped Classroom, Typ 2 | Recherche in ausgewählten Videos und Texten | präsentieren, vergleichen, diskutieren | Gruppen sehen kurze französische Videos zu einem Aspekt der Medien, in der Stunde Debatte |
 | Lernende erklären selbst | Erklärung planen, Storyboard, Aufnahme | Rückmeldung, Überarbeitung, Einsatz | 90-Sekunden-Video über einen Brauch für die Partnerklasse |
 
 - **Begriffe:** capsule vidéo, vidéo explicative, tutoriel, classe inversée, pédagogie inversée, apprentissage inversé, présentiel, à distance, travail préparatoire (frz.); explainer video, instructional video, educational video, flipped classroom, flipped learning, inverted classroom, pre-class activity, in-class activity, learning by explaining, multimedia learning, cognitive load, segmenting, signaling (engl.)
 - **Abgrenzung:** Digitale Medien allgemein, Werkzeuge und Plattformen siehe G1, KI-Werkzeuge siehe G2, Quellenkritik im Netz siehe G4, Filme und authentische Videos siehe D3, Hör-Sehverstehen siehe B1, Grammatikvermittlung siehe C2, Üben und Hausaufgaben siehe E8, Lernen durch Lehren siehe E10. Ein authentischer Clip, etwa eine Nachrichtensendung, ist ein Hör-Seh-Text und kein Erklärvideo. Flipped Classroom ist ein Aufbau von Unterricht, kein Medium; er funktioniert auch mit Texten oder Aufgaben statt Videos.
 - **Tags:** #SekI #SekII #Planung #Unterrichtsbesuch #FKK #TMK #SLK #empirischGut #kontrovers
-- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -89,6 +89,15 @@ Eine Typologie aus der frankophonen Forschung unterscheidet drei Typen. Für Typ
 
 Vor einem kurzen Clip über [depuis]{fr} und [pendant]{fr} entscheiden die Lernenden, welche Person noch in Lyon wohnt. [J’habite à Lyon depuis deux ans.]{fr} steht neben [J’ai habité à Lyon pendant deux ans.]{fr} Sie markieren ihre erste Vermutung auf einem Zeitstrahl. Nach dem Clip ergänzen sie den Hinweis, der ihre Zuordnung stützt oder ändert. In der Präsenzphase formulieren sie zu einer neuen Biografie eine Rückfrage. Die erste Vermutung wird nicht benotet. An ihr erkennt die Lehrkraft, ob Dauer, Fortbestehen oder Zusammenspiel mit der Verbzeit noch unklar ist.
 
+**Was folgt am nächsten Morgen aus dem Videostopp?**
+
+Ein kurzes Erklärvideo zeigt eine Straße im Regen. An der Haltestelle steht eine Person. Danach hält ein Taxi. Vor der Erklärung stoppt der Film. Die Lernenden halten ohne Auswahlvorgaben einen Satz fest. Anschließend hören sie [J’attendais le bus quand un taxi s’est arrêté.]{fr} und markieren im Bild, was beim Anhalten des Taxis bereits im Gang war.
+
+Am nächsten Morgen beginnt die Stunde mit einer neuen Szene, bevor die Lösung wiederholt wird. [Je traversais la rue quand…]{fr} Wer nur die Verbendungen vergleicht, ordnet zuerst zwei Standbilder einem Zeitstrahl zu. Wer den Verlauf versteht, aber die Form sucht, erhält eine kleine Verbkarte. Wer beides verbindet, erzählt das Geschehen aus Sicht einer zweiten Figur.
+
+Die erste Notiz ist eine Planungshilfe. Fehlende Notizen können auch auf fehlenden Zugang zurückgehen. Der kurze Ausschnitt steht daher an einer Station bereit. Ein Abspielprotokoll ersetzt keine der drei Entscheidungen.
+
+
 ## Best Practice Französisch
 
 **Klassenstufe 7 (2. Lernjahr): "Ils sont allés où ?".** Flipped Classroom vom Typ 1 über zwei Stunden. Die Lehrkraft nimmt ein Video von vier Minuten auf: Bewegungsverben und *rester* mit *être*, die Angleichung farbig hervorgehoben (*elle est allée*, *ils sont restés*), sechs Beispielsätze aus dem Lektionstext. Auftrag für zu Hause über die Lernplattform: das Video ansehen, drei eigene Sätze über das Wochenende einer Figur aus dem Lehrwerk notieren und eine Frage aufschreiben. Die Stunde beginnt mit fünf Minuten Check: Paare korrigieren vier Tafelsätze mit Fehlern bei der Angleichung, offene Fragen werden geklärt. Wer das Video nicht gesehen hat, holt es in einer Ecke mit Kopfhörern nach. Danach interviewen sich die Lernenden zum eigenen Wochenende (*Tu es allé(e) où ? Tu es resté(e) à la maison ?*) und erzählen der Klasse von ihrem Partner oder ihrer Partnerin. Die Lehrkraft geht herum und notiert Fehler für eine kurze Besprechung am Ende.
@@ -157,11 +166,16 @@ Vor einem kurzen Clip über [depuis]{fr} und [pendant]{fr} entscheiden die Lerne
 
 **Vorfragen als Aufmerksamkeitslenkung.** In [zwei Experimenten mit einer 26-minütigen Onlinevorlesung](https://doi.org/10.1016/j.jarmac.2020.07.004) bearbeitete eine Gruppe vorab Fragen zum noch unbekannten Inhalt, die Vergleichsgruppe Algebraaufgaben. Mit Vorfragen berichteten die Teilnehmenden seltener abschweifende Gedanken und schnitten im anschließenden Test besser ab. Die Befunde liefern einen Anlass, Vorfragen zu erproben. Sie bestimmen weder eine ideale Länge für schulische Kurzvideos noch die Wirkung bei fremdsprachlichem Ton.
 
+**Abrufen während des Sehens.** [Szpunar, Khan und Schacter (2013)](https://doi.org/10.1073/pnas.1221764110) untersuchten eingeschobene Gedächtnisfragen bei Onlinevorlesungen. Die Fragen gingen unter anderem mit weniger gedanklichem Abschweifen und besserem Lernen einher. Ein Stopp mit eingeblendeter Lösung verlangt noch keinen eigenen Abruf. Wie oft ein fremdsprachlicher Clip unterbrochen werden sollte, bleibt vom zu verstehenden Zusammenhang abhängig.
+
+
 ## Querverweise
 
 A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B4 Schreiben, C2 Grammatikvermittlung, C3 Aussprache und Intonation, D3 Film und Bildmedien, D6 Austausch und Begegnung, E1 Differenzierung und Inklusion, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E8 Üben und Wiederholen, E10 Projektunterricht und Lernen durch Lehren, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, H1 Unterrichtsplanung
 
 ## Bibliografie
+
+- Szpunar, Khan & Schacter (2013). [Interpolated memory tests reduce mind wandering and improve learning of online lectures](https://doi.org/10.1073/pnas.1221764110). *Proceedings of the National Academy of Sciences*.
 
 **Grundlagen**
 

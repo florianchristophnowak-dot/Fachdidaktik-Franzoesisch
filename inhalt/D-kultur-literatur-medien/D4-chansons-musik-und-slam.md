@@ -2,7 +2,7 @@
 
 ## Auf einen Blick
 
-Lieder, Musikvideos, Rap und Slam sind kurze, authentische und emotional wirksame Texte. Sie verbinden Hören, Sprechen und Singen mit Aussprache, Wortschatz, Grammatik und Kultur und öffnen den Blick auf die Frankophonie und auf aktuelle Jugendkultur. Ein Lied ist zugleich Hörtext, lyrischer Text und Musikstück. Slam ist gesprochene Poesie, die ohne Musik auskommt und zum eigenen Schreiben und Vortragen einlädt. Didaktisch lohnt der Einsatz, wenn das Lied eine Sprachhandlung oder eine Deutung trägt und nicht nur als Belohnung läuft. Zwei Zugänge ergänzen sich: Mit einem Lied lernen heißt, es als Material für Hören, Aussprache, Wortschatz oder Grammatik zu nutzen. Am Lied lernen heißt, Text, Musik und Bild selbst zu untersuchen und die Form für eigene Texte und Vorträge zu nutzen.
+Chanson, Rap, Musikvideo und Slam unterscheiden sich darin, wie stark Stimme, Rhythmus, Bild und Schrift die Deutung tragen. Ob ein Stück die Lerngruppe anspricht, bleibt eine offene Frage. Sie verbinden Hören, Sprechen und Singen mit Aussprache, Wortschatz, Grammatik und Kultur und öffnen den Blick auf die Frankophonie und auf aktuelle Jugendkultur. Ein Lied ist zugleich Hörtext, lyrischer Text und Musikstück. Slam ist gesprochene Poesie, die ohne Musik auskommt und zum eigenen Schreiben und Vortragen einlädt. Didaktisch lohnt der Einsatz, wenn das Lied eine Sprachhandlung oder eine Deutung trägt und nicht nur als Belohnung läuft. Zwei Zugänge ergänzen sich: Mit einem Lied lernen heißt, es als Material für Hören, Aussprache, Wortschatz oder Grammatik zu nutzen. Am Lied lernen heißt, Text, Musik und Bild selbst zu untersuchen und die Form für eigene Texte und Vorträge zu nutzen.
 
 | Format | Französisch | Didaktische Chance |
 | --- | --- | --- |
@@ -15,12 +15,12 @@ Lieder, Musikvideos, Rap und Slam sind kurze, authentische und emotional wirksam
 - **Begriffe:** chanson, refrain, couplet, paroles, clip, rap, slam, scène ouverte, mise en voix, rime, comptine (frz.); song-based learning, lyrics, music video, spoken word (engl.)
 - **Abgrenzung:** Hör-Sehverstehen siehe B1, Gedichte als Literatur siehe D2, Musikvideos und Filmsprache siehe D3, Aussprache siehe C3, Frankophonie und Varietäten siehe D5, abwertende Sprache in Raptexten siehe D9.
 - **Tags:** #TMK #IKK #FKK #SekI #SekII #Praxiswissen
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
 1. Ein Lied ist ein Text, kein Pausenfüller. Es bekommt einen Auftrag, der zum Lernziel der Stunde passt.
-2. Musik verankert Sprache im Gedächtnis: Gesungene Wendungen bleiben oft besser haften als gesprochene (Ludke, Ferreira & Overy 2014; Good, Russo & Sullivan 2015). Singen ersetzt aber weder Verstehen noch Üben: Ein kurzes Training mit einem französischen Lied verbesserte die Aussprache, nicht aber das Behalten der Wortbedeutungen (Baills et al. 2021).
+2. **Die beabsichtigte Wirkung benennen.** Gesungene Wendungen können das Erinnern unterstützen (Ludke, Ferreira & Overy 2014, Good, Russo & Sullivan 2015). Ob ein Wort aus dem Ablauf gelöst, verstanden und in einer neuen Situation verwendet wird, prüft die Lehrkraft gesondert (Baills et al. 2021).
 3. Die Auswahl ist eine fachliche Entscheidung. Aktuelle Musik der Lernenden, frankophone Vielfalt jenseits von Paris und Klassiker der *chanson française* haben ihren Platz; Text, Tempo und Aussprache werden vorher geprüft.
 4. Verstehen geht vor Vollständigkeit. Lernende müssen nicht jedes Wort verstehen; globale und selektive Aufträge entlasten, der Liedtext wird erst danach gelesen.
 5. Lernende werden selbst produktiv: mit eigenen Strophen, Slam-Texten oder Clips. Slam zeigt, dass Französisch eine Sprache für eigene Gedanken ist. Niemand muss vorsingen oder vor der Klasse auftreten; bewertet werden sprachliche und kommunikative Leistungen, nicht musikalisches Talent.
@@ -46,6 +46,15 @@ Lieder, Musikvideos, Rap und Slam sind kurze, authentische und emotional wirksam
 **Vom Wiedererkennen zur eigenen Äußerung**
 
 Zu einem für die Klasse verfügbaren Chanson wählt die Lehrkraft zwei wiederkehrende Wendungen. Die Lernenden markieren zunächst, wann sie eine Wendung hören, und wählen anschließend eine zum Kontext passende Paraphrase. Am Folgetag sprechen sie eine kurze Antwort an die erzählende Figur ein. Eine neue Situation, etwa ein verschobener Abschied, gibt Anlass, die Wendung mit verändertem Personenbezug zu verwenden. Die Rückmeldung trennt gehörte Form, verstandene Bedeutung und selbstständige Verwendung. Aus flüssigem Mitsingen allein lässt sich keiner dieser drei Schritte sicher ableiten.
+
+**Vom Mitsingen zum selbstständigen Sprechen**
+
+Im Anfangsunterricht sechs bereits im Lied gehörte Körperteile auswählen. Die Lerngruppe zeigt zunächst im vertrauten Ablauf auf die genannten Stellen. Anschließend hört sie ohne Musik dieselben Wörter in anderer Reihenfolge. Zum Schluss beschreibt eine Person einer anderen, wo ihrer gezeichneten Figur etwas wehtut, etwa [J’ai mal au genou.]{fr} Das Gegenüber markiert die Stelle auf einer verdeckten Kopie.
+
+Wer nur in der ersten Runde richtig zeigt, könnte die Bewegungsfolge erinnern. Wer auch bei veränderter Reihenfolge richtig zeigt, aber beim Sprechen stockt, braucht Gelegenheit zum produktiven Abruf. Bei der konstruierten Lernäußerung [J’ai mal à le genou]{fr} ist das Körperteil verfügbar. Der nächste Impuls gilt der Verbindung mit dem Artikel.
+
+Nach einigen Tagen mit einer neuen Zeichnung beginnen. Erst danach das Stück wieder aufgreifen. Wer nicht singen möchte, kann zeigen, rhythmisch sprechen oder eine Anweisung übernehmen. Die Einzelprobe bleibt für alle dieselbe.
+
 
 ## Best Practice Französisch
 
@@ -112,7 +121,6 @@ Zu einem für die Klasse verfügbaren Chanson wählt die Lehrkraft zwei wiederke
 - **Singen und Gedächtnis:** In einem Experiment mit 60 Erwachsenen schnitten diejenigen, die ungarische Wendungen sangen, nach 15 Minuten besser ab als jene, die sie sprachen oder rhythmisch sprachen; signifikant war der Vorteil beim Erinnern und Sprechen der Wendungen (Ludke, Ferreira & Overy 2014).
 - Spanischsprachige Kinder in Ecuador, die einen englischen Text zwei Wochen lang als Lied lernten, erinnerten ihn genauer, sprachen Vokale besser aus und übersetzten Zielwörter besser als Kinder, die ihn als gesprochenes Gedicht lernten. Der Vorteil hielt sechs Monate an (Good, Russo & Sullivan 2015).
 - In einer Kunstsprache erkannten Erwachsene Wortgrenzen leichter, wenn die Silbenfolge gesungen statt gesprochen wurde (Schön et al. 2008).
-- **Französisch als Zielsprache:** In zwei Experimenten lernten 108 chinesische Lernende in vier Minuten 14 französische Wörter für Körperteile. Wer sie als Lied hörte, sprach sie danach mit weniger Akzent aus als nach rhythmisch gesprochener Vorlage; Singen wirkte nicht stärker als Zuhören. Beim Behalten der Bedeutungen brachten weder das Lied noch das Singen einen Vorteil; Arbeitsgedächtnis und Imitationsfähigkeit beeinflussten die Ergebnisse (Baills et al. 2021).
 - **Fremdsprachenangst:** Fünf Wochen Liedarbeit im regulären Französischunterricht zweier achter Klassen erlebten die Lernenden als angenehm. Die Fremdsprachenangst sank in der Klasse mit hoher Ausgangsangst, nicht aber in der mit niedriger (Dolean 2016).
 - **Wortschatz:** Eine Meta-Analyse über 28 Studien mit 1.864 Teilnehmenden aus den Jahren 1990 bis 2020 fand Vorteile englischer Lieder für das Wortschatzlernen. Popsongs wirkten stärker als Lehrwerkslieder, Erwachsene profitierten mehr als Kinder, und am günstigsten war eine Unterrichtszeit von etwa 200 bis 600 Minuten (Murphy Odo 2022).
 - In zwei achten Klassen in Italien förderten englische Popsongs den Wortschatz bei explizitem wie bei implizitem Vorgehen; dauerhafter waren die Zuwächse bei explizitem Vorgehen (Mannarelli & Serrano 2022).
@@ -128,6 +136,11 @@ Zu einem für die Klasse verfügbaren Chanson wählt die Lehrkraft zwei wiederke
 - **Offen:** ob der Vorteil gesungener Wendungen auf Melodie, Rhythmus, häufige Wiederholung oder Aufmerksamkeit zurückgeht, wie stark Lieder über das Behalten von Wendungen hinaus das freie Sprechen fördern, ob Effekte über kurze Interventionen hinaus anhalten, ob Freude an Musik mit messbarem Kompetenzerwerb einhergeht und wie sich Slam-Projekte auf Schreibkompetenz und Sprechangst auswirken. Dafür fehlen robust angelegte Interventionsstudien (Hamilton et al. 2024), für Französisch als zweite Fremdsprache an deutschen Schulen insbesondere Vergleichsstudien.
 
 **Was lernt man beim wiederholten Hören?** [Pavia, Webb und Faez](https://eric.ed.gov/?id=EJ1228203) untersuchten beim Hören zweier englischsprachiger Lieder getrennt, ob Lernende Lautformen wiedererkennen, sie einer Bedeutung zuordnen und Wortverbindungen wiedererkennen. Dazu variierten sie die Zahl der Hördurchgänge. Alle drei Messungen lassen offen, welche Wendung Lernende Tage später in einer eigenen Äußerung einsetzen. Wer dieses Lernziel verfolgt, braucht eine zusätzliche produktive Probe.
+
+**Was nach vier Minuten messbar war.** [Zwei Experimente mit insgesamt 108 chinesischen Lernenden und 14 französischen Wörtern](https://doi.org/10.1111/lang.12442) unterschieden Akzenturteile und Wortabruf. Beim Akzenturteil schnitt Liedhören im ersten Experiment besser ab als rhythmisch gesprochener Input. Im zweiten verbesserten sich Hören und Mitsingen ähnlich. Beim Wortabruf zeigte sich in keinem Vergleich ein Vorteil. Eine kurzfristig weniger akzentuiert klingende Wiedergabe belegt weder dauerhaftes Wortwissen noch bessere Verständlichkeit.
+
+**Ein anderer Maßstab verändert die Frage.** Beim [Vergleich von Liedern, Sprechversen und Geschichten im englischen Grundschulfranzösisch](https://www.education.ox.ac.uk/oxford-education-deanery/digest/comparing-how-songs-chants-and-stories-contribute-to-year-3-beginner-french-learners-oral-language-development-in-uk-primary-school-lessons/) fand sich kein belastbarer Unterschied zwischen den drei Gruppen bei der Satzwiederholung. Ganze Sätze nachzusprechen, einzelne Wortbedeutungen abzurufen und einen Lautkontrast verständlich zu realisieren sind verschiedene Anforderungen. Für die Auswahl eines Liedes lohnt vorab der Satz „Am Freitag soll ohne Musik noch gelingen, dass …“.
+
 
 ## Querverweise
 

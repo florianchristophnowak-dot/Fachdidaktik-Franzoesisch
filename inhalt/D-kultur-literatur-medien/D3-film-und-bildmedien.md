@@ -8,13 +8,13 @@ Filme, Kurzfilme, Serien, Videoclips, Dokumentationen, Bilder, Karikaturen und B
 | --- | --- | --- |
 | Einstellungsgröße | *le plan* (*plan d'ensemble, gros plan*) | Wie nah sind wir der Figur? |
 | Perspektive | *la plongée, la contre-plongée* | Wie wirkt die Figur von oben oder von unten? |
-| Montage | *le montage, champ / contrechamp* | Wie werden Bilder und Szenen verbunden? |
+| Montage | *le montage, le raccord, le champ-contrechamp* | Welche räumliche, zeitliche oder ursächliche Verbindung legt der Schnitt nahe? Was davon ist innerhalb einer einzelnen Einstellung sichtbar? |
 | Ton und Musik | *la bande-son* | Welche Stimmung entsteht? |
 
 - **Begriffe:** plan, cadrage, plongée / contre-plongée, champ / contrechamp, montage, bande-son, voix off, sous-titres, court métrage, bande-annonce, arrêt sur image, compréhension audiovisuelle, lecture d'image, éducation à l'image, littératie médiatique multimodale, caricature, dessin de presse, planche de BD (frz.); film literacy, visual literacy, multimodality, audiovisual input, captions, subtitles (engl.)
 - **Abgrenzung:** Hör-Sehverstehen als Fertigkeit siehe B1; Literaturverfilmungen und BD als Literatur siehe D2; die BD als eigenes Medium siehe D7; digitale Werkzeuge siehe G1; Nachrichtensendungen und Desinformation siehe G4; Diversität, Repräsentation und Besetzung im Film siehe D9; Erklärvideos siehe G3.
 - **Tags:** #TMK #IKK #SekI #SekII #Abitur
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 | Begriff | Kern |
 | --- | --- |
@@ -99,6 +99,15 @@ In einem selbst gedrehten Clip sagt eine Schülerin [C’est là qu’on se retr
 
 **Sek II: "Mon dossier de film".** Zu einem Spielfilm wie *Intouchables*, *Entre les murs* oder *La Haine* führen Lernende ein Filmdossier mit Sehaufträgen, Notizen zur Filmsprache und einem Lerntagebuch. Ausgewählte Szenen werden genau analysiert (Kamera, Montage, Sprache der Figuren) und auf Themen wie Gesellschaft, Schule, Banlieue und Identität bezogen. Zum Einstieg eignet sich eine Karikatur zum Thema, zum Abschluss eine Debatte über die Darstellung und ein Vergleich mit Kritiken aus der französischen Presse.
 
+**Ein Blick, zwei Gegenschüsse**
+
+Material sind drei selbst aufgenommene Einstellungen. Eine Person blickt kurz aus dem Bild. Zu sehen sind außerdem ein leerer Stuhl im Klassenzimmer und ein Pokal auf einem Tisch. Zwei Gruppen sehen dieselbe stumme Gesichtseinstellung vor und nach jeweils einem anderen Zwischenbild. Dauer und Ausschnitt bleiben identisch.
+
+Jede Gruppe beendet zunächst [Je vois…]{fr} und erst danach [J’ai l’impression que… parce que…]{fr} Die Lehrkraft sammelt auch abweichende Lesarten. Beim anschließenden Vergleich stoppen beide Fassungen auf demselben Einzelbild des Gesichts. An welcher Schnittstelle wurde aus einem Blick für einzelne Zuschauende etwa Vermissen oder Stolz?
+
+Eine dritte Gruppe prüft die Behauptung [Elle regarde la coupe.]{fr} Für eine sichere räumliche Zuordnung fehlt eine gemeinsame Einstellung. Als Regieauftrag ein Bild planen, das die vermutete Blickbeziehung bestätigt oder widerlegt. So wird die Deutung an einer Gestaltungsentscheidung überprüfbar.
+
+
 ## Stolpersteine
 
 | Stolperstein | Woran man es erkennt |
@@ -162,11 +171,16 @@ In einem selbst gedrehten Clip sagt eine Schülerin [C’est là qu’on se retr
 
 **Blickdauer und Verstehensleistung.** [Suvorov (2015)](https://www.britishcouncil.org/sites/default/files/interacting_with_visuals_in_l2_listening_tests_suvorov.pdf#page=15) verglich im akademischen Hörverstehen Videos, deren Bilder die Situation rahmten, mit Videos, deren Bilder sachlich relevante Informationen lieferten. Blickbewegungen unterschieden sich, die Ergebnisse der beiden Teiltests jedoch nicht nachweisbar. Der Blick auf eine Einblendung belegt für sich noch kein Verständnis. Die Studie untersucht eine Testsituation und erlaubt keine generelle Aussage über fiktionale Filme.
 
+**Kontext lenkt Zuschreibungen.** In einer [Replikation zum Kuleschow-Effekt](https://doi.org/10.1177/0301006616638595) beurteilten 36 Personen jeweils 24 Filmsequenzen. Die emotionale Einordnung neutraler Gesichter verschob sich mit dem Kontext. Die Ergebnisse beschreiben Tendenzen in den Antworten. Sie liefern keinen Schlüssel, der einer Montage genau ein Gefühl zuordnet. Unterschiedliche, am Schnitt begründete Deutungen sind im Unterricht deshalb aufschlussreich.
+
+
 ## Querverweise
 
 B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B6 Kommunikationskonstellationen im Wandel, D1 Inter- und transkulturelle Kompetenz, D2 Literatur, D5 Frankophonie und Varietäten, D7 Bande dessinée, D9 Diversität und Repräsentation, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, G3 Erklärvideos und Flipped Classroom, G4 Nachrichten und Desinformation
 
 ## Bibliografie
+
+- Barratt et al. (2016). [Does the Kuleshov Effect Really Exist? Revisiting a Classic Film Experiment on Facial Expressions and Emotional Contexts](https://doi.org/10.1177/0301006616638595). *Perception*.
 
 **Grundlagen**
 

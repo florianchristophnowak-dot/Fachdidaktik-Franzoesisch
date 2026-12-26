@@ -18,12 +18,12 @@ Mehrsprachigkeitsdidaktik nutzt die Sprachen, die Lernende schon mitbringen, sys
 - **Begriffe:** didactique du plurilinguisme, compétence plurilingue et pluriculturelle, répertoire plurilingue, langue tertiaire, intercompréhension, éveil aux langues, didactique intégrée des langues, approches plurielles, faux amis (frz.); plurilingual pedagogy, third language acquisition, crosslinguistic transfer, language awareness, metalinguistic awareness, pedagogical translanguaging, pluralistic approaches, cognates (engl.)
 - **Abgrenzung:** Wann im Unterricht welche Sprache gesprochen wird, siehe A4; Sachfachunterricht auf Französisch siehe A6.
 - **Tags:** #Planung #SekI #SekII #SB #SLK #empirischGut
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
 1. Mehrsprachigkeit ist Ressource, kein Störfaktor. Die Schule ist historisch von einer einsprachigen Norm geprägt, dem "monolingualen Habitus der multilingualen Schule" (Gogolin 2008). Wer Französisch lernt, ist längst mehrsprachig unterwegs. Die Nutzung dieser Sprachen muss aber dem Französischlernen dienen.
-2. Transfer findet ohnehin statt; die Lehrkraft lenkt ihn. Lernende sehen Ähnlichkeiten nicht zuverlässig von allein: entdecken, Hypothese bilden, im Kontext prüfen, Regel formulieren, übertragen. Negativer Transfer (*faux amis*, abweichende Strukturen) wird durch bewussten Vergleich bearbeitet, nicht nur als Interferenz angestrichen (siehe E2).
+2. **Transfer als Vermutung behandeln.** Ähnlichkeit kann den Zugriff auf eine Bedeutung erleichtern und zugleich eine falsche Deutung stabilisieren. Eine passende Lösung allein verrät noch nicht, ob jemand eine Brückensprache, Wortbildung oder Kontext genutzt hat. Den entscheidenden Hinweis erfragen (siehe E2).
 3. Nicht nur Prestigesprachen zählen. Herkunftssprachen gehören dazu, freiwillig und ohne Offenlegungspflicht. Wer die eigenen Sprachen im Unterricht als Wissen erleben darf, statt sie zu verstecken, kann an Zutrauen gewinnen; das ist auch eine Frage der Bildungsgerechtigkeit.
 4. Keine Folklore: Ein mehrsprachiges Begrüßungsplakat entwickelt noch keine Kompetenz. Am Ende steht eine Strategie, eine Regel oder ein französisches Produkt.
 5. Zielsprachlichkeit und Mehrsprachigkeit sind kein Nullsummenspiel: mehrsprachig erschließen, französisch aushandeln, metasprachlich reflektieren. Französisch bleibt Arbeitssprache; andere Sprachen kommen phasenweise, angekündigt und mit klarer Funktion dazu (aufgeklärte Einsprachigkeit, siehe A4).
@@ -66,6 +66,15 @@ Auf einer Seite steht [Location de vélos]{fr}. Ein englischsprachiger Kommentar
 Die Lehrkraft gibt [J’attends le bus.]{fr} und [I attend a French class.]{en} vor. Die Lernenden notieren zuerst, was die ähnliche Form nahelegt. Anschließend lesen sie [Le bus a vingt minutes de retard.]{fr} und begründen, welche Deutung nun trägt. Schließlich formulieren sie [J’attends ma sœur.]{fr} oder [Je suis un cours de français.]{fr} für eine neue Situation.
 
 Im Protokoll stehen drei getrennte Leistungen. Die Person entdeckt eine Ähnlichkeit, überprüft ihre Vermutung an einem unabhängigen Hinweis und nutzt die revidierte Bedeutung später selbst. Wer Englisch nicht als Vergleichssprache nutzen möchte, beginnt mit einem Bild der Haltestelle oder mit einer anderen vertrauten Sprache.
+
+**Wenn die erste Übersetzung gut in den Satz passt**
+
+Ab dem dritten Lernjahr zunächst nur [Actuellement, elle travaille à Lille.]{fr} zeigen. Zwei Lesarten stehen zur Wahl. „Derzeit arbeitet sie in Lille“ und „Tatsächlich arbeitet sie in Lille“ klingen beide plausibel. Alle notieren Vermutung, Hinweis und Sicherheit. Wer Englisch kennt, kann *actually* als mögliche Spur angeben.
+
+Nun den Zusammenhang öffnen. [Avant, elle travaillait à Lens. Actuellement, elle travaille à Lille. En septembre, elle partira à Nice.]{fr} Die Zeitachse spricht für „derzeit“. Anschließend prüfen die Lernenden im Wörterbuch die Funktion von [en fait]{fr} in einer Richtigstellung. Sie bauen dafür einen anderen Kontext. [Tu crois qu’elle travaille à Lille ? En fait, elle y habite seulement.]{fr}
+
+Beim Transfer auf [la librairie]{fr} auch eine korrekte Vermutung gegen eine Alternative absichern lassen. „Weil es aussieht wie …“ liefert die Hypothese. Kaufen oder Ausleihen im Kontext kann sie prüfen. Wer keinen englischen Anker hat, arbeitet vom Kontext aus gleichberechtigt mit.
+
 
 ## Best Practice Französisch
 
@@ -151,11 +160,16 @@ Im Protokoll stehen drei getrennte Leistungen. Die Person entdeckt eine Ähnlich
 
 **Zwei verschiedene Fragen zur Wirksamkeit.** Zhang und Brown (2026) werteten 24 Studien mit 30 Stichproben und insgesamt 2.138 Lernenden aus. Der gewichtete Unterschied zwischen mehrsprachig und einsprachig unterrichteten Gruppen betrug d = 0,49. Der deutlich größere Wert von d = 1,63 bezeichnet Veränderungen innerhalb von Gruppen. Darin können auch Übung, Zeit und allgemeiner Unterricht stecken. Die Befunde fielen unter anderem im Anfangsbereich günstig aus. Wie viel Deutsch in einer bestimmten Französischstunde hilfreich ist, lässt sich aus dieser Gegenüberstellung nicht ableiten. Für die konkrete Aufgabengestaltung bietet das Franzimo-Manual von Göbel und Schmelter (2025) schulnahe Beispiele.
 
+**Die Richtung des Vergleichs zählt.** In einem [Experiment mit deutschsprachigen Lernenden von Englisch und Französisch](https://doi.org/10.22028/D291-23627) wurden bedeutungsähnliche Kognaten leichter erkannt als falsche Freunde. Untersucht wurde das Erkennen in einer bestimmten Sprachenkombination. Ob eine Person beim spontanen Lesen innehält und eine vorschnelle Deutung korrigiert, muss an einem Text beobachtet werden.
+
+
 ## Querverweise
 
 A1 Kompetenzorientierung, A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, A6 Bilingualer Sachfachunterricht, A7 Spracherwerb und Lernersprache, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, D1 Inter- und transkulturelle Kompetenz, D5 Frankophonie und Varietäten, D9 Diversität und Repräsentation, E2 Fehlerkultur und Korrektur, H5 Sprachenwahl und Fachprofil, A10 Sprachbewusstheit
 
 ## Bibliografie
+
+- Brunner, M.-L. B. (2013). [German pupils’ awareness of English-French cognates and false friends. An investigation of L2 to L3 transfer](https://doi.org/10.22028/D291-23627). *SWPL, 4*, 9–19.
 
 **Grundlagen**
 

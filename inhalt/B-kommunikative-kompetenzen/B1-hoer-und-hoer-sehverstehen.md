@@ -9,7 +9,7 @@ Hör-Sehverstehen (audiovisuelles Verstehen) verarbeitet zusätzlich Bild, Mimik
 - **Begriffe:** compréhension de l'oral, compréhension audiovisuelle, traitement ascendant / descendant, segmentation lexicale, document authentique / didactisé, français parlé (frz.); listening comprehension, audio-visual comprehension, bottom-up / top-down processing, captions, micro-listening, extensive listening (engl.)
 - **Hörstile:** global (Worum geht es?), selektiv (bestimmte Information), detailliert (möglichst vollständig), inferierend (Haltung, implizite Bedeutung)
 - **Tags:** #FKK #TMK #SekI #SekII #Abitur #Unterrichtsbesuch #empirischGut
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 | Hören testen | Hören lehren |
 | --- | --- |
@@ -57,7 +57,7 @@ Hör-Sehverstehen (audiovisuelles Verstehen) verarbeitet zusätzlich Bild, Mimik
 - Bottom-up mikrodosiert und als Ritual üben: Ausschnitte von fünf bis zwanzig Sekunden zu Wortgrenzen, Laut-Buchstaben-Zuordnung, Frage- und Aussageintonation, Zahlen, Preisen und Uhrzeiten, liaison, Elision und Schwa-Ausfall sowie zu häufigen Reduktionen (*chuis* für *je suis*, *t'as* für *tu as*, *y a* für *il y a*, Wegfall von *ne*); dazu Minimalpaare und Kurzdiktate (siehe C3).
 - Hörstrategien ausdrücklich anbahnen: Kognaten aus Deutsch, Englisch und Herkunftssprachen nutzen (siehe A3), Signalwörter und Geräusche als Verstehenshilfen nutzen, bei Nichtverstehen weiterhören.
 - Formate nach Hörstil wählen: Bilder zuordnen, ankreuzen, Tabelle, Reihenfolge, Handlungsaufgabe (*écoute et dessine*).
-- Untertitel dosieren: Französische Untertitel nicht pauschal im ersten Durchgang mitlaufen lassen, weil paralleles Lesen, Hören und Sehen schwächere Lernende leicht überlastet. Im zweiten oder dritten Durchgang verbinden sie Laut- und Schriftbild.
+- Untertitel nach Ziel auswählen. Für die inhaltliche Erschließung oder als barrierefreier Zugang können vollständige französische Untertitel von Anfang an sinnvoll sein. Für die Frage, was allein über die Tonspur zugänglich ist, eine gesonderte Hörprobe vorsehen, sofern sie zum Lernziel und zu den vereinbarten Hilfen passt. Einzelne eingeblendete Schlüsselwörter können den Blick auf falsche Spuren lenken.
 - Schriftspur dosiert einsetzen: Die Lernenden markieren im Transkript Stellen, die sie akustisch nicht erkannt haben, und hören gezielt erneut.
 - Über Endgeräte differenzieren: Mit Kopfhörern und eigenem oder schulischem Gerät halten Lernende im eigenen Tempo an, spulen zurück und nutzen gestufte Hilfen (*coups de pouce*) (siehe E1).
 
@@ -151,6 +151,14 @@ Nach einigen Tagen ohne eingeblendete Zeiten vorlesen. [Rendez-vous à la gare �
 
 Für das Hör-Sehverstehen die Szene aus Fall 2 spielen. Im neuen Durchgang Türen und alte Einblendung beibehalten, die Sprecherin zeigt nun auf Tür 1 und sagt [Les groupes passent par ici. Les autres prennent la deuxième porte.]{fr} Welcher Hinweis war für die Entscheidung der Klasse ausschlaggebend?
 
+**Über welchen Kanal kam die entscheidende Information?**
+
+Ein selbst gedrehter Clip zeigt zu Beginn den Aushang [Départ à 8 h, quai 3.]{fr} Eine Stimme sagt [Attention, le départ est retardé de vingt minutes.]{fr} Eine Hand klebt die Ziffer 5 über die 3. Die Austauschgruppe will die neue Abfahrtszeit und das neue Gleis wissen.
+
+Als Erstes die Reisemitteilung formulieren lassen. Danach die Belege im Standbild, im Bildverlauf und im Ton verorten. „8.20 Uhr, Gleis 3“ zeigt eine gelungene Zeitrechnung und möglicherweise eine übersehene Bildänderung. „8 Uhr, Gleis 5“ legt eine andere Spur nahe. Wer [vingt minutes]{fr} gehört hat, kann auch am Addieren gescheitert sein. Deshalb die Dauer getrennt erfragen.
+
+Für die nächste Probe einen anderen Clip mit bereits genannter Endzeit einsetzen. Wenn französische Untertitel mitlaufen, ist ein richtiger Treffpunkt ein Beleg für das Nutzen der verfügbaren Quellen. Ob die Person [retardé]{fr} in verbundener Rede erkennt, bleibt eine eigene Frage.
+
 
 ## Stolpersteine
 
@@ -233,12 +241,16 @@ Für das Hör-Sehverstehen die Szene aus Fall 2 spielen. Im neuen Durchgang Tür
 
 Montero Perez, Van Den Noortgate und Desmet (2013) werteten 18 Studien zu gleichsprachigen Untertiteln aus, darunter 15 mit Daten zum Hörverstehen. Sie berichten Vorteile für das Verstehen, deren Größe auch mit der Testform zusammenhing. Daraus folgt für eine Unterrichtsbeobachtung die Frage, welcher Kanal eine konkrete Antwort ermöglichte. Eine bessere Lösung mit Schriftunterstützung ist ein wichtiger Lernbefund. Für eine Aussage über rein auditives Verstehen braucht es eine entsprechende zusätzliche Gelegenheit (siehe E1).
 
+**Vollständige oder einzelne Untertitel?** Bei [Montero Perez, Peters und Desmet](https://doi.org/10.1017/S0958344013000256) sahen 226 Studierende drei französische Clips. Mit vollständigen französischen Untertiteln gelangen die Globalfragen besser als mit Schlüsselwörtern oder ohne Untertitel. Bei Detailfragen mit erneutem Zugriff auf einen Audioausschnitt unterschieden sich die Gruppen statistisch nicht. Hier änderten sich Fragetyp und Zugriff zugleich. Daraus folgt keine feste Reihenfolge der Durchgänge für eine sechste Klasse.
+
 
 ## Querverweise
 
 A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C3 Aussprache und Intonation, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, F6 Schülerleistungen vergleichen und fördern, A9 Sprachlernkompetenz
 
 ## Bibliografie
+
+- Montero Perez, Peters & Desmet (2014). [Is less more? Effectiveness and perceived usefulness of keyword and full captioned video for L2 listening comprehension](https://doi.org/10.1017/S0958344013000256). *ReCALL*.
 
 **Grundlagen**
 

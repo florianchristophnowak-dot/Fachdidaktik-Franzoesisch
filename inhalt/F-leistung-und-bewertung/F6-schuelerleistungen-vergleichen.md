@@ -6,13 +6,13 @@ Drei Lernende nennen die richtige Uhrzeit. Eine hat eine Korrektur gehört, eine
 
 - **Begriffe:** productions d’élèves, harmonisation des jugements, évaluation formative (frz.); learner performances, moderation, formative assessment (engl.)
 - **Tags:** #FKK #SekI #SekII #Unterrichtsbesuch #Fachseminar #Beratung #Praxiswissen
-- **Stand:** Entwurf mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 **So lässt sich der Beitrag im Seminar einsetzen**
 
 Unter „Best Practice Französisch“ stehen die Aufträge und die 24 Beispiele. Nur den gewünschten Fall austeilen. Die begründeten Einschätzungen in „Beobachten und beraten“ erst nach der eigenen Entscheidung öffnen. Für längere Oberstufentexte siehe F1.
 
-Alle Antworten sind für die Auseinandersetzung im Seminar erfunden. Sie dienen der Diskussion über Kriterien. Es handelt sich um fiktive Fälle ohne Zuordnung zu einer GeR- oder Notenstufe. Bei mündlichen Beispielen liegt nur der Wortlaut vor. Aussagen über Aussprache, Redefluss oder Sprechtempo erfordern eine Aufnahme oder Live-Beobachtung.
+Alle 24 Antworten sind konstruierte Fälle. Sie schärfen den Blick für einzelne Merkmale. Ein Anker für die Vergabe einer bestimmten Punktzahl oder GeR-Stufe braucht darüber hinaus einen vollständigen Auftrag, dokumentierte Bedingungen und ein nachvollziehbar abgestimmtes Referenzurteil.
 
 
 ## Haltung
@@ -39,6 +39,14 @@ Für die Kurzurteile unten zählt jeweils das in der Aufgabe genannte Ziel. Die 
 **Lernphase und Prüfungsphase**
 
 In der Lernphase kann eine Schülerin die Hörstelle wiederholen, ein Transkript vergleichen oder eine Frage anders formulieren. Die Lehrkraft notiert, nach welcher Hilfe etwas gelang. Bei einer Leistungsfeststellung gelten die zuvor geklärten Bedingungen einschließlich eines gewährten Nachteilsausgleichs (siehe E1 und F5). Die folgenden Beispiele lassen sich zur Vorbereitung verwenden.
+
+**Eine kleine Moderationsrunde mit verdeckter Zweitprobe**
+
+Von drei Antworten eines Falls zunächst nur zwei austeilen. Jede Person markiert die auftragsentscheidende Stelle, formuliert ein Urteil und schreibt dazu, welche Leistung noch unbeobachtet blieb. Erst danach die Markierungen vergleichen.
+
+Ein Dissens lässt sich häufig genauer lokalisieren. Hat jemand eine Bedingung im Auftrag übersehen? Deuten beide dieselbe Schüleräußerung unterschiedlich? Oder sind sich beide über die Leistung einig und gewichten die Auslassung verschieden? Im ersten Fall den Auftrag erneut lesen, im zweiten die Deutung am Wortlaut prüfen, im dritten das Kriterium genauer fassen.
+
+Nun unabhängig die zurückgehaltene dritte Antwort beurteilen. Die Gruppe darf ihre Regel ausdrücklich ändern, wenn sie einen Gegenfall übersehen hat. Erst zum Schluss die Hinweise unter „Beobachten und beraten“ öffnen. Eine begründete Abweichung bleibt im Protokoll stehen. Der Ertrag ist eine präzisere Unterscheidung mit einer passenden Fördermaßnahme.
 
 
 ## Best Practice Französisch
@@ -229,6 +237,8 @@ Das Europäische Fremdsprachenzentrum beschreibt die Zuordnung von Leistungen zu
 **Gemeinsame Leistung, individuelle Beobachtung**
 
 Galaczi (2014) untersucht die gemeinsame Gestaltung von Paarprüfungen, unter anderem Themenentwicklung, Unterstützung durch Zuhörende und Sprecherwechsel. Das regt dazu an, einen Ausschnitt mit vorausgehendem und folgendem Beitrag zu betrachten. Welche konkreten Wörter im französischen Klassenchat ausreichen, bleibt vom jeweiligen Verlauf abhängig.
+
+**Übereinkunft und externer Maßstab.** Das [Handbuch des Europarats, Abschnitt zur Standardisierung](https://rm.coe.int/CoERMPublicCommonSearchServices/DisplayDCTMContent?documentId=0900001680667a2b#page=45) unterscheidet die Vertrautheit mit den Skalen und das Training an Referenzleistungen. Ein kollegiales Gespräch über erfundene Antworten kann die Kriterien klären. Für die Behauptung, eine einzelne Antwort entspreche verbindlich einem GeR-Niveau, fehlen hier externe Verankerung und eine breitere Leistungsstichprobe.
 
 
 ## Querverweise

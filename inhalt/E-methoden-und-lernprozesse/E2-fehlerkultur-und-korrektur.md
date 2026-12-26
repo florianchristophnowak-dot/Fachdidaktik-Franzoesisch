@@ -7,7 +7,7 @@ Fehler sind Lernspuren: Sie zeigen, welche Hypothesen Lernende über die neue Sp
 | Korrekturform (nach Lyster & Ranta) | Gruppe | Beispiel |
 | --- | --- | --- |
 | Explizite Korrektur (*correction explicite*) | Reformulierung | *Non, on dit « je suis allé ».* |
-| Recast (*reformulation*) | Reformulierung | S: *J'ai allé au cinéma.* L: *Ah, tu es allé au cinéma ?* |
+| Recast (*reformulation*) | Die Lehrkraft bietet eine korrigierte Form im Gespräch an. Sie kann auch als bloße Bestätigung gehört werden. | S: *J’ai allé au cinéma.* L: [Ah, tu es allé au cinéma ?]{fr} Hier ändern sich zugleich Person und Hilfsverb. |
 | Elizitierung (*élicitation*) | Aufforderung (prompt) | *Hier, je ... ?* |
 | Metasprachlicher Hinweis (*indice métalinguistique*) | Aufforderung (prompt) | *Attention : aller se conjugue avec être.* |
 | Klärungsfrage (*demande de clarification*) | Aufforderung (prompt) | *Pardon ?* |
@@ -16,7 +16,7 @@ Fehler sind Lernspuren: Sie zeigen, welche Hypothesen Lernende über die neue Sp
 - **Begriffe:** erreur, faute, interlangue, fossilisation, analyse des erreurs, remédiation, culture de l'erreur, rétroaction corrective (orale, écrite), reformulation, incitation, négociation de la forme, autocorrection, reprise, réparation (frz.); error, mistake, interlanguage, fossilization, error analysis, oral and written corrective feedback, recast, prompt, uptake, repair, focused and unfocused feedback, immediate and delayed feedback, positive/negative evidence, feedback literacy (engl.)
 - **Abgrenzung:** Fehler im engeren Sinn sind systematisch und zeigen den Lernstand (error, frz. *erreur*), Versehen passieren trotz Wissen (mistake, frz. *faute*), nach Corder. Im Französischen klingt in *faute* zudem eine moralisch wertende Sicht mit, während *erreur* den Lernprozess betont. Ob ein Fehler systematisch ist, zeigt erst das Muster: *tu as aller* statt *tu es allé* kann ein Versehen sein, ist bei vielen Lernenden aber ein typischer Fehler bei Hilfsverb und Partizip. Lyster und Ranta bündeln explizite Korrektur und Recast als Reformulierungen, die übrigen vier Formen als Aufforderungen zur Selbstkorrektur (*incitations*, prompts). Recasts liefern vor allem das richtige Modell (positive Evidenz). Prompts zeigen deutlicher, dass etwas falsch ist (negative Evidenz), und fordern Selbstkorrektur heraus; Lyster spricht von *négociation de la forme*.
 - **Tags:** #Unterrichtsbesuch #Beratung #FKK #SB #empirischGut
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 | Begriff | Kern |
 | --- | --- |
@@ -117,6 +117,15 @@ Im Gespräch fragt jemand [On se retrouve devant le gare ?]{fr} Das Gegenüber v
 - **Schriftliche Rückmeldung:** Welchen nächsten Entwicklungsschritt kann die Schülerin aus Ihrem Schlusskommentar oder Ihrer Randkorrektur direkt ableiten?
 - **Leitfrage:** "Welche Fehler wollten Sie heute korrigieren, und welche bewusst nicht?"
 
+**Was wurde an der Korrektur überhaupt bemerkt?**
+
+Eine Schülerin sagt [Hier, j’ai allé au cinéma.]{fr} Die Lehrkraft reagiert [Ah, tu es allée au cinéma ?]{fr} Die Antwort [Oui, avec Zoé.]{fr} bestätigt den Kinobesuch. Über die Wahl des Hilfsverbs sagt sie wenig aus.
+
+Ist die Verfügbarkeit von [être]{fr} in dieser Phase zentral, kann die Lehrkraft später zwei Anfänge in derselben Person anbieten. [Hier, j’ai… ou hier, je suis… ?]{fr} Bei unsicherer Formenkenntnis das vollständige Modell geben und die Geschichte weitererzählen lassen. Die Auswahl aus zwei Formen im Protokoll von selbstständiger Korrektur unterscheiden.
+
+Zu Beginn der nächsten Stunde berichtet die Schülerin von einem anderen Ziel. Festhalten, ob das Hilfsverb vor einem Hinweis erscheint. Bei einer rein mündlichen Probe ist die schriftliche Angleichung in [allée]{fr} nicht hörbar. Ein fehlendes *e* lässt sich aus dieser Aufnahme weder behaupten noch korrigieren.
+
+
 ## Reflexionsfragen
 
 - Wie fühlt sich ein Fehler in meinem Unterricht an?
@@ -152,11 +161,18 @@ Im Gespräch fragt jemand [On se retrouve devant le gare ?]{fr} Das Gegenüber v
 
 **Korrektur in der französischen Immersion.** [Lyster (2004)](https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/abs/differential-effects-of-prompts-and-recasts-in-formfocused-instruction/2C69A2DBB417D64B57EC2A7E3FA682BA) untersuchte mit 179 Kindern in acht Klassen, wie sie das Genus anhand von Nomenendungen lernen. Bei gleicher Ausrichtung auf die Form waren Aufforderungen zur Selbstkorrektur vor allem in den schriftlichen Tests erfolgreicher als korrigierendes Wiederholen oder Unterricht ohne dieses Feedback. Die Unterschiede traten mündlich schwächer hervor. Außerdem war jede Art der Rückmeldung an eine andere Lehrkraft gebunden. Eine generelle Vorrangregel für alle Fehler ergibt sich daraus nicht.
 
+**Reparatur im nächsten Zug.** [Lyster und Mori (2006)](https://doi.org/10.1017/S0272263106060128) verglichen Immersionsunterricht in Französisch und Japanisch. Der größte Anteil unmittelbarer Reparaturen entfiel im französischen Kontext auf Impulse zur Selbstkorrektur, im japanischen auf Reformulierungen. Gemessen wurde die Reaktion im Gespräch. Daraus ergibt sich weder eine universelle Rangfolge der Verfahren noch ein Nachweis dauerhaften Erwerbs.
+
+**Die Zeit bis zur Messung verändert das Urteil.** [Lyster und Izquierdo (2009)](https://doi.org/10.1111/j.1467-9922.2009.00512.x) untersuchten mit 25 Erwachsenen die Genuszuordnung im Französischen. Auf eine gemeinsame Phase gezielter Formenarbeit folgten Zweiergespräche mit Reformulierungen oder Impulsen. Beide Gruppen konnten profitieren. Anders als bei der Auszählung unmittelbarer Reparaturen geht es um die weitere Verfügbarkeit eines eng begrenzten Merkmals. Wer den eigenen Eingriff auswertet, sollte vorher entscheiden, ob die nächste Replik oder eine spätere ungestützte Verwendung zählt.
+
+
 ## Querverweise
 
 A3 Mehrsprachigkeitsdidaktik, A6 Bilingualer Sachfachunterricht, A7 Spracherwerb und Lernersprache, B3 Sprechen, B4 Schreiben, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz
 
 ## Bibliografie
+
+- Lyster & Izquierdo (2009). [Prompts Versus Recasts in Dyadic Interaction](https://doi.org/10.1111/j.1467-9922.2009.00512.x). *Language Learning*.
 
 **Grundlagen**
 

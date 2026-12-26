@@ -10,7 +10,7 @@ Grossman et al. (2009) beschreiben drei Arten, wie Praxis in der Ausbildung vork
 | --- | --- | --- |
 | Pädagogischer Doppeldecker | Eine Methode als Lernende erleben, danach ihre Gestaltung analysieren und übertragen | Seminarphase auf Französisch, anschließend Metareflexion |
 | Fallarbeit mit Video, Wortprotokoll oder Schülerprodukt | Unterricht beschreiben, erklären, Folgen vorhersagen (professionelle Unterrichtswahrnehmung) | Ausschnitt von zwei bis fünf Minuten, Wortprotokoll, zwei Lösungen derselben Aufgabe |
-| Probe, Microteaching, Szene-Stopp-Reaktion | Eine Kernpraktik unter vereinfachten Bedingungen ausführen, mit Unterbrechung und sofortiger Rückmeldung | Fünf bis fünfzehn Minuten vor der Seminargruppe, Rollenkarten für die gespielten Lernenden |
+| Probe, Microteaching, Szene-Stopp-Reaktion | Eine anspruchsvolle Entscheidung vereinfachen, fachlich auswerten und bei veränderter Schülerreaktion erneut treffen. | Die beobachtende Person protokolliert, wer die entscheidende Information beigetragen hat. Eine zweite Runde verändert gezielt eine Bedingung. |
 | Lesson Study und kollegiale Hospitation | Gemeinsam planen, an einzelnen Lernenden beobachten, überarbeiten | Forschungsstunde mit Beobachtungsauftrag |
 | Kollegiale Fallberatung | Ein eigenes Anliegen strukturiert beraten (siehe H3) | Fallbericht, Schlüsselfrage |
 | *Analyse de pratiques*, *autoconfrontation* | Eigenes Handeln erklären und mit anderen kontrovers deuten | Eigene Videoausschnitte, Videos von Néopass@ction |
@@ -18,7 +18,7 @@ Grossman et al. (2009) beschreiben drei Arten, wie Praxis in der Ausbildung vork
 - **Begriffe:** formation des enseignants, formateur et formatrice, analyse de pratiques (professionnelles), autoconfrontation simple et croisée, vidéoformation, microenseignement, praticien réflexif (frz.); teacher education pedagogy, practice-based teacher education, core practices, high-leverage teaching practices, approximations of practice, rehearsal, microteaching, professional vision, noticing, video club, lesson study, teacher educator (engl.)
 - **Abgrenzung:** Beobachtung von Unterricht siehe H2, Nachbesprechung und kollegiale Fallberatung siehe H3, Unterrichtsplanung siehe H1, Portfolio und Berufsrolle siehe H4.
 - **Tags:** #Fachseminar #Planung #Beratung #Praxiswissen #kontrovers
-- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -107,6 +107,16 @@ Die Gruppe vergleicht, wann eine Zeigegeste genügte, wann die Ortsangabe ausdr�
 
 Nach dem nächsten Unterrichtsbesuch anonymisierte Beobachtungsnotizen mitbringen. Welches Merkmal war im tatsächlichen Verlauf beobachtbar? Eine zunächst ungeklärte Abweichung ist ein sinnvoller Ausgangspunkt für die nächste Sitzung.
 
+**Fachseminar · Die nächste Replik unter veränderten Bedingungen**
+
+In Dreiergruppen den Fall aus H1 vorbereiten. Nur die Lehrkraft kennt das Ziel, Abfahrt und Treffzeit sprachlich zu unterscheiden. Die Schülerrolle erhält verdeckt eine von zwei Erklärungen für [À huit heures.]{fr} Entweder hält sie 8 Uhr für den Treffpunkt oder sie kennt die Abfahrt und versteht [vingt minutes avant]{fr} noch nicht. Die Beobachtungsperson erhält beide Karten.
+
+**Erste Probe, drei Minuten.** Die Lehrkraft reagiert auf die identische Ausgangsantwort. Die Schülerrolle gibt nur das preis, wonach tatsächlich gefragt wurde. Beim ersten Hinweis stoppen. Welche Hypothese wurde mit der Nachfrage geprüft? Was wurde bereits verraten?
+
+**Zweite Probe, fünf Minuten.** Die Karte wechseln, den ersten Schülerbeitrag beibehalten. Die Lehrkraft darf dieselbe Nachfrage verwenden, muss aber auf die neue Auskunft reagieren. Danach beide Gesprächsfolgen in H2 mit dem eigenen Vorgehen vergleichen.
+
+**Transfer, fünf Minuten.** Jetzt kommt die falsche Uhrzeit als Antwort in einem Gruppenchat. Eine einzige schriftliche Nachfrage entwerfen, die den Bezug klärt, ohne die Person bloßzustellen. Beim nächsten Treffen eine anonymisierte Folge aus dem eigenen Unterricht mitbringen und die ursprüngliche Vermutung daran überprüfen.
+
 
 ## Stolpersteine
 
@@ -192,7 +202,11 @@ Eine Person liest in der Hospitationsszene nur die mittlere Protokollspalte (sie
 - **Kontrovers:** ob Kernpraktiken die Reflexion stärken oder verdrängen; wie viel Seminarzeit Proben bekommen sollen; ob eigene Videos im Vorbereitungsdienst wegen der Beurteilungssituation mehr schaden als nützen; welche Wirkung Lesson Study auf das Lernen der Klassen hat.
 - **Offen:** wie Fachseminarformate im deutschen Vorbereitungsdienst auf Unterrichtshandeln und Schülerlernen wirken; welche Kernpraktiken für Französisch als zweite Fremdsprache zentral sind; wie frei zugängliche und datenschutzgerechte Videos aus dem Französischunterricht entstehen können. Die Portalübersicht von 2022 fand Französischunterricht nur in vier zugangsbeschränkten Portalen (Rzejak et al. 2022).
 
-**Was leisten vereinfachte Unterrichtsproben?** Eine [systematische Übersicht zu praxisnahen Proben in der Lehrkräftebildung](https://doi.org/10.3102/00346543251368383) berichtet über 23 Studien mit Verbesserungen nach solchen Übungen und benennt methodische Grenzen. Eine [Fallstudie in drei Seminaren zur englischen Sprach- und Literaturdidaktik](https://doi.org/10.1016/j.tate.2019.01.004) zeigt, wie konkrete Texte, Ziele, Planungsgerüste und Unterrichtsbeispiele die Aufmerksamkeit der Teilnehmenden bündeln können. Ob eine Handlung später im Klassenzimmer gelingt, ist eine eigene Frage.
+**Was leisten vereinfachte Unterrichtsproben?** Eine [systematische Übersicht zu praxisnahen Proben in der Lehrkräftebildung](https://doi.org/10.3102/00346543251368383) berichtet in 23 der 26 ausgewerteten Studien über Verbesserungen nach solchen Übungen und benennt methodische Grenzen. Eine [Fallstudie in drei Seminaren zur englischen Sprach- und Literaturdidaktik](https://doi.org/10.1016/j.tate.2019.01.004) zeigt, wie konkrete Texte, Ziele, Planungsgerüste und Unterrichtsbeispiele die Aufmerksamkeit der Teilnehmenden bündeln können. Ob eine Handlung später im Klassenzimmer gelingt, ist eine eigene Frage.
+
+
+**Warum gerade an dieser Stelle stoppen?** Die [Praxisbeschreibung von TeachingWorks](https://library.teachingworks.org/curriculum-resources/pedagogies/coached-rehearsals/) ordnet angeleitete Proben der Vorbereitung auf reale Unterrichtssituationen zu. Im Fall oben vor der ersten Lösungsvorgabe anhalten. Die übende Lehrkraft formuliert zunächst, was sie von der Schülerrolle noch wissen muss. Erst dann eine zweite Replik erproben. Wer jeden sprachlichen Versprecher unterbricht, verschiebt den Schwerpunkt von diagnostischer Gesprächsführung zu persönlicher Sprachrichtigkeit.
+
 
 ## Querverweise
 

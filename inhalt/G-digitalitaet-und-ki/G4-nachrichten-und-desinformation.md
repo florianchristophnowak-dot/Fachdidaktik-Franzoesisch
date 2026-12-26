@@ -6,7 +6,7 @@ Nachrichtenkompetenz heißt, Nachrichten zu finden, zu verstehen, einzuordnen un
 
 Für den Französischunterricht ist das Thema doppelt einschlägig. Der Thüringer Lehrplan führt in der Sekundarstufe I das Themenfeld Medien mit der Rolle von Massenmedien, sozialen Netzwerken und Künstlicher Intelligenz und in der Qualifikationsphase das Themenfeld *Les médias*, das die Verantwortung der Medien und ausdrücklich *la désinformation* nennt. Für die Oberstufe bietet *Les médias* einen Zugang zum Schreiben über Nachrichten und Quellen. Die Prüfungsschwerpunkte für den jeweiligen Jahrgang gesondert klären (siehe F4). Zugleich informieren sich Jugendliche immer öfter über soziale Netzwerke, Videoplattformen und KI: In den 48 Ländern des Digital News Report nennen 52 Prozent der 18- bis 24-Jährigen diese Wege als wichtigsten Zugang zu Nachrichten (Reuters Institute 2026). In Deutschland sind nach eigener Angabe 67 Prozent der 12- bis 19-Jährigen im letzten Monat Fake News begegnet, und 70 Prozent nutzen KI zur Informationssuche (mpfs 2025).
 
-Am besten belegt ist eine Strategie, die Profis anwenden: lateral lesen. Statt eine unbekannte Seite lange zu begutachten, verlässt man sie schnell und prüft in anderen Quellen, wer dahintersteht (Wineburg & McGrew 2019). Französischsprachige Nachrichten zeigen zudem eine andere Öffentlichkeit. Auswahl, Rahmung und Ton unterscheiden sich von deutschen Medien, und der Vergleich ist Sprach- und Kulturarbeit zugleich. Für jeden Lernstand gibt es passende Angebote (Übersicht für Frankreich: BnF 2019).
+Beim lateralen Lesen verlassen Lesende zunächst die unbekannte Seite und prüfen andernorts, wer hinter ihr steht (Wineburg & McGrew 2019). Danach führt der Weg zurück zur konkreten Behauptung. Auch ein bekannter Absender kann eine alte Meldung verkürzen. Sprachliche Reichweite, Datum und Beleg sind getrennt zu prüfen.
 
 | Lernstand | Angebote (Auswahl) | Möglicher Einsatz |
 | --- | --- | --- |
@@ -17,7 +17,7 @@ Am besten belegt ist eine Strategie, die Profis anwenden: lateral lesen. Statt e
 - **Begriffe:** éducation aux médias et à l'information (EMI), actualité, source, infox, fausse information, désinformation, mésinformation, rumeur, théorie du complot, vérification des faits, recouper les sources, lecture latérale, recherche inversée d'images, deepfake, biais de confirmation, conditionnel journalistique (frz.); news literacy, media literacy, misinformation, disinformation, malinformation, fact-checking, lateral reading, civic online reasoning, prebunking, inoculation, debunking, deepfake (engl.)
 - **Abgrenzung:** Digitale Medien als Werkzeug und Gegenstand allgemein siehe G1, KI-Werkzeuge und KI-Kompetenz siehe G2, Erklärvideos auswählen und prüfen siehe G3, Film und Bildmedien siehe D3, Lesestile und Lesestrategien siehe B2, Hör-Sehverstehen siehe B1, Quellen zu Geschichte und Gedenken siehe D8, Hassrede und Gegenrede siehe D9. Nachrichtenkompetenz ist enger als Medienbildung: Sie betrifft Informationen über das Zeitgeschehen, ihre Herkunft und ihre Prüfung, nicht Mediennutzung und Mediengestaltung insgesamt.
 - **Tags:** #SekI #SekII #Abitur #Planung #TMK #IKK #kontrovers
-- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -62,6 +62,17 @@ In einer fiktiven Meldung heißt es, das Schwimmbad werde wegen der Wasserqualit
 **Qualifikationsphase (B2), Themenfeld *Les médias*: "Enquête sur une rumeur".** Doppelstunde und Hausaufgabe. Ausgangspunkt ist eine Behauptung, die in Frankreich und Deutschland kursierte und von einem Faktencheck geprüft wurde. Die Lernenden prüfen sie zunächst selbst lateral, vergleichen dann französische und deutsche Berichterstattung und lesen zuletzt den Faktencheck. Sie untersuchen die Sprache: *conditionnel journalistique*, Redeeinleitungen (*affirmer*, *prétendre*, *démentir*), wertende und emotionalisierende Wörter. Als Produkt schreiben sie einen eigenen kurzen Faktencheck oder einen Kommentar zur Frage *Les réseaux sociaux sont-ils responsables de la désinformation ?*
 
 **Klassenstufe 10 oder 11, Projekt: "Le JT de notre lycée".** Drei bis vier Wochen. Die Klasse analysiert zuerst eine kurze Fernsehnachricht mit dem Raster von Boiron (2026): Datum und Quelle, Auftreten der Journalistin oder des Journalisten, Interviewte und ihre Sichtweise, Bilder (live, aus dem Archiv oder nachgestellt), Töne, Fakten und Meinungen, Vergleich mit einem anderen frankophonen Medium. Dann produziert sie eine Nachrichtensendung von fünf Minuten über Schule und Region für die Partnerklasse in Frankreich (siehe D6), mit zwei Regeln: Jede Meldung nennt ihre Quelle, und Kommentare werden als solche angekündigt. Die Partnerklasse antwortet mit einer eigenen Sendung.
+
+**Drei Treffer, aber wie viele voneinander unabhängige Belege?**
+
+Für den Unterricht erfundene Meldungen. Im Schulfeed steht [Tous les bus seront gratuits dès lundi.]{fr} Ein lokaler Blog zitiert den Feed. Ein zweiter Beitrag verlinkt auf den Blog. In der ursprünglichen Mitteilung der Stadt steht [Une navette gratuite sera testée le lundi matin pendant quatre semaines.]{fr}
+
+Die Lernenden zeichnen für jeden Beitrag eine Verbindung zur angegebenen Quelle. Anschließend markieren sie, was sich bei Verkehrsmittel, Zeitpunkt und Dauer verändert hat. Wer nur nach [gratuit]{fr} sucht, findet scheinbar überall Bestätigung. Entscheidend sind [une navette]{fr}, [le lundi matin]{fr} und [pendant quatre semaines]{fr}.
+
+Als Antwort im Klassenchat eine Korrektur mit Reichweite des Belegs schreiben. [La ville annonce un essai sur une navette le lundi matin. Pour les autres lignes, je n’ai pas trouvé de confirmation.]{fr} Die Klasse prüft, ob die Antwort aus einer fehlenden Bestätigung vorschnell das Gegenteil macht.
+
+Als Transfer bei einer realen Meldung die früheste erreichbare Quelle, einen unabhängigen Beleg und eine verbleibende Unsicherheit dokumentieren. Unklare Absicht als solche stehen lassen.
+
 
 ## Stolpersteine
 
@@ -126,11 +137,16 @@ In einer fiktiven Meldung heißt es, das Schwimmbad werde wegen der Wasserqualit
 
 **Warum eine Korrektur mehr als ein Dementi braucht.** Der [Forschungsüberblick zu Falschinformationen und ihrer Korrektur](https://www.cambridge.org/core/books/social-media-and-democracy/misinformation-and-its-correction/61FA7FD743784A723BA234533012E810) beschreibt, dass widerlegte Informationen spätere Schlussfolgerungen weiterhin beeinflussen können. Mehrere Studien sprechen dafür, die entstandene Erklärungslücke mit einer belegten Alternative zu schließen. Liegt diese noch nicht vor, muss die Lücke ausdrücklich offenbleiben. Eine erfundene Gegengeschichte wäre selbst eine neue Falschinformation.
 
+**Von der Strategie zur Sprachaufgabe.** Die [Unterrichtsstudie zu Civic Online Reasoning in mehreren Fächern](https://doi.org/10.1177/23328584231176451) beschreibt die Arbeit mit realen, fachbezogenen Internetquellen. Laterales Lesen lässt sich so an konkreten Inhalten einüben. Die Modellmeldungen hier isolieren zunächst Abhängigkeit und sprachliche Zuspitzung. Sie prüfen noch keine selbstständige Recherche im offenen Netz.
+
+
 ## Querverweise
 
 A8 Demokratiebildung und Nachhaltigkeit, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B4 Schreiben, B5 Sprachmittlung, C2 Grammatikvermittlung, D1 Inter- und transkulturelle Kompetenz, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, D8 Erinnerungskultur und deutsch-französische Beziehungen, D9 Diversität und Repräsentation, E4 Kooperatives Lernen und Unterrichtsgespräch, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, G3 Erklärvideos und Flipped Classroom, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen
 
 ## Bibliografie
+
+- McGrew & Breakstone (2023). [Civic Online Reasoning Across the Curriculum: Developing and Testing the Efficacy of Digital Literacy Lessons](https://doi.org/10.1177/23328584231176451). *AERA Open*.
 
 **Grundlagen**
 

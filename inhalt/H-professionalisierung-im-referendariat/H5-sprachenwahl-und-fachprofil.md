@@ -6,7 +6,7 @@ Ob Französisch an einer Schule stark bleibt, entscheidet sich an wenigen Stelle
 
 | Entscheidungspunkt | Wer entscheidet | Was hilft |
 | --- | --- | --- |
-| Wahl der zweiten Fremdsprache (am Thüringer Gymnasium in Klasse 5, Beginn in Klasse 6) | Kinder mit ihren Eltern | Elternabend, Schnupperstunde, FranceMobil, ehrliche Information über Anforderungen |
+| Wahl der zweiten Fremdsprache am Gymnasium | Kinder und Eltern können unterschiedliche Fragen und Gründe haben. | Vor der Wahl Erwartungen getrennt erfragen, in einer Schnupperaufgabe erfahrbar machen und den tatsächlichen Lernaufwand an einem Wochenbeispiel zeigen. Den schuleigenen Wahltermin angeben. |
 | Mittelstufe | Lernende, durch Motivation und Leistung | Erfolgserlebnisse, Austausch, Zertifikate, Wettbewerbe |
 | Übergang in die Oberstufe | Lernende, oft mit den Eltern | Beratung in Klasse 9 und 10, Perspektiven wie DELF B1, AbiBac oder CertiLingua |
 | Kursbildung | Schulleitung nach Anmeldezahlen | rechtzeitige Information der Jahrgänge, Daten der Fachschaft |
@@ -14,7 +14,7 @@ Ob Französisch an einer Schule stark bleibt, entscheidet sich an wenigen Stelle
 - **Begriffe:** choix des langues, deuxième langue vivante (LV2), poursuite de l'apprentissage, abandon d'une langue, image de la langue, promotion du français, réunion d'information pour les parents, journée portes ouvertes, journée franco-allemande, appariement scolaire, compétence plurilingue (frz.); language choice, uptake, attrition, continuation, discontinuation, language attitudes, subjective task value, expectancy of success, language advocacy, school profile (engl.)
 - **Abgrenzung:** Motivation und Belegungszahlen siehe A5, Austausch siehe D6, Zertifikate siehe F3, Fachschaftsarbeit als Teil der Berufsrolle siehe H4.
 - **Tags:** #SekI #SekII #Planung #Beratung #Praxiswissen
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -44,6 +44,15 @@ Ob Französisch an einer Schule stark bleibt, entscheidet sich an wenigen Stelle
 **Den richtigen Nenner wählen**
 
 Ein fiktiver Jahrgang hat 80 Wahlberechtigte. 32 nennen Französisch als Erstwunsch, 28 beginnen es tatsächlich. Die Erstwunschquote beträgt 40 Prozent, die Teilnahmequote zum Start 35 Prozent. Von den 28 sind zum späteren Wahltermin noch 25 an der Schule und wahlberechtigt, 15 setzen Französisch fort. Für diese Gruppe beträgt die Fortführungsquote 60 Prozent. Drei Schulwechsel werden gesondert ausgewiesen. Erst danach klärt die Fachschaft mit kurzen anonymen Rückmeldungen, ob Angebot, Stundenplan, Lernerfahrungen oder andere Prioritäten die Entscheidungen beeinflussten.
+
+**Wen erreicht die Fachschaft mit ihrer Befragung?**
+
+Beispiel mit erfundenen Zahlen. Im letzten Jahr wählten 30 von 90 Wahlberechtigten Französisch, in diesem 30 von 120. Die Fachschaft hat gleich viele Anmeldungen, der Anteil sinkt von einem Drittel auf ein Viertel. Bevor das Team auf ein Imageproblem schließt, prüft es, welche Fächer in beiden Jahren tatsächlich offenstanden und ob Erstwünsche oder zugeteilte Plätze gezählt wurden.
+
+Bei einer Schnupperstunde schreiben Kinder vor und nach einem kurzen Dialog anonym auf, was ihnen leicht fiel und wozu sie mehr Übung bräuchten. Eltern nennen getrennt die Information, die ihnen für die Entscheidung fehlt. Nach der Wahl auch Kinder erreichen, die sich anders entschieden haben. Wer nur den neuen Französischkurs befragt, erfährt wenig über Hürden bei der Abwahl.
+
+Ein mögliches Ergebnis ist die Sorge, jedes Wort müsse schon beim ersten Hören geschrieben werden. Dann am nächsten Elternabend den Weg vom Hören über die kurze Begegnung zum Schriftbild an einem Beispiel zeigen. Die Rückfrage lautet, ob die Anforderung jetzt klarer ist. Die spätere Wahlquote hat mehrere Ursachen.
+
 
 ## Best Practice Französisch
 
@@ -122,11 +131,16 @@ Ein fiktiver Jahrgang hat 80 Wahlberechtigte. 32 nennen Französisch als Erstwun
 
 **Wahl, Zuweisung und Fortführung.** Die [Schulstatistik Thüringen, Tabelle I.2.25](https://www.schulstatistik-thueringen.de/pdf/pdf1/Fremdsprachen_TH.pdf#page=33) erfasst Französisch einschließlich bilingualer Angebote. Für 2025/26 ergeben 17.026 Lernende an staatlichen Gymnasien und 1.392 an Gymnasien in freier Trägerschaft zusammen 18.418. Der schulartübergreifende Gesamtwert beträgt 29.541. Die [Bundestabelle 21111-0006](https://genesis.destatis.de/datenbank/online/statistic/21111/table/21111-0006) erlaubt eine Auswahl nach Schuljahr, Schulart und Jahrgangsstufe. Beide Quellen zählen Belegungen. Gründe für einen Wechsel oder einen nicht eingerichteten Kurs müssen vor Ort erhoben werden.
 
+**Welche Grundgesamtheit antwortet?** Der [Sprachreport des Leibniz-Instituts für Deutsche Sprache](https://pub.ids-mannheim.de/laufend/sprachreport/pdf/sr24-2.pdf#page=19) trennt Interview und ergänzende Onlinebefragung der Deutschland-Erhebung. Nennungen erwünschter Schulfremdsprachen sind etwas anderes als örtliche Erstwünsche. Das [Bonner Studienprojekt zur Französischwahl](https://www.bzl.uni-bonn.de/praxisphasen/masterstudiengang/ordner-studienprojekte/wintersemester-2017-18/poster-studienprojekt-franzo308sisch-schiefer.pdf#page=1) setzt bei der gymnasialen Oberstufe an. Wer in Klasse 5 zur zweiten Fremdsprache berät, benötigt Daten für genau diese Entscheidung.
+
+
 ## Querverweise
 
 A3 Mehrsprachigkeitsdidaktik, A5 Motivation und Lernerautonomie, A6 Bilingualer Sachfachunterricht, D1 Inter- und transkulturelle Kompetenz, D4 Chansons, Musik und Slam, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, E1 Differenzierung und Inklusion, E7 Anfangsunterricht, E9 Szenisches Lernen und Theater, F3 DELF scolaire und Zertifikate, H3 Beratung und Nachbesprechung, H4 Professionelle Identität
 
 ## Bibliografie
+
+- Leibniz-Institut für Deutsche Sprache (2024). [Sprachreport, Heft 2](https://pub.ids-mannheim.de/laufend/sprachreport/pdf/sr24-2.pdf#page=19). Angaben zur Deutschland-Erhebung 2017 und zu gewünschten Schulfremdsprachen.
 
 **Grundlagen**
 

@@ -7,7 +7,7 @@ Kompetenzorientierter Unterricht plant vom Ende her: Was können die Lernenden n
 - **Begriffe:** approche par compétences (APC), perspective actionnelle, perspective co-actionnelle, tâche complexe, tâche finale, acteur social, situation-problème (frz.); competency-based language teaching, action-oriented approach, task-supported language teaching (TSLT), backward design, constructive alignment, washback (engl.)
 - **Abgrenzung:** Aufgaben und Lernaufgaben siehe A2, Spracherwerb und Lernersprache siehe A7, Bewertung siehe F1, Abiturformate siehe F4, Planung von Stunden und Reihen siehe H1
 - **Tags:** #Planung #Unterrichtsbesuch #FKK #kontrovers
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 | Tradition | Leitbegriffe | Akzent |
 | --- | --- | --- |
@@ -15,13 +15,13 @@ Kompetenzorientierter Unterricht plant vom Ende her: Was können die Lernenden n
 | Frankophone Didaktik | *approche par compétences*, *perspective actionnelle*, *tâche complexe*, *acteur social* | Setzt die *approche par compétences* gegen eine kleinschrittige *approche par objectifs*: Kompetent ist, wer innere und äußere Ressourcen in einer komplexen Situation mobilisiert. Die *perspective actionnelle* des GeR versteht Lernende als soziale Akteure; Puren (2004) spitzt sie zur *perspective co-actionnelle* zu, in der gemeinsam gehandelt und nicht nur miteinander gesprochen wird. |
 | Englischsprachige Didaktik | competency-based language teaching, task-based und task-supported language teaching, action-oriented approach, backward design | Unterscheidet starkes TBLT, in dem Aufgaben das Curriculum bilden, von TSLT, in dem Aufgaben eine sprachliche Progression ergänzen, wie meist in der Sekundarstufe I. Piccardo und North (2019) beschreiben den action-oriented approach als Weiterentwicklung des kommunikativen Ansatzes. |
 
-| Bereich | Lehrwerkzentrierte Logik | Kompetenzorientierte Logik |
+| Bereich | Wenn Stoffabdeckung das einzige Kriterium ist | Bei Planung vom Können her |
 | --- | --- | --- |
 | Planung | "Unité 4 ist dran." Lektion folgt auf Lektion. | Welche Handlung sollen die Lernenden am Ende bewältigen? Texte, Übungen und Mittel werden danach ausgewählt. |
-| Grammatik | Die grammatische Progression bestimmt Themen und Texte (focus on forms). | Grammatik dient der Aufgabe und wird dort fokussiert, wo die Aufgabe sie braucht (focus on form). |
+| Grammatik | Eine eingeführte Form gilt als verfügbar. | Gezielte Formenarbeit wird mit einer Aufgabe verbunden, in der die Form einen Bedeutungsunterschied trägt. |
 | Lehrwerk | Verbindlicher Fahrplan, Seite für Seite. | Ressourcenpool: auswählen, anpassen, ergänzen, streichen. |
-| Aufgaben | Geschlossene Übungen mit einer richtigen Lösung. | Lernaufgaben mit offenem, aber kriteriengeleitetem Produkt und gestufter Unterstützung. |
-| Erfolg | Stoff behandelt, Übungen erledigt. | Lernende zeigen in einer neuen Situation, was sie können. |
+| Aufgaben | Das Format gilt als Qualitätsmerkmal. | Auch eine Auswahlaufgabe kann genaues Verstehen verlangen. Ein offener Vortrag kann vollständig auswendig gelernt sein. Entscheidend ist, welche Leistung zum Erfolg führt. |
+| Erfolg | Die Klasse hat die Seite bearbeitet. | Die Lehrkraft dokumentiert, was unter welchen Bedingungen gelingt und welche Variation noch geprüft werden muss. |
 | Bewertung | Fehler an isolierten Sprachmitteln werden gezählt. | Transparente Kriterien für Wirkung, Inhalt und Sprache; Lern- und Prüfungsraum sind getrennt. |
 | Texte | Vehikel für Wortschatz und Grammatik. | Zugleich Anlass, kultureller Gegenstand und ästhetisches Objekt. |
 
@@ -127,6 +127,15 @@ Im Seminar zwei Protokolle unabhängig auswerten. Zu jedem Urteil die genaue Tex
 - **Bewertungskohärenz:** Wurde genau das zurückgemeldet, was als Ziel angekündigt war?
 - **Bildungsgehalt:** Worin lag über die geübte Teilkompetenz hinaus der inhaltliche, kulturelle oder ästhetische Gewinn der Stunde?
 
+**Wie weit trägt der Satz „Sie kann Termine aushandeln“?**
+
+Im Chat der Austauschgruppe schlägt Lina [On se retrouve à cinq heures ?]{fr} vor. Die andere Person antwortet [D’accord.]{fr} Belegt sind ein verständlicher Vorschlag und dessen Annahme. Der Verlauf bot Lina keine Gelegenheit, einen Einwand zu verarbeiten. „Geht auf Einwände ein“ bleibt im Beobachtungsbogen offen.
+
+Bei vergleichbarem Wortschatz und derselben Hilfe erhält Lina nun [À cinq heures, j’ai encore cours. Après six heures, ça va.]{fr} Ein neues [À quatre heures ?]{fr} zeigt sprachliche Variation, verfehlt aber die Bedingung. [Alors, à six heures et quart ?]{fr} greift sie auf. Erst im dritten Durchgang die Satzanfänge entfernen. Wer gleichzeitig auf ein Telefonat wechselt, verändert auch Höranforderung und Planungszeit.
+
+Im Beratungsgespräch den ursprünglichen Satz umschreiben. „Lina passt im schriftlichen Austausch mit Satzanfängen ihren Vorschlag an eine Zeitgrenze an.“ Die nächste Beobachtung gilt der selbstständigen Anpassung.
+
+
 ## Reflexionsfragen
 
 - Welches Können stand im Zentrum, und an welcher Schülerhandlung konnte ich es beobachten?
@@ -155,11 +164,16 @@ Im Seminar zwei Protokolle unabhängig auswerten. Zu jedem Urteil die genaue Tex
 
 **Wie weit trägt die Beobachtung?** Rossa und Wilden (2024) unterscheiden die Beschreibung erwarteter Lernergebnisse von der methodischen Gestaltung des Unterrichts. Die [Hinweise des Europarats zur formativen Beurteilung](https://www.coe.int/en/web/common-european-framework-reference-languages/classroom-assessment) empfehlen, aus den Deskriptoren die für die konkrete Handlung relevanten auszuwählen. Eine einzelne gelungene Vorstellung belegt zunächst eine Leistung unter den gegebenen Bedingungen. Ob das Können auf andere Inhalte und Adressaten übertragbar ist, braucht einen zweiten Beleg. Derselbe Kompetenzbereich kann bei vertrauten Themen und unter Zeitdruck ein sehr unterschiedliches Profil ergeben.
 
+**Von der Stichprobe zum Urteil.** [Lee (2005)](https://www.ets.org/research/policy_research_reports/publications/report/2005/imdp.html) modellierte für einen englischsprachigen Sprechtest, wie Aufgabenauswahl und Zahl der Beurteilenden die Verlässlichkeit beeinflussen. Bei gleicher Testlänge spielte auch die Zusammensetzung der Aufgaben eine Rolle. Daraus folgt keine Mindestzahl für Klassenarbeiten. Eine zweite Bewertung derselben Aufnahme klärt Beurteilungsunterschiede. Ob die Leistung bei einem anderen Gesprächsverlauf trägt, verlangt eine weitere Sprachprobe.
+
+
 ## Querverweise
 
 A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A7 Spracherwerb und Lernersprache, A8 Demokratiebildung und Nachhaltigkeit, B3 Sprechen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, D2 Literatur, D5 Frankophonie und Varietäten, E2 Fehlerkultur und Korrektur, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, A9 Sprachlernkompetenz, A10 Sprachbewusstheit, A11 Kognitive Aktivierung im Französischunterricht
 
 ## Bibliografie
+
+- Lee, Y.-W. (2005). [Dependability of Scores for a New ESL Speaking Test. Evaluating Prototype Tasks](https://www.ets.org/research/policy_research_reports/publications/report/2005/imdp.html). ETS Research Memorandum RM-04-07.
 
 **Grundlagen**
 

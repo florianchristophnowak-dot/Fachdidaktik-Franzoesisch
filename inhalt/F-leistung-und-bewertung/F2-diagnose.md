@@ -13,11 +13,11 @@ Diagnose erhebt, was Lernende schon können und wo sie stehen, um Unterricht und
 - **Begriffe:** évaluation diagnostique, diagnostic pédagogique, diagnostic, bilan, test de positionnement, profil d'apprenant, régulation des apprentissages, évaluation dynamique, auto-évaluation, descripteurs « je peux », Portfolio européen des langues (frz.); diagnostic assessment, diagnostic language assessment, placement assessment, learner profile, dynamic assessment, self-assessment, can-do statements, European Language Portfolio, teacher judgement accuracy, diagnostic competence (engl.)
 - **Abgrenzung:** Diagnose dient der Förderung, Bewertung dem Urteil (siehe F1). Beide können dieselben Instrumente nutzen, etwa ein Raster; Diagnose findet aber im geschützten Lernraum statt, Bewertung im Leistungsraum. Feedback gibt diagnostische Information an die Lernenden zurück (siehe E3).
 - **Tags:** #Planung #Unterrichtsbesuch #Beratung #SLK #Praxiswissen
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 | Begriff | Bedeutung |
 | --- | --- |
-| Lernausgangslage | Vorwissen, Stärken, Lücken und mehrsprachige Ressourcen vor einer Reihe oder bei Übergängen erfassen (*évaluation diagnostique* oder *prédictive*, *test de positionnement*; diagnostic oder placement assessment). |
+| Lernausgangslage | Eine Einstufung ordnet einem Lernangebot zu. Eine Förderdiagnose muss darüber hinaus eine prüfbare Vermutung über die Hürde und eine darauf abgestimmte nächste Lerngelegenheit liefern. |
 | Lernprozessdiagnose | Laufendes Beobachten während des Lernens, um Unterricht und Unterstützung sofort anzupassen (*évaluation formative*, *régulation des apprentissages*; formative assessment, assessment for learning). |
 | Lernergebnis | Bilanz und gegebenenfalls Zertifizierung erreichter Kompetenzen am Ende einer Einheit, etwa in einer Klassenarbeit oder im DELF (*évaluation sommative* oder *certificative*; summative assessment, assessment of learning; siehe F1). |
 | Dynamische Diagnose | Diagnose und gestufte Hilfe greifen ineinander, um das Lernpotenzial in der Zone der nächsten Entwicklung zu erfassen (*évaluation dynamique*, *médiation*; dynamic assessment, scaffolding). |
@@ -87,6 +87,15 @@ Ein ähnlicher Beitrag mit anderer Stimme und neuen Zeiten zeigt später, ob die
 **Diagnostizieren, welche Hilfe etwas verändert**
 
 Eine Schülerin entnimmt [Le car ne partira qu’à midi.]{fr}, der Bus fahre gar nicht. Zuerst fragt die Lehrkraft [Quelle heure est indiquée ?]{fr} Dann markiert sie gegebenenfalls [ne… que]{fr} und bietet erst zuletzt die Umschreibung [seulement à midi]{fr} an. Sie notiert den ersten wirksamen Hinweis. Am folgenden Tag steht im Programm [Le musée n’ouvre qu’à dix heures.]{fr} Jetzt zeigt sich, ob die Schülerin die Einschränkung selbst erkennt. Für die Beratung die beiden Antworten mit der jeweils verwendeten Hilfe dokumentieren.
+
+**Ein falsches Kreuz und drei plausible Erklärungen**
+
+Im Fahrplan steht [Le bus ne circule que le mercredi, sauf pendant les vacances.]{fr} Eine Schülerin wählt einen Mittwoch in den Ferien. Möglich sind eine überlesene Ausnahme, ein falsch gelesener Kalender oder die Strategie, nach dem ersten passenden Schlüsselwort aufzuhören.
+
+Zuerst ohne Kalender zwei Aussagen zuordnen lassen. [Le bus circule tous les jours sauf le mercredi.]{fr} und [Le bus ne circule que le mercredi.]{fr} Scheitert die Unterscheidung, an Ausschluss und Einschränkung arbeiten. Gelingt sie, auf einem Kalender nur die Ferien markieren lassen. Gelingt auch das, die ursprüngliche Entscheidung laut begründen lassen. Wo endet die Lektüre?
+
+Für die erneute Probe einen Schwimmbadplan verwenden. [Ouvert tous les jours sauf le lundi. Pendant les vacances, ouvert le lundi matin.]{fr} Jetzt gilt eine Ausnahme von der Ausnahme. Wer beide Angaben abwägt, zeigt mehr als die gelernte Reaktion „nach *sauf* streichen“. Bei weiterem Scheitern die erste Vermutung revidieren.
+
 
 ## Best Practice Französisch
 
@@ -188,11 +197,18 @@ Ein richtiges Ergebnis nach einer Hilfe erlaubt eine Aussage über die Nutzung d
 
 **Dynamische Diagnostik.** [Poehner und Wang](https://www.cambridge.org/core/journals/language-teaching/article/abs/dynamic-assessment-and-second-language-development/6926234FDE72C27BF93941383DCB6388) beschreiben den diagnostischen Wert der Reaktion auf Hilfen. Zwei Personen können dieselbe Aufgabe selbstständig verfehlen und sich darin unterscheiden, ob bereits ein Hinweis zur Aufmerksamkeit genügt oder ob ein sprachliches Modell benötigt wird. Eine solche Beobachtung erschließt einen möglichen nächsten Lernschritt. Die unterstützte Lösung und eine selbstständig erbrachte Prüfungsleistung haben unterschiedliche Aussagekraft.
 
+**Diagnose endet mit einer überprüfbaren Förderentscheidung.** [Harding, Alderson und Brunfaut (2015)](https://doi.org/10.1177/0265532214564505) arbeiten für Lesen und Hören heraus, wie diagnostisches Urteil, Beteiligte, Rückmeldung und Intervention zusammenhängen. Der Fall setzt diesen Zusammenhang als kleine Abfolge um. Weil die zweite Probe sprachlich anspruchsvoller ist, eignet sie sich zur Erkundung des Transfers, nicht zur Berechnung eines Lernzuwachses aus zwei Punktwerten.
+
+**Wie viel sagt ein starker Zusammenhang über eine einzelne Person?** In der [Metaanalyse von Jeon und Yamashita (2014)](https://doi.org/10.1111/lang.12034) standen insbesondere Grammatik- und Wortschatzwissen sowie Dekodieren mit dem fremdsprachlichen Textverstehen in Zusammenhang. Diese Gruppenbefunde liefern plausible Ansatzpunkte für Gegenproben. Sie entscheiden nicht, ob die fehlerhafte Buswahl dieser Schülerin auf [ne… que]{fr}, auf [sauf]{fr} oder auf den Umgang mit dem Kalender zurückgeht.
+
+
 ## Querverweise
 
 A3 Mehrsprachigkeitsdidaktik, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern, A9 Sprachlernkompetenz, A11 Kognitive Aktivierung im Französischunterricht
 
 ## Bibliografie
+
+- Jeon & Yamashita (2014). [L2 Reading Comprehension and Its Correlates: A Meta‐Analysis](https://doi.org/10.1111/lang.12034). *Language Learning*.
 
 **Grundlagen**
 

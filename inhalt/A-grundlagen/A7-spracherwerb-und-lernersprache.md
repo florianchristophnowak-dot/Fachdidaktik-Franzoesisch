@@ -10,7 +10,7 @@ Die Zweitspracherwerbsforschung untersucht, wie Menschen eine weitere Sprache le
 | Interaktion (Long 1996) | Wer nachfragt und Missverständnisse klärt, macht Input verständlich und bemerkt Lücken; Rückmeldungen im Gespräch lenken auf Formen | Aufgaben mit Informationslücke, Nachfragen üben, im Gespräch kurz korrigieren |
 | Output (Swain 1985) | Sprechen und Schreiben zwingen dazu, Formen genau zu verarbeiten, und machen Lücken bewusst | regelmäßig über das Bequeme hinaus formulieren lassen |
 | Noticing (Schmidt 1990) | Gelernt wird, was bemerkt wird | Aufmerksamkeit auf Formen lenken, im Text und in der Aufgabe |
-| Verarbeitbarkeit (Pienemann 1998) | Strukturen werden in einer festen Reihenfolge verarbeitbar; Unterricht wirkt auf der jeweils nächsten Stufe | Erwartungen an Erwerbsstufen anpassen, Strukturen wiederholt aufgreifen |
+| Verarbeitbarkeit (Pienemann 1998) | Die Theorie sagt für bestimmte morphosyntaktische Verfahren eine Erwerbsabfolge voraus. Das erste produktive Auftreten einer Struktur und ihre sichere Verwendung sind verschiedene Kriterien. | Neue Kombinationen unter vergleichbaren Bedingungen sammeln. Ein einzelner Fehler erlaubt keine Stufenzuordnung. |
 | Fertigkeitserwerb (DeKeyser 2007) | Aus Regelwissen wird durch Übung Können: Prozeduralisierung und Automatisierung | nach dem Verstehen viel bedeutungsvoll üben |
 | Gebrauchsbasierte Ansätze (Ellis 2002) | Lernende abstrahieren Regeln aus vielen Begegnungen mit Wendungen und Mustern; Häufigkeit prägt den Erwerb | häufige Wendungen und Muster früh und oft, später zerlegen |
 | Soziokulturelle Theorie (Lantolf & Thorne 2006) | Lernen entsteht im gemeinsamen Handeln mit Unterstützung, die schrittweise zurückgenommen wird | Gerüste anbieten und abbauen, gemeinsam über Sprache nachdenken |
@@ -18,7 +18,7 @@ Die Zweitspracherwerbsforschung untersucht, wie Menschen eine weitere Sprache le
 - **Begriffe:** acquisition d'une langue étrangère, interlangue, apprenant, input, interaction, négociation du sens, production, saisie, séquence développementale, stade de développement, transfert, interférence, fossilisation, connaissances implicites et explicites, procéduralisation, automatisation, séquences préfabriquées, aptitude aux langues, mémoire de travail, langue tierce (frz.); second language acquisition (SLA), instructed SLA, interlanguage, comprehensible input, negotiation of meaning, pushed output, noticing, developmental sequences, processability, teachability, skill acquisition, usage-based approaches, sociocultural theory, implicit and explicit knowledge, interface, crosslinguistic influence, L3 acquisition, formulaic sequences, language aptitude, working memory, age of onset (engl.)
 - **Abgrenzung:** Grammatikvermittlung siehe C2, Fehler und Korrektur siehe E2, Üben siehe E8, Interaktion im Unterrichtsgespräch siehe E4, Transfer und Sprachvergleich im Unterricht siehe A3, Unterrichtssprache siehe A4, Motivation siehe A5, Wortschatz siehe C1, Aussprache siehe C3, Rechtschreibung und schriftliche Kongruenz siehe C4, Diagnose siehe F2, Bewertung nach Bandbreite, Korrektheit und Flüssigkeit siehe F1 und F4.
 - **Tags:** #SekI #SekII #Planung #Beratung #Unterrichtsbesuch #FKK #SB #SLK #empirischGut #kontrovers
-- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -89,6 +89,15 @@ Erst weitere Äußerungen mit einem neuen Verb zeigen, ob die Form über die fes
 - Tragfähige Begriffe für die Nachbesprechung: Lernersprache, Input, Output, Bedeutungsaushandlung, Noticing, Erwerbsstufe, Transfer, explizites und implizites Wissen (siehe H3).
 - Leitfrage: "Woran sehen Sie, dass Ihre Lernenden die Struktur nicht nur kennen, sondern verwenden können?"
 
+**Wann wird aus einer Wendung ein Muster?**
+
+Drei kurze Proben aus dem Anfangsunterricht. Im eingeübten Cafégespräch fällt [Je voudrais un jus de pomme.]{fr} Am Kiosk verlangt dieselbe Person ohne Modell [Je voudrais deux billets.]{fr} Beim gemeinsamen Bestellen für zwei folgt [Nous voudrais…]{fr} Das letzte Beispiel ist eine konstruierte Lernäußerung.
+
+Im Protokoll lassen sich drei Dinge auseinanderhalten. Die Wendung ist abrufbar. Die Stelle für das Gewünschte ist austauschbar. Der Wechsel der Person gelingt hier noch nicht. Die letzte Form kann gerade beim Versuch entstanden sein, über die feste Wendung hinauszugehen. Auch ein Versprecher bleibt möglich.
+
+Zum Weiterlernen zwei Bestellungen für Einzelne und Gruppen anhören und den Bestellenden zuordnen. Danach bestellt eine andere Figur für eine Gruppe. Später, ohne unmittelbar vorausgehendes Modell, die Rollen erneut wechseln. Eine richtige Wiederholung direkt nach der Korrektur sagt wenig über die selbstständige Neubildung.
+
+
 ## Reflexionsfragen
 
 - Welche Vorstellung vom Sprachenlernen leitet meinen Unterricht, und woher stammt sie: aus der eigenen Schulzeit, dem Studium, dem Lehrwerk?
@@ -120,11 +129,18 @@ Erst weitere Äußerungen mit einem neuen Verb zeigen, ob die Form über die fes
 
 **Regelwissen, Variation und tatsächlicher Gebrauch.** Eine [Untersuchung zur französischen Verneinung](https://doi.org/10.1093/applin/amr048) verbindet Erklärungen zur Verwendung von [ne]{fr}, die Analyse unterschiedlicher Texte und Chatprotokolle aus Kleingruppen. Studierende im zweiten Französischjahr an einer US-Universität entwickelten zunehmend bewusste Kontrolle über die Varianten. Das Design regt an, Urteile und Sprachgebrauch getrennt zu beobachten. Für die zeitliche Abfolge bei jüngeren Lernenden ist die Studie kein Stufenplan.
 
+**Wendungen im Längsschnitt.** [Myles, Hooper und Mitchell (1998)](https://doi.org/10.1111/0023-8333.00045) verfolgten drei feste Sequenzen bei 16 Kindern im Französischunterricht. Viele Kinder zerlegten sie allmählich und verwendeten Teile produktiv. Das belegt einen möglichen Weg vom gespeicherten Ausdruck zur Analyse. Aus drei untersuchten Sequenzen lässt sich keine allgemeine Reihenfolge für die französische Morphologie gewinnen.
+
+**Die Gegenrichtung prüfen.** Bei [französischen Fragekonstruktionen](https://doi.org/10.1017/S0272263199001023) untersuchten Myles, Mitchell und Hooper auch, wie selbst gebildete Formen und gelernte Sequenzen einander beeinflussen. Eine scheinbar einfache Frage wie [Tu viens quand ?]{fr} kann flexibel gebildet sein. Die formal aufwendigere Frage [Comment est-ce que tu t’appelles ?]{fr} kann als Ganzes abgerufen werden. Für die Beobachtung deshalb einmal die erfragte Information und einmal die Person wechseln. Strukturelle Länge allein wäre ein irreführendes Fortschrittsmaß.
+
+
 ## Querverweise
 
 A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, A6 Bilingualer Sachfachunterricht, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, E7 Anfangsunterricht, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, H3 Beratung und Nachbesprechung
 
 ## Bibliografie
+
+- Myles, Mitchell & Hooper (1999). [Interrogative chunks in French L2](https://doi.org/10.1017/S0272263199001023). *Studies in Second Language Acquisition*.
 
 **Grundlagen**
 

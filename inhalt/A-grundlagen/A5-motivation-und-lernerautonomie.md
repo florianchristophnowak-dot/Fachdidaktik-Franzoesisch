@@ -7,7 +7,7 @@ Motivation ist kein festes Merkmal ("die Klasse ist unmotiviert"), sondern ein v
 | Modell | Kern | Konsequenz für den Unterricht |
 | --- | --- | --- |
 | L2 Motivational Self System (Dörnyei) | Ideal L2 Self, Ought-to L2 Self, L2 Learning Experience | Zukunftsbild an konkrete Lernhandlungen koppeln; Unterrichtserleben zählt eigenständig. |
-| Selbstbestimmungstheorie (Deci & Ryan) | Kontinuum von Amotivation über kontrollierte zu autonomer Motivation; Grundbedürfnisse Autonomie, Kompetenzerleben, soziale Eingebundenheit | Wahl innerhalb von Struktur, sichtbarer Fortschritt, Kooperation. |
+| Selbstbestimmungstheorie (Deci & Ryan) | Auch ein von außen gesetztes Ziel kann persönlich bejaht werden. Autonomie meint das Erleben eigener Zustimmung. Kompetenzerleben und soziale Eingebundenheit sind weitere Grundbedürfnisse. | Den Sinn eines Pflichtziels erschließen, Einwände zulassen und einen beeinflussbaren Weg anbieten. |
 | Dynamique motivationnelle (Viau) | Wahrgenommener Wert der Aufgabe, eigenes Kompetenzgefühl, wahrgenommene Kontrollierbarkeit des Lernens | Sinn der Aufgabe zeigen, Erfolg erreichbar machen, über Wege und Hilfen mitentscheiden lassen. |
 | Lernerautonomie (Holec, Little) | Planen, durchführen, beobachten, bewerten, in der Zielsprache | Strategien und Reflexion an echte Aufgaben binden. |
 | Europäisches Sprachenportfolio | Sprachenpass, Sprachenbiografie, Dossier | Zyklus: Ziel setzen, handeln, Rückmeldung, einschätzen, nächster Schritt. |
@@ -15,7 +15,7 @@ Motivation ist kein festes Merkmal ("die Klasse ist unmotiviert"), sondern ein v
 - **Begriffe:** motivation, dynamique motivationnelle, autonomie de l'apprenant, autonomisation, accompagnement, stratégies d'apprentissage, Portfolio européen des langues, carnet de bord (frz.); L2 motivation, L2 Motivational Self System, self-determination theory, learner autonomy, self-regulated learning, language learning strategies, languages other than English, ELP (engl.)
 - **Abgrenzung:** Lernstrategien dienen dem Aufbau und Behalten von Sprache, etwa Wortschatz vernetzen oder das eigene Verstehen überwachen. Kommunikationsstrategien wie Umschreiben oder Nachfragen sichern das Gespräch trotz Lücken (siehe C5). Neuere Ansätze verstehen Strategien als flexible Werkzeuge der Selbstregulation, kognitiv, affektiv, motivational und sozial (Oxford 2017).
 - **Tags:** #Beratung #Unterrichtsbesuch #SLK #SekI #SekII
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -114,6 +114,15 @@ Im Beratungsgespräch unterscheiden, ob die Person über das Thema, das Anspruch
 - **Reflexion:** Was machen Sie und die Lernenden in der nächsten Stunde mit den Ergebnissen der heutigen Selbsteinschätzung?
 - **Erklärungen:** Wenn jemand nicht gearbeitet hat: Welche Erklärungen außer fehlender Motivation bietet die Stunde?
 
+**Wer darf was entscheiden? Eine Gegenprobe zur Wahlaufgabe**
+
+Zwei Gruppen produzieren einen Audioguide. Gruppe A wählt zwischen sechs Sehenswürdigkeiten. Zu jeder liegt ein fertiger Text vor, den die Lehrkraft auf wortgetreue Wiedergabe prüft. Gruppe B hat einen festen Ort. Sie entscheidet, was jemand mit nur zehn Minuten Zeit dort unbedingt sehen sollte. Welche Wahl beeinflusst die Aussage, die ein Gast am Ende hört?
+
+In Gruppe B bleibt das Ziel verbindlich. Eine Empfehlung soll sich auf ein sichtbares Detail stützen. Zwei Modellanfänge und eine Probeaufnahme sind verfügbar. Wer lieber mit einem Gegenbeispiel beginnt, darf diesen Weg begründen.
+
+Nach der Aufnahme getrennt erheben, wer eine Änderung vorgeschlagen hat und wessen Idee tatsächlich aufgenommen wurde. Ein kurzer privater Rückblick ergänzt die Beobachtung. „Welche Entscheidung war dir wichtig? Wo hast du nur mitgemacht?“ Auch ein engagiert vorgetragener fremder Text kann als fremdbestimmt erlebt werden.
+
+
 ## Reflexionsfragen
 
 - Was hat mich selbst beim Französischlernen motiviert oder demotiviert, und übertrage ich mein Lernprofil auf Lernende mit ganz anderen Interessen?
@@ -149,11 +158,16 @@ Im Beratungsgespräch unterscheiden, ob die Person über das Thema, das Anspruch
 
 **Wer ein Ziel übernimmt, kann dafür äußere Gründe haben.** Eine [mehrstufige Metaanalyse zur Sprachlernmotivation](https://doi.org/10.1017/S0272263126101958) trennt Freude an der Tätigkeit von unterschiedlichen Formen extrinsischer Motivation. Auch ein persönlich als wichtig anerkanntes Ziel hing positiv mit der Leistung zusammen. Für rein äußeren Druck war der Zusammenhang nahe null. Die Korrelationen belegen keine Wirkung einer einzelnen Wahlaufgabe. Aus einer Anmeldung oder Abwahl allein lässt sich der Beweggrund ebenfalls nicht ablesen.
 
+**Beteiligung aus zwei Perspektiven.** [Jang, Reeve und Deci (2010)](https://doi.org/10.1037/a0019682) untersuchten 133 US-amerikanische Klassen. Struktur und Autonomieunterstützung sagten beobachtbares Engagement vorher. Für das von Jugendlichen selbst berichtete Engagement leistete nur Autonomieunterstützung einen eigenständigen Beitrag. Die Zusammenhänge sind korrelativ. Sie begründen, warum man beim Hospitieren eine stille, konzentrierte Arbeitsphase durch die Sicht der Lernenden ergänzen sollte.
+
+
 ## Querverweise
 
 A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B1 Hör- und Hör-Sehverstehen, B4 Schreiben, C5 Pragmatik und Gesprächsstrategien, D6 Austausch und Begegnung, E1 Differenzierung und Inklusion, E3 Feedback und Lernbegleitung, E6 Gamification und Lernspiele, E7 Anfangsunterricht, E10 Projektunterricht und Lernen durch Lehren, F2 Diagnose, F3 DELF scolaire und Zertifikate, G2 Künstliche Intelligenz, H4 Professionelle Identität, H5 Sprachenwahl und Fachprofil, A9 Sprachlernkompetenz
 
 ## Bibliografie
+
+- Jang, Reeve & Deci (2010). [Engaging students in learning activities: It is not autonomy support or structure but autonomy support and structure](https://doi.org/10.1037/a0019682). *Journal of Educational Psychology*.
 
 **Grundlagen**
 

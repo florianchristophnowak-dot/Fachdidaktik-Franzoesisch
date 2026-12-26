@@ -18,11 +18,11 @@ Pragmatik fragt, wie man mit Sprache handelt und wie Äußerungen in einer Situa
 - **Begriffe:** pragmatique, compétence pragmatique, compétence sociolinguistique, acte de langage, politesse, face, acte menaçant, adoucisseur, conditionnel de politesse, tutoiement, vouvoiement, formules de politesse, salutations, marqueurs discursifs, régulateurs, tour de parole, stratégies de communication, stratégies de compensation, reformulation, autocorrection, registre (frz.); pragmatics, pragmatic competence, sociolinguistic competence, speech act, politeness, face-threatening act, mitigation, address forms, discourse markers, backchannels, turn-taking, communication strategies, compensation strategies, circumlocution, self-repair, pragmatic failure, pragmatic awareness, instructed pragmatics (engl.)
 - **Abgrenzung:** Sprechen allgemein siehe B3, Register und regionale Varietäten siehe D5, interkulturelle Kompetenz siehe D1, E-Mail und Brief als Textsorten siehe B4, Austausch als Anwendungsfeld siehe D6, Rollenspiel und Szene siehe E9, Interaktion im Unterrichtsgespräch siehe E4, Spracherwerb allgemein siehe A7.
 - **Tags:** #Anfangsunterricht #SekI #SekII #FKK #IKK #SB #Planung #Unterrichtsbesuch #empirischGut #Praxiswissen
-- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
-1. Sprechen ist Handeln, und Handeln wirkt auf Beziehungen. *Je veux une baguette* ist grammatisch korrekt und wirkt in der Bäckerei trotzdem fordernd. Pragmatische Fehler werden anders als grammatische oft nicht als Lernstand gedeutet, sondern dem Menschen zugeschrieben: Er oder sie gilt dann als unhöflich oder unfreundlich (Thomas 1983). Angemessenheit gehört deshalb von Anfang an zum Ziel, nicht erst zur Oberstufe.
+1. **Eine Äußerung im Gesprächsverlauf beurteilen.** [Je veux une baguette.]{fr} kann als unvermittelter Gesprächsbeginn fordernd wirken. Als Antwort eines Kindes auf eine familiäre Frage nach seinem Wunsch hat der Satz eine andere Funktion. Fehlende pragmatische Mittel werden leicht als persönliche Unhöflichkeit gedeutet (Thomas 1983). Deshalb von Anfang an Situation und mögliche Wirkung besprechen.
 2. Pragmatik ist lehrbar, und Bewusstmachung hilft. Meta-Analysen und Überblicksarbeiten finden deutliche Effekte von Unterricht; explizite Vermittlung schneidet meist besser ab als implizite (Jeon & Kaya 2006; Taguchi 2015). Lernende sollen nicht nur Formeln kennen, sondern verstehen, wann welche Form wie wirkt.
 3. Im Klassenzimmer bleibt Pragmatik leicht unsichtbar. Lernende einer Fremdsprache im eigenen Land hielten grammatische Fehler für schwerwiegender als pragmatische, Lernende im Zielsprachenland urteilten umgekehrt (Bardovi-Harlig & Dörnyei 1998). Deutsche Englischlernende an einer Hochschule in Deutschland bemerkten pragmatische Unangemessenheit seltener als deutsche Studierende in Großbritannien (Schauer 2006). Was der Unterricht nicht eigens beachtet, fällt den Lernenden kaum auf.
 4. Höflichkeit ist kulturell geprägt, aber kein Volkscharakter. Höflichkeit mildert nach Brown und Levinson (1987) Handlungen ab, die das "Gesicht" des Gegenübers bedrohen; Kerbrat-Orecchioni (2005) ergänzt Handlungen, die es aufwerten, etwa Gruß, Dank und Kompliment. Der Vergleich schärft den Blick: Im Deutschen wird im Vergleich mit dem Englischen eher direkt formuliert (House 2005); französische Höflichkeit verbindet nach Kerbrat-Orecchioni Zurückhaltung mit Zuwendung, etwa in den Ritualen beim Bäcker. Solche Tendenzen sind Anlass für Beobachtung und Gespräch, keine Regeln über "die Franzosen" (siehe D1).
@@ -60,6 +60,15 @@ Die Gruppe bittet eine Freundin und den Empfang des Museums um dieselbe Änderun
 **Strategietraining: *Comment dire… ?* (Klassenstufe 8/9).** Die Lehrkraft macht vor, wie man einen Gegenstand umschreibt, dessen Namen man nicht kennt, und benennt die Strategien: umschreiben, ein Beispiel geben, das Gegenteil nennen, nachfragen, Zeit gewinnen. In Paaren erklären die Lernenden Begriffe von Karten, ohne das Wort zu nennen (*C'est un objet qu'on utilise pour…*, *Ça ressemble à…*, *C'est comme…, mais…*). Danach folgt ein Rollenspiel in der Apotheke oder im Fundbüro, in dem jeweils ein Schlüsselwort fehlt. Abschließend notieren die Lernenden, welche Strategie ihnen am meisten geholfen hat. Hintergrund: Ein Strategietraining verbesserte bei ungarischen Englischlernenden Qualität und Häufigkeit von Umschreibungen und Füllausdrücken (Dörnyei 1995); die Skala Kompensieren des GeR beschreibt genau diese Schritte (siehe Bezüge).
 
 **Diskutieren mit Höflichkeit und Diskursmarkern (Qualifikationsphase).** Vor einer Diskussion zum Themenfeld *Les médias* sehen die Lernenden einen Ausschnitt aus einer französischen Fernsehdebatte oder hören einen Podcast und sammeln Wendungen zum Widersprechen, Unterbrechen und Zurückgewinnen des Wortes. Sie ordnen sie nach Stärke und Register. In der Diskussion beobachtet eine Gruppe mit einem Bogen Gesprächsinitiative, Angemessenheit und Strategien und gibt danach Rückmeldung. Hintergrund: Der Lehrplan verlangt für die Qualifikationsphase, Meinungen unter Beachtung kultureller Gesprächskonventionen zu äußern (Abschnitt 5.1), und nennt Initiative, Situationsangemessenheit und Kompensationsstrategien als Kriterien (Abschnitt 7.2; siehe F4).
+
+**Das kleine Wort am Ende verändert die Anrede**
+
+Vor einer Probe ist der Schlüssel zum Musikraum verschwunden. Im ersten Durchlauf bittet eine Schülerin eine Freundin, im zweiten eine bislang unbekannte Mitarbeiterin um Hilfe. Beide dürfen mit [On cherche la clé de la salle de musique.]{fr} beginnen. Erst eine direkte Frage an das Gegenüber macht die Anrede hier sichtbar, etwa [Tu sais où elle est ?]{fr} oder [Est-ce que vous savez où elle est ?]{fr}
+
+Eine Aufzeichnung endet mit [Vous pouvez ouvrir, s’il te plaît ?]{fr} Vor der Korrektur klären, ob sich die Sprecherin nacheinander an zwei Personen wendet. Bleibt die Zielperson gleich, das ganze Satzende variieren lassen und nachfragen, welche Anrede bereits in der Höflichkeitsformel steckt.
+
+In der nächsten Runde bietet das Gegenüber [On peut se tutoyer.]{fr} an. Die Klasse sammelt passende Reaktionen. Beurteilt wird, ob ein Wechsel im Verlauf nachvollziehbar wird und die Bitte Raum für eine Antwort lässt.
+
 
 ## Stolpersteine
 
@@ -111,11 +120,16 @@ Die Gruppe bittet eine Freundin und den Empfang des Museums um dieselbe Änderun
 
 **Was misst eine Ergänzungsaufgabe?** Eine [Meta-Analyse zur Vermittlung pragmatischer Kompetenz](https://eric.ed.gov/?id=EJ1414309) fand die größten Effekte bei schriftlichen Aufgaben, in denen eine Äußerung zu einer vorgegebenen Situation ergänzt wurde. Die Effekte für mündliche Produktion und Auswahlaufgaben fielen kleiner aus. Der Unterschied zwischen expliziter und impliziter Instruktion war in dieser Analyse statistisch nicht gesichert. Eine vorbereitete Bitte zeigt nur einen Ausschnitt der Fähigkeit, sie im Gespräch anzupassen.
 
+**Eine fehlende Anrede ist mehrdeutig.** Eine [Untersuchung zu Anredeentscheidungen finnischer und französischer Teilnehmender](https://doi.org/10.1016/j.amper.2022.100084) zeigt, dass die Wahl zwischen *tu* und *vous* in Bitten mitunter nur in einer festen Höflichkeitsformel sichtbar wird. Eine einzelne passende Formel belegt deshalb noch keine frei verfügbare Anredeentscheidung. Umgekehrt kann eine Äußerung ganz ohne sichtbare Adressform auskommen.
+
+
 ## Querverweise
 
 A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, D1 Inter- und transkulturelle Kompetenz, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, E4 Kooperatives Lernen und Unterrichtsgespräch, E6 Gamification und Lernspiele, E7 Anfangsunterricht, E9 Szenisches Lernen und Theater, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, C1 Wortschatzarbeit, A10 Sprachbewusstheit
 
 ## Bibliografie
+
+- Holttinen & Isosävi (2022). [Forms of address choices among Finnish and French university students and French teachers](https://doi.org/10.1016/j.amper.2022.100084). *Ampersand*.
 
 **Grundlagen**
 
