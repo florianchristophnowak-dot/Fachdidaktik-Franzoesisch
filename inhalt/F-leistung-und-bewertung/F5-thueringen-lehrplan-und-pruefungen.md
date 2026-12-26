@@ -6,7 +6,7 @@ Darf ein französisches Partnergespräch die Klausur ersetzen? Die Antwort häng
 
 - **Begriffe:** programme d’études, évaluation, épreuve orale (frz.); curriculum, assessment policy (engl.)
 - **Tags:** #SekI #SekII #Planung #Fachseminar #Unterrichtsbesuch
-- **Stand:** Entwurf mit Quellenprüfung (25. Dezember 2026)
+- **Stand:** Entwurf mit Quellenprüfung (25. Dezember 2026) · Fachrevision 26. Dezember 2026
 
 **Geltungsbereich der Quellen**
 
@@ -33,7 +33,7 @@ Darf ein französisches Partnergespräch die Klausur ersetzen? Die Antwort häng
 | Anlass | Was nach der Lesefassung 2025 zu beachten ist |
 | --- | --- |
 | Klasse 6, zweite Fremdsprache | § 51 Abs. 1 nimmt diese Sprache in diesem Jahr aus der dortigen Versetzungsentscheidung aus. Rückmeldung und Leistungsbewertung bleiben Aufgaben der Lehrkraft. |
-| Leistungsnachweise in der Sek I | Nach § 58 Abs. 1–4 sind die Wochenstunden ein Anhaltspunkt für die Zahl pro Halbjahr. Drei Nachweise sollen grundsätzlich erreicht werden. Die Vorschrift über mindestens eine Klassenarbeit nennt bei den Sprachen ausdrücklich die erste Fremdsprache. Für Französisch als zweite Sprache weitere Vorgaben und den Fachkonferenzbeschluss heranziehen. |
+| Leistungsnachweise in der Sek I | Nach [§ 58 Abs. 1–3 ThürSchulO](https://schulamt.thueringen.de/fileadmin/ministerium/publikationen/thueringer_schulordnung.pdf#page=34) orientiert sich die Zahl der Leistungsnachweise pro Halbjahr an den Wochenstunden. Drei sollen nicht unterschritten werden. Die gesonderte Vorgabe zu mindestens einer Klassenarbeit nennt bei den Sprachen die erste Fremdsprache. Für die zweite Fremdsprache die weiteren Vorgaben und den einschlägigen Fachkonferenzbeschluss prüfen. Die Qualifikationsphase ist gesondert geregelt. |
 | Eine Klassenarbeit planen | Inhalt aus dem erteilten Unterricht ableiten. Klassenarbeiten und vergleichbare komplexe Leistungen ankündigen. An zwei aufeinanderfolgenden Unterrichtstagen ist insgesamt nur eine Klassenarbeit zulässig, Nachschreibarbeiten ausgenommen. Kriterien vorab mitteilen (§§ 58 Abs. 4 und 59 Abs. 1). |
 | Klasse 10, besondere Leistungsfeststellung (BLF) | § 68 Abs. 2 und 6 sieht die erste Fremdsprache vor. Wer die zweite seit Klasse 5 oder 6 lernt, kann sie auf Antrag wählen. Der Antrag soll innerhalb der ersten zwei Wochen nach den Halbjahresferien in Textform gestellt werden. Für Französisch folgen Interview, Präsentation und Gespräch. Zu zweit sind in der Regel 20–30 Minuten, zu dritt 30–40 Minuten vorgesehen. |
 
@@ -62,6 +62,14 @@ Für drei Wochenstunden plant die Fachschaft eine Klassenarbeit, eine kurze Hör
 **Qualifikationsphase · Eine Podcastfolge**
 
 Zwei Lernende vergleichen einen französischen Radiobeitrag mit einer Gegendarstellung, führen getrennte Interviews und produzieren eine Folge. Vorab festhalten, wer welche Quelle überprüft, welche Passage moderiert und welche Rückfragen individuell beantwortet. Für einen Klausurersatz zusätzlich die Voraussetzungen aus §§ 58 und 74, die bereits ersetzten Klausuren und das Halbjahr klären. Eine Alternative für die Lernphase ist eine unbenotete Redaktionskonferenz mit Rückmeldung zum Umgang mit Gegenargumenten.
+
+**Drei Fälle für die Fachkonferenz in der Sekundarstufe I**
+
+**Eine Sprachnachricht über Nacht.** Alle sollen zu Hause eine kurze Antwort aufnehmen. Am nächsten Tag möchte die Lehrkraft die besonders guten Beiträge benoten. Für die übliche Hausaufgabe gilt der Grundsatz aus § 57 Abs. 2. Die Ausnahme für eine komplexe Hausarbeit setzt längere Bearbeitungsdauer, höheren Umfang und Information über die Bewertung bereits bei der Aufgabenstellung voraus. Eine nachträgliche Auswahl guter Aufnahmen erfüllt das nicht. Sinnvoll ist hier eine Rückmeldung mit neuer Sprechgelegenheit.
+
+**Eine mehrwöchige Reportage.** Die Gruppe recherchiert, führt Interviews und schneidet einen Beitrag. Vor Beginn klären, welche Form der Leistungsfeststellung vorgesehen ist. „Komplexe Hausarbeit“ nach § 57 und „vergleichbare komplexe Leistung“ nach § 58 sind unterschiedliche Regelungen. Bei der Projektleistung die selbstständig bearbeiteten Teilaufgaben und die Bewertungsgrundlage jeder Person dokumentieren.
+
+**Die Partnerprüfung wurde unverschuldet versäumt.** Nach § 58 Abs. 3 entscheidet die Lehrkraft über die Erforderlichkeit des Nachholens oder die Art der Ersatzleistung. Soll mündliche Interaktion sichtbar werden, ist ein neues Gespräch mit vergleichbarer Informationsverteilung fachlich aussagekräftiger als ein zu Hause geschriebener Dialog.
 
 
 ## Stolpersteine
@@ -99,6 +107,8 @@ Den Unterrichtsentwurf mit der tatsächlich eingeführten Fassung abgleichen (si
 **Was die Quellen leisten**
 
 Die Schulordnung gibt Auskunft über den Rahmen einer Leistung. Aus diesem Rahmen lässt sich ihre diagnostische Aussagekraft allein nicht ableiten. Die KMK-Standards beschreiben jeweils Erwartungen für eine bestimmte Sprachenfolge oder einen Abschluss. Zur Frage, welche Schülerhandlung eine Aufgabe tatsächlich auslöst, siehe B6 und F2. Für den Beginn und die Staffelung des Lehrplans 2026 bleibt die amtliche Einführungsvorschrift die entscheidende Quelle.
+
+**Rechtsquelle und didaktischer Vorschlag.** Die drei Fälle beziehen sich auf die [amtliche Lesefassung, §§ 57 und 58](https://schulamt.thueringen.de/fileadmin/ministerium/publikationen/thueringer_schulordnung.pdf#page=34). Aussagen zur Form und Ankündigung folgen dem dortigen Wortlaut. Die Beispiele zur individuellen Dokumentation und zur Wahl einer Gesprächsaufgabe sind fachdidaktische Empfehlungen. Für besondere Prüfungen und die Qualifikationsphase sind die jeweiligen Spezialregelungen heranzuziehen. Die Lesefassung belegt keinen Einführungstermin eines Französischlehrplans.
 
 
 ## Querverweise
