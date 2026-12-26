@@ -2,7 +2,7 @@
 
 ## Auf einen Blick
 
-Die ersten Wochen Französisch prägen Aussprache, Lerngewohnheiten und das Bild vom Fach oft auf Jahre. Am Gymnasium in Thüringen beginnt Französisch als zweite Fremdsprache in der Regel in Klasse 6; die Lernenden sind etwa elf Jahre alt und bringen Englisch, Deutsch und oft weitere Sprachen mit, für manche ist Französisch schon die dritte oder vierte Sprache. Typisch für das Französische ist der große Abstand zwischen Lautbild und Schriftbild: stumme Endungen, Nasalvokale, Buchstabengruppen wie *eau* oder *oi* und die Bindung zwischen Wörtern. Die Frage ist deshalb nicht, ob die Schrift gezeigt wird, sondern bei welchen Wörtern und in welcher Reihenfolge Hören und Lesen helfen. Guter Anfangsunterricht verbindet Hören, Sprechen und Schreiben bewusst, arbeitet mit Ritualen und festen Wendungen, lässt von der ersten Stunde an sprachlich handeln und sorgt für frühe Erfolgserlebnisse. Ziel ist eine verständliche Aussprache, nicht die akzentfreie Nachahmung einer einzigen Varietät.
+Die ersten Wochen geben Gelegenheit, Hörgewohnheiten, Erwartungen und Lernwege kennenzulernen. Wer anfangs wenig spricht, kann bereits viel verstehen. Erste Eindrücke bleiben korrigierbar. Am Gymnasium in Thüringen beginnt Französisch als zweite Fremdsprache in der Regel in Klasse 6; die Lernenden sind etwa elf Jahre alt und bringen Englisch, Deutsch und oft weitere Sprachen mit, für manche ist Französisch schon die dritte oder vierte Sprache. Typisch für das Französische ist der große Abstand zwischen Lautbild und Schriftbild: stumme Endungen, Nasalvokale, Buchstabengruppen wie *eau* oder *oi* und die Bindung zwischen Wörtern. Die Frage ist deshalb nicht, ob die Schrift gezeigt wird, sondern bei welchen Wörtern und in welcher Reihenfolge Hören und Lesen helfen. Guter Anfangsunterricht verbindet Hören, Sprechen und Schreiben bewusst, arbeitet mit Ritualen und festen Wendungen, lässt von der ersten Stunde an sprachlich handeln und sorgt für frühe Erfolgserlebnisse. Ziel ist eine verständliche Aussprache, nicht die akzentfreie Nachahmung einer einzigen Varietät.
 
 | Bereich | Typische Herausforderung | Antwort im Unterricht |
 | --- | --- | --- |
@@ -15,7 +15,7 @@ Die ersten Wochen Französisch prägen Aussprache, Lerngewohnheiten und das Bild
 - **Begriffe:** débutants, première année de français, correspondance graphie-phonie, correspondances graphèmes-phonèmes, lettres muettes, voyelles nasales, liaison, enchaînement, conscience phonologique, rituels, routines de classe, langue de classe, consignes, phrases de classe, expressions figées, tâche communicative (frz.); beginners, sound-spelling correspondence, grapheme-phoneme correspondences, orthographic input, phonological awareness, phonological control, total physical response, classroom language, chunks, formulaic sequences, input-based tasks, task-based language teaching, pedagogical translanguaging (engl.)
 - **Abgrenzung:** Mehrsprachigkeit als Ressource siehe A3, Unterrichtssprache siehe A4, Wortschatz siehe C1, Aussprache vertieft siehe C3, Lieder und Reime siehe D4, Korrektur siehe E2, Spiele siehe E6, Üben siehe E8, Werbung für das Fach siehe H5.
 - **Tags:** #FKK #SB #SLK #Anfangsunterricht #SekI #Planung #Unterrichtsbesuch
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -48,6 +48,14 @@ Im ersten Lernjahr begegnet [ou]{fr} in bekannten Wörtern wie [bonjour]{fr} und
 **Ein erster Wechsel von Stimme zu Schrift**
 
 Ein Kind hört [Mercredi, au parc ?]{fr} und legt eine Tageskarte. Auf seiner privaten Karte steht für Mittwoch ein Fußballtraining. Es antwortet nach eigenem Ermessen mit [Mercredi, je ne peux pas. Et jeudi ?]{fr} oder einer anderen verständlichen Alternative. Das Gegenüber antwortet mündlich. Erst danach schreibt jedes Kind den vereinbarten Tag auf. Bei einer Abweichung die letzte Einigung wiederholen lassen. Ein richtig geschriebenes [mercredi]{fr} kann gerade die überholte Information sein. Für den späteren Aufbau siehe B6.
+
+**Drei Einstiege in denselben ersten Dialog**
+
+In Klasse 6 hören alle zwei kurze Begegnungen. Eine Person stellt sich vor, in der zweiten Begegnung stellt sie ihre Freundin vor. [Bonjour, je m’appelle Lou.]{fr} und [Voilà mon amie Lina.]{fr} Zwei Figuren und zwei Namenskarten reichen, um zu zeigen, wer jeweils gemeint ist. Die Lernenden dürfen zuerst legen und erst danach sprechen.
+
+Wer die Formeln kennt, übernimmt eine neue Aufgabe. In einer Dreiergruppe stellt die Person jemanden vor, dessen gewählter Rollenname ihr erst beim Spiel gezeigt wird. Wer den Unterschied beim Hören erkennt, aber noch schweigt, kann den Namen einsetzen, während das Gegenüber die Wendung anbietet. Wer flüssig nachspricht, ordnet bei vertauschten Namen erneut zu.
+
+Am Ende der ersten und der dritten Woche dieselbe kurze Frage stellen. „Was konntest du heute ohne Vorsagen?“ Den Rückblick mit einem neuen Hörbeispiel verbinden. Zutrauen und beobachtetes Können dürfen sich unterschiedlich entwickeln.
 
 
 ## Best Practice Französisch
@@ -127,6 +135,9 @@ Ein Kind hört [Mercredi, au parc ?]{fr} und legt eine Tageskarte. Auf seiner 
 - **Offen:** wie sich die Gestaltung der ersten Wochen langfristig auf Aussprache und Motivation auswirkt. Längsschnittstudien zum Anfangsunterricht Französisch gibt es wenige. Ungeklärt ist auch, welcher Abstand zwischen erstem Hören und erstem Lesen bei deutsch- und englischsprachigen Zwölfjährigen störende Übertragungen aus der Schrift am stärksten verringert, welche Laut- und Prosodiemerkmale die Verständlichkeit im Gespräch am meisten beeinflussen, ob kurze regelmäßige Ausspracheimpulse besser wirken als längere Phonetikblöcke und welche Elterninformationen Motivation und Übeverhalten tatsächlich verbessern.
 
 **Französisch lesen lernen.** In der [Oxford-Auswertung zum französischen Anfangsunterricht in England](https://www.education.ox.ac.uk/event/the-effects-of-teaching-phonics-and-reading-strategies-in-l2-french-an-experimental-trial-in-uk-secondary-schools/) machten alle drei Gruppen Fortschritte im Leseverstehen. Für diesen Bereich war kein Programm überlegen. Bei der Zuordnung von Schrift zu Laut erzielte die Gruppe mit gezieltem Training größere Fortschritte. Damit kann eine Teilfähigkeit auf eine Maßnahme ansprechen, ohne dass derselbe Vorsprung schon beim Verstehen ganzer Texte sichtbar wird.
+
+**Vorerfahrung und Erwartung.** [Graham, Courtney, Tonkyn und Marinis (2016)](https://www.ripl.uk/wp-content/uploads/2020/04/OASIS_Summary_Graham_et_al._2016-5.pdf#page=1) verfolgten die Motivation beim Übergang vom englischen Primar- zum Sekundarschulfranzösisch. Die Lernenden berichteten anfangs weiterhin viel Zuversicht. Die Untersuchung betrifft die Fortsetzung einer bereits gelernten Sprache. Beim Neubeginn in Thüringen lassen sich die Fragen nach Erwartungen und bisherigen Erfahrungen übernehmen, die Verläufe der englischen Stichprobe nur eingeschränkt.
+
 
 ## Querverweise
 

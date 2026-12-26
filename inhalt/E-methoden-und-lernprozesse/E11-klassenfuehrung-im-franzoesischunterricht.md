@@ -8,7 +8,7 @@ Klassenführung umfasst die vorausschauende Gestaltung von Zeit, Raum, Beziehung
 
 - **Begriffe:** gestion de classe, consigne, mise au travail, régulation des échanges (frz.); classroom management, transitions, teacher talk (engl.)
 - **Tags:** #Anfangsunterricht #SekI #SekII #Planung #Unterrichtsbesuch #Beratung #Praxiswissen
-- **Stand:** Entwurf mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 
 ## Haltung
@@ -16,7 +16,7 @@ Klassenführung umfasst die vorausschauende Gestaltung von Zeit, Raum, Beziehung
 1. **Routinen gemeinsam aufbauen.** Ein eingeübter Ablauf entlastet den nächsten neuen Sprachauftrag. Auch das Wechseln von Partnern und der Wiedereinstieg nach einem Stopp brauchen Übungszeit.
 2. **Die Ursache vor der Reaktion klären.** Wer auf Deutsch nach einem unbekannten Wort fragt, benötigt eine andere Hilfe als jemand, der eine andere Person wiederholt abwertet.
 3. **Zugang zum Gespräch organisieren.** Eine gute Gruppenleistung kann auf nur zwei Stimmen beruhen. Rollenwechsel und Informationsverteilung schaffen weitere Gelegenheiten.
-4. **Eine Störung möglichst kurz und respektvoll bearbeiten.** Der Auftrag an die übrige Lerngruppe bleibt bestehen. Bei Abwertung oder Gefährdung sofort unterbrechen, die betroffene Person schützen und das weitere Verfahren nach der Situation wählen.
+4. **Eine Störung möglichst kurz und respektvoll bearbeiten.** Bei Abwertung oder Gefährdung sofort schützen und eingreifen. Bei wiederholten Unterbrechungen an derselben Stelle zusätzlich prüfen, ob Material, Zuständigkeit oder die erste sprachliche Handlung unklar sind.
 
 
 ## Handlungshinweise
@@ -47,6 +47,14 @@ Bei einer Redaktionssitzung übernimmt die Moderation jeweils eine offene Frage.
 | Mehrere Paare besprechen die Lösung auf Deutsch. | Ein Paar den ersten Vorschlag mit einer französischen Wendung erneut spielen lassen. | War die Aufgabe auch ohne französische Verständigung vollständig lösbar? |
 | Lachen nach einem Aussprachefehler | Abwertung stoppen, den Beitrag inhaltlich aufnehmen, der betroffenen Person die Wahl zum Weitersprechen lassen. | Kann sie sich sicher beteiligen? Ist ein vertrauliches Folgegespräch erforderlich? |
 | Der digitale Raum fällt aus. | Nummerierte Nachrichtenkarten verteilen. Zeitversetzte Antworten mit einer verdeckten Zusatzkarte auslösen. | Bleibt das Kommunikationsproblem erhalten? |
+
+**Welche Hilfe braucht ein Paar, bevor die Lehrkraft eingreift?**
+
+Im Informationsaustausch zur Wohnungssuche werden drei Paare laut. Die Lehrkraft geht zunächst so durch den Raum, dass sie jeweils einen vollständigen Gesprächswechsel hört. Paar A verhandelt engagiert auf Französisch. Paar B hat zweimal Karte A erhalten. Bei Paar C liest eine Person alle Anzeigen vor, während die andere auf eine Aufgabe wartet.
+
+A braucht Raum für die Aushandlung, B die fehlende Gegenkarte. Bei C genügt möglicherweise [Et toi, quel est ton budget ?]{fr} Danach tritt die Lehrkraft zurück. Beim nächsten Vorbeigehen prüft sie, ob beide jetzt Informationen beitragen, die für die Entscheidung gebraucht werden.
+
+In der Nachbesprechung zwei Zeitpunkte festhalten. Was geschah unmittelbar vor dem Eingriff? Welche sprachliche Handlung folgte, als die Lehrkraft weg war? Ein sinkender Geräuschpegel kann auch bedeuten, dass ein produktiver Austausch abgebrochen ist.
 
 
 ## Best Practice Französisch
@@ -103,6 +111,8 @@ Für die Sprachwahl siehe A4, zur Verteilung von Verantwortung siehe E4 und zum 
 Korpershoek, de Boer und Mouw (2026) bündeln 76 kontrollierte Interventionsstudien aus dem Primarbereich. Der mittlere Effekt über die untersuchten Ergebnisse fällt klein aus (Hedges’ g = 0,23). Die Untersuchung rechtfertigt keine feste Zeitgrenze für einen gelungenen Übergang am Gymnasium und prüft die hier vorgeschlagenen französischen Routinen nicht einzeln.
 
 Smith und King (2017) untersuchten Wartezeit im Zweitsprachenunterricht einer britischen Hochschule. Für die Gesprächsstruktur erwies sich auch die Organisation der Redebeiträge als relevant. Für eine Hospitation lässt sich daraus eine Frage ableiten. Wer darf nach einer Pause selbst das Wort ergreifen und wie lange kann diese Person ihren Gedanken entwickeln? Die Altersgruppe und die institutionelle Situation unterscheiden sich deutlich vom Schulunterricht.
+
+**Aktive Aufsicht vorsichtig einordnen.** Der [Forschungsüberblick von Gage und Kollegen](https://journals.sagepub.com/doi/10.1177/0198742919851021) identifizierte zwölf Untersuchungen. Nur vier erfüllten die dort herangezogenen Designstandards, ihre Befunde waren uneinheitlich. Untersucht wurde vor allem Verhalten. Wie viel und wie gehaltvoll die Lernenden anschließend Französisch sprechen, muss im Fachunterricht eigens erhoben werden.
 
 
 ## Querverweise

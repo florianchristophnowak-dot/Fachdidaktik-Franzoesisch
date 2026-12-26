@@ -9,7 +9,7 @@ Kooperatives Lernen organisiert Partner- und Gruppenarbeit so, dass alle gebrauc
 | Think-Pair-Share (*Réfléchir – Échanger – Partager*) | allein denken, zu zweit austauschen, im Plenum vorstellen | Plenumsgespräche vorbereiten |
 | Kugellager (*double cercle*) | Innen- und Außenkreis sprechen paarweise, nach einem Signal rückt ein Kreis weiter | viele kurze Gespräche, Fragen und Antworten üben |
 | Placemat | jede Person notiert in ihrem Feld, die Gruppe einigt sich in der Mitte | Ideen sammeln, Texte auswerten, sich einigen |
-| Gruppenpuzzle (*classe puzzle*) | erst Expertengruppen, dann Stammgruppen | Informationen austauschen |
+| Gruppenpuzzle (*classe puzzle*) | Erst eine Teilinformation erschließen, dann in der Stammgruppe mit anderen Informationen verbinden. | Eine gemeinsame Entscheidung treffen, für die keine Einzelinformation ausreicht. |
 | Drei-Schritt-Interview | Partnerinterview, Rollenwechsel, Vorstellen in der Vierergruppe | Fragen stellen, über andere berichten |
 | Aquarium (*bocal*, fishbowl) | ein Innenkreis diskutiert, der Außenkreis beobachtet mit Kriterien | Diskussionen führen und auswerten |
 | Redechips | jede Person setzt ihre Chips beim Sprechen ein | gleich verteilte Redeanteile |
@@ -17,7 +17,7 @@ Kooperatives Lernen organisiert Partner- und Gruppenarbeit so, dass alle gebrauc
 - **Begriffe:** apprentissage coopératif, apprentissage collaboratif, travail de groupe, interdépendance positive, responsabilité individuelle, interaction en classe, discours de classe, échange ternaire, enseignement dialogique, questionnement, temps de parole, temps d'attente, réticence, langue de classe, consigne, étayage, négociation du sens (frz.); cooperative learning, collaborative learning, positive interdependence, individual accountability, IRF/IRE pattern, dialogic teaching, classroom interactional competence, student talking time (STT), teacher talking time (TTT), wait time, display questions, referential questions, pushed output, willingness to communicate, negotiation of meaning, language-related episodes (engl.)
 - **Abgrenzung:** Kooperatives Lernen ist strukturierte Gruppenarbeit; nicht jede Gruppenarbeit ist kooperativ. Zur Sprachwahl in Gruppen siehe A4, zu Gesprächsstrategien siehe C5, zu Feedback im Gespräch siehe E3, zu Projekten und Lernen durch Lehren siehe E10.
 - **Tags:** #Unterrichtsbesuch #Planung #Beratung #FKK #empirischGut
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 | Begriff | Bedeutung |
 | --- | --- |
@@ -126,6 +126,15 @@ Zwei Personen schreiben eine gemeinsame Antwort an die Partnerschule. Die eine s
 - **Steuerungssätze:** "Welche zwei Sätze auf Französisch legen Sie sich für die nächste Stunde bereit, um Beiträge an andere Lernende weiterzugeben, statt sie selbst zu kommentieren?"
 - **Entlastung:** "Welcher kleine Eingriff im Classroom Management, etwa eine sichtbare *consigne* oder ein Think-Schritt, würde Sie in dieser Lerngruppe am meisten entlasten?"
 
+**Zwei Personen reden viel. Arbeiten sie auch zusammen?**
+
+Ein Tandem entwirft eine Entschuldigung an die Partnerklasse. A schlägt [On a oublié.]{fr} vor. B sagt [Il y a eu un problème.]{fr} Beide schreiben ihren eigenen Satz weiter. In einem zweiten Tandem fragt B [Si on dit « un problème », est-ce qu’on explique vraiment ce qui s’est passé ?]{fr} A ergänzt [On a oublié de confirmer la date.]{fr}
+
+Bei der Hospitation eine für den Text wichtige Entscheidung verfolgen. Wer bringt sie ein? Wer prüft den Vorschlag? Auf wessen Einwand hin verändert er sich? Gleich lange Redebeiträge im ersten Tandem verdecken, dass die beiden Alternativen nie gegeneinander abgewogen werden.
+
+Für die Wiederholung soll jede Person zuerst die Wirkung des fremden Vorschlags erläutern und danach eine gemeinsame Fassung begründen. Zum Abschluss schreibt jede für einen neuen Anlass einen eigenen Satz. Die Paarlösung und der individuelle Gebrauch bleiben getrennt sichtbar.
+
+
 ## Reflexionsfragen
 
 - Welchen fremdsprachlichen Mehrwert hat die gewählte Methode: Müssen die Lernenden auf Französisch miteinander sprechen, um das Ziel zu erreichen?
@@ -163,6 +172,9 @@ Zwei Personen schreiben eine gemeinsame Antwort an die Partnerschule. Die eine s
 - **Offen:** Die meisten Studien zu Unterrichtsinteraktion, Wartezeit, Schweigen und Peer-Interaktion stammen aus dem Englischunterricht oder aus kanadischer Immersion; videobasierte Interventionsstudien zum schulischen Französisch als zweiter Fremdsprache im deutschsprachigen Raum sind rar. Wenig erforscht ist, wie sich eingeschliffene Gesprächsroutinen im Referendariat nachhaltig verändern lassen, etwa durch Videoreflexion oder konversationsanalytische Nachbesprechungen (siehe H3), und wie KI-gestützte Sprachpartner und KI-vorbereitete Redemittel das kooperative Sprechen verändern (siehe G2). Offen bleibt auch, wie viel Deutsch in Gruppenarbeit lernförderlich ist (siehe A4).
 
 **Aufgabenkontrolle und wechselseitige Bezugnahme.** [Storch (2002)](https://doi.org/10.1111/1467-9922.00179) untersuchte zehn erwachsene Englischlerntandems über ein Semester hinweg. Zwei Dimensionen halfen, die Interaktionsmuster zu beschreiben. Wie gleichberechtigt steuern die Beteiligten die Aufgabe? Wie intensiv gehen sie aufeinander ein? Ein Tandem kann die Arbeit hälftig teilen und trotzdem kaum voneinander lernen. Die kleine Untersuchung liefert Beobachtungskategorien für die Schule, keine festen Persönlichkeitstypen.
+
+**Mitbestimmung und wechselseitige Bezugnahme.** [Storchs Fallvergleich zur Arbeit in Zweiergruppen](https://www.sciencedirect.com/science/article/abs/pii/S0883035503000077) unterscheidet gemeinsame Problembearbeitung von Konstellationen, in denen beide Beteiligten stark steuern und kaum aufeinander eingehen. Die Untersuchung illustriert Gesprächsmuster in einer konkreten Lernumgebung. Sie rechtfertigt keine dauerhafte Einteilung von Jugendlichen in vermeintlich feste Kooperationstypen.
+
 
 ## Querverweise
 

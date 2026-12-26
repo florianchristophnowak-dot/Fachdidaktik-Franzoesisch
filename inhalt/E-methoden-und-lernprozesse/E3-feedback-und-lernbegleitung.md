@@ -14,14 +14,14 @@ Feedback ist lernbezogene Information über eine Leistung oder einen Lernprozess
 - **Begriffe:** rétroaction, rétroaction corrective, évaluation formative, évaluation formatrice, régulation des apprentissages, autoévaluation, évaluation par les pairs, coévaluation, grille critériée, liste de vérification, portfolio (frz.); feedback, feed up / feed back / feed forward, formative assessment, assessment for learning, corrective feedback, uptake, self-assessment, peer feedback, feedback literacy, rubric (engl.)
 - **Abgrenzung:** Feedback ist Information fürs Lernen, Bewertung ist ein Urteil (Note). Korrektur (siehe E2) ist eine Form von Feedback auf sprachliche Richtigkeit. Diagnose liefert die Daten, zum Feedback wird sie erst als verständlicher, handlungsleitender Hinweis (siehe F2).
 - **Tags:** #Beratung #Unterrichtsbesuch #SLK #empirischGut
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 | Begriff | Bedeutung |
 | --- | --- |
 | Formativ und summativ | Summative Beurteilung (*évaluation sommative* oder *certificative*, assessment of learning) bilanziert am Ende einer Einheit und wird meist benotet. Formatives Feedback (*évaluation formative*, assessment for learning) begleitet den Prozess, bleibt notenfrei und zielt auf den nächsten Lernschritt. |
 | *Régulation des apprentissages* | Frankophone Tradition (Allal, Mottier Lopez, Laveault, Scallon): *régulation interactive* steuert unmittelbar im Unterrichtsgespräch, *régulation rétroactive* korrigiert und übt nach einer Diagnose, *régulation proactive* richtet künftige Aufgaben auf diagnostizierte Bedürfnisse aus. Die *évaluation formatrice* beteiligt die Lernenden an Kriterien und Selbststeuerung. |
 | Korrektives Feedback | Rückmeldung auf Abweichungen in Morphosyntax, Wortschatz und Aussprache (siehe E2). Pädagogisches Feedback ist weiter: Es würdigt gelungene Strategien, macht Fortschritte sichtbar und gibt inhaltliche, pragmatische und strategische Impulse. |
-| Peer- und Selbstfeedback | Rückmeldung unter Gleichrangigen (*évaluation par les pairs*, *coévaluation*) und kriteriengeleitete Selbsteinschätzung (*autoévaluation*). Beide bauen feedback literacy auf: Rückmeldungen wertschätzen, Qualität beurteilen, Gefühle regulieren, Feedback umsetzen. |
+| Peer- und Selbstfeedback | Kriterien auf eigene und fremde Arbeiten anwenden, Hinweise prüfen und eine Revision begründen. Wer Rückmeldungen gibt, braucht ebenfalls Gelegenheit, das gewonnene Urteil am eigenen Text zu nutzen. |
 | Checkliste und Kriterienraster | Eine Checkliste (*liste de vérification*) prüft, ob ein Merkmal vorhanden ist (erfüllt oder noch nicht). Ein analytisches Raster (*grille critériée*, rubric) beschreibt Qualitätsstufen je Kriterium, ein holistisches Raster ein Gesamturteil. |
 
 ## Haltung
@@ -80,6 +80,15 @@ Unter einer Nachricht an eine Austauschpartnerin steht der Kommentar „Schreib 
 **4. Lernjahr, A2+/B1: "Un blog sur mon échange scolaire".** Diagnosestationen nach einer Schreibaufgabe (90 Minuten, auf zwei Stunden verteilt). Die Lehrkraft korrigiert die notenfreien Blogentwürfe nicht vollständig, sondern markiert am Rand höchstens die zwei wichtigsten Fehlerbereiche und kreuzt auf einem Deckblatt mit vier Ampelfeldern das passende *atelier* an: A Aufbau und Konnektoren, B *passé composé* und *imparfait*, C Wortschatzvielfalt, D Angleichung. Bei der Rückgabe lesen die Lernenden ihre Empfehlung und notieren ein Ziel (*Mon objectif aujourd'hui : ...*). Sie üben in ihrem *atelier de révision* mit Selbstkontrollkarten, etwa in Atelier B mit kurzen Kontrastübungen zu Hintergrund und Einzelhandlung, und überarbeiten danach den eigenen Text im diagnostizierten Bereich. Ein Partner prüft: *Est-ce que mon objectif est atteint ?* Zum Schluss ein Eintrag in den Lernpass (*Mon carnet de progrès*).
 
 **Sek II, B1+/B2: "Exemplar et conférence d'écriture".** Zu einer gesellschaftlichen Frage wie *Les réseaux sociaux et l'engagement des jeunes* vergleichen Kleingruppen zwei anonymisierte Beispieltexte unterschiedlicher Qualität mit einem schlanken Raster aus drei Bereichen (Aufgabenbezug und Adressat, Argumentation und Konnektoren, sprachliche Präzision), jeweils drei Stufen ohne Punkte. Sie ordnen Stufen zu und begründen am Text; die Sicherung im Plenum schärft das gemeinsame Qualitätsverständnis. Danach bringen alle einen eigenen Entwurf mit und formulieren vorab eine Frage an den Leser (*Ma question au relecteur : ...*). Im Tandem folgt schriftliches Feedback am Rand und ein strukturiertes Gespräch von fünf Minuten. Jede Person erstellt eine Revisionsliste mit drei Punkten, überarbeitet mindestens einen Absatz im Unterricht und notiert unter dem Text, was sie aufgrund des Feedbacks geändert hat und warum (*Ce que j'ai modifié suite au feedback et pourquoi*). Vor einer Klausur lässt sich das als *conférence de feedback* nutzen: Lernende bringen eine eigene Analyse mit, besprechen sie in Dreiergruppen nach den Bewertungskriterien und formulieren zwei persönliche Ziele für die Klausur.
+
+**Zwei Rückmeldungen widersprechen sich**
+
+Ausgangstext einer Einladung. [Viens samedi à 15 h devant le collège. On part à vélo.]{fr} Eine Mitschülerin empfiehlt einen spannenderen Einstieg. Ein Mitschüler fragt, ob er ein eigenes Rad braucht. Die Empfängerin hat nur Platz für einen weiteren kurzen Satz.
+
+Vor der Überarbeitung legt die Autorin fest, wer die Nachricht liest und was diese Person danach tun können muss. Die Lehrkraft reicht die fehlende Sachinformation nach. Es gibt Leihräder auf Anmeldung. Eine mögliche Revision lautet [Si tu as besoin d’un vélo, dis-le-moi avant jeudi.]{fr} Den ersten Rat kann die Autorin mit Blick auf den Zweck zurückstellen.
+
+Die neue Fassung geht ohne mündliche Erläuterung an eine Person ohne eigenes Rad. Sie schreibt auf, was sie jetzt bis wann tun würde. Bleibt die Reaktion unklar, folgt eine zweite Revision. In der Nachbesprechung zählt die begründete Auswahl der Hinweise ebenso wie die sichtbare Textänderung.
+
 
 ## Stolpersteine
 
@@ -153,6 +162,9 @@ Unter einer Nachricht an eine Austauschpartnerin steht der Kommentar „Schreib 
 - **Offen:** wie Feedback in großen Gruppen ökonomisch bleibt und was KI-Feedback im Fremdsprachenunterricht leistet; wie sich formatives Feedback im 45-Minuten-Takt so verankern lässt, dass über einzelne Aufgaben hinaus Selbstregulation wächst. Zur zeitlichen Dimension formativer Beurteilung siehe Constenla Martinez et al. (2025). Die meiste Forschung zu Feedback in der Fremdsprache stammt aus dem Englischen an Hochschulen; Längsschnittstudien zu Französisch als zweiter Fremdsprache an Schulen fehlen, besonders zum Zusammenspiel von Feedback, Sprechangst und Mehrsprachigkeit. Offen ist auch, wie Aus- und Fortbildung die Feedbackkompetenz von Lehrkräften so entwickeln, dass sie Rückmeldegespräche im Unterricht in Echtzeit steuern können.
 
 **Rückmeldungen verarbeiten.** [Carless und Boud (2018)](https://opus.lib.uts.edu.au/bitstream/10453/128791/4/CB%20Feedback%20literacy_AEHE_final%20accepted.pdf#page=1) unterscheiden in ihrem Modell der Feedbackkompetenz vier miteinander verbundene Fähigkeiten. Lernende müssen den Zweck von Rückmeldung verstehen, Qualität einschätzen, mit ihrer emotionalen Reaktion umgehen und handeln können. Der Bezugsrahmen stammt aus der Hochschuldidaktik. Als Beobachtungshilfe für die Schule lenkt er die Aufmerksamkeit auf die Entscheidungen nach der Rückgabe. Eine bestimmte Wirkungsgröße lässt sich aus dem Modell nicht ableiten.
+
+**Rückmeldung verarbeiten.** [Carless und Boud (2018)](https://www.tandfonline.com/doi/pdf/10.1080/02602938.2018.1463354#page=6) fassen den Umgang mit Feedback in vier Aspekte. Lernende müssen seinen Wert erkennen, Qualität beurteilen, mit emotionalen Reaktionen umgehen und handeln können. Das ist ein konzeptioneller Beitrag aus der Hochschuldidaktik. Die knappe Einladung überträgt ihn auf eine schulische Entscheidung. Die Zahl übernommener Kommentare wäre dafür ein wenig aussagekräftiges Maß.
+
 
 ## Querverweise
 

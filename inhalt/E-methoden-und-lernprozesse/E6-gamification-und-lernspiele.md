@@ -15,13 +15,13 @@ Spielen gehört seit langem zum Fremdsprachenunterricht. Sprachspiele wie *Jacqu
 - **Begriffe:** jeu, jeu de rôle, jeu de société, jeu de langue, jeu pédagogique, ludification, apprentissage par le jeu, apprentissage ludique, jeu sérieux, escape game, jeu d'évasion pédagogique, quiz interactif, mission, points, badges, classement, niveau (frz.); gamification, game-based learning, playful learning, serious games, game design elements, educational escape room, breakout, quest, leaderboard, badge (engl.)
 - **Abgrenzung:** Motivation siehe A5, Wortschatz siehe C1, kooperative Formen siehe E4, Üben und Wiederholen siehe E8, Rollenspiel und Theater siehe E9, digitale Werkzeuge und Datenschutz siehe G1.
 - **Tags:** #FKK #Anfangsunterricht #SekI #SekII #empirischGut #kontrovers
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
 1. Spiel ist Methode, nicht Belohnung. Es lohnt sich, wenn die Spielhandlung die Sprachhandlung verlangt: erst das Kompetenzziel, dann Regeln, Rollen und Rahmengeschichte. Ein Quiz zum Wiedererkennen ersetzt nicht das freie Formulieren einer Bitte oder das spontane Reagieren im Gespräch. Plass et al. (2015) beschreiben spielbasiertes Lernen als Zusammenspiel kognitiver, motivationaler, affektiver und soziokultureller Faktoren.
 2. Der Reiz soll aus der Aufgabe kommen, nicht aus den Punkten. Belohnungen für Aufgaben, die ohnehin interessieren, können die innere Motivation schwächen (Hanus & Fox 2015). Nach der Selbstbestimmungstheorie zählen Autonomie, Kompetenzerleben und soziale Eingebundenheit (Deci & Ryan 2000): Wahlmöglichkeiten, bewältigbare Herausforderungen und Zusammenarbeit tragen weiter als die Menge der Belohnungen. Rückmeldung dient dem Kompetenzaufbau, nicht dem öffentlichen Sortieren.
-3. Spielelemente wirken unterschiedlich. Abzeichen, Ranglisten und Fortschrittsanzeigen stärken das Kompetenzerleben, Geschichten, Avatare und Teams das Gemeinschaftsgefühl (Sailer et al. 2017). Wer Elemente auswählt, sollte wissen, was sie bewirken sollen.
+3. **Spielregel und Anreiz getrennt prüfen.** Punkte, Rang und gemeinsamer Fortschritt geben verschiedene Rückmeldungen. Ob ein Rang das Kompetenzerleben stützt, hängt auch von der erlebten Position ab. Die möglichen Funktionen bei Sailer et al. (2017) sind keine garantierten Wirkungen.
 4. Wettbewerb braucht Zusammenarbeit. Teamwertungen statt Einzelranglisten schützen schwächere Lernende; die Verbindung von Wettbewerb und Kooperation wirkte in der Meta-Analyse von Sailer & Homner (2020) besonders günstig auf das Lernverhalten. Wettbewerb ist aber kein Muss: Gemeinsame Missionen, wechselnde Rollen und persönliche Bestwerte passen zu heterogenen Gruppen oft besser, und Lernende berichten bei Gamification auch von Angst und Neid (Bai et al. 2020).
 5. Spielen ist nicht nur etwas für die Unterstufe. Auch in Sek II motivieren Simulationen, Escape Rooms und selbst entwickelte Spiele, wenn sie anspruchsvoll sind. In jeder Stufe braucht Spielen Sicherung und Transfer: Danach sollte sich sagen lassen, was die Lernenden sprachlich besser können als vorher. *Serious Games* wirkten in der Meta-Analyse von Wouters et al. (2013) stärker, wenn sie mit anderem Unterricht verbunden, in mehreren Sitzungen und in Gruppen gespielt wurden.
 
@@ -44,6 +44,15 @@ Spielen gehört seit langem zum Fremdsprachenunterricht. Sprachspiele wie *Jacqu
 **Was passiert nach dem Ende der Rangliste?**
 
 Nach einem schnellen Spiel zu Wegbeschreibungen kann die Klasse freiwillig eine neue Route erproben. Die Lehrkraft beobachtet, wer nach einem Fehler noch einmal ansetzt, wer sich zurückzieht und wer beim nächsten Stadtplan ohne Auswahloptionen verständlich zum Ziel führt. In einer weiteren Runde bleibt die Aufgabe vergleichbar, jede Person sieht nur die eigene Entwicklung. Im Fachseminar die Beteiligung vor und nach dem ersten Fehler vergleichen. Die Zahlen aus zwei Durchgängen dienen der Anpassung des Spiels. Übungseffekte und unterschiedliche Routen erlauben keinen eindeutigen Kausalschluss.
+
+**Wenn die Schnellsten das Lernen übernehmen**
+
+Im Vokabelduell erhält das Team den Punkt, das zuerst das französische Wort ruft. Nach einer Proberunde erfasst die Lehrkraft bei drei Karten, wie viele Personen vor dem ersten Ruf selbst eine Lösung gebildet haben. Wer nur das gehörte Wort wiederholt, hatte eine andere Übungsgelegenheit.
+
+Für die nächste Runde bleiben Karten und Zeit gleich. Alle notieren zunächst verdeckt eine Antwort. Erst nach dem Signal vergleicht das Team, erklärt einen Unterschied und setzt einen strittigen Ausdruck in einen neuen Satz. Einen gemeinsamen Punkt gibt es für die begründete Verbesserung. Die erste Antwort bleibt privat.
+
+In der Folgestunde einige Ausdrücke einzeln ohne Punkte abrufen lassen. Beteiligungsbreite, Spielfreude und späterer Abruf können auseinandergehen. Ein gestiegener Mannschaftsstand bei unverändert schmaler Beteiligung spricht dafür, die Regel erneut zu ändern.
+
 
 ## Best Practice Französisch
 
@@ -128,6 +137,9 @@ Nach einem schnellen Spiel zu Wegbeschreibungen kann die Klasse freiwillig eine 
 - **Offen:** Viele Daten stammen aus Hochschulkursen und dem Englischlernen, viele Studien messen direkt nach kurzen Interventionen. Zum schulischen Französischunterricht gibt es wenig. Ungeklärt ist, welche Spielmechaniken das spontane Sprechen in Französisch als zweiter Fremdsprache dauerhaft stärker fördern als gut gestaltete Aufgaben ohne Spiel, wie die Wirkung nach Lernjahr, Sprechangst und Vorerfahrung mit Spielen variiert, ob kooperative und erzählende Formate langfristig günstiger wirken als Ranglisten und Zeitquiz, was Einzelne in einem erfolgreichen Escape Room tatsächlich lernen und was bleibt, wenn der Neuheitseffekt nachlässt.
 
 **Freiwilliges Weiterüben.** In einer [längsschnittlichen quasi-experimentellen Untersuchung von Do et al. (2024)](https://doi.org/10.1016/j.lindif.2024.102572) erhöhte die Rangliste die Teilnahme an freiwilligen Übungen nicht. Die Prüfungsleistungen fielen ungünstiger aus. Der Befund betrifft eine konkrete Gestaltung im untersuchten Kurs. Er gibt Anlass, die Wirkung von Platzierungen getrennt von der Wirkung der Übungsaufgabe selbst zu untersuchen.
+
+**Rang und Leistung.** [Pickal und Kollegen](https://www.sciencedirect.com/science/article/pii/S1041608025002122) variierten experimentell die Rangrückmeldung. Sie beeinflusste Selbsteinschätzung und Motivation, während die Effekte auf die kognitive Leistung gering waren. Die Studie isoliert eine Rückmeldung in einer Versuchssituation. Wie ein über Wochen geführtes Klassenspiel einzelne Lernende beeinflusst, muss gesondert beobachtet werden.
+
 
 ## Querverweise
 

@@ -6,7 +6,7 @@ Szenische Verfahren lassen Lernende Französisch mit Stimme, Körper und Raum er
 
 | Form | Was passiert | Wofür besonders geeignet |
 | --- | --- | --- |
-| Rollenspiel | Lernende spielen eine Alltagssituation mit Rollenkarte, Ziel und Redemitteln. | Redemittel anwenden, ab dem 1. Lernjahr |
+| Rollenspiel | Eine Figur verfolgt ein Ziel, dessen Erreichen von einer Entscheidung der anderen Figur abhängt. Die Karte gibt Wissen und Absicht vor. | Einüben mit Modell, dann eine veränderte Reaktion ohne vorformulierte Antwort bewältigen. |
 | Standbild | Eine Gruppe stellt einen Moment als "eingefrorenes Bild" dar; angetippte Figuren sprechen einen Satz. | Texte deuten, Gefühle und Beziehungen versprachlichen |
 | Improvisation | Kurze Szenen ohne Textvorlage nach knappen Vorgaben (wer, wo, was). | spontanes Sprechen, Umgang mit Wortlücken |
 | Lesetheater | Ein Text wird mit verteilten Rollen geprobt und mit dem Skript in der Hand vorgetragen. | Aussprache, Intonation, Lesefluss |
@@ -19,7 +19,7 @@ Szenische Verfahren lassen Lernende Französisch mit Stimme, Körper und Raum er
 - **Begriffe:** jeu de rôle, saynète, improvisation, match d'impro, tableau vivant, arrêt sur image, lecture théâtralisée, lecture mise en voix, mise en scène, théâtre-forum, simulation globale, atelier théâtre (frz.); drama in education, role play, still image, freeze frame, readers theatre, process drama, teacher in role, forum theatre, global simulation, performative teaching (engl.)
 - **Abgrenzung:** Sprechen siehe B3, Aussprache siehe C3, Literatur siehe D2, Chansons und Slam siehe D4, kooperative Formen siehe E4, Lernspiele siehe E6, Projekte siehe E10.
 - **Tags:** #FKK #IKK #TMK #SekI #SekII #Planung #Praxiswissen
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -69,6 +69,15 @@ Eine Gruppe spielt die vorbereitete Szene am Fahrkartenschalter. Dann wechselt d
 **Sek II: Forumtheater "Le conseil des élèves : faut-il interdire les téléphones ?".** Nach zwei kurzen französischen Positionstexten erhalten Rollen wie Schülersprecherin, skeptischer Lehrer, Schulleiterin, Elternvertreter und Mediatorin je ein Ziel, einen möglichen Kompromiss und drei Redeabsichten. Redemittel für Einräumen und Bedingungen stehen bereit (*Je comprends votre point de vue, mais … À condition que …*). In der ersten Szene eskaliert der Streit, weil eine Gruppe nicht gehört wird. Beim zweiten Spiel dürfen Zuschauende *Stop !* rufen, eine Figur ersetzen und eine andere sprachliche Strategie ausprobieren; wer nicht auf die Bühne möchte, gibt einer spielenden Person einen schriftlichen Vorschlag. Danach klärt die Klasse, welche Eingriffe das Gespräch verändert haben, und jede Person schreibt eine Stellungnahme von 100 bis 150 Wörtern, die Figurenposition und eigene Meinung trennt.
 
 **Theater-AG: "Les fables en scène".** Die AG erarbeitet Fabeln von La Fontaine als Lesetheater mit Erzählstimme, Figuren und Chor. Bei der Aufführung am Deutsch-Französischen Tag erraten jüngere Klassen die Moral der Fabel.
+
+**Dieselbe Szene zweimal, mit einer unbekannten Wendung**
+
+Zwei Jugendliche wollen einen verlorenen Schal am Fundbüro abholen. Eine Rolle kennt Farbe und Fundort, die andere den Inhalt der Kiste. Beim ersten Durchgang hilft ein Gesprächsanfang. [Je cherche une écharpe bleue.]{fr} Dann friert die Spielleitung die Szene ein. Eine beobachtende Person benennt, welche Auskunft bisher genügte.
+
+Im zweiten Durchgang liegen plötzlich zwei blaue Schals in der Kiste. Die neue Information kennt zunächst nur das Fundbüro. Die suchende Person muss ein weiteres Merkmal anbieten oder nach einer Unterscheidung fragen. [Il y en a une avec des étoiles ?]{fr} Ein Zeigen oder Umschreiben kann den ersten Versuch tragen.
+
+Zur Auswertung dieselbe Stelle aus beiden Durchgängen nachspielen. War die zweite Antwort nur schneller oder auch auf das neue Problem zugeschnitten? Eine zurückhaltende Person kann die Szene zunächst mit einer Figur am Tisch spielen. Die Größe des Publikums ist kein Merkmal der Gesprächsleistung.
+
 
 ## Stolpersteine
 
@@ -138,6 +147,9 @@ Eine Gruppe spielt die vorbereitete Szene am Fahrkartenschalter. Dann wechselt d
 - **Offen:** Kontrollierte Wirkungsstudien aus dem schulischen Französischunterricht fehlen weitgehend. Viele Befunde stammen aus kleinen Stichproben, aus Englisch oder Deutsch als Fremdsprache und aus Designs ohne Vergleichsgruppe. Offen ist etwa, ob kurze improvisierte Rollenspiele mehr bringen als gleich lange Sprechaufgaben ohne Szene, ob ein Standbild mit Belegpflicht zu besseren Figurendeutungen führt als eine schriftliche Analyse und was nach einer Theater-AG in gewöhnlichen Gesprächen bleibt. Ergebnisse aus Theater-AGs lassen sich nicht ohne Weiteres auf den Unterricht übertragen, weil dort Freiwillige über längere Zeit arbeiten.
 
 **Sprechleistung außerhalb der Aufführung.** [Bora (2017)](https://repository.essex.ac.uk/21287/) untersuchte in einer italienischen Abschlussklasse zunächst textbezogene, anschließend aufführungsbezogene Theaterarbeit. Zur Erhebung dienten auch Interview, Nacherzählung und angeleitetes Rollenspiel. Die Befunde unterscheiden sich je nach Aspekt der Sprechleistung. Da die Klasse beide Verfahren nacheinander durchlief, lässt sich die Veränderung zwischen den Phasen nicht eindeutig dem jeweils zweiten Verfahren zuschreiben.
+
+**Welche Dimension ändert sich?** [Galante und Thomson](https://tcnewsletter.s3.amazonaws.com/newsmanager.commpartners.com/tesolc/downloads/TJ_TQ_Book%20Chapters/TQ_vol51-1_Galante%20et%20al.pdf#page=1) verglichen bei brasilianischen Jugendlichen vier Monate szenisch ausgerichteten Englischunterricht mit kommunikativem Unterricht. Die deutlichsten Unterschiede betrafen die Sprechflüssigkeit. Für Verständlichkeit fielen sie kleiner aus, für Akzentstärke ergab sich kein entsprechender Vorteil. Die Ergebnisse beziehen sich auf ein längeres Programm. Eine gelungene zweite Aufführung kann allein aus der Vertrautheit mit der Szene entstehen.
+
 
 ## Querverweise
 

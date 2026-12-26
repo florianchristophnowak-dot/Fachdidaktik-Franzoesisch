@@ -11,14 +11,14 @@ Lernen durch Lehren (LdL) ist im Französischunterricht entstanden. Jean-Pol Mar
 | Merkmal | Lernaufgabe (siehe A2) | Projekt | Lernen durch Lehren |
 | --- | --- | --- | --- |
 | Dauer | eine bis wenige Stunden | mehrere Stunden bis Wochen | einzelne Phasen bis dauerhaft |
-| Wer plant | die Lehrkraft, in gestuften Teilaufgaben | Lehrkraft und Lernende gemeinsam | die Lehrkraft verteilt den Stoff, die Gruppen planen die Vermittlung |
+| Wer plant | die Lehrkraft, gegebenenfalls mit Wahlmöglichkeiten für Lernende | Lehrkraft und Lernende klären Entscheidungsräume | Die Lehrenden auf Zeit planen Erklärung, Aufgabe, erwartbare Fehlantwort und Reaktion darauf. Die Fachlehrkraft sichert die fachliche Grundlage. |
 | Ergebnis | Lösung der Zielaufgabe | Produkt für ein Publikum außerhalb der Gruppe | eine Unterrichtsphase für die Mitlernenden |
 | Beispiel | eine Mail an die Gastfamilie | ein Audioguide für die Partnerklasse | eine Gruppe führt den neuen Lektionstext ein |
 
 - **Begriffe:** pédagogie de projet, pédagogie du projet, projet pédagogique, perspective actionnelle, tâche, action, agir social, journal scolaire, correspondance scolaire, texte libre (frz.); project-based learning, project-based language learning, project work, learning by teaching, peer tutoring, teaching expectancy, knowledge-telling, knowledge-building, scaffolding, focus on form (engl.)
 - **Abgrenzung:** Lernaufgaben und Aufgabenorientierung siehe A2, kooperative Strukturen und Unterrichtsgespräch siehe E4, Rollenspiel und Theater-AG siehe E9, Austauschprojekte mit Partnerklassen siehe D6, Sprachwahl siehe A4, Leistungsbewertung siehe F1, Portfolio siehe F2, digitale Werkzeuge und Datenschutz siehe G1, Seminarfach siehe F4.
 - **Tags:** #SekI #SekII #Planung #Unterrichtsbesuch #FKK #SLK #Praxiswissen #kontrovers
-- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -90,6 +90,15 @@ Im Projekt [Erfurt à pied]{fr} erstellt eine Gruppe einen Audioguide. Jede Pers
 
 **Qualifikationsphase: Gruppen leiten die Lektürestunde.** Während einer Ganzschriftlektüre (siehe D2) übernimmt jede Dreiergruppe ein Kapitel und gestaltet 20 Minuten: eine Zusammenfassung in drei Sätzen, zwei Zitate mit kurzer Deutung, eine Diskussionsfrage und eine kleine kreative Aufgabe. Dazu entsteht eine Seite für alle (*fiche de lecture*). Die Lehrkraft bespricht den Ablauf vorher mit der Gruppe, ergänzt während der Stunde, wo eine Deutung zu kurz greift, und sichert am Ende die zentralen Punkte. Nach jeder Stunde gibt die Klasse in zwei Minuten Rückmeldung (*C'était clair ? Est-ce qu'on a participé ?*). Die Stunde selbst wird nicht benotet; die Klausur fragt Inhalte und Deutungen aller Kapitel ab (siehe F4).
 
+**Eine Erklärung muss eine Fehlvorstellung überstehen**
+
+Ein Tandem gestaltet für eine andere Klasse eine Station zu [depuis]{fr}. Die Lernenden kennen [J’habite ici depuis deux ans.]{fr} und sollen erklären, ob die Person noch dort wohnt. Das Lehrtandem bereitet eine Zeitlinie und einen Gegenfall vor. [J’ai habité ici pendant deux ans, puis j’ai déménagé.]{fr}
+
+Bei der Probe antwortet jemand „Zwei Jahre sind vergangen, also muss beides Vergangenheit sein“. Das Tandem darf die Regel jetzt nicht einfach wiederholen. Es lässt die beiden Personen auf einer Karte am heutigen Wohnort platzieren und fragt, welche Textstelle die Entscheidung stützt. Die Fachlehrkraft prüft, ob die Erklärung beim konkreten Kontrast bleibt und keine pauschale Tempusregel entsteht.
+
+Abschließend bearbeiten Lehrende und Lernende einzeln ein neues Beispiel mit einem Sportverein. Entwurf, Änderung nach der Rückfrage und Einzelantwort zeigen verschiedene Erträge. Ein aufwendig gestaltetes Stationsblatt allein zeigt keinen davon.
+
+
 ## Stolpersteine
 
 | Stolperstein | Woran man es erkennt | Was hilft |
@@ -146,6 +155,9 @@ Im Projekt [Erfurt à pied]{fr} erstellt eine Gruppe einen Audioguide. Jede Pers
 - **Offen:** Wie viel Französisch Lernende in Projektphasen an deutschen Schulen tatsächlich sprechen, welche sprachlichen Fortschritte Projekte im Vergleich zu lehrwerkgestütztem Unterricht bringen und wie LdL auf Sprechen und Korrektheit wirkt, ist kaum untersucht. Offen ist auch, wie KI-Werkzeuge Projektprodukte und ihre Bewertung verändern (siehe G2).
 
 **Erklären aus dem Gedächtnis.** [Koh et al. (2018)](https://doi.org/10.1002/acp.3410) verglichen Erklären mit und ohne Notizen, einen eigenen Abruf ohne Lehrauftrag und eine Kontrollbedingung. Nach einer Woche schnitten die Gruppen mit freiem Erklären und mit eigenständigem Abruf besser ab als die beiden anderen Gruppen. Ein Teil des Lerngewinns kann damit auf den Abruf zurückgehen. Die Untersuchung isoliert einen Mechanismus und evaluiert kein vollständiges französisches Unterrichtsprojekt.
+
+**Wer lernt beim Lehren?** [Kobayashis Metaanalyse mit 28 Studien](https://onlinelibrary.wiley.com/doi/10.1111/jpr.12221) verglich Vorbereitung in Lehrerwartung und anschließendes Lehren jeweils mit gewöhnlichem Lernen. Beide Vergleiche fielen zugunsten der Lehrenden aus. Die Zielgröße war ihr eigenes Fachwissen. Daraus folgt noch kein Erfolg bei den von ihnen unterrichteten Mitschülerinnen und Mitschülern. Dafür braucht auch diese Gruppe eine eigene Lernprobe.
+
 
 ## Querverweise
 

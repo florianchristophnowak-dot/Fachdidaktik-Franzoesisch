@@ -9,14 +9,14 @@ Das Lehrwerk ist im Französischunterricht der Sekundarstufe I, vor allem in Fra
 | Lehrbuch, Lehrwerk, Lehrwerkverbund | Das Lehr- oder Schülerbuch (*livre de l'élève*, student's book) ist nur das Kernbuch. Das Lehrwerk (*manuel scolaire*, im FLE-Bereich *méthode de français*; coursebook) ist heute meist ein Verbund aus Arbeitsheft (*cahier d'activités*, workbook), Handreichungen (*guide pédagogique*, *livre du maître*; teacher's book), Audios, Videos, Erklärfilmen, Diagnose- und Differenzierungsmaterial sowie digitalen Unterrichtsassistenten und E-Books. |
 | Lehrwerkanalyse und Lehrwerkkritik | Kriteriengeleitete Prüfung der sprachlichen, didaktischen, inter- und plurikulturellen, medialen und gestalterischen Qualität (*analyse* oder *évaluation de manuels*, materials evaluation). International unterscheidet man die Prüfung vor dem Einsatz (pre-use), während des Einsatzes (in-use) und danach (post-use). |
 | Materialien im Einsatz | Der tatsächliche Umgang von Lehrenden und Lernenden mit Materialien im Klassenzimmer (*usages du manuel*, materials use, materials-in-action). Soziomaterielle Ansätze betonen, dass Materialien erst im Zusammenspiel von Lehrkraft, Lernenden, Medien und Raum wirken (Guerrettaz, Engman & Matsumoto 2021). |
-| Adaption und Ergänzung | Gezieltes Verändern von Lehrwerksaufgaben durch Kürzen, Erweitern, Umstellen, Differenzieren oder kommunikatives Öffnen (*adaptation*, *aménagement*, *didactisation*; materials adaptation) und Hinzufügen lehrwerkunabhängiger Materialien (*ressources complémentaires*; supplementary oder teacher-made materials), um Passung, Aktualität oder Vertiefung herzustellen. |
+| Adaption und Ergänzung | Erst prüfen, wie die Aufgabe mit möglichst wenig Sprachverarbeitung lösbar ist. Danach genau die Information, Hilfe oder Rollenverteilung verändern, die eine fachlich unerwünschte Abkürzung ermöglicht. |
 | Authentisch und didaktisiert | Authentische Dokumente (*documents authentiques*) wurden für reale Kommunikation unter Sprecherinnen und Sprechern der Zielsprache gemacht, didaktisierte (*documents fabriqués* oder *didactisés*) für den Unterricht. Die Forschung erweitert den Begriff um die Authentizität von Situation und Aufgabe (task authenticity): Auch ein authentischer Text bleibt künstlich, wenn die Aufgabe keinen sinnvollen Kommunikationsanlass bietet. |
 
 - **Begriffe:** manuel scolaire, méthode, livre de l'élève, cahier d'activités, guide pédagogique, livre du maître, document authentique, document fabriqué, didactisation, adaptation, aménagement, ressources complémentaires, analyse pré-pédagogique (frz.); coursebook, textbook, workbook, teacher's book, materials evaluation, pre-use / in-use / post-use evaluation, materials adaptation, supplementation, supplementary materials, materials-in-action, authentic materials, task authenticity (engl.)
 - **Beispiele:** verbreitete Lehrwerke für Französisch als zweite Fremdsprache am Gymnasium sind etwa *À plus !* (Cornelsen) und *Découvertes* (Klett), für mittlere Schulformen *Tous ensemble* (Klett) und *À toi !* (Cornelsen).
 - **Abgrenzung:** Zur Planung einer Reihe siehe H1, zu Lernaufgaben siehe A2, zu digitalen Lehrwerken und Plattformen siehe G1.
 - **Tags:** #Planung #Unterrichtsbesuch #Beratung #SekI #Praxiswissen
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -72,6 +72,15 @@ Die gleiche Lehrwerkseite zweimal lesen. Zuerst markieren, welche Formate darges
 **Was wurde aus der offenen Lehrwerksaufgabe?**
 
 Ein Lehrwerksdialog fordert zum Aushandeln einer Freizeitaktivität auf. Auf der projizierten Doppelseite sind jedoch beide Terminkalender sichtbar. Die Lernenden können die Lösung ablesen. In der zweiten Runde erhält jede Person nur ihren eigenen Kalender und eine neue Einschränkung per Nachricht. Verglichen werden die beiden Verläufe anhand von drei Stellen. Wo fragt jemand nach wirklich unbekannter Information? Wo ändert sich ein Vorschlag? Wo wird eine gemeinsame Entscheidung bestätigt? Dieselbe Prüfung lohnt bei digitalen Ausgaben mit voreingestellten Lösungen und automatisch sichtbaren Transkripten.
+
+**Wann reicht eine kleine Änderung am Lehrwerk?**
+
+Auf einer Doppelseite stehen vier Restaurantanzeigen und vier Personenwünsche. Das Fischsymbol passt nur zu einer Anzeige. Wer die Symbole zuordnet, kann alle Antworten treffen, ohne [uniquement le midi]{fr} oder [sauf le dimanche]{fr} zu lesen. Für das schnelle Auffinden einer Kategorie ist das legitim. Für das Verstehen von Einschränkungen fehlt ein Kontrast.
+
+Beide Fischrestaurants erhalten nun dasselbe Symbol. Eines bietet das Gericht nur mittags an, das andere sonntags gar nicht. Eine Familie möchte am Sonntagabend Fisch essen. Die Option [Aucun des deux.]{fr} zwingt dazu, beide Anzeigen zu prüfen. Am Montagabend ändert sich genau eine Entscheidung.
+
+Vor dem Einsatz eine Kollegin mit abgedecktem Fließtext lösen lassen. Danach den Auftrag ohne Bilder testen. Welche Information wurde nun gebraucht? Die Bilder bleiben als Orientierung erhalten, wenn der neue Kontrast die genaue Lektüre trägt.
+
 
 ## Best Practice Französisch
 
@@ -185,6 +194,8 @@ Als Nächstes vorab eine vollständige Unterrichtseinheit je Lernphase und die z
 | … | Kanal, Beteiligte, Zeitversatz, Hilfen. Ist ein Folgebeitrag erforderlich, möglich oder ausgeschlossen? | Anonymisiertes A–B–A-Beispiel festhalten. Welches Detail aus B verändert die zweite Äußerung von A? | Kriterium und belegte individuelle Handlung eintragen. Bei fehlender Beobachtung „unbekannt“ vermerken. |
 
 Für jede Lernphase getrennt berichten, bei wie vielen Interaktionsaufträgen eine erneute Bezugnahme verlangt, tatsächlich beobachtet und im Raster erfasst wurde. Die Nenner können verschieden sein. Unbeobachtete Stunden bleiben aus der Auswertung des Verlaufs heraus. Zum Einsatz im Unterrichtsbesuch siehe H2 und B6.
+
+**Vom Aufgabenentwurf zur Bearbeitung.** Der [Beitrag zur Umgestaltung von Lehrwerksmaterial im Anfangsunterricht](https://onlinelibrary.wiley.com/doi/10.1002/ace.20468) beschreibt Ergebnis, Vorbereitung, Rollen und sprachliche Nacharbeit als Planungsentscheidungen. Die Gegenprobe mit abgedecktem Text ergänzt diese Entwurfsperspektive. Ob Lernende den vermuteten Lösungsweg tatsächlich nutzen, zeigt erst ihre Begründung im Unterricht.
 
 
 ## Querverweise
