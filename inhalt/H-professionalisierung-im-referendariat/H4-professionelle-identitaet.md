@@ -20,7 +20,7 @@ Im Französischunterricht ist die Zielsprache Gegenstand und Medium zugleich, un
 - **Unterscheidungen:** Professionelle Kompetenz beschreibt, was eine Lehrkraft können muss; professionelle Identität fragt, wer sie im Fach und in der Institution sein will und wie sie sich positioniert. Das berufliche Selbstverständnis, von dem die deutschsprachige Forschung ausgeht (Caspari 2003), deckt sich damit weitgehend; neuere Ansätze zur *language teacher identity* beziehen soziale Aushandlung, Machtverhältnisse und Emotionen stärker ein. Die Alltagsvorstellung einer angeborenen "Lehrerpersönlichkeit" verdeckt dagegen, dass sich berufliches Handeln entwickeln lässt. Fachschaftsarbeit meint die gemeinsame Arbeit der Französischlehrkräfte an Curriculum, Bewertungsmaßstäben und Übergängen, Fortbildung die Weiterentwicklung des beruflichen Könnens, Selbstfürsorge den Umgang mit den eigenen Arbeits- und Erholungsressourcen. Arbeitsverteilung und Entlastung sind Aufgaben von Schule und Seminar. "Nicht-Muttersprachlichkeit" bezeichnet eine biografische oder zugeschriebene Position, keine Kompetenzstufe.
 - **Abgrenzung:** Beratung siehe H3, Sprachwahl im Unterricht siehe A4, Sprachenwahl und Fachprofil der Schule siehe H5.
 - **Tags:** #Fachseminar #Beratung #Praxiswissen #kontrovers
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026, zwei Berichte) · Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026, zwei Berichte) · Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -109,7 +109,7 @@ Diese Signale begründen Prüffragen, keine Persönlichkeitsurteile. Ein deutsch
 | Fokus | Leitfrage für das Gespräch | Beobachtbarer oder vorlegbarer Indikator |
 | --- | --- | --- |
 | Spontane Sprachverwendung | Welche unerwartete Äußerung haben Sie aufgegriffen? Was konnte die Schülerin anschließend selbst sagen? Wie sind Sie mit einer eigenen Unsicherheit umgegangen? | Inhaltlich passende Anschlussfrage, verständliche Reformulierung, Rückgabe des Rederechts, Antwort der Schülerin; verständliches, adressatengerechtes und entspanntes Französisch; strategischer statt ausweichender Umgang mit eigener Unsicherheit |
-| Sprachmodell und Norm | Welche Korrektur war für das Lernziel nötig? Welche Form würden Sie als Variante akzeptieren? | Genauer Beleg aus Tafelbild oder Dialog; nachvollziehbare Unterscheidung von Fehler, Varietät und Register |
+| Sprachmodell und Norm | Wo kollidierten in dieser Szene der Wunsch nach präzisem Französisch und das Ziel, den Gesprächsfaden zu erhalten? | Wortlaut vor und nach dem Eingriff. Welche Alternative hätte denselben fachlichen Anspruch zu einem anderen Zeitpunkt eingelöst? |
 | Fehlerkultur und Lernklima | Wann haben Lernende freiwillig etwas auf Französisch versucht, und wie reagierten Sie auf ihre Fehler? | Freiwillige Beiträge, Reaktionen auf Fehler, Anzeichen von Sprechhemmung oder von Freude am Sprechen |
 | Rezeption und Beteiligung | Woran merkten Sie, dass der Auftrag verstanden war? Wer sprach nach Ihrer Erklärung mit wem? | Lernende demonstrieren den ersten Schritt; zwei Paare tauschen Informationen aus und sichern ein gemeinsames Ergebnis |
 | Fachvertretung | Was konnten Interessierte nach der Schnupperstation über das Fach sagen? Welche Frage blieb offen? | Rückmeldungen von Kindern oder Eltern und ein realistischer Einblick in Lernanforderungen, außerhalb der besuchten Stunde erhoben; im Alltagsunterricht Bezüge zur Lebenswelt und zur Frankophonie, die über Grammatik hinausgehen |
@@ -127,6 +127,15 @@ Diese Signale begründen Prüffragen, keine Persönlichkeitsurteile. Ein deutsch
 - **Leitfragen zu Fach und Fachschaft:** "Was nehmen die Schülerinnen und Schüler aus dieser Stunde über den Wert und die Lebendigkeit des Französischen mit?" "Welche Materialien, Erfahrungen oder Absprachen aus Ihrer Fachschaft könnten Ihnen bei der Weiterführung dieser Reihe Arbeit abnehmen?"
 - **Leitfragen zu Belastung und Selbstfürsorge:** "Wie viel Vorbereitungszeit steckt in dieser Stunde, und welche zwei Elemente hätten sich im Schulalltag mit deutlich weniger Aufwand gleich wirksam umsetzen lassen?" "Worauf sind Sie nach dieser Stunde trotz kleinerer Stolperstellen stolz, und welche eine Priorität nehmen Sie für die nächsten zwei Wochen mit?"
 - **Für Entwicklungs- und Bilanzgespräche:** Die 193 Kann-Beschreibungen des EPOSA (Newby et al. 2007) bieten eine kriteriengeleitete Grundlage, etwa halbjährlich: wenige Deskriptoren auswählen, mit Belegen aus dem Unterricht verbinden und das nächste Ziel vereinbaren.
+
+**Wenn die Rolle als Sprachvorbild mit dem Zuhören kollidiert**
+
+Im Gespräch über die Klassenfahrt sagt ein Schüler [Si j’aurais le choix, je prendrais le train.]{fr} Die angehende Lehrkraft unterbricht, korrigiert und verliert den anschließenden Einwand zur Rückfahrt. In der Nachbesprechung sagt sie „Wenn ich das stehen lasse, wirke ich fachlich unsicher.“
+
+Zuerst Erwartung, beobachtete Folge und fachliche Verantwortung trennen. Wer erwartet die sofortige Korrektur? Welche Gesprächsfolge ging verloren? Wann muss [Si j’avais le choix…]{fr} verlässlich aufgegriffen werden? Die Fachleitung legt offen, welche Aspekte sie bei diesem Besuch tatsächlich beurteilt.
+
+Zwei Wege erproben. Im flüssigen Austausch den Einwand aufnehmen und die Form für eine kurze Rückkehr nach der Entscheidung notieren. In einer Übungsphase zur Bedingung unmittelbar den Satzanfang anbieten und denselben Gedanken fortsetzen lassen. Anschließend beide Ziele prüfen. Ist die Position des Schülers in die Entscheidung eingegangen? Kam die Form für alle noch einmal hörbar vor?
+
 
 ## Reflexionsfragen
 
@@ -190,6 +199,9 @@ Zwei Ebenen sind zu unterscheiden: Bildungsstandards und Lehrpläne beschreiben 
 - **Offen.** Wie verändert sich das berufliche Selbstverständnis im Verlauf der Ausbildung? Für das französische Fachseminar Unterrichtsbelege aus mehreren Zeitpunkten mit der Selbsteinschätzung der Lehrkraft vergleichen. Auch der Einfluss generativer KI auf die eigene sprachliche Sicherheit und auf Korrekturentscheidungen ist eine Frage für diese Gespräche (siehe G2).
 
 **Emotion als Ausgangspunkt für Reflexion.** [Song](https://doi.org/10.1177/00336882251318469) rekonstruierte die semesterlange Selbstuntersuchung eines Spanischlehrers in den USA. Schriftliche Erzählungen und regelmäßige Gespräche halfen ihm, Spannungen zwischen beruflichem Selbstbild und dem Auftrag, fachfremd zu unterrichten, zu erkennen. Die Fallstudie liefert ein Verfahren, mit dem sich berufliche Erwartungen untersuchen lassen. Wie verbreitet ein bestimmtes Erleben im deutschen Vorbereitungsdienst ist, bleibt offen.
+
+**Professionelle Spannung als Gesprächsanlass.** [Pillen und Kollegen](https://www.tandfonline.com/doi/abs/10.1080/02619768.2012.696192) untersuchten bei 182 Berufseinsteigenden erlebte Spannungen, Gefühle und Bewältigungsweisen. Gespräche mit vertrauten Personen und eigene Lösungsversuche gehörten zu den berichteten Reaktionen. Solche Selbstauskünfte helfen, unterschiedliche Erwartungen zu thematisieren. Eine einzelne Unterrichtsunterbrechung erlaubt keine Diagnose der Persönlichkeit oder Belastbarkeit.
+
 
 ## Querverweise
 

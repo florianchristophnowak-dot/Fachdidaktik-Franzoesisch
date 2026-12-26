@@ -18,7 +18,7 @@ Eine Besprechung kann beim beobachtbaren Handeln ansetzen (*Was haben Sie in die
 - **Unterscheidungen:** Mentoring meint eine längerfristige Begleitung, Feedback die Rückmeldung zu einem Ziel. Bei einer summativen Beurteilung verantwortet die zuständige Person ein Urteil anhand ausgewiesener Kriterien.
 - **Abgrenzung:** Beobachtung siehe H2, Feedback an Lernende siehe E3, Entwicklung der Berufsrolle siehe H4, Gestaltung von Fachseminarsitzungen siehe H6.
 - **Tags:** #Beratung #Unterrichtsbesuch #Fachseminar #Praxiswissen #kontrovers
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 | Format | Wer berät | Verhältnis zur Beurteilung |
 | --- | --- | --- |
@@ -48,7 +48,7 @@ Eine Besprechung kann beim beobachtbaren Handeln ansetzen (*Was haben Sie in die
 | 0–5 Min. | Anlass, Zeitrahmen und Rolle klären: Beratung oder Standortbestimmung? Die Lehrkraft schildert ihren ersten Eindruck, ohne sofort korrigiert zu werden, und benennt die Szene, die sie beschäftigt. | Eine eigene Beratungsfrage |
 | 5–12 Min. | Lernziel und Wahrnehmung rekonstruieren; ein bis zwei Schlüsselszenen statt der ganzen Stunde in zeitlicher Folge | Eine Schlüsselszene oder ein Lernprodukt |
 | 12–27 Min. | Wortlaut oder Produkt untersuchen und zwei plausible Erklärungen prüfen, jeweils mit Blick auf die Wirkung bei den Lernenden | Eine fachliche Deutung mit Beleg und benannter Grenze |
-| 27–40 Min. | Handlungsalternativen vergleichen, bei Bedarf einen Auftrag oder eine kurze Interaktion auf Französisch erproben | Eine von der Lehrkraft begründet gewählte Veränderung, höchstens zwei Entwicklungsziele |
+| 27–40 Min. | Zwei mögliche Reaktionen auf dieselbe Schüleräußerung erproben. Eine dritte Person übernimmt die Schülerrolle mit einer noch unbekannten Antwort. | Eine begründete Wahl und eine beobachtbare Folge, bei der die Lehrkraft ihre Entscheidung nochmals ändern würde. |
 | 40–50 Min. | Durchführung und Folgekontakt vereinbaren | Wer erprobt was, in welcher Klasse, bis wann und mit welchem Beleg? |
 
 Ist eine Einschätzung des Ausbildungsstands vorgesehen, folgt sie als eigener, angekündigter Schritt am Ende und stützt sich auf vorab bekannte Kriterien.
@@ -197,6 +197,17 @@ Diese Signale betreffen auch die Fachleitung: Wer alle Themen setzt oder eine ge
 - **Für die eigene Beratung:** Wie verteilen sich die Redeanteile in der Nachbesprechung? Sind die vereinbarten Entwicklungsschwerpunkte konkret und überprüfbar? Hatte die beratene Person Gelegenheit, eigene Deutungen zu entwickeln?
 - **Leitfrage:** "Was nehmen Sie aus diesem Gespräch für Ihre nächste Stunde mit?"
 
+**Beratungsfall Klassenfahrt · „Ich wollte ihnen das Rechnen abnehmen“**
+
+Die Lehrkraft begründet Szene A aus H2 mit Zeitdruck und dem sprachlichen Stundenziel. Bevor die Fachleitung eine offenere Frage empfiehlt, klärt sie den Maßstab. „Wenn die Rechnung auf der Folie gestanden hätte, welche sprachliche Entscheidung hätten die Lernenden noch treffen sollen?“
+
+**Falls die Unterscheidung der Zeiten zählt.** Die Lehrkraft bietet drei fertig berechnete Zeiten an. [Quelle heure faut-il envoyer à Inès ? Montre le passage qui t’aide.]{fr} Eine zweite Person antwortet absichtlich mit der Abfahrtszeit. Die Lehrkraft übt eine Nachfrage, ohne den Treffpunkt selbst zu nennen.
+
+**Falls das Adressieren zählt.** Beide korrekten Zeiten werden gegeben. Inès schreibt [Je suis devant le collège à 7 h 50. Ça va ?]{fr} Die Lehrkraft lässt eine hilfreiche Nachricht formulieren. Jetzt wäre ein Rechenfehler für das Beratungsziel nachrangig.
+
+Für den nächsten Besuch ein Paar auswählen und den ersten Beitrag vor der Hilfe sowie den ersten selbstständigen Beitrag danach protokollieren. In der Folgeberatung zuerst klären, ob sich die ursprüngliche Vermutung bestätigt hat.
+
+
 ## Reflexionsfragen
 
 **Für Lehramtsanwärterinnen und Lehramtsanwärter**
@@ -249,6 +260,9 @@ Diese Signale betreffen auch die Fachleitung: Wer alle Themen setzt oder eine ge
 - **Offen:** wie Nachbesprechungen im Vorbereitungsdienst das spätere Unterrichtshandeln beeinflussen; fachspezifische Forschung zum Französisch-Referendariat fehlt weitgehend. Die internationale Forschung zu Nachbesprechungen stammt überwiegend aus dem Englischunterricht, Studien zum fachspezifischen Unterrichtscoaching vor allem aus der Mathematik und der allgemeinen Didaktik. Kaum geklärt ist auch, wie Fortbildungen zur Beratungskompetenz von Fachleitungen auf das Unterrichtshandeln der Lehrkräfte und das Lernen der Klassen wirken und ob Videoannotation oder datenschutzkonforme automatische Auswertungen von Redezeit und Transkript Nachbesprechungen besser belegen, ohne das Vertrauen zu gefährden (siehe G2). Für eine Seminarauswertung sollten vier Ergebnisse getrennt betrachtet werden: Akzeptanz des Gesprächs, Qualität der Reflexion, verändertes Unterrichtshandeln und sprachliches Lernen der Klasse.
 
 **Gesprächshandlungen in der Nachbesprechung.** [Vanassche (2023)](https://doi.org/10.1016/j.tate.2023.104301) unterscheidet nach der Analyse von zehn Nachbesprechungen fünf Gesprächsmuster. Die Beteiligten geben Anweisungen, normalisieren Erfahrungen, analysieren, rechtfertigen oder bewerten. Die Muster beschreiben, was die Beteiligten im Austausch tun. Sie bilden keine Rangfolge guter Beratung. Für die Fachleitung stellt sich die Frage, welche eigene Äußerung der Lehrkraft in Ausbildung eine genauere Analyse ermöglicht.
+
+**Wie weit die Coachingforschung trägt.** [Kraft, Blazar und Hogan](https://scholar.harvard.edu/files/mkraft/files/kraft_blazar_hogan_2017_teacher_coaching_meta_analysis_wp.pdf#page=1) synthetisierten 60 Studien mit kausalen Forschungsdesigns. Die mittleren Effekte auf Unterrichtspraxis waren größer als jene auf Schülerleistungen. Ein erheblicher Teil der Evidenz stammt aus frühen Bildungsstufen und der Leseförderung. Daraus lässt sich keine Wirkung eines einzelnen Nachgesprächs ableiten. Die Folgebeobachtung macht die lokale Vermutung zumindest überprüfbar.
+
 
 ## Querverweise
 

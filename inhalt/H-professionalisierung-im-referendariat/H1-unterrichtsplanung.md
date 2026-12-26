@@ -30,7 +30,7 @@ Im Vorbereitungsdienst ist die schriftliche Planung zugleich Ausbildungs- und Pr
 - **Begriffe:** planification, séquence didactique, séquence pédagogique, unité didactique, séance, scénario de séance, déroulé de séance, fiche de préparation, objectif d'apprentissage, compétence visée, tâche finale, tâche cible, tâche complexe, planification à rebours, conception inversée, alignement pédagogique, progression des apprentissages, progression spiralaire, allègement didactique, productions attendues, critères de réussite, scénario pédagogique (frz.); lesson planning, lesson plan, unit of work, scheme of work, backward design, learning objectives, success criteria, target task, constructive alignment, learning progression, task-based und task-supported teaching (engl.)
 - **Abgrenzung:** Lernaufgaben siehe A2, Projekte siehe E10, Lehrwerksarbeit siehe E5, Beobachtung von Unterricht siehe H2, Nachbesprechung siehe H3.
 - **Tags:** #Planung #Unterrichtsbesuch #Prüfung #Praxiswissen
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -129,6 +129,19 @@ Ein Planungsbeispiel für das dritte Lernjahr lautet „Die Lernenden können in
 
 Im Entwurf zu [On organise une fête !]{fr} stehen zwei Minuten Vorbereitung. Die Lehrkraft legt fest, was am Ende dieser Zeit vorliegen soll. Jede Person notiert ein eigenes Zeitfenster, einen Wunsch und eine Begründung. Erst im Gespräch erscheint die Nachricht [La salle n’est libre qu’à partir de dix-huit heures.]{fr} Als Lernzeichen hält die Lehrkraft fest, wer einen früheren Vorschlag unter dieser Bedingung ändert. Für die Reserve genügt eine weitere Einschränkung. Wird die Zeit knapp, bleibt die gemeinsame Entscheidung erhalten und die zweite Runde entfällt.
 
+**Planungsfall Klassenfahrt · Wo muss die Stunde abzweigen?**
+
+Eine neunte Klasse erhält die Meldung [Le car partira à huit heures au lieu de huit heures et demie. Rendez-vous vingt minutes avant le départ.]{fr} Ziel ist eine Nachricht an eine verspätete Mitschülerin. Wer nur 8 Uhr schreibt, nennt die richtige Abfahrt, lässt die entscheidende Treffzeit aber offen. Vorab drei mögliche Verläufe in den Plan aufnehmen.
+
+| Erste Spur | Kurze Klärung | Konsequenz für die nächsten Minuten |
+| --- | --- | --- |
+| 8.30 Uhr | Alte und neue Zeit auf zwei Pfeile legen lassen. | Bei vertauschter Richtung [au lieu de]{fr} an zwei Planänderungen kontrastieren. |
+| 8 Uhr | [C’est l’heure du départ ou du rendez-vous ?]{fr} | Bei richtiger Zuordnung mit einer Uhr zurückrechnen. Sonst erst beide Ereignisse trennen. |
+| 7.40 Uhr | [Pourquoi si tôt ?]{fr} | Bei tragfähigem Beleg eine verspätete Antwort einspielen. [Je ne peux pas arriver avant huit heures.]{fr} |
+
+Im Plan den Moment markieren, an dem die Lehrkraft die Karten tatsächlich sichtet. Für diese Entscheidung Zeit gewinnen, indem eine vorbereitete zweite Musterlösung entfällt. H2 zeigt, woran sich die Nutzung der Hilfe beobachten lässt.
+
+
 ## Best Practice Französisch
 
 **2. Lernjahr, A1+/A2: "Comment organiser une sortie qui convient à tout le monde ?"** Die Reihe zeigt, wie eine Lernaufgabe die Stunden ordnet. Am Ende handeln die Lernenden eine gemeinsame Unternehmung aus: Sie machen Vorschläge, reagieren auf Gegenvorschläge und berücksichtigen Bedingungen. Die Etappen: ein Ausgangsversuch mit bekannten Mitteln, der vorhandene Mittel und Schwierigkeiten sichtbar macht; kurze Angebote zu Aktivitäten, Zeiten und Kosten verstehen; Redemittel für Vorschlagen, Zustimmen, Ablehnen und Nachfragen aus Beispieldialogen erschließen; unterschiedliche Wünsche und Einschränkungen aushandeln; Gesprächsausschnitte anhand weniger Kriterien auswerten und überarbeiten; als Lernaufgabe mit neuer Rollenverteilung eine Unternehmung planen; einige Wochen später eine Klassenaktivität planen, um zu prüfen, ob das Gelernte verfügbar geblieben ist.
@@ -209,7 +222,7 @@ Die Tabelle beschreibt typische Muster, keine empirisch gesicherte Rangfolge.
 | Fachlich problematische Reduktion | Vereinfachte Regeln erzeugen falsche Vorstellungen, etwa "kurz = passé composé, lang = imparfait". | Gegenbeispiele prüfen und die Erklärung überarbeiten. |
 | Lückenhafter Erwartungshorizont | Nur Stichworte auf Deutsch oder ein Französisch weit über dem Niveau der Klasse; unpräzise Aufträge wie *Parlez du texte* führen zu Ratlosigkeit. | Aufträge aus Sicht schwächerer Lernender durchspielen und die erwartete Lösung einmal vollständig auf Französisch formulieren. |
 | Gruppenprodukt als Beleg für alle | Ein gelungenes Plakat gilt als Lernfortschritt der ganzen Gruppe. | Kurze individuelle Beiträge oder Transferaufgaben ergänzen. |
-| Sicherung bleibt folgenlos | Ergebnisse werden gesammelt, aber weder geprüft noch später verwendet. | Erneute Anwendung oder Überarbeitung einplanen. |
+| Sicherung bleibt folgenlos | Ergebnisse werden gesammelt. Unabhängig vom Ergebnis folgt dieselbe Erklärung. | Zwei denkbare Schülerantworten vorwegnehmen und festlegen, welche davon eine andere nächste Aufgabe auslöst. |
 | Planerfüllung als Erfolgsmaßstab | Die Stunde folgt dem Plan, obwohl Verständnisschwierigkeiten bestehen bleiben; Einwände werden mit "Dazu kommen wir später" übergangen. | Entscheidungspunkte und passende Reaktionen vorbereiten. |
 | Lehrwerk ganz übernommen oder ganz ersetzt | Auswahlentscheidungen fehlen, oder es entsteht unverhältnismäßiger Aufwand für Eigenmaterial. | Aufgaben gezielt auswählen, verändern und ergänzen (siehe E5). |
 
@@ -310,6 +323,9 @@ Standards und Lehrpläne begründen Zielrichtungen und Anforderungen. Eine besti
 - **Offen:** welche Formen der Planungsberatung zu besserem Schülerlernen führen; wie sich Planungskompetenz speziell im Französischreferendariat entwickelt; welche Aufgabenfolgen bei wenigen Wochenstunden langfristige Verfügbarkeit fördern; wie Hilfen wirksam zurückgenommen werden; wie schriftliche Planung und Anpassung im Unterricht zusammenwirken; welche Planungsformate Lehramtsanwärterinnen und Lehramtsanwärtern am meisten helfen und wie ausführlich schriftliche Planungen sein sollten; wie generative KI beim Planen den Aufbau eigener diagnostischer und fachdidaktischer Planungskompetenz verändert (siehe G2); welche Formate wie *Lesson Study*, kollegiale Reihenplanung oder videobasierte Planungsreflexion den Übergang in den Beruf am besten stützen; wie sich Binnendifferenzierung und Mehrsprachigkeitsförderung in heterogenen Französischgruppen alltagstauglich planen lassen. Dass eine bestimmte Entwurfsgliederung oder ein festes Phasenmodell guten Französischunterricht bewirkt, ist empirisch nicht belegt.
 
 **Planungszeit und Gesprächsverlauf.** In einer [Untersuchung dialogischer Aufgaben mit chinesischen Englischlernenden](https://doi.org/10.1075/task.20020.gu) wurden die Planung vor der Aufgabe und das Planen während des Sprechens untersucht. Vorbereitungszeit führte nicht auf allen gemessenen Dimensionen zu besseren Leistungen. Zudem standen sprachliche Komplexität und Korrektheit in einem Spannungsverhältnis. Für den Entwurf ist entscheidend, welche Anforderung die Vorbereitung erleichtern soll und welche Entscheidung erst im Gespräch entstehen kann.
+
+**Adaptive Unterstützung braucht eine Rückprüfung.** In einer [Untersuchung mit vier Lehrkräften im gesellschaftswissenschaftlichen Unterricht](https://www.sciencedirect.com/science/article/pii/S0742051X11001120) wurden diagnostische Strategien und die Anpassung von Hilfen untersucht. Als weiterer Schritt wurde die Überprüfung des Lernens herausgearbeitet. Die Verzweigungen oben sind eine französischdidaktische Umsetzung. Eine gut antizipierte Fehlantwort bleibt eine Hypothese, bis die Lernenden ihren Weg zeigen.
+
 
 ## Querverweise
 
