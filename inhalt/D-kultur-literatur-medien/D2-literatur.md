@@ -14,7 +14,7 @@ Literarische Texte sind im Französischunterricht mehr als Sprechanlass: Sie erm
 - **Begriffe:** lecture littéraire, sujet lecteur, lecture subjective, participation et distanciation, approche créative, atelier d'écriture, réception, œuvre intégrale, lecture d'extraits, lecture cursive, débat interprétatif, cercle de lecture, carnet de lecture, littérature de jeunesse, bande dessinée, roman graphique, slam (frz.); literary learning, literary competence, reader response, creative writing, extensive reading, literature circles, multiliteracies (engl.)
 - **Abgrenzung:** Lesestrategien und Leseverstehen siehe B2; Literaturverfilmungen, Bilder und Bildsprache siehe D3; die BD als eigenes Medium siehe D7; szenische Verfahren siehe E9; Literatur als Zugang zum Fremdverstehen siehe D1.
 - **Tags:** #TMK #IKK #SekI #SekII #Abitur #kontrovers
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 | Begriff | Kern |
 | --- | --- |
@@ -85,6 +85,15 @@ Vor der gemeinsamen digitalen Annotation einer Kurzgeschichte notiert jede Perso
 
 **Sek II: "Qui a le droit de raconter cette histoire ?".** Romanauszug, Rezension und ein Interview mit der Autorin oder dem Autor, etwa zu einem frankophonen Roman über Kolonialgeschichte oder Migration. Lernende entwickeln konkurrierende Deutungen, prüfen sie am Text und schreiben eine Rezension oder einen Perspektivwechsel.
 
+**Eine leere Stelle, zwei Lesarten – ab dem vierten Lernjahr**
+
+Eigener Kurztext. [J’ai mis deux assiettes. À huit heures, j’en ai rangé une. Quand on a sonné à la porte, j’ai éteint la lumière.]{fr} Vor dem Gespräch jede Person das letzte Verb unterstreichen lassen, das ihre Vorstellung von der Szene verändert hat.
+
+Eine Gruppe liest die Szene als enttäuschte Verabredung, eine zweite als bewusstes Versteckspiel. Beide wählen je eine stützende und eine störende Textstelle. Wer behauptet, vor der Tür stehe die erwartete Person, muss zeigen, woher die Erzählinstanz das wissen kann. Das Klingeln allein identifiziert niemanden.
+
+Nun nur die Person wechseln. [Elle a mis deux assiettes…]{fr} Der Text bleibt in seiner Informationsvergabe gleich knapp. Dann einen einzigen Gedanken einfügen. Was ändert sich stärker, die grammatische Person oder der Zugang zum Motiv? Zum Abschluss einen Mini-Kommentar schreiben, der auch eine Unsicherheit benennt.
+
+
 ## Stolpersteine
 
 | Stolperstein | Woran man es erkennt |
@@ -105,7 +114,7 @@ Vor der gemeinsamen digitalen Annotation einer Kurzgeschichte notiert jede Perso
 **Beobachten**
 
 - **Textauswahl und Zugang:** Bietet der Text echtes Deutungspotenzial durch Leerstellen, Konflikt und Gestaltung, und passt er sprachlich und kognitiv zur Gruppe? Baut die Vorentlastung Hürden ab, ohne die Pointe vorwegzunehmen?
-- **Erleben und Distanz:** Gab es Raum für eigene Reaktionen, Empathie und Fragen, und wurden die Eindrücke anschließend an Wortwahl, Perspektive oder Bilddetails geprüft?
+- **Nähe und Distanz.** Welche Textstelle hat die erste Reaktion ausgelöst? Was weiß die erzählende Instanz, was vermutet die Figur und was ergänzt die lesende Person selbst? Wo bleibt eine andere Lesart tragfähig?
 - **Aufgaben und Rückbindung:** Waren die Aufgaben offen für mehrere Lesarten, aber klar in ihren Kriterien? Wurden kreative Produkte systematisch mit dem Ausgangstext abgeglichen, oder waren sie nur Beschäftigung?
 - **Sprachliche Unterstützung:** Lagen Redemittel für literarisches Sprechen bereit (*exprimer un doute, nuancer, interpréter*), und ließ die Fehlerkorrektur tiefere Deutungen ungestört?
 - **Gattung und Medium:** Wurden Gattungsmerkmale wie die Panelsprache der BD, die Prosodie eines Gedichts oder die Erzählperspektive eines Romans für das Verstehen genutzt, statt nur benannt zu werden?
@@ -150,6 +159,9 @@ Vor der gemeinsamen digitalen Annotation einer Kurzgeschichte notiert jede Perso
 - **Offen:** wie literarische Kompetenz in der Fremdsprache modelliert und bewertet werden kann, insbesondere wie sich die GeR-Deskriptoren zu persönlicher Reaktion und zu Analyse fair und entwicklungsorientiert nutzen lassen, ohne subjektive Leseerfahrungen zu normieren (siehe F1); wie Lektüre langfristig auf die Sprachentwicklung wirkt; wie Ganzschriften und Lyrik im Französischen als zweiter Fremdsprache auf den Niveaus A1 bis B1 wirken, wozu Interventions- und Längsschnittstudien fehlen; wie #BookTok, digitale Lyrik und generative KI literarisches Lernen und seine Bewertung verändern (siehe G2).
 
 **Innere und gemeinsame Lektüre.** In einer [quasi-experimentellen Untersuchung mit Fünfzehnjährigen](https://doi.org/10.1016/j.learninstruc.2019.101216) verbanden Schrijvers et al. (2019) die persönliche Auseinandersetzung mit Erzählungen und das Gespräch darüber. Die Interventionsgruppe berichtete unter anderem mehr Einsicht in menschliches Verhalten und eine höhere Motivation für den Literaturunterricht. Geprüft wurde ein Unterrichtskonzept mit mehreren Bestandteilen. Der Beitrag einer Einzelmethode und der sprachliche Ertrag im Französischunterricht bleiben offen.
+
+**Erzählperson und Leserreaktion.** In einem [Experiment zu Personalpronomen in literarischen Erzählungen](https://pubmed.ncbi.nlm.nih.gov/27192060/) berichteten Lesende bei Ich-Fassungen stärkere Immersion, besonders beim inneren Vorstellen. Bei der Wertschätzung der Geschichten fand sich dieser Unterschied nicht. Weder Empathie noch Zustimmung zu einer Figur sind aus dem Pronomen allein ableitbar. Perspektivwechsel beim Umschreiben sollte deshalb an Veränderungen der Textwirkung geprüft werden.
+
 
 ## Querverweise
 

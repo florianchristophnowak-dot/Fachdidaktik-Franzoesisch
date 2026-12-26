@@ -10,7 +10,7 @@ Diversitätsorientierte, queere und rassismuskritische Ansätze der Fremdsprache
 
 | Dimension | Prüffrage an das Material | Möglichkeit im Französischunterricht |
 | --- | --- | --- |
-| Geschlecht | Wer handelt, wer erklärt, wer wird zitiert, wer hat welchen Beruf? | Autorinnen, Forscherinnen und Sportlerinnen aus der Frankophonie; Rollen in Dialogen tauschen |
+| Geschlecht | Wer setzt ein Thema, begründet, unterbricht, entscheidet oder wird nur erwähnt? Welche Merkmale nennt die Quelle ausdrücklich? | In zwei vergleichbaren Szenen Entscheidungsmacht und Redehandlungen untersuchen. Zuschreibungen anhand von Aussehen oder Vornamen vermeiden. |
 | Sexuelle und geschlechtliche Vielfalt | Gibt es Familien und Paare jenseits von Vater, Mutter, Kind? | Familienformen in Übungssätzen selbstverständlich variieren; Lektüren mit queeren Figuren |
 | Herkunft und Hautfarbe | Erscheinen Schwarze und maghrebinischstämmige Menschen im Alltag oder nur bei Migration, Vorstadt und Armut? | Musik, Literatur, Sport und Alltag der *France plurielle*; Selbstdarstellungen statt Fremdbilder |
 | Religion | Kommt Religion nur als Konflikt vor? | Feste und Alltag verschiedener Religionen; *laïcité* als Prinzip mit Geschichte und Streit (siehe A8) |
@@ -20,7 +20,7 @@ Diversitätsorientierte, queere und rassismuskritische Ansätze der Fremdsprache
 - **Begriffe:** diversité, représentation, stéréotype, préjugé, discrimination, racisme, antiracisme, laïcité, égalité filles-garçons, LGBTphobie, identité de genre, écriture inclusive, langage épicène, iel, discours de haine, contre-discours, intersectionnalité (frz.); diversity, representation, stereotype, othering, tokenism, intersectionality, critical race literacy, queer pedagogy, heteronormativity, hate speech, counter-speech, mirrors and windows, content note (engl.)
 - **Abgrenzung:** Interkulturelle Kompetenz und nationale Stereotype siehe D1, Varietäten und die Anerkennung von Akzenten siehe D5, Mediopunkt und Rechtschreibnorm siehe C4, Demokratiebildung, Beutelsbacher Konsens und Debattenformen siehe A8, Lehrwerkanalyse allgemein siehe E5, Inklusion von Lernenden mit Förderbedarf siehe E1, mehrsprachige Lernende siehe A3, Fachwahl und Geschlecht siehe A5. Literatur, Film und Musik als Zugänge siehe D2, D3 und D4.
 - **Tags:** #SekI #SekII #Planung #Unterrichtsbesuch #IKK #TMK #kontrovers #Praxiswissen
-- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -64,6 +64,15 @@ Diversitätsorientierte, queere und rassismuskritische Ansätze der Fremdsprache
 **Wen stellen wir uns bei einer Rollenbezeichnung vor?**
 
 Für den Aufruf zu einem Schulradio vergleichen zwei Gruppen [On cherche des rédacteurs.]{fr} und [Tu veux rejoindre l’équipe de rédaction ?]{fr} Sie beschreiben zunächst unabhängig voneinander, wen sie angesprochen sehen, und begründen dies am Text. Dann wechseln sie nur das Bild und prüfen ihre Deutung erneut. Für die Redaktion zählt, welche Fassung die beabsichtigte Einladung klar und verständlich vermittelt. Weil die beiden Texte sich auch in Anrede und Satzart unterscheiden, ist der Unterrichtsvergleich kein Experiment zur Wirkung einer einzelnen grammatischen Form.
+
+**Gleiche Redezeit, ungleicher Einfluss**
+
+Eine Schülerredaktion plant die nächste Ausgabe. Vier Figuren sprechen je zweimal. Eine verteilt Aufträge und entscheidet über den Titel, eine andere bestätigt beide Male, eine dritte liefert einen Beleg, die vierte stellt eine kritische Frage, auf die niemand eingeht. Die Klasse zählt im ersten Durchlauf die Beiträge. Im zweiten verfolgt sie, welcher Vorschlag in die Ausgabe gelangt und wessen Begründung dafür verwendet wird.
+
+Dann nur zwei Repliken verändern. Aus [D’accord.]{fr} wird [Attends, quelle est ta source ?]{fr} Die Redaktion muss darauf reagieren. [Tu as raison, on va vérifier avant de publier.]{fr} Wie verändert sich die Rolle der Figur, obwohl ihre Beitragszahl gleich bleibt?
+
+Für eine Lehrwerksanalyse mehrere vergleichbare Szenen heranziehen und unklare Zuordnungen offen lassen. Im eigenen Unterricht zusätzlich prüfen, ob beim Verteilen der Rollen dieselben Lernenden immer erklären, assistieren oder entscheiden.
+
 
 ## Best Practice Französisch
 
@@ -134,6 +143,9 @@ Für den Aufruf zu einem Schulradio vergleichen zwei Gruppen [On cherche des ré
 - **Offen:** Eine systematische Analyse deutscher Französischlehrwerke zu Geschlecht, Herkunft, Religion, Milieu, Behinderung und sexueller Vielfalt fand sich nicht. Offen ist auch, wie vielfältige Darstellungen auf Motivation und Identifikation von Französischlernenden wirken, wie Lernende auf diskriminierende Sprache in authentischen Texten reagieren und was Referendarinnen und Referendare für den Umgang mit heiklen Situationen brauchen. Nach Braselmann und Mihan ist rassismuskritische Unterrichtsforschung im deutschsprachigen Raum noch kaum entwickelt; belastbare empirische Daten fehlen (2025, S. 19).
 
 **Reichweite eines experimentellen Befunds.** [Gygax und Gabriel (2026)](https://doi.org/10.1027/1618-3169/a000671) prüften, wie gut Satzfortsetzungen zu einer vorangegangenen maskulinen Rollenbezeichnung passten. Fortsetzungen mit Bezug auf Frauen wurden seltener und langsamer akzeptiert als solche mit Bezug auf Männer. Eine typografische Hervorhebung hob das Muster nicht auf. Die Ergebnisse betreffen eine Verstehensaufgabe. Sie erlauben weder Rückschlüsse auf die Haltung einzelner Lernender noch die Ableitung einer verbindlichen Schreibnorm.
+
+**Wie weit reicht ein Lehrwerksbefund?** Eine [Analyse dreier FLE-Lehrwerke im Umfeld des CMLF 2026](https://www.shs-conferences.org/articles/shsconf/pdf/2026/06/shsconf_cmlf2026_07027.pdf#page=11) beschreibt Ungleichgewichte in den untersuchten Darstellungen. Ihre Reichweite endet beim analysierten Material und den gewählten Kategorien. Wie eine Lerngruppe Figuren wahrnimmt oder Rollen im Spiel verändert, ist damit nicht erhoben. Der Vergleich von Redeanteil und Einfluss ist ein eigener Unterrichtsvorschlag.
+
 
 ## Querverweise
 

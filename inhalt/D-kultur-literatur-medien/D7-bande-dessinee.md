@@ -15,7 +15,7 @@ Die *bande dessinée* gilt in der frankophonen Welt als eigene Kunstform, als *n
 - **Begriffe:** bande dessinée, BD, neuvième art, planche, case, vignette, bulle, phylactère, récitatif, onomatopée, gouttière, album, roman graphique, manga, webtoon, scénariste, dessinateur (frz.); comics, graphic novel, panel, speech balloon, gutter, multimodal literacy (engl.)
 - **Abgrenzung:** BD als Literatur und Ganzschrift siehe D2, Bild- und Filmsprache siehe D3, Schreiben siehe B4, digitale Werkzeuge siehe G1.
 - **Tags:** #TMK #FKK #IKK #SekI #SekII #Praxiswissen
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -27,7 +27,7 @@ Die *bande dessinée* gilt in der frankophonen Welt als eigene Kunstform, als *n
 
 ## Handlungshinweise
 
-- **Auswählen:** Textmenge pro Seite, Schriftbild, Register und Inhalt prüfen. Weitere Fragen: Sind Figuren, Leserichtung und zeitlicher Ablauf nachvollziehbar? Leisten Bild und Text jeweils einen eigenen Beitrag? Gibt es etwas auszuhandeln oder zu deuten? Müssen Stereotype, Gewalt oder Sexualität eingeordnet werden? Sind Zeit, Rechte und Technik geklärt? Handschriftlich gesetzte Großbuchstaben sind für Anfänger schwerer zu lesen. Für Sek I eignen sich einseitige Gags über Schule und Familie oder *Les Cahiers d'Esther* von Riad Sattouf, für Sek II *romans graphiques* wie *Persepolis* (Marjane Satrapi), *L'Arabe du futur* (Riad Sattouf) oder *Aya de Yopougon* (Marguerite Abouet und Clément Oubrerie).
+- **Auswählen:** Textmenge pro Seite, Schriftbild, Register und Inhalt prüfen. Weitere Fragen: Kann man erkennen, welche Bilder zusammengehören? In welcher Reihenfolge wird gelesen und in welcher Reihenfolge geschieht das Erzählte? Leisten Bild und Text jeweils einen eigenen Beitrag? Gibt es etwas auszuhandeln oder zu deuten? Müssen Stereotype, Gewalt oder Sexualität eingeordnet werden? Sind Zeit, Rechte und Technik geklärt? Handschriftlich gesetzte Großbuchstaben sind für Anfänger schwerer zu lesen. Für Sek I eignen sich einseitige Gags über Schule und Familie oder *Les Cahiers d'Esther* von Riad Sattouf, für Sek II *romans graphiques* wie *Persepolis* (Marjane Satrapi), *L'Arabe du futur* (Riad Sattouf) oder *Aya de Yopougon* (Marguerite Abouet und Clément Oubrerie).
 - **Titel nach Lernstand:** Als Orientierung für passende Ausschnitte, nicht als amtliche Einstufung: im ersten Lernjahr wortlose Bildfolgen aus *Petit Poilu* (Céline Fraipont und Pierre Bailly, Belgien) als Sprechanlass, wobei die Reihe für kleine Kinder gedacht ist und das Betrachten allein noch kein französischer Input ist; im 2. bis 4. Lernjahr kurze Episoden aus *Lou !* (Julien Neel, Frankreich) oder *Akissi* (Marguerite Abouet und Mathieu Sapin, Côte d'Ivoire); ab etwa B1 *Titeuf* (Zep, Schweiz) mit sorgfältiger Auswahl wegen sexualisierter und stereotyper Inhalte und *Paul a un travail d'été* (Michel Rabagliati, Québec). Eine vollständige Kurzepisode ist oft ergiebiger als eine herausgelöste Seite.
 - **Lesen lernen:** zuerst die ganze Seite betrachten, dann der Abfolge der Bilder folgen. Vom Gesamtverstehen über gezieltes Erschließen zur Deutung von Bild und Text: *Regardez la couverture. À votre avis, de quoi parle cette histoire ? Qui ? Où ? Quel est le problème ? Trouvez deux indices qui montrent que le personnage est inquiet. Qu'est-ce qu'on comprend grâce aux images, mais pas grâce aux bulles ?* Weitere Leitfragen: *Qui parle ? Qu'est-ce qui se passe entre deux cases ?* Bilder ohne Text beschreiben, Vermutungen bilden, dann den Text lesen. Nicht jede Seite muss vollständig übersetzt werden.
 - **Sprechblasen leeren und füllen:** Texte aus den Sprechblasen entfernen, Lernende schreiben eigene Dialoge und vergleichen sie mit dem Original. Varianten: Bilder in die richtige Reihenfolge bringen, eine Seite als Prosatext im *passé composé* und *imparfait* nacherzählen.
@@ -59,6 +59,15 @@ Eine selbst gezeichnete Seite zeigt links zwei kleine Bilder übereinander und r
 **Sek II: "Persepolis: grandir entre deux cultures".** Die Lernenden lesen den *roman graphique* von Marjane Satrapi als Ganzschrift. Sie untersuchen, wie der Schwarz-Weiß-Stil, die vereinfachten Figuren, der Bildausschnitt und die Kommentare der Erzählerin Kindheit, Krieg und Exil darstellen. Eine Schlüsselszene wird mit der Verfilmung verglichen. Zum Schluss gestalten die Lernenden eine eigene Seite, die eine Erinnerung im Stil der Vorlage erzählt, und schreiben einen *commentaire* zur Frage, was eine BD anders erzählen kann als ein Roman.
 
 **Sek II (Klassen 11/12): "Qui raconte la société ?".** In drei bis vier Stunden untersuchen die Lernenden zusammenhängende Seiten aus *Aya de Yopougon* (Marguerite Abouet und Clément Oubrerie) mit Material zum Abidjan der 1970er-Jahre. Sie unterscheiden erzählte Zeit und Entstehungszeit, analysieren in Gruppen je eine *planche* nach Bildaufbau, Dialog, Perspektive und Auslassung, diskutieren Lesarten mit Belegen und schreiben einen inneren Monolog einer Nebenfigur. Abschluss ist ein kommentierter Beitrag für eine Schulausstellung über frankophone *romans graphiques*, der beurteilt, ob die BD gesellschaftliche Erwartungen bestätigt, hinterfragt oder ambivalent zeigt. Leitfrage: *Comment les choix graphiques et linguistiques orientent-ils notre regard sur les personnages ?*
+
+**Drei Bilder, zwei Wege durch die Seite**
+
+Eine eigene Seite enthält links zwei kleine Bilder übereinander. Oben öffnet Lou das Fenster, unten blickt Lou erschrocken auf die Straße. Rechts füllt ein Bild die ganze Höhe. Auf dem Gehweg liegt ein zerrissener Brief. Zunächst ohne Text arbeiten. Jede Person nummeriert die Bilder in der spontan gewählten Lesefolge.
+
+Wer zuerst rechts weiterliest, kennt den Brief bereits, wenn Lous Gesicht erscheint. Wer links nach unten liest, sucht zuerst eine Erklärung für den Blick. Beide Wege vergleichen. [Quand est-ce que le lecteur découvre la lettre ? Et Lou ?]{fr} Aus dem Bild des Briefes geht noch nicht hervor, wer ihn zerrissen hat.
+
+Die Gruppe verändert nur die Anordnung der Bilder und lässt eine andere Gruppe erneut nummerieren. Erst danach eine Zeitangabe wie [Dix minutes plus tôt…]{fr} einsetzen. Der Zusatz verändert die erzählte Zeit, auch wenn die Augen den gleichen Weg nehmen. Im Lernprodukt beides getrennt erläutern lassen.
+
 
 ## Stolpersteine
 
@@ -125,6 +134,9 @@ Eine selbst gezeichnete Seite zeigt links zwei kleine Bilder übereinander und r
 - **Offen:** ob BD das Leseverstehen bei gleicher Zeit und gleichen Aufgaben stärker fördern als vergleichbare Prosatexte, wem die Bilder helfen und wen sie zusätzlich belasten, wie sich authentische, didaktisierte und wortlose Comics unterscheiden, ob eigene Comics Schreiben und Sprechen stärker fördern als andere kreative Aufgaben und wie sich multimodale Leistungen verlässlich bewerten lassen. Kontrollierte Studien zu Französisch als zweiter Fremdsprache an deutschen Gymnasien fehlen weitgehend; positive Einstellungen sind noch kein Beleg für Lernzuwachs.
 
 **Seitenarchitektur als Leseanforderung.** [Cohn (2013)](https://doi.org/10.3389/fpsyg.2013.00186) ließ leere Panels in unterschiedlichen Seitenanordnungen nummerieren. Die Gruppierung der Bildfelder konnte den erwarteten Leseweg von links nach rechts und von oben nach unten verändern. Gerade das Ausblenden der sprachlichen und bildlichen Inhalte macht den Einfluss der Anordnung untersuchbar. Wie Leserinnen und Leser eine konkrete französische Pointe deuten, wurde damit nicht erhoben.
+
+**Seitenaufbau als eigene Anforderung.** [Cohns Untersuchungen zu Seitenlayouts](https://pubmed.ncbi.nlm.nih.gov/23616776/) und die [Folgestudie zu konkurrierenden Anordnungsprinzipien](https://visuallanguagelab.com/P/NCHC_pagelayouts2.pdf#page=1) zeigen Grenzen der üblichen Leserichtung von links nach rechts und oben nach unten. Die gewählte Reihenfolge liefert einen Anhaltspunkt für die Navigation. Ob aus den Bildern eine tragfähige Handlung erschlossen wurde, erfordert eine zweite Frage.
+
 
 ## Querverweise
 

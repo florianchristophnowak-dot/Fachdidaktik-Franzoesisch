@@ -7,7 +7,7 @@ Interkulturelle kommunikative Kompetenz ist die Fähigkeit und Bereitschaft, in 
 - **Begriffe:** compétence interculturelle, compétence de communication interculturelle, compétence plurilingue et pluriculturelle, transculturalité, acteur social, stéréotypes, représentations, décentration, francophonie, incident critique (frz.); intercultural communicative competence, intercultural speaker, critical cultural awareness, intercultural citizenship, symbolic competence, critical interculturality, critical incident, othering (engl.)
 - **Abgrenzung:** Landeskunde liefert Wissen (savoirs). Interkulturelle Kompetenz umfasst zusätzlich Einstellungen, Deutung und Handeln. Kulturelle Aspekte der Sprachmittlung siehe B5, Literatur und Film als Zugänge siehe D2 und D3, Anrede, Höflichkeit und Gesprächsführung siehe C5, Frankophonie und Varietäten siehe D5, Austausch und Begegnung siehe D6, Erinnerungskultur siehe D8, Demokratiebildung und interkulturelle Bürgerschaft siehe A8, Diversität und Repräsentation in Material und Unterricht siehe D9.
 - **Tags:** #IKK #SekI #SekII #Abitur #kontrovers
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 | Konzept | Leitbegriffe | Akzent |
 | --- | --- | --- |
@@ -19,7 +19,7 @@ Interkulturelle kommunikative Kompetenz ist die Fähigkeit und Bereitschaft, in 
 | Modell | Kern | Im Unterricht |
 | --- | --- | --- |
 | Byram (1997, 2021) | Fünf *savoirs* des *intercultural speaker*, der das unerreichbare Ideal der Muttersprachlerin ersetzt. Normatives Zentrum ist *savoir s'engager*, die kritische kulturelle Bewusstheit. Die Neufassung von 2021 betont Menschenrechte, Mediation und *intercultural citizenship*. | Ziele einer Reihe nach Wissen, Einstellungen, Deuten, Entdecken und Handeln und kritischer Reflexion ordnen. |
-| Bredella (2002, 2010) | Fremdverstehen als Wechselspiel von Innenperspektive (sich in fremde Sichtweisen hineinversetzen) und Außenperspektive (das Verstandene mit Distanz nach begründeten Kriterien beurteilen). Literarische Texte fordern beides besonders heraus. | Einen Perspektivwechsel immer mit einer Phase der Distanz abschließen. |
+| Bredella (2002, 2010) | Fremdverstehen verbindet die versuchte Annäherung an eine fremde Sicht mit kritischer Distanz. Eine plausible Innensicht bleibt zunächst eine eigene Konstruktion. | Textbeleg, eigene Ergänzung und eine Frage an das Gegenüber auseinanderhalten. |
 | Caspari und Schinschke (2009) | Aufgabentypologie für den Französischunterricht: Aufgaben zu Wissen und Verstehen, zum Perspektivwechsel, zur Reflexion von Eigen- und Fremdwahrnehmung und zum Handeln in interkulturellen Situationen, etwa durch Sprachmittlung. | Aufgaben gezielt nach Teilkompetenz auswählen; persönliche Einstellungen nicht benoten. |
 
 | Dimension nach Byram | Beispiel im Französischunterricht |
@@ -122,6 +122,15 @@ Im Austauschforum bleibt [Vous en pensez quoi ?]{fr} einen Tag lang ohne Antwort
 - **Ziel und Bewertung:** Welche Teilkompetenzen (Wissen, Deuten, Handeln, Reflexion) waren heute beobachtbar, und wie grenzen Sie sie von sozialer Erwünschtheit ab?
 - **Leitfrage:** "Welche neue Frage haben Ihre Lernenden nach dieser Stunde an französischsprachige Jugendliche?"
 
+**Wenn die vermeintlich einfühlsame Deutung zur Zuschreibung wird**
+
+Nach einer Videobegegnung schreibt eine Schülerin über ihre Partnerin [Elle était gênée parce qu’en France, on ne parle pas de ça.]{fr} Im Protokoll steht, dass die Partnerin nach einer Frage zur Familie schwieg, die Kamera ausschaltete und später eine Textnachricht schickte. Was davon ist beobachtet? Woraus erschließt die Schülerin Verlegenheit? Wo beginnt eine Behauptung über ein ganzes Land?
+
+Die Klasse formuliert zwei weitere plausible Lesarten und eine Rückfrage, die der Partnerin eine Ausweichmöglichkeit lässt. [Tu préfères continuer par écrit ou changer de sujet ?]{fr} Die Antwort [Par écrit, ma sœur dort à côté.]{fr} verändert, was sich begründet sagen lässt. Ob daneben Verlegenheit vorlag, bleibt offen.
+
+Für die Beratung Erstdeutung und Revision nebeneinanderlegen. Ein Fortschritt liegt darin, eine Erklärung begründet zurückzunehmen und den weiteren Austausch entsprechend zu gestalten. Die Partnerin muss keinen privaten Grund nennen.
+
+
 ## Reflexionsfragen
 
 - Welches Bild von Frankreich und der Frankophonie vermittle ich, auch unbeabsichtigt? Welche eigenen Erfahrungen prägen meine Begeisterung für das Fach, und wo halte ich sie für "die" Normalität?
@@ -151,6 +160,9 @@ Im Austauschforum bleibt [Vous en pensez quoi ?]{fr} einen Tag lang ohne Antwort
 - **Offen:** wie sich interkulturelle Kompetenz valide bewerten lässt, ohne sie zu trivialisieren (siehe A1); wie diskurs- und machtkritisches Lernen schon auf den Niveaus A1 und A2 gelingt, ohne an fehlenden Sprachmitteln zu scheitern; welche Langzeitwirkungen hybride Formate wie Tele-Tandem mit anschließender Drittortbegegnung im Vergleich zum klassischen Austausch haben; wie generative KI westliche Perspektiven und sprachliche Standardnormen wiederholt und wie Lernende ihre Ausgaben kritisch prüfen lernen (siehe G2); wie die Vielfalt der Frankophonie im Regelunterricht angemessen vorkommt.
 
 **Begegnungen im Netz rekonstruieren.** Die [Autobiografie interkultureller Begegnungen im Internet des Europarats](https://rm.coe.int/prems-041322-gbr-2508-autobiography-aieti-txt-a4-web-1-/1680a9b032#page=57) fragt unter anderem nach dem verwendeten Zeichensystem, der Sprache und dem Kreis der Angesprochenen. Das Instrument strukturiert die Reflexion über eine Begegnung. Es liefert weder einen Testwert für Offenheit noch eine Erklärung für das Verhalten einer ganzen Gruppe.
+
+**Wo die Perspektivübernahme endet.** Die [Autobiography of Intercultural Encounters des Europarats](https://rm.coe.int/notes-for-facilitators-autobiography-of-intercultural-encounters/168089eb83#page=11) lässt vermutete Gefühle der anderen Person begründen. Das Instrument strukturiert die Reflexion über die eigene Begegnung. Es verschafft keinen unmittelbaren Zugang zum Erleben anderer. Die Möglichkeit einer offenen Nachfrage und das Recht, die Frage unbeantwortet zu lassen, sind didaktische Ergänzungen für den Austausch.
+
 
 ## Querverweise
 

@@ -8,7 +8,7 @@ Erinnerungskultur meint die Formen, in denen eine Gesellschaft ihre Vergangenhei
 | --- | --- | --- |
 | Napoleon in Thüringen | Schlacht bei Jena und Auerstedt (14. Oktober 1806), Erfurter Fürstenkongress (1808) | deutsch-französische Geschichte vor der "Erbfeindschaft"; Spuren im eigenen Ort |
 | 1870/71 und die "Erbfeindschaft" | Sedan; Spiegelsaal von Versailles (Kaiserproklamation 1871, Friedensvertrag 1919) | wie Feindbilder entstehen und wie derselbe Ort gegensätzlich gedeutet wird |
-| Erster Weltkrieg | Verdun, Somme, Chemin des Dames; *le 11 novembre*; Lichtung von Compiègne | *la Grande Guerre* prägt die französische Erinnerung stärker als die deutsche |
+| Erster Weltkrieg | Verdun, Somme, Chemin des Dames, *le 11 novembre*, Lichtung von Compiègne | An welchem Ort erinnern welche Akteure zu welchem Zeitpunkt an wen? Die Schlacht von 1916, die Geste 1984 und ihre spätere Verwendung als Symbol sind getrennte Untersuchungsgegenstände. |
 | Besatzung 1940 bis 1944 | *l'appel du 18 juin*; Vél d'Hiv (Juli 1942); Oradour-sur-Glane (10. Juni 1944); Lager Compiègne-Royallieu | Résistance und Kollaboration; die späte französische Debatte über die eigene Verantwortung |
 | Deportation und Lager | Buchenwald (befreit am 11. April 1945), Mittelbau-Dora; Zeugnisse von Semprún, Hessel und anderen | Thüringen als Teil französischer Erinnerung; Zeugnis und Literatur |
 | Annäherung nach 1945 | Städtepartnerschaft Montbéliard und Ludwigsburg (1950); Reims (1962); Élysée-Vertrag (22. Januar 1963); Deutsch-Französisches Jugendwerk (5. Juli 1963) | Verständigung von unten und von oben |
@@ -19,7 +19,7 @@ Erinnerungskultur meint die Formen, in denen eine Gesellschaft ihre Vergangenhei
 - **Begriffe:** mémoire, mémoire collective, lieux de mémoire, devoir de mémoire, travail de mémoire, commémoration, monument aux morts, Occupation, Collaboration, Résistance, Déportation, Shoah, Libération, armistice, témoin, témoignage, réconciliation, amitié franco-allemande, couple franco-allemand, traité de l'Élysée, traité d'Aix-la-Chapelle, jumelage, lois mémorielles, roman national (frz.); memory culture, collective memory, cultural memory, sites of memory, remembrance education, Holocaust education, testimony, multiperspectivity, reconciliation (engl.)
 - **Abgrenzung:** Austausch und Begegnung allgemein siehe D6, interkulturelle Kompetenz siehe D1, Literatur siehe D2, Film siehe D3, Chansons siehe D4, koloniales Erbe und Frankophonie siehe D5, Bande dessinée siehe D7, Sprachmittlung siehe B5, Sprachwahl im Unterricht siehe A4, Oberstufe und Abitur siehe F4, Projektarbeit allgemein siehe E10.
 - **Tags:** #SekI #SekII #Abitur #IKK #TMK #Planung #Unterrichtsbesuch #Beratung #kontrovers #Praxiswissen
-- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude mit eigener Recherche (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -60,6 +60,15 @@ In der Oberstufe markieren Lernende auf der deutschsprachigen Seite je eine biog
 **Lire un geste : Verdun 1984 (Klassenstufe 10 oder Einführungsphase).** Das Foto zeigt François Mitterrand und Helmut Kohl Hand in Hand vor dem Beinhaus von Douaumont. Die Lernenden beschreiben das Bild (siehe D3), ordnen es mit Informationskarten ein und vergleichen eine französische und eine deutsche Schlagzeile. Eine zweite Quelle bricht die Feierlichkeit: ein Auszug aus einem Text, der die Verständigung als Werk vieler Vereine, Städte und Einzelner vor 1963 zeigt (Defrance & Pfeil 2013). Die Diskussion fragt: *Un geste suffit-il ?* Zum Abschluss schreiben die Lernenden einen Bildkommentar oder vergleichen mit den Besuchen in Oradour 2013 und 2024. Hintergrund: Der Lehrplan verlangt für Klassenstufe 10, über Vergangenes differenziert zu berichten und zu reflektieren (Abschnitt 3.5.2).
 
 **De Compiègne à Buchenwald : Semprún und Hessel lesen (Qualifikationsphase).** Im Themenfeld *La France et l'Allemagne au cœur de l'Europe* lesen die Lernenden vor oder nach einem Besuch in Buchenwald Auszüge aus *Le grand voyage*, das die Fahrt des Erzählers vom Lager Compiègne nach Buchenwald schildert, oder aus *L'écriture ou la vie*, wo Semprún vom Sterben des Soziologen Maurice Halbwachs im Lager erzählt und fragt, ob sich das Erlebte überhaupt erzählen lässt. Dazu kommen Hessels Lebensweg und die ersten Seiten von *Indignez-vous !*, die sich auf das Erbe der Résistance berufen. Die Lernenden untersuchen Erzählperspektive und Sprache, verfassen eine *notice biographique* für einen französischsprachigen Rundgang und erörtern, was aus der Erinnerung für heute folgt. Hintergrund: Semprún wurde im Januar 1944 von Compiègne nach Buchenwald deportiert; Compiègne liegt in Thüringens Partnerregion Hauts-de-France. Analyse und Kommentar entsprechen den Aufgabenformaten der Abiturprüfung (siehe F4).
+
+**Quellenwerkstatt zu Verdun · Wer ergriff die Initiative?**
+
+Zunächst nur die Aufnahme aus dem [Bildangebot der Bundesregierung](https://www.bundesregierung.de/breg-fr/service/archives/mediatheque/verdun-22-septembre-1984-le-chancelier-f%C3%A9d%C3%A9ral-helmut-kohl-et-le-pr%C3%A9sident-fran%C3%A7ais-fran%C3%A7ois-mitterrand-rendent-hommage-aux-soldats-morts-en-14-18-cette-longue-poign%C3%A9e-de-mains-deviendra-le-symbole-de-la-r%C3%A9conciliation-franco-allemande--241846) betrachten. Die Klasse prüft drei Aussagen. Beide Männer halten einander an der Hand. Einer hat zuerst die Hand ausgestreckt. Beide wollten ein dauerhaftes Symbol schaffen. Was belegt ein einzelnes Bild, was setzt Wissen über den Ablauf voraus und wofür bräuchte man eine Aussage über Absichten?
+
+Dann die Frage nach der Geste im [Interview Mitterrands vom 24. Oktober 1984](https://www.elysee.fr/francois-mitterrand/1984/10/24/interview-de-m-francois-mitterrand-president-de-la-republique-accordee-au-times-londres-mercredi-24-octobre-1984) lesen. Die Lernenden markieren [je crois]{fr} und [je pense]{fr} und unterscheiden die Erinnerung an das eigene Handeln von der Vermutung über Kohl. Welches Wort müsste eine Schülerredaktion in [Mitterrand a décidé seul de ce geste.]{fr} zuerst infrage stellen?
+
+Erst zuletzt die amtliche Bildunterschrift dazunehmen. Sie kennt die spätere Bedeutung des Bildes. Zwei kurze Beschriftungen verfassen, eine für den beobachtbaren Augenblick, eine zur späteren Erinnerung. Ein gemeinsamer Schlusssatz benennt, welche Frage zur Initiative offenbleibt.
+
 
 ## Stolpersteine
 
@@ -117,6 +126,9 @@ In der Oberstufe markieren Lernende auf der deutschsprachigen Seite je eine biog
 - **Offen:** Studien zur Wirkung von Unterrichtsreihen zur Erinnerungskultur im schulischen Französischunterricht habe ich nicht gefunden, weder zum Sprachzuwachs noch zu Wissen und Einstellungen. Offen ist auch, wie das Sprachniveau die Tiefe des historischen Lernens begrenzt, wie Lernende mit unterschiedlichen Familiengeschichten solche Reihen erleben und was gemeinsame Erinnerungsprojekte im Austausch bewirken. Die KMK fordert selbst, die Wirksamkeit von Gedenkstättenbesuchen zu erforschen (KMK 2014/2026, Abschnitt 3.4).
 
 **Quelle und nachträgliche Darstellung.** Die [Gedenkstätte dokumentiert den Lebensweg von Jean-Henry Tauzin](https://aussenlager.buchenwald.de/harzungen/Jean-Henry-Tauzin) und integriert Erinnerungen des Überlebenden in eine redaktionelle Darstellung. Diese Verknüpfung ermöglicht Quellenkritik unmittelbar am fremdsprachlichen Ausdruck. Wer spricht, wer hat die Informationen zusammengestellt und in welcher Sprache liegt die benutzte Fassung vor? Die einzelne Biografie erschließt eine Verfolgungsgeschichte, ohne für alle aus Frankreich Deportierten zu stehen.
+
+**Quellenstatus.** Die Aufnahme dokumentiert eine sichtbare Konstellation. Das Interview einen Monat nach dem 22. September belegt, wie Mitterrand die Situation öffentlich schilderte. Die rückblickende Bildunterschrift der Bundesregierung ist eine Deutung der Wirkungsgeschichte. Drei übereinstimmende Hinweise auf die Bedeutung der Geste wären noch keine drei unabhängigen Belege für ihren genauen Entstehungsverlauf.
+
 
 ## Querverweise
 

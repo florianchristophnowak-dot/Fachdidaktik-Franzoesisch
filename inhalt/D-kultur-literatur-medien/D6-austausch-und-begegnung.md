@@ -6,7 +6,7 @@ Austausch und Begegnung machen Französisch zur Sprache echter Beziehungen. Die 
 
 | Format | Dauer | Förderung und Zugang (Stand 2025/26) |
 | --- | --- | --- |
-| Virtueller Austausch | wenige Wochen bis ein Schuljahr | kostenlos; eTwinning über den Pädagogischen Austauschdienst (PAD), Tele-Tandem mit Fortbildungen und Förderpreis beim DFJW |
+| Virtueller Austausch | einzelne Begegnung bis schuljahresbegleitende Kooperation | Bei der Planung neben der Plattform auch Gerätezugang, gemeinsame Zeitfenster und Moderation klären. Anlaufstellen sind der PAD für eTwinning und das DFJW für Tele-Tandem. |
 | Gruppenaustausch mit Gegenbesuch oder am Drittort | 4 bis 21 Programmtage | Fahrtkostenpauschale des DFJW; Antrag über die Plattform Scolari, Fristen 31. Januar und 31. Mai; bei Drittortbegegnungen wohnen beide Gruppen gemeinsam, etwa in einer Jugendherberge, und die Schule im Land der Begegnung beantragt Zuschüsse zu Fahrt- und Basiskosten für beide Seiten |
 | Kurzzeit-Einzelaustausch | mindestens 4 Wochen, ab Klasse 6 | Pauschale über die Schulbehörde |
 | Brigitte-Sauzay-Programm | 3 Monate mit mindestens 6 Wochen Schulbesuch, Gegenbesuch gleich lang | Fahrtkostenpauschale des DFJW; je nach Land Klassen 8 bis 10 oder nur Klasse 9 |
@@ -16,7 +16,7 @@ Austausch und Begegnung machen Französisch zur Sprache echter Beziehungen. Die 
 - **Begriffe:** échange scolaire, échange réciproque, appariement, jumelage, correspondant(e), famille d'accueil, séjour linguistique, rencontre, rencontre en tiers-lieu, animation linguistique, tandem (réciprocité, autonomie), échange virtuel, télécollaboration, mobilité hybride (frz.); virtual exchange, telecollaboration, blended mobility, study abroad, intercultural learning, tandem language learning (engl.)
 - **Abgrenzung:** Interkulturelle Kompetenz als Ziel siehe D1, Frankophonie außerhalb Frankreichs siehe D5, digitale Werkzeuge siehe G1, Werbung für das Fach bei der Sprachenwahl siehe H5, Projektarbeit allgemein siehe E10.
 - **Tags:** #IKK #FKK #SekI #SekII #Fachseminar #Praxiswissen
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -95,6 +95,15 @@ Beide Partnerschulen sammeln je zwei unterschiedliche Stimmen zum Mittagessen an
 - Fair beraten: Planung, Handeln in der Situation und äußere Bedingungen unterscheiden. Fehlende Beiträge der Partner, Technikausfälle oder kurzfristige Änderungen der Partnerschule nicht vorschnell der Lehrkraft zuschreiben.
 - Leitfrage: "Was haben Ihre Lernenden durch den Kontakt gelernt, was sie im Klassenzimmer allein nicht gelernt hätten?"
 
+**Wenn die Partnerschule schweigt**
+
+Freitagabend stellt eine Gruppe sechs lange Videoporträts ein. Bis Dienstag kommt nur eine Reaktion. Im Klassengespräch fällt [Ils ne s’intéressent pas à nous.]{fr} Vor einer Deutung den letzten Beitrag öffnen. Stand dort eine beantwortbare Frage? Wer sollte antworten? War seit Freitag in der Partnerschule eine Arbeitsphase vorgesehen? Hatten alle Zugang zur Tonspur?
+
+Die Lehrkräfte gleichen zunächst Stundenplan und Zugriff ab. Dann entwirft jede Gruppe einen kleinen, beantwortbaren Auftrag für genau ein Tandem. [Parmi nos trois lieux préférés, lequel aimeriez-vous voir en premier ? Une phrase ou une photo suffit.]{fr} Die andere Klasse wählt ihrerseits etwas aus, das ihr bei der Planung des Besuchs fehlt.
+
+Nach beiden Rückmeldungen eine konkrete Änderung im Besuchsplan markieren. Kommt weiter keine Antwort, mit einer Ersatzquelle arbeiten und die ausgebliebene Begegnung als solche benennen. Eine unbeantwortete Anfrage ist keine individuelle Minderleistung.
+
+
 ## Reflexionsfragen
 
 - Welche Austauscherfahrungen haben mich selbst geprägt, und was gebe ich davon weiter?
@@ -135,6 +144,9 @@ Beide Partnerschulen sammeln je zwei unterschiedliche Stimmen zum Mittagessen an
 - **Offen:** wie stark kurze Schulaustausche die Sprachkompetenz messbar verbessern, welche Verbindung aus Vorbereitung, Begegnung vor Ort und digitaler Nachbereitung am besten wirkt, wie sich Gastfamilie und Drittort unterscheiden und was sprachlich schwächeren oder zurückhaltenden Jugendlichen hilft, gleichberechtigt teilzunehmen. Studien zu deutsch-französischen Schulaustauschen sind oft Evaluationen einzelner Programme mit Selbstauskünften; randomisierte oder langfristig kontrollierte Studien fehlen weitgehend. Zudem messen Selbstauskünfte, Fragebögen, Situationstests und Interaktionsanalysen Verschiedenes: Mehr Selbstvertrauen ist noch kein Nachweis angemesseneren Handelns.
 
 **Rollen im virtuellen Austausch.** [Helm (2024)](https://www.cambridge.org/core/elements/abs/intercultural-communication-in-virtual-exchange/4E5C6BE1D80935FFA7573AB43CD75458) untersucht, wie die Gestaltung des Austauschs kulturelle Zugehörigkeit überhaupt erst zum Thema macht und welche Machtverhältnisse dabei entstehen. Schon eine Frage wie „Wie macht man das bei euch in Frankreich?“ kann eine Person in die Rolle der nationalen Auskunftsstelle drängen. Das ist eine Perspektive für die Aufgabenanalyse. Eine positive Wirkung des bloßen Kontakts folgt daraus nicht.
+
+**Wo Kommunikation scheitern kann.** [O’Dowd und Ritter (2006)](https://eric.ed.gov/?id=EJ835484) ordnen Schwierigkeiten telekollaborativer Projekte mehreren Ebenen zu. Auch institutionelle Bedingungen, Aufgabenabsprachen und konkrete Interaktionsverläufe kommen infrage. Die Typologie dient der Fehlersuche. Welche Erklärung an zwei bestimmten Schulen zutrifft, lässt sich erst mit Daten beider Seiten klären.
+
 
 ## Querverweise
 

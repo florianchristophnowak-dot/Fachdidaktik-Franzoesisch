@@ -2,7 +2,7 @@
 
 ## Auf einen Blick
 
-Lieder, Musikvideos, Rap und Slam sind kurze, authentische und emotional wirksame Texte. Sie verbinden Hören, Sprechen und Singen mit Aussprache, Wortschatz, Grammatik und Kultur und öffnen den Blick auf die Frankophonie und auf aktuelle Jugendkultur. Ein Lied ist zugleich Hörtext, lyrischer Text und Musikstück. Slam ist gesprochene Poesie, die ohne Musik auskommt und zum eigenen Schreiben und Vortragen einlädt. Didaktisch lohnt der Einsatz, wenn das Lied eine Sprachhandlung oder eine Deutung trägt und nicht nur als Belohnung läuft. Zwei Zugänge ergänzen sich: Mit einem Lied lernen heißt, es als Material für Hören, Aussprache, Wortschatz oder Grammatik zu nutzen. Am Lied lernen heißt, Text, Musik und Bild selbst zu untersuchen und die Form für eigene Texte und Vorträge zu nutzen.
+Chanson, Rap, Musikvideo und Slam unterscheiden sich darin, wie stark Stimme, Rhythmus, Bild und Schrift die Deutung tragen. Ob ein Stück die Lerngruppe anspricht, bleibt eine offene Frage. Sie verbinden Hören, Sprechen und Singen mit Aussprache, Wortschatz, Grammatik und Kultur und öffnen den Blick auf die Frankophonie und auf aktuelle Jugendkultur. Ein Lied ist zugleich Hörtext, lyrischer Text und Musikstück. Slam ist gesprochene Poesie, die ohne Musik auskommt und zum eigenen Schreiben und Vortragen einlädt. Didaktisch lohnt der Einsatz, wenn das Lied eine Sprachhandlung oder eine Deutung trägt und nicht nur als Belohnung läuft. Zwei Zugänge ergänzen sich: Mit einem Lied lernen heißt, es als Material für Hören, Aussprache, Wortschatz oder Grammatik zu nutzen. Am Lied lernen heißt, Text, Musik und Bild selbst zu untersuchen und die Form für eigene Texte und Vorträge zu nutzen.
 
 | Format | Französisch | Didaktische Chance |
 | --- | --- | --- |
@@ -15,7 +15,7 @@ Lieder, Musikvideos, Rap und Slam sind kurze, authentische und emotional wirksam
 - **Begriffe:** chanson, refrain, couplet, paroles, clip, rap, slam, scène ouverte, mise en voix, rime, comptine (frz.); song-based learning, lyrics, music video, spoken word (engl.)
 - **Abgrenzung:** Hör-Sehverstehen siehe B1, Gedichte als Literatur siehe D2, Musikvideos und Filmsprache siehe D3, Aussprache siehe C3, Frankophonie und Varietäten siehe D5, abwertende Sprache in Raptexten siehe D9.
 - **Tags:** #TMK #IKK #FKK #SekI #SekII #Praxiswissen
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (November 2026) · Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 ## Haltung
 
@@ -46,6 +46,15 @@ Lieder, Musikvideos, Rap und Slam sind kurze, authentische und emotional wirksam
 **Vom Wiedererkennen zur eigenen Äußerung**
 
 Zu einem für die Klasse verfügbaren Chanson wählt die Lehrkraft zwei wiederkehrende Wendungen. Die Lernenden markieren zunächst, wann sie eine Wendung hören, und wählen anschließend eine zum Kontext passende Paraphrase. Am Folgetag sprechen sie eine kurze Antwort an die erzählende Figur ein. Eine neue Situation, etwa ein verschobener Abschied, gibt Anlass, die Wendung mit verändertem Personenbezug zu verwenden. Die Rückmeldung trennt gehörte Form, verstandene Bedeutung und selbstständige Verwendung. Aus flüssigem Mitsingen allein lässt sich keiner dieser drei Schritte sicher ableiten.
+
+**Vom Mitsingen zum selbstständigen Sprechen**
+
+Im Anfangsunterricht sechs bereits im Lied gehörte Körperteile auswählen. Die Lerngruppe zeigt zunächst im vertrauten Ablauf auf die genannten Stellen. Anschließend hört sie ohne Musik dieselben Wörter in anderer Reihenfolge. Zum Schluss beschreibt eine Person einer anderen, wo ihrer gezeichneten Figur etwas wehtut, etwa [J’ai mal au genou.]{fr} Das Gegenüber markiert die Stelle auf einer verdeckten Kopie.
+
+Wer nur in der ersten Runde richtig zeigt, könnte die Bewegungsfolge erinnern. Wer auch bei veränderter Reihenfolge richtig zeigt, aber beim Sprechen stockt, braucht Gelegenheit zum produktiven Abruf. Bei [J’ai mal à le genou]{fr} ist das Körperteil verfügbar. Der nächste Impuls gilt der Verbindung mit dem Artikel.
+
+Nach einigen Tagen mit einer neuen Zeichnung beginnen. Erst danach das Stück wieder aufgreifen. Wer nicht singen möchte, kann zeigen, rhythmisch sprechen oder eine Anweisung übernehmen. Die Einzelprobe bleibt für alle dieselbe.
+
 
 ## Best Practice Französisch
 
@@ -128,6 +137,9 @@ Zu einem für die Klasse verfügbaren Chanson wählt die Lehrkraft zwei wiederke
 - **Offen:** ob der Vorteil gesungener Wendungen auf Melodie, Rhythmus, häufige Wiederholung oder Aufmerksamkeit zurückgeht, wie stark Lieder über das Behalten von Wendungen hinaus das freie Sprechen fördern, ob Effekte über kurze Interventionen hinaus anhalten, ob Freude an Musik mit messbarem Kompetenzerwerb einhergeht und wie sich Slam-Projekte auf Schreibkompetenz und Sprechangst auswirken. Dafür fehlen robust angelegte Interventionsstudien (Hamilton et al. 2024), für Französisch als zweite Fremdsprache an deutschen Schulen insbesondere Vergleichsstudien.
 
 **Was lernt man beim wiederholten Hören?** [Pavia, Webb und Faez](https://eric.ed.gov/?id=EJ1228203) untersuchten beim Hören zweier englischsprachiger Lieder getrennt, ob Lernende Lautformen wiedererkennen, sie einer Bedeutung zuordnen und Wortverbindungen wiedererkennen. Dazu variierten sie die Zahl der Hördurchgänge. Alle drei Messungen lassen offen, welche Wendung Lernende Tage später in einer eigenen Äußerung einsetzen. Wer dieses Lernziel verfolgt, braucht eine zusätzliche produktive Probe.
+
+**Was nach vier Minuten messbar war.** [Zwei Experimente mit insgesamt 108 chinesischen Lernenden und 14 französischen Wörtern](https://eric.ed.gov/?id=EJ1296667) unterschieden Akzenturteile und Wortabruf. Beim Akzenturteil schnitt Liedhören im ersten Experiment besser ab als rhythmisch gesprochener Input. Im zweiten verbesserten sich Hören und Mitsingen ähnlich. Beim Wortabruf zeigte sich in keinem Vergleich ein Vorteil. Eine kurzfristig weniger akzentuiert klingende Wiedergabe belegt weder dauerhaftes Wortwissen noch bessere Verständlichkeit.
+
 
 ## Querverweise
 
