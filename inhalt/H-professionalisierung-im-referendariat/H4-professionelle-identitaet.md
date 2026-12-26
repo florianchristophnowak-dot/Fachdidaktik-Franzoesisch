@@ -130,7 +130,7 @@ Diese Signale begründen Prüffragen, keine Persönlichkeitsurteile. Ein deutsch
 
 **Wenn die Rolle als Sprachvorbild mit dem Zuhören kollidiert**
 
-Im Gespräch über die Klassenfahrt sagt ein Schüler [Si j’aurais le choix, je prendrais le train.]{fr} Die angehende Lehrkraft unterbricht, korrigiert und verliert den anschließenden Einwand zur Rückfahrt. In der Nachbesprechung sagt sie „Wenn ich das stehen lasse, wirke ich fachlich unsicher.“
+Im Gespräch über die Klassenfahrt sagt ein Schüler in diesem konstruierten Fall [Si j’aurais le choix, je prendrais le train.]{fr} Die angehende Lehrkraft unterbricht, korrigiert und verliert den anschließenden Einwand zur Rückfahrt. In der Nachbesprechung sagt sie „Wenn ich das stehen lasse, wirke ich fachlich unsicher.“
 
 Zuerst Erwartung, beobachtete Folge und fachliche Verantwortung trennen. Wer erwartet die sofortige Korrektur? Welche Gesprächsfolge ging verloren? Wann muss [Si j’avais le choix…]{fr} verlässlich aufgegriffen werden? Die Fachleitung legt offen, welche Aspekte sie bei diesem Besuch tatsächlich beurteilt.
 
@@ -200,7 +200,7 @@ Zwei Ebenen sind zu unterscheiden: Bildungsstandards und Lehrpläne beschreiben 
 
 **Emotion als Ausgangspunkt für Reflexion.** [Song](https://doi.org/10.1177/00336882251318469) rekonstruierte die semesterlange Selbstuntersuchung eines Spanischlehrers in den USA. Schriftliche Erzählungen und regelmäßige Gespräche halfen ihm, Spannungen zwischen beruflichem Selbstbild und dem Auftrag, fachfremd zu unterrichten, zu erkennen. Die Fallstudie liefert ein Verfahren, mit dem sich berufliche Erwartungen untersuchen lassen. Wie verbreitet ein bestimmtes Erleben im deutschen Vorbereitungsdienst ist, bleibt offen.
 
-**Professionelle Spannung als Gesprächsanlass.** [Pillen und Kollegen](https://www.tandfonline.com/doi/abs/10.1080/02619768.2012.696192) untersuchten bei 182 Berufseinsteigenden erlebte Spannungen, Gefühle und Bewältigungsweisen. Gespräche mit vertrauten Personen und eigene Lösungsversuche gehörten zu den berichteten Reaktionen. Solche Selbstauskünfte helfen, unterschiedliche Erwartungen zu thematisieren. Eine einzelne Unterrichtsunterbrechung erlaubt keine Diagnose der Persönlichkeit oder Belastbarkeit.
+**Professionelle Spannung als Gesprächsanlass.** [Pillen und Kollegen](https://doi.org/10.1080/02619768.2012.696192) untersuchten bei 182 Berufseinsteigenden erlebte Spannungen, Gefühle und Bewältigungsweisen. Gespräche mit vertrauten Personen und eigene Lösungsversuche gehörten zu den berichteten Reaktionen. Solche Selbstauskünfte helfen, unterschiedliche Erwartungen zu thematisieren. Eine einzelne Unterrichtsunterbrechung erlaubt keine Diagnose der Persönlichkeit oder Belastbarkeit.
 
 
 ## Querverweise
@@ -208,6 +208,8 @@ Zwei Ebenen sind zu unterscheiden: Bildungsstandards und Lehrpläne beschreiben 
 A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, A6 Bilingualer Sachfachunterricht, B3 Sprechen, C3 Aussprache und Intonation, D1 Inter- und transkulturelle Kompetenz, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, H5 Sprachenwahl und Fachprofil
 
 ## Bibliografie
+
+- Pillen, Beijaard & Brok (2013). [Tensions in beginning teachers’ professional identity development, accompanying feelings and coping strategies](https://doi.org/10.1080/02619768.2012.696192). *European Journal of Teacher Education*.
 
 **Grundlagen**
 

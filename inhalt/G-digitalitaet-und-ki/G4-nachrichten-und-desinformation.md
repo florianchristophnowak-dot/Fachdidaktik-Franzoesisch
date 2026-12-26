@@ -137,7 +137,7 @@ Als Transfer bei einer realen Meldung die früheste erreichbare Quelle, einen un
 
 **Warum eine Korrektur mehr als ein Dementi braucht.** Der [Forschungsüberblick zu Falschinformationen und ihrer Korrektur](https://www.cambridge.org/core/books/social-media-and-democracy/misinformation-and-its-correction/61FA7FD743784A723BA234533012E810) beschreibt, dass widerlegte Informationen spätere Schlussfolgerungen weiterhin beeinflussen können. Mehrere Studien sprechen dafür, die entstandene Erklärungslücke mit einer belegten Alternative zu schließen. Liegt diese noch nicht vor, muss die Lücke ausdrücklich offenbleiben. Eine erfundene Gegengeschichte wäre selbst eine neue Falschinformation.
 
-**Von der Strategie zur Sprachaufgabe.** Die [Unterrichtsstudie zu Civic Online Reasoning in mehreren Fächern](https://journals.sagepub.com/doi/10.1177/23328584231176451) beschreibt die Arbeit mit realen, fachbezogenen Internetquellen. Laterales Lesen lässt sich so an konkreten Inhalten einüben. Die Modellmeldungen hier isolieren zunächst Abhängigkeit und sprachliche Zuspitzung. Sie prüfen noch keine selbstständige Recherche im offenen Netz.
+**Von der Strategie zur Sprachaufgabe.** Die [Unterrichtsstudie zu Civic Online Reasoning in mehreren Fächern](https://doi.org/10.1177/23328584231176451) beschreibt die Arbeit mit realen, fachbezogenen Internetquellen. Laterales Lesen lässt sich so an konkreten Inhalten einüben. Die Modellmeldungen hier isolieren zunächst Abhängigkeit und sprachliche Zuspitzung. Sie prüfen noch keine selbstständige Recherche im offenen Netz.
 
 
 ## Querverweise
@@ -145,6 +145,8 @@ Als Transfer bei einer realen Meldung die früheste erreichbare Quelle, einen un
 A8 Demokratiebildung und Nachhaltigkeit, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B4 Schreiben, B5 Sprachmittlung, C2 Grammatikvermittlung, D1 Inter- und transkulturelle Kompetenz, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, D8 Erinnerungskultur und deutsch-französische Beziehungen, D9 Diversität und Repräsentation, E4 Kooperatives Lernen und Unterrichtsgespräch, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, G3 Erklärvideos und Flipped Classroom, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen
 
 ## Bibliografie
+
+- McGrew & Breakstone (2023). [Civic Online Reasoning Across the Curriculum: Developing and Testing the Efficacy of Digital Literacy Lessons](https://doi.org/10.1177/23328584231176451). *AERA Open*.
 
 **Grundlagen**
 

@@ -103,7 +103,7 @@ In einem selbst gedrehten Clip sagt eine Schülerin [C’est là qu’on se retr
 
 Material sind drei selbst aufgenommene Einstellungen. Eine Person blickt kurz aus dem Bild. Zu sehen sind außerdem ein leerer Stuhl im Klassenzimmer und ein Pokal auf einem Tisch. Zwei Gruppen sehen dieselbe stumme Gesichtseinstellung vor und nach jeweils einem anderen Zwischenbild. Dauer und Ausschnitt bleiben identisch.
 
-Jede Gruppe beendet zunächst [Je vois…]{fr} und erst danach [J’ai l’impression que… parce que…]{fr} Die Lehrkraft sammelt auch abweichende Lesarten. Beim anschließenden Vergleich stoppen beide Fassungen auf demselben Einzelbild des Gesichts. Welche Schülerin kann zeigen, an welcher Schnittstelle aus einem Blick etwa Vermissen oder Stolz wurde?
+Jede Gruppe beendet zunächst [Je vois…]{fr} und erst danach [J’ai l’impression que… parce que…]{fr} Die Lehrkraft sammelt auch abweichende Lesarten. Beim anschließenden Vergleich stoppen beide Fassungen auf demselben Einzelbild des Gesichts. An welcher Schnittstelle wurde aus einem Blick für einzelne Zuschauende etwa Vermissen oder Stolz?
 
 Eine dritte Gruppe prüft die Behauptung [Elle regarde la coupe.]{fr} Für eine sichere räumliche Zuordnung fehlt eine gemeinsame Einstellung. Als Regieauftrag ein Bild planen, das die vermutete Blickbeziehung bestätigt oder widerlegt. So wird die Deutung an einer Gestaltungsentscheidung überprüfbar.
 
@@ -171,7 +171,7 @@ Eine dritte Gruppe prüft die Behauptung [Elle regarde la coupe.]{fr} Für eine 
 
 **Blickdauer und Verstehensleistung.** [Suvorov (2015)](https://www.britishcouncil.org/sites/default/files/interacting_with_visuals_in_l2_listening_tests_suvorov.pdf#page=15) verglich im akademischen Hörverstehen Videos, deren Bilder die Situation rahmten, mit Videos, deren Bilder sachlich relevante Informationen lieferten. Blickbewegungen unterschieden sich, die Ergebnisse der beiden Teiltests jedoch nicht nachweisbar. Der Blick auf eine Einblendung belegt für sich noch kein Verständnis. Die Studie untersucht eine Testsituation und erlaubt keine generelle Aussage über fiktionale Filme.
 
-**Kontext lenkt Zuschreibungen.** In einer [Replikation zum Kuleschow-Effekt](https://pubmed.ncbi.nlm.nih.gov/27056181/) beurteilten 36 Personen jeweils 24 Filmsequenzen. Die emotionale Einordnung neutraler Gesichter verschob sich mit dem Kontext. Die Ergebnisse beschreiben Tendenzen in den Antworten. Sie liefern keinen Schlüssel, der einer Montage genau ein Gefühl zuordnet. Unterschiedliche, am Schnitt begründete Deutungen sind im Unterricht deshalb aufschlussreich.
+**Kontext lenkt Zuschreibungen.** In einer [Replikation zum Kuleschow-Effekt](https://doi.org/10.1177/0301006616638595) beurteilten 36 Personen jeweils 24 Filmsequenzen. Die emotionale Einordnung neutraler Gesichter verschob sich mit dem Kontext. Die Ergebnisse beschreiben Tendenzen in den Antworten. Sie liefern keinen Schlüssel, der einer Montage genau ein Gefühl zuordnet. Unterschiedliche, am Schnitt begründete Deutungen sind im Unterricht deshalb aufschlussreich.
 
 
 ## Querverweise
@@ -179,6 +179,8 @@ Eine dritte Gruppe prüft die Behauptung [Elle regarde la coupe.]{fr} Für eine 
 B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B6 Kommunikationskonstellationen im Wandel, D1 Inter- und transkulturelle Kompetenz, D2 Literatur, D5 Frankophonie und Varietäten, D7 Bande dessinée, D9 Diversität und Repräsentation, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, G3 Erklärvideos und Flipped Classroom, G4 Nachrichten und Desinformation
 
 ## Bibliografie
+
+- Barratt et al. (2016). [Does the Kuleshov Effect Really Exist? Revisiting a Classic Film Experiment on Facial Expressions and Emotional Contexts](https://doi.org/10.1177/0301006616638595). *Perception*.
 
 **Grundlagen**
 

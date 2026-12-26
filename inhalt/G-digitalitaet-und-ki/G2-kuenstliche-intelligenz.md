@@ -230,7 +230,7 @@ Für die Beratung reichen Ausgangssatz, verworfene Änderung, Grund und eigenst�
 
 **Evidenz für romanische Fremdsprachen.** [Korell und Albrecht (2025)](https://www.langedutech.com/letjournal/index.php/let/article/download/90/68/190) identifizierten für den Zeitraum 2018 bis 2025 insgesamt 14 empirische Untersuchungen zu KI im Französisch- und Spanischunterricht an Schulen und Hochschulen. Der Bestand umfasst unterschiedliche Werkzeuge und Lernkontexte. Er besteht damit keineswegs aus 14 schulischen Französischstudien zu generativen Chatbots. Die [Analyse von Praxisbeiträgen von Lachmund und Lackner](https://www.ibidem.eu/Fachgebiete/Literatur-Sprache/Zeitschrift-fuer-Romanische-Sprachen-und-ihre-Didaktik-oxid-5.html) behandelt das Risiko des Kompetenzabbaus auf einer anderen Ebene. Sie ist keine Längsschnittmessung individueller Lernverluste.
 
-**Akzeptanz und tatsächliche Überarbeitung.** Eine [Studie mit 25 Englischlernenden auf B1-Niveau an einer türkischen Universität](https://www.sciencedirect.com/science/article/pii/S0346251X25002477) verband Textrevisionen mit Fragebogen und Interviews. Die Beteiligten bewerteten das Feedback vielfach positiv und berichteten zugleich Schwierigkeiten mit Länge, Spezifität, sprachlichem Anspruch und Missverständnissen. Solche Daten beschreiben die Nutzung in einer bestimmten Schreibaufgabe. Sie liefern keine Fehlerquote für aktuelle Systeme oder französische Schülertexte.
+**Akzeptanz und tatsächliche Überarbeitung.** Eine [Studie mit 25 Englischlernenden auf B1-Niveau an einer türkischen Universität](https://doi.org/10.1016/j.system.2025.103837) verband Textrevisionen mit Fragebogen und Interviews. Die Beteiligten bewerteten das Feedback vielfach positiv und berichteten zugleich Schwierigkeiten mit Länge, Spezifität, sprachlichem Anspruch und Missverständnissen. Solche Daten beschreiben die Nutzung in einer bestimmten Schreibaufgabe. Sie liefern keine Fehlerquote für aktuelle Systeme oder französische Schülertexte.
 
 
 ## Querverweise
@@ -238,6 +238,8 @@ Für die Beratung reichen Ausgangssatz, verworfene Änderung, Grund und eigenst�
 B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C4 Orthografie, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, G1 Digitale Medien, G3 Erklärvideos und Flipped Classroom, G4 Nachrichten und Desinformation, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen
 
 ## Bibliografie
+
+- Cengiz et al. (2025). [Exploring second language writers’ engagement with ChatGPT feedback: Revision behaviors and perceptions](https://doi.org/10.1016/j.system.2025.103837). *System*.
 
 **Grundlagen**
 

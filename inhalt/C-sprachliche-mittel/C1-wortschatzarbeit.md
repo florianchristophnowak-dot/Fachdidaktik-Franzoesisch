@@ -210,6 +210,8 @@ A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B2 Leseverstehe
 
 ## Bibliografie
 
+- Webb, S. (2009). [The Effects of Receptive and Productive Learning of Word Pairs on Vocabulary Knowledge](https://eric.ed.gov/?id=EJ865637). *RELC Journal, 40*(3), 360–376.
+
 **Grundlagen**
 
 - Hausmann, F. J. (1984). Wortschatzlernen ist Kollokationslernen. Zum Lehren und Lernen französischer Wortverbindungen. *Praxis des neusprachlichen Unterrichts* [Band-, Heft- und Seitenangaben anhand Printausgabe prüfen].

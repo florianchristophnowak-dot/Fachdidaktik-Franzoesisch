@@ -154,6 +154,8 @@ A5 Motivation und Lernerautonomie, A8 Demokratiebildung und Nachhaltigkeit, B3 S
 
 ## Bibliografie
 
+- O’Dowd, R. & Ritter, M. (2006). [Understanding and Working with “Failed Communication” in Telecollaborative Exchanges](https://eric.ed.gov/?id=EJ835484). *CALICO Journal, 23*(3), 623–642.
+
 **Grundlagen**
 
 - Allport, G. W. (1954). *The Nature of Prejudice.* Addison-Wesley.

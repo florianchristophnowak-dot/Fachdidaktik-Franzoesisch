@@ -145,6 +145,8 @@ A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsp
 
 ## Bibliografie
 
+- Graham et al. (2016). [Motivational trajectories for early language learning across the primary–secondary school transition](https://doi.org/10.1002/berj.3230). *British Educational Research Journal*.
+
 **Grundlagen**
 
 - Asher, J. J. (1969). The total physical response approach to second language learning. *The Modern Language Journal, 53*(1), 3–17.

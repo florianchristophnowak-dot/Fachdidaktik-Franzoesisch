@@ -144,6 +144,8 @@ B1 Hör- und Hör-Sehverstehen, B6 Kommunikationskonstellationen im Wandel, C3 A
 
 ## Bibliografie
 
+- Université de Sherbrooke. [Usito, Stichwort „weekend“](https://usito.usherbrooke.ca/lexies/mots/weekend). Bedeutungsangabe und Gebrauchshinweis für Québec.
+
 **Grundlagen**
 
 - Gadet, F. (2024). *La variation sociale en français* (3e éd., actualisée, revue et augmentée). Ophrys.

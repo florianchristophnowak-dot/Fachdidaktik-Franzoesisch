@@ -131,7 +131,7 @@ Im Entwurf zu [On organise une fête !]{fr} stehen zwei Minuten Vorbereitung. Di
 
 **Planungsfall Klassenfahrt · Wo muss die Stunde abzweigen?**
 
-Eine neunte Klasse erhält die Meldung [Le car partira à huit heures au lieu de huit heures et demie. Rendez-vous vingt minutes avant le départ.]{fr} Ziel ist eine Nachricht an eine verspätete Mitschülerin. Wer nur 8 Uhr schreibt, nennt die richtige Abfahrt, lässt die entscheidende Treffzeit aber offen. Vorab drei mögliche Verläufe in den Plan aufnehmen.
+Eine neunte Klasse erhält die Meldung [Le car partira à huit heures au lieu de huit heures et demie. Rendez-vous vingt minutes avant le départ.]{fr} Für die Klasse gilt eine verbindliche Treffzeit. Eine Mitschülerin fragt, bis wann sie da sein muss. Wer nur 8 Uhr schreibt, nennt die richtige Abfahrt, lässt die entscheidende Treffzeit aber offen. Vorab drei mögliche Verläufe in den Plan aufnehmen.
 
 | Erste Spur | Kurze Klärung | Konsequenz für die nächsten Minuten |
 | --- | --- | --- |
@@ -324,7 +324,7 @@ Standards und Lehrpläne begründen Zielrichtungen und Anforderungen. Eine besti
 
 **Planungszeit und Gesprächsverlauf.** In einer [Untersuchung dialogischer Aufgaben mit chinesischen Englischlernenden](https://doi.org/10.1075/task.20020.gu) wurden die Planung vor der Aufgabe und das Planen während des Sprechens untersucht. Vorbereitungszeit führte nicht auf allen gemessenen Dimensionen zu besseren Leistungen. Zudem standen sprachliche Komplexität und Korrektheit in einem Spannungsverhältnis. Für den Entwurf ist entscheidend, welche Anforderung die Vorbereitung erleichtern soll und welche Entscheidung erst im Gespräch entstehen kann.
 
-**Adaptive Unterstützung braucht eine Rückprüfung.** In einer [Untersuchung mit vier Lehrkräften im gesellschaftswissenschaftlichen Unterricht](https://www.sciencedirect.com/science/article/pii/S0742051X11001120) wurden diagnostische Strategien und die Anpassung von Hilfen untersucht. Als weiterer Schritt wurde die Überprüfung des Lernens herausgearbeitet. Die Verzweigungen oben sind eine französischdidaktische Umsetzung. Eine gut antizipierte Fehlantwort bleibt eine Hypothese, bis die Lernenden ihren Weg zeigen.
+**Adaptive Unterstützung braucht eine Rückprüfung.** In einer [Untersuchung mit vier Lehrkräften im gesellschaftswissenschaftlichen Unterricht](https://doi.org/10.1016/j.tate.2011.09.009) wurden diagnostische Strategien und die Anpassung von Hilfen untersucht. Als weiterer Schritt wurde die Überprüfung des Lernens herausgearbeitet. Die Verzweigungen oben sind eine französischdidaktische Umsetzung. Eine gut antizipierte Fehlantwort bleibt eine Hypothese, bis die Lernenden ihren Weg zeigen.
 
 
 ## Querverweise
@@ -332,6 +332,8 @@ Standards und Lehrpläne begründen Zielrichtungen und Anforderungen. Eine besti
 A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A6 Bilingualer Sachfachunterricht, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, D3 Film und Bildmedien, D4 Chansons, Musik und Slam, E1 Differenzierung und Inklusion, E3 Feedback und Lernbegleitung, E5 Lehrwerk und Materialauswahl, E10 Projektunterricht und Lernen durch Lehren, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, A11 Kognitive Aktivierung im Französischunterricht, E11 Klassenführung im Französischunterricht
 
 ## Bibliografie
+
+- van de Pol, Volman & Beishuizen (2012). [Promoting teacher scaffolding in small-group work: A contingency perspective](https://doi.org/10.1016/j.tate.2011.09.009). *Teaching and Teacher Education*.
 
 **Grundlagen**
 

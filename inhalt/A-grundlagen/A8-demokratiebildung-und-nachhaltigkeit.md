@@ -141,6 +141,8 @@ A1 Kompetenzorientierung, A4 Einsprachigkeit und Sprachwahl, B3 Sprechen, B4 Sch
 
 ## Bibliografie
 
+- Bundeszentrale für politische Bildung (2022). [Der Beutelsbacher Konsens](https://www.bpb.de/lernen/inklusiv-politisch-bilden/505269/der-beutelsbacher-konsens/). Dokumentation und Einordnung der drei Grundsätze.
+
 **Grundlagen**
 
 - Becker, T., Börner, O., Edelhoff, C. & Schröder, K. (2017). Neue Fremdsprachen (Englisch, Französisch, Spanisch). In KMK & BMZ (Hrsg.), *Orientierungsrahmen für den Lernbereich Globale Entwicklung im Rahmen einer Bildung für nachhaltige Entwicklung*, Teilausgabe Neue Fremdsprachen (S. 17–36). Engagement Global. [politischebildung.schule.bayern.de](https://www.politischebildung.schule.bayern.de/fileadmin/user_upload/Demokratielernen/FUEZ/BNE/Sprachen/03_OR-GF_Neue_Fremdsprachen_bf.pdf)

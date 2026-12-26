@@ -104,7 +104,7 @@ Eine Schülerin fragt im Planungsgespräch „Wie sagt man absagen?“ Die Lehrk
 
 Eine Gruppe soll einen Treffpunkt wählen. Auf [Il reste deux places.]{fr} schlägt sie einen Bus für vier Personen vor. Bevor die Lehrkraft übersetzt, prüft sie mit vier Figuren und zwei freien Sitzen, woran die Entscheidung hängt. [Montrez-moi qui peut monter. Et les autres ?]{fr} Wer zwei Figuren zurücklässt, hat die Begrenzung wahrscheinlich erfasst. Jetzt fehlt eher ein sprachliches Mittel zum Widerspruch.
 
-Steigen wieder alle ein, kann eine knappe Brücke helfen. „Es sind noch zwei Plätze frei.“ Die Figuren verschwinden. [Dans le prochain bus, il reste cinq places. Lequel on prend ?]{fr} Jetzt muss die Gruppe selbst entscheiden und erklären.
+Steigen wieder alle ein, kann eine knappe Brücke helfen. „Es sind noch zwei Plätze frei.“ Die Figuren verschwinden. Die Vierergruppe braucht weiterhin vier Plätze. [Dans le prochain bus, il reste cinq places. Lequel on prend ?]{fr} Jetzt muss die Gruppe selbst entscheiden und erklären.
 
 Für die Nachbesprechung drei Äußerungen wörtlich festhalten. Was löste den Wechsel aus? Wer lieferte die Lösung? Welchen neuen Fall haben die Lernenden anschließend auf Französisch bewältigt? Eine Übersetzung, nach der die Lehrkraft auch die Entscheidung trifft, lässt die Wirkung der Hilfe offen.
 
@@ -141,7 +141,9 @@ Für die Nachbesprechung drei Äußerungen wörtlich festhalten. Was löste den 
 
 **Wie der Zeitanteil zu lesen ist.** Der Mittelwert einer ganzen Klasse für Schülerrede ist kein Wert für die Sprechzeit einer einzelnen Person. Auch ist eine Videobeobachtung kein experimenteller Beleg dafür, dass ein bestimmter Umfang von Sprachwechseln mehr Beteiligung verursacht. Für die Beratung ist die zeitliche Folge interessant. Hat eine kurze Verständnishilfe eine längere eigenständige Äußerung ermöglicht oder übernimmt danach wieder die Lehrkraft?
 
-**Was wurde beim Sprachwechsel gemessen?** [Tian und Macaro (2012)](https://journals.sagepub.com/doi/10.1177/1362168812436909) verglichen bei chinesischen Studierenden englische und sprachwechselnde Worterklärungen während einer Höraufgabe mit beiläufigem Wortkontakt. Gezielte Wortarbeit half beim Wortlernen. Für den Sprachwechsel gab es Hinweise auf einen zusätzlichen Vorteil. Die Untersuchung prüfte weder Gesprächsinitiative noch langfristige Unterrichtsroutinen. Eine ideale Quote für Deutsch lässt sich daraus nicht ableiten.
+**Was wurde beim Sprachwechsel gemessen?** [Tian und Macaro (2012)](https://doi.org/10.1177/1362168812436909) verglichen bei chinesischen Studierenden englische und sprachwechselnde Worterklärungen während einer Höraufgabe mit beiläufigem Wortkontakt. Gezielte Wortarbeit half beim Wortlernen. Für den Sprachwechsel gab es Hinweise auf einen zusätzlichen Vorteil. Die Untersuchung prüfte weder Gesprächsinitiative noch langfristige Unterrichtsroutinen. Eine ideale Quote für Deutsch lässt sich daraus nicht ableiten.
+
+**Würde ein zweisprachiger Lesehinweis dasselbe leisten?** [Yanagisawa, Webb und Uchihara](https://doi.org/10.1017/S0272263119000688) werteten 42 Studien zum Wortlernen beim Lesen aus. Erstsprachliche Worterklärungen waren im Mittel günstiger als zielsprachliche. Eine Randglosse lässt sich jedoch individuell aufrufen. Eine Übersetzung im Plenum unterbricht für alle das Gespräch. Wer nur einem Tandem beim Verstehen eines Schlüsselwortes helfen will, kann eine diskrete Wortkarte anbieten und die übrigen Paare weiterverhandeln lassen.
 
 
 ## Querverweise
@@ -149,6 +151,8 @@ Für die Nachbesprechung drei Äußerungen wörtlich festhalten. Was löste den 
 A3 Mehrsprachigkeitsdidaktik, A6 Bilingualer Sachfachunterricht, A7 Spracherwerb und Lernersprache, B3 Sprechen, B5 Sprachmittlung, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C5 Pragmatik und Gesprächsstrategien, D9 Diversität und Repräsentation, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, E7 Anfangsunterricht, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, E11 Klassenführung im Französischunterricht
 
 ## Bibliografie
+
+- Yanagisawa, Webb & Uchihara (2020). [How do different forms of glossing contribute to L2 vocabulary learning from reading?](https://doi.org/10.1017/S0272263119000688). *Studies in Second Language Acquisition*.
 
 **Grundlagen**
 

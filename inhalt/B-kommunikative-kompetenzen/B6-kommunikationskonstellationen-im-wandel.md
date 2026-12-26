@@ -110,9 +110,9 @@ Eine Austauschgruppe plant den Einlass für ein Schulfest. Im Gruppenchat steht 
 
 Drei Perspektiven rekonstruieren. Die Absenderin weiß, dass Zoé reagiert hat. Zoé kennt Angebot und Einschränkung. Die Gruppe kennt beides noch nicht. Die private Reaktion regelt weder die Öffnung um acht noch die Weitergabe des persönlichen Grundes.
 
-Zoé fragt privat [Je peux dire au groupe que tu arrives à huit heures et demie avec la clé ?]{fr} Nach Zustimmung schreibt sie öffentlich [Pour huit heures, il nous manque encore quelqu’un. Qui a le double ?]{fr} Eine spätere Antwort muss auch klären, wer den zweiten Schlüssel holt.
+Zoé fragt privat [Je peux dire au groupe que tu arrives à huit heures et demie avec la clé ?]{fr} Nach Zustimmung schreibt sie öffentlich [La clé arrive à huit heures et demie. Pour huit heures, il nous manque encore quelqu’un. Qui a le double ?]{fr} Eine spätere Antwort muss auch klären, wer den zweiten Schlüssel holt.
 
-Als Gegenprobe die Aufnahme im Gruppenchat abspielen lassen, aber einer Rolle nur Text zugänglich machen. Jetzt fehlt der Gruppe eine auffindbare schriftliche Vereinbarung. Die Lernenden vergleichen, welche Information sie jeweils zusammenfassen, zurückhalten und rückbestätigen müssen.
+Als Gegenprobe mit einem neuen, ausdrücklich für alle bestimmten Hörbeitrag ohne privaten Grund arbeiten. Einer Rolle ist nur Text zugänglich. Jetzt fehlt der Gruppe eine auffindbare schriftliche Vereinbarung. Die Lernenden vergleichen, welche Information sie jeweils zusammenfassen, zurückhalten und rückbestätigen müssen.
 
 
 ## Best Practice Französisch
@@ -249,7 +249,7 @@ Ist eine als Lernziel ausgewiesene Handlung für die Lösung entbehrlich, verdie
 
 **Gespräch und Transaktion.** Der [Europarat zur Online-Interaktion](https://www.coe.int/en/web/common-european-framework-reference-languages/online-interaction) trennt Online-Gespräche und Diskussionen von zielorientierten Online-Transaktionen und Kooperation. Im selben Nachrichtenverlauf kann die Anforderung wechseln. Beim Abwägen zweier Angebote zählt, wie die Beteiligten aufeinander eingehen. Bei der anschließenden Buchung müssen sie den Verfahrensstand erkennen, fehlende Angaben ergänzen und prüfen, ob der nächste Schritt gelungen ist. Das ist eine Unterscheidung im Referenzrahmen, keine Aussage über Unterrichtshäufigkeiten.
 
-**Nachrichten und Handlungen zählen verschieden.** Eine [Gesprächsanalyse von WhatsApp-Verläufen mit Text und Audio](https://www.sciencedirect.com/science/article/pii/S2211695824000643) untersucht, wie Teilnehmende Anschluss und Wahl der Ausdrucksform organisieren. Eine Handlung kann über mehrere Nachrichten verteilt sein. Für die Didaktik folgt daraus eine andere Beobachtungseinheit. Vom ersten Angebot bis zur geklärten Übernahme lesen und anhören, auch wenn dabei die Beteiligten oder der Kanal wechseln. Das ist eine Auswertungsidee, keine empirisch normierte Skala.
+**Nachrichten und Handlungen zählen verschieden.** Eine [Gesprächsanalyse von WhatsApp-Verläufen mit Text und Audio](https://doi.org/10.1016/j.dcm.2024.100818) untersucht, wie Teilnehmende Anschluss und Wahl der Ausdrucksform organisieren. Eine Handlung kann über mehrere Nachrichten verteilt sein. Für die Didaktik folgt daraus eine andere Beobachtungseinheit. Vom ersten Angebot bis zur geklärten Übernahme lesen und anhören, auch wenn dabei die Beteiligten oder der Kanal wechseln. Das ist eine Auswertungsidee, keine empirisch normierte Skala.
 
 
 ## Querverweise
@@ -257,6 +257,8 @@ Ist eine als Lernziel ausgewiesene Handlung für die Lösung entbehrlich, verdie
 A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, C5 Pragmatik und Gesprächsstrategien, D1 Inter- und transkulturelle Kompetenz, D2 Literatur, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, E1 Differenzierung und Inklusion, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, G1 Digitale Medien, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H6 Fachseminardidaktik, F6 Schülerleistungen vergleichen und fördern, A11 Kognitive Aktivierung im Französischunterricht
 
 ## Bibliografie
+
+- König (2024). [Transmodal messenger interaction–Analysing the sequentiality of text and audio postings in WhatsApp chats](https://doi.org/10.1016/j.dcm.2024.100818). *Discourse, Context & Media*.
 
 **Grundlagen und Forschung zur Interaktion**
 

@@ -165,7 +165,7 @@ Ein zweiter Blick gilt einem eigenen Bericht. Die Lernenden überprüfen dort nu
 
 **Wenn das nächste Nomen ablenkt.** Der [französische Leitfaden zum Schreiben im cycle 3](https://sites.ac-nancy-metz.fr/ien57metz-nord/IMG/pdf/men-guide-ecriture-cycle-3-130201.pdf#page=50) erläutert Fehler der Kongruenz, bei denen ein benachbartes Nomen die Verbform beeinflusst. Das ist eine mögliche Erklärung für eine falsche Endung, die sich mit gezielt variierten Sätzen prüfen lässt. Der Leitfaden behandelt den Schriftspracherwerb in der Schulsprache Französisch. Über die Häufigkeit solcher Fehler bei Deutschsprachigen gibt er keine Auskunft.
 
-**Warum die benachbarte Mehrzahl stören kann.** [Fayol, Largy und Lemaire (1994)](https://journals.sagepub.com/doi/10.1080/14640749408401119) untersuchten schriftliche Satzwiedergaben unter unterschiedlicher Zusatzbelastung. Bei konkurrierenden Numerusmerkmalen traten Kongruenzfehler auf. Solche Aufgaben isolieren einen möglichen Mechanismus. Beim freien Schreiben auf Französisch kommen unbekannte Formen und unsichere Satzanalyse hinzu.
+**Warum die benachbarte Mehrzahl stören kann.** [Fayol, Largy und Lemaire (1994)](https://doi.org/10.1080/14640749408401119) untersuchten schriftliche Satzwiedergaben unter unterschiedlicher Zusatzbelastung. Bei konkurrierenden Numerusmerkmalen traten Kongruenzfehler auf. Solche Aufgaben isolieren einen möglichen Mechanismus. Beim freien Schreiben auf Französisch kommen unbekannte Formen und unsichere Satzanalyse hinzu.
 
 
 ## Querverweise
@@ -173,6 +173,8 @@ Ein zweiter Blick gilt einem eigenen Bericht. Die Lernenden überprüfen dort nu
 A3 Mehrsprachigkeitsdidaktik, A7 Spracherwerb und Lernersprache, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, D5 Frankophonie und Varietäten, D9 Diversität und Repräsentation, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E7 Anfangsunterricht, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen
 
 ## Bibliografie
+
+- Fayol, Largy & Lemaire (1994). [Cognitive Overload and Orthographic Errors: When Cognitive Overload Enhances Subject–Verb Agreement Errors. A Study in French Written Language](https://doi.org/10.1080/14640749408401119). *The Quarterly Journal of Experimental Psychology Section A*.
 
 **Grundlagen**
 

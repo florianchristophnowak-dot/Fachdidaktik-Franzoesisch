@@ -58,7 +58,7 @@ Eine fiktive Nachricht lautet [La mairie annonce la fermeture de deux rues le di
 | Trügerischer Einzelindikator | Zusätzliche Beobachtung |
 | --- | --- |
 | Hohe Sprechzeit | Reagiert jemand auf einen neuen Gedanken oder werden bekannte Sätze wiederholt? |
-| Schwieriger Text | Welche zwei Aussagen müssen zusammengeführt werden? Was würde jemand antworten, der nur einen passenden Satz abschreibt? |
+| Schwieriger Text | Welche zwei Aussagen müssen zusammengeführt werden? Was würde jemand antworten, der nur eine passende Einzelinformation wiedergibt? |
 | Viele Methodenwechsel | Wird ein Gedanke beim Wechsel weiterbearbeitet? |
 | Richtige Antwort | Passt sie auch unter einer leicht veränderten Bedingung? |
 | Falsche Antwort | Welche plausible Regel wurde zu weit übertragen? |
@@ -101,7 +101,7 @@ Guttke (2023) fand in 29 deutschsprachigen Forschungsarbeiten unterschiedliche B
 
 Guttke und Kollegen (2026) berichten für eine Schülerbefragung im Englischunterricht der vierten Klasse sechs unterscheidbare Dimensionen kommunikativ-kognitiver Aktivierung. Diese Untersuchung präzisiert die Erfassung aus Sicht der Lernenden. Sie liefert keine Grenzwerte für eine Französischlehrprobe in Klasse 9. Für das Seminar lohnt es, eine Schülerauskunft zu einem konkreten Denkproblem mit dem Verlauf derselben Szene zu vergleichen.
 
-**Was Selbsterklärungen leisten können.** Die [Metaanalyse von Bisra und Kollegium (2018)](https://eric.ed.gov/?id=EJ1186664) berichtet über verschiedene Fächer und Lernaufgaben hinweg einen mittleren Vorteil angeregter Selbsterklärungen (Hedges' g = 0,55). Die zusätzliche fremdsprachliche Formulierung ist eine eigene Anforderung. Der Mittelwert gibt weder eine optimale Zahl von Warum-Fragen noch die Wirkung einer bestimmten französischen Formulierung an.
+**Was Selbsterklärungen leisten können.** Die [Metaanalyse von Bisra et al. (2018)](https://doi.org/10.1007/s10648-018-9434-x) berichtet über verschiedene Fächer und Lernaufgaben hinweg einen mittleren Vorteil angeregter Selbsterklärungen (Hedges' g = 0,55). Die zusätzliche fremdsprachliche Formulierung ist eine eigene Anforderung. Der Mittelwert gibt weder eine optimale Zahl von Warum-Fragen noch die Wirkung einer bestimmten französischen Formulierung an.
 
 
 ## Querverweise
@@ -110,6 +110,8 @@ A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A9 Sprachler
 
 
 ## Bibliografie
+
+- Bisra et al. (2018). [Inducing Self-Explanation: a Meta-Analysis](https://doi.org/10.1007/s10648-018-9434-x). *Educational Psychology Review*.
 
 - Guttke, J. (2023). [Kognitive Aktivierung im Fremdsprachenunterricht. Ein systematisches Review von Forschungsarbeiten aus dem deutschsprachigen Raum](https://dgff.de/publikationen/zff/ausgabe/band-34-heft-2-2023/aufsaetze/kognitive-aktivierung-im-fremdsprachenunterricht-ein-systematisches-review-von-forschungsarbeiten-aus-dem-deutschsprachigen-raum). *Zeitschrift für Fremdsprachenforschung, 34*(2), 145–176.
 - Guttke, J., Rubach, C., Rahden, J., Porsch, R. & Wilden, E. (2026). [Communicative-cognitive activation in primary EFL education. Psychometric evidence on a novel subject-specific student scale](https://doi.org/10.1016/j.system.2026.104130). *System, 142*, 104130.

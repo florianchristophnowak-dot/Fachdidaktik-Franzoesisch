@@ -209,7 +209,7 @@ Im Gespräch mit der Lerngruppe herausfinden, welche Unterstützung nur die Bedi
 
 **Hilfe und Lernziel.** Ein [Forschungsüberblick zu spezifischen Lernschwierigkeiten im Fremdsprachenlernen](https://www.cambridge.org/core/journals/language-teaching/article/specific-learning-differences-in-learning-teaching-and-assessing-additional-languages/0C9E668335349E90C19D16F6B0F27D69) berichtet von einer Untersuchung mit slowenischen Kindern im Englischunterricht. Bei gleichzeitiger Darbietung von Schrift und Ton erreichten Kinder mit Dyslexie beim Textverstehen das Niveau der Vergleichsgruppe. Der Zugewinn mit Vorlesehilfe war bei schwierigeren Texten ausgeprägter. Damit ist der Nutzen für den Zugang zu Inhalten plausibel. Das eigenständige Dekodieren französischer Schrift muss gesondert beobachtet werden.
 
-**Wo die zusammengefasste Wirkung endet.** Eine [Metaanalyse zu Universal Design for Learning](https://www.sciencedirect.com/science/article/abs/pii/S0742051X22003316) berichtet für fachliche Lernergebnisse einen mittleren standardisierten Unterschied von g = 0,43 gegenüber den jeweiligen Vergleichsbedingungen. Die untersuchten Unterrichtsarrangements bündeln mehrere Veränderungen. Der Wert sagt weder etwas über die Wirkung eines einzelnen Transkripts noch über die Vergleichbarkeit zweier Leistungsnachweise.
+**Wo die zusammengefasste Wirkung endet.** Eine [Metaanalyse zu Universal Design for Learning](https://doi.org/10.1016/j.tate.2022.103956) berichtet für fachliche Lernergebnisse einen mittleren standardisierten Unterschied von g = 0,43 gegenüber den jeweiligen Vergleichsbedingungen. Die untersuchten Unterrichtsarrangements bündeln mehrere Veränderungen. Der Wert sagt weder etwas über die Wirkung eines einzelnen Transkripts noch über die Vergleichbarkeit zweier Leistungsnachweise.
 
 
 ## Querverweise
@@ -217,6 +217,8 @@ Im Gespräch mit der Lerngruppe herausfinden, welche Unterstützung nur die Bedi
 A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C3 Aussprache und Intonation, C4 Orthografie, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H3 Beratung und Nachbesprechung, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern, E11 Klassenführung im Französischunterricht
 
 ## Bibliografie
+
+- King-Sears et al. (2023). [Achievement of learners receiving UDL instruction: A meta-analysis](https://doi.org/10.1016/j.tate.2022.103956). *Teaching and Teacher Education*.
 
 **Grundlagen**
 

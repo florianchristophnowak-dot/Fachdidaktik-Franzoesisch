@@ -173,7 +173,7 @@ Für die Wiederholung soll jede Person zuerst die Wirkung des fremden Vorschlags
 
 **Aufgabenkontrolle und wechselseitige Bezugnahme.** [Storch (2002)](https://doi.org/10.1111/1467-9922.00179) untersuchte zehn erwachsene Englischlerntandems über ein Semester hinweg. Zwei Dimensionen halfen, die Interaktionsmuster zu beschreiben. Wie gleichberechtigt steuern die Beteiligten die Aufgabe? Wie intensiv gehen sie aufeinander ein? Ein Tandem kann die Arbeit hälftig teilen und trotzdem kaum voneinander lernen. Die kleine Untersuchung liefert Beobachtungskategorien für die Schule, keine festen Persönlichkeitstypen.
 
-**Mitbestimmung und wechselseitige Bezugnahme.** [Storchs Fallvergleich zur Arbeit in Zweiergruppen](https://www.sciencedirect.com/science/article/abs/pii/S0883035503000077) unterscheidet gemeinsame Problembearbeitung von Konstellationen, in denen beide Beteiligten stark steuern und kaum aufeinander eingehen. Die Untersuchung illustriert Gesprächsmuster in einer konkreten Lernumgebung. Sie rechtfertigt keine dauerhafte Einteilung von Jugendlichen in vermeintlich feste Kooperationstypen.
+**Mitbestimmung und wechselseitige Bezugnahme.** [Storchs Fallvergleich zur Arbeit in Zweiergruppen](https://doi.org/10.1016/S0883-0355%2803%2900007-7) unterscheidet gemeinsame Problembearbeitung von Konstellationen, in denen beide Beteiligten stark steuern und kaum aufeinander eingehen. Die Untersuchung illustriert Gesprächsmuster in einer konkreten Lernumgebung. Sie rechtfertigt keine dauerhafte Einteilung von Jugendlichen in vermeintlich feste Kooperationstypen.
 
 
 ## Querverweise
@@ -181,6 +181,8 @@ Für die Wiederholung soll jede Person zuerst die Wirkung des fremden Vorschlags
 A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A8 Demokratiebildung und Nachhaltigkeit, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, C5 Pragmatik und Gesprächsstrategien, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E10 Projektunterricht und Lernen durch Lehren, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, E11 Klassenführung im Französischunterricht
 
 ## Bibliografie
+
+- Storch (2002). [Relationships formed in dyadic interaction and opportunity for learning](https://doi.org/10.1016/S0883-0355%2803%2900007-7). *International Journal of Educational Research*.
 
 **Grundlagen**
 

@@ -69,7 +69,7 @@ Im Protokoll stehen drei getrennte Leistungen. Die Person entdeckt eine Ähnlich
 
 **Wenn die erste Übersetzung gut in den Satz passt**
 
-Ab dem dritten Lernjahr zunächst nur [Actuellement, elle travaille à Lille.]{fr} zeigen. Zwei Lesarten stehen zur Wahl. „Derzeit arbeitet sie in Lille“ und „Eigentlich arbeitet sie in Lille“ klingen beide plausibel. Alle notieren Vermutung, Hinweis und Sicherheit. Wer Englisch kennt, kann *actually* als mögliche Spur angeben.
+Ab dem dritten Lernjahr zunächst nur [Actuellement, elle travaille à Lille.]{fr} zeigen. Zwei Lesarten stehen zur Wahl. „Derzeit arbeitet sie in Lille“ und „Tatsächlich arbeitet sie in Lille“ klingen beide plausibel. Alle notieren Vermutung, Hinweis und Sicherheit. Wer Englisch kennt, kann *actually* als mögliche Spur angeben.
 
 Nun den Zusammenhang öffnen. [Avant, elle travaillait à Lens. Actuellement, elle travaille à Lille. En septembre, elle partira à Nice.]{fr} Die Zeitachse spricht für „derzeit“. Anschließend prüfen die Lernenden im Wörterbuch die Funktion von [en fait]{fr} in einer Richtigstellung. Sie bauen dafür einen anderen Kontext. [Tu crois qu’elle travaille à Lille ? En fait, elle y habite seulement.]{fr}
 
@@ -160,7 +160,7 @@ Beim Transfer auf [la librairie]{fr} auch eine korrekte Vermutung gegen eine Alt
 
 **Zwei verschiedene Fragen zur Wirksamkeit.** Zhang und Brown (2026) werteten 24 Studien mit 30 Stichproben und insgesamt 2.138 Lernenden aus. Der gewichtete Unterschied zwischen mehrsprachig und einsprachig unterrichteten Gruppen betrug d = 0,49. Der deutlich größere Wert von d = 1,63 bezeichnet Veränderungen innerhalb von Gruppen. Darin können auch Übung, Zeit und allgemeiner Unterricht stecken. Die Befunde fielen unter anderem im Anfangsbereich günstig aus. Wie viel Deutsch in einer bestimmten Französischstunde hilfreich ist, lässt sich aus dieser Gegenüberstellung nicht ableiten. Für die konkrete Aufgabengestaltung bietet das Franzimo-Manual von Göbel und Schmelter (2025) schulnahe Beispiele.
 
-**Die Richtung des Vergleichs zählt.** In einem [Experiment mit deutschsprachigen Lernenden von Englisch und Französisch](https://publikationen.sulb.uni-saarland.de/handle/20.500.11880/23683) wurden bedeutungsähnliche Kognaten leichter erkannt als falsche Freunde. Untersucht wurde das Erkennen in einer bestimmten Sprachenkombination. Ob eine Person beim spontanen Lesen innehält und eine vorschnelle Deutung korrigiert, muss an einem Text beobachtet werden.
+**Die Richtung des Vergleichs zählt.** In einem [Experiment mit deutschsprachigen Lernenden von Englisch und Französisch](https://doi.org/10.22028/D291-23627) wurden bedeutungsähnliche Kognaten leichter erkannt als falsche Freunde. Untersucht wurde das Erkennen in einer bestimmten Sprachenkombination. Ob eine Person beim spontanen Lesen innehält und eine vorschnelle Deutung korrigiert, muss an einem Text beobachtet werden.
 
 
 ## Querverweise
@@ -168,6 +168,8 @@ Beim Transfer auf [la librairie]{fr} auch eine korrekte Vermutung gegen eine Alt
 A1 Kompetenzorientierung, A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, A6 Bilingualer Sachfachunterricht, A7 Spracherwerb und Lernersprache, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, D1 Inter- und transkulturelle Kompetenz, D5 Frankophonie und Varietäten, D9 Diversität und Repräsentation, E2 Fehlerkultur und Korrektur, H5 Sprachenwahl und Fachprofil, A10 Sprachbewusstheit
 
 ## Bibliografie
+
+- Brunner, M.-L. B. (2013). [German pupils’ awareness of English-French cognates and false friends. An investigation of L2 to L3 transfer](https://doi.org/10.22028/D291-23627). *SWPL, 4*, 9–19.
 
 **Grundlagen**
 

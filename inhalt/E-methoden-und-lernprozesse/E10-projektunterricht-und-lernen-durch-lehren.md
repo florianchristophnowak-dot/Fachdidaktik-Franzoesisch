@@ -156,7 +156,9 @@ Abschließend bearbeiten Lehrende und Lernende einzeln ein neues Beispiel mit ei
 
 **Erklären aus dem Gedächtnis.** [Koh et al. (2018)](https://doi.org/10.1002/acp.3410) verglichen Erklären mit und ohne Notizen, einen eigenen Abruf ohne Lehrauftrag und eine Kontrollbedingung. Nach einer Woche schnitten die Gruppen mit freiem Erklären und mit eigenständigem Abruf besser ab als die beiden anderen Gruppen. Ein Teil des Lerngewinns kann damit auf den Abruf zurückgehen. Die Untersuchung isoliert einen Mechanismus und evaluiert kein vollständiges französisches Unterrichtsprojekt.
 
-**Wer lernt beim Lehren?** [Kobayashis Metaanalyse mit 28 Studien](https://onlinelibrary.wiley.com/doi/10.1111/jpr.12221) verglich Vorbereitung in Lehrerwartung und anschließendes Lehren jeweils mit gewöhnlichem Lernen. Beide Vergleiche fielen zugunsten der Lehrenden aus. Die Zielgröße war ihr eigenes Fachwissen. Daraus folgt noch kein Erfolg bei den von ihnen unterrichteten Mitschülerinnen und Mitschülern. Dafür braucht auch diese Gruppe eine eigene Lernprobe.
+**Wessen Leistung ist gemeint?** Die beiden Effekte in [Kobayashis Metaanalyse](https://doi.org/10.1111/jpr.12221) beziehen sich jeweils auf den Vergleich mit gewöhnlichem Lernen. Die Differenz zwischen 0,56 und 0,35 ist kein separat geschätzter Effekt der Unterrichtsphase. Zielgröße war das Fachwissen der Lehrenden. Ob auch die unterrichteten Mitschülerinnen und Mitschüler profitiert haben, muss an deren eigener Lernprobe geprüft werden.
+
+**Erklären oder ablesen?** Bei [Koh, Lee und Lim (2018)](https://eric.ed.gov/?id=EJ1265499) schnitten eine Woche später sowohl die Gruppe mit freiem Erklären als auch diejenige mit reinem Gedächtnisabruf besser ab als die Gruppe mit vorliegendem Lehrskript. Das macht Abruf zu einer möglichen Erklärung eines Teils der Lernwirkung. Für die Station den vorbereiteten Text bei der zweiten Erklärung umdrehen und die neue Schülerfrage anhand der Zeitlinie beantworten lassen. Sprachliche Stützen dürfen bleiben.
 
 
 ## Querverweise

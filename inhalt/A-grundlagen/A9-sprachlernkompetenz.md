@@ -42,7 +42,7 @@ Für den Einstieg genügt es, auf die Problemstelle zu zeigen und eine Hilfekart
 
 Im zweiten Lernjahr hören alle eine Nachricht. [Pour samedi, on avait prévu le cinéma. Finalement, on se retrouve au parc. S’il pleut, on ira chez moi.]{fr} Vor dem Austausch notiert jede Person Zielort bei Sonne, Sicherheit und ein gehörtes Signal. Anschließend vergleichen zwei Lernende nur ihre Belege, ohne sich auf eine Lösung einigen zu müssen.
 
-Die nächste Hörabsicht hängt von der ersten Spur ab. Wer drei Orte nennt, markiert alten Plan, geltenden Plan und Bedingung auf einer Zeit- und Entscheidungslinie. Wer nur [cinéma]{fr} erkannt hat, sucht zunächst, wo die Stimme den nächsten Sinnabschnitt beginnt. Wer bereits sicher ist, sucht gezielt nach einer Stelle, die der eigenen Deutung widersprechen könnte.
+Die nächste Hörabsicht hängt von der ersten Spur ab. Wer drei Orte nennt, markiert alten Plan, geltenden Plan und Bedingung mit den drei Beschriftungen „zuerst“, „jetzt“ und „falls“. Wer nur [cinéma]{fr} erkannt hat, sucht zunächst, wo die Stimme den nächsten Sinnabschnitt beginnt. Wer bereits sicher ist, sucht gezielt nach einer Stelle, die der eigenen Deutung widersprechen könnte.
 
 Im nächsten Hörtext wird die Planänderung anders markiert. [On laisse tomber la piscine.]{fr} Die Lehrkraft beobachtet, wer von sich aus revidiert. Eine unveränderte richtige Lösung kann mit besserer Begründung ebenfalls einen Fortschritt zeigen.
 
@@ -101,7 +101,7 @@ Plonsky (2011) bündelt 61 Primärstudien zur Strategievermittlung. Der mittlere
 
 Graham und Macaro (2008) untersuchten in England mit 68 Französischlernenden ein Training von Hörstrategien. Die Ergebnisse im Vergleich mit einer Kontrollgruppe weisen auf Fortschritte beim Hörverstehen und beim Vertrauen in das eigene Hören hin. Für das Seminar beide Aspekte getrennt erfragen. Eine sicherere Selbsteinschätzung und eine richtig zugeordnete Zeit sind verschiedene Befunde. Die Beispiele oben sind eigene Übertragungen.
 
-**Was leistete die Anleitung?** Bei [Vandergrift und Tafaghodtari (2010)](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1467-9922.2009.00559.x#page=1) hörten 106 Französischlernende in sechs Kursgruppen dieselben Texte gleich oft. Nach Berücksichtigung der Ausgangsunterschiede schnitt die prozessorientiert angeleitete Gruppe am Ende besser ab. Verglichen wurde ein ganzes Verfahren über ein Semester. Der Beitrag einer einzelnen Vorhersagefrage oder eines Protokollbogens bleibt offen.
+**Was leistete die Anleitung?** Bei [Vandergrift und Tafaghodtari (2010)](https://doi.org/10.1111/j.1467-9922.2009.00559.x) hörten 106 Französischlernende in sechs Kursgruppen dieselben Texte gleich oft. Nach Berücksichtigung der Ausgangsunterschiede schnitt die prozessorientiert angeleitete Gruppe am Ende besser ab. Verglichen wurde ein ganzes Verfahren über ein Semester. Der Beitrag einer einzelnen Vorhersagefrage oder eines Protokollbogens bleibt offen.
 
 
 ## Querverweise
@@ -110,6 +110,8 @@ A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A5 Motivation und Lerner
 
 
 ## Bibliografie
+
+- Vandergrift & Tafaghodtari (2010). [Teaching L2 Learners How to Listen Does Make a Difference: An Empirical Study](https://doi.org/10.1111/j.1467-9922.2009.00559.x). *Language Learning*.
 
 - Plonsky, L. (2011). [The effectiveness of second language strategy instruction. A meta-analysis](https://eric.ed.gov/?id=EJ945916). *Language Learning, 61*(4), 993–1038.
 - Graham, S. & Macaro, E. (2008). [Strategy instruction in listening for lower-intermediate learners of French](https://doi.org/10.1111/j.1467-9922.2008.00478.x). *Language Learning, 58*(4), 747–783.

@@ -138,7 +138,7 @@ In der Folgestunde einige Ausdrücke einzeln ohne Punkte abrufen lassen. Beteili
 
 **Freiwilliges Weiterüben.** In einer [längsschnittlichen quasi-experimentellen Untersuchung von Do et al. (2024)](https://doi.org/10.1016/j.lindif.2024.102572) erhöhte die Rangliste die Teilnahme an freiwilligen Übungen nicht. Die Prüfungsleistungen fielen ungünstiger aus. Der Befund betrifft eine konkrete Gestaltung im untersuchten Kurs. Er gibt Anlass, die Wirkung von Platzierungen getrennt von der Wirkung der Übungsaufgabe selbst zu untersuchen.
 
-**Rang und Leistung.** [Pickal und Kollegen](https://www.sciencedirect.com/science/article/pii/S1041608025002122) variierten experimentell die Rangrückmeldung. Sie beeinflusste Selbsteinschätzung und Motivation, während die Effekte auf die kognitive Leistung gering waren. Die Studie isoliert eine Rückmeldung in einer Versuchssituation. Wie ein über Wochen geführtes Klassenspiel einzelne Lernende beeinflusst, muss gesondert beobachtet werden.
+**Rang und Leistung.** [Pickal und Kollegen](https://doi.org/10.1016/j.lindif.2025.102836) variierten experimentell die Rangrückmeldung. Sie beeinflusste Selbsteinschätzung und Motivation, während die Effekte auf die kognitive Leistung gering waren. Die Studie isoliert eine Rückmeldung in einer Versuchssituation. Wie ein über Wochen geführtes Klassenspiel einzelne Lernende beeinflusst, muss gesondert beobachtet werden.
 
 
 ## Querverweise
@@ -146,6 +146,8 @@ In der Folgestunde einige Ausdrücke einzeln ohne Punkte abrufen lassen. Beteili
 A5 Motivation und Lernerautonomie, B5 Sprachmittlung, C1 Wortschatzarbeit, D5 Frankophonie und Varietäten, E4 Kooperatives Lernen und Unterrichtsgespräch, E7 Anfangsunterricht, E8 Üben und Wiederholen, E9 Szenisches Lernen und Theater, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, G1 Digitale Medien
 
 ## Bibliografie
+
+- Pickal et al. (2026). [The winner takes it all – Effects of leaderboard-based feedback on cognitive performance and motivation](https://doi.org/10.1016/j.lindif.2025.102836). *Learning and Individual Differences*.
 
 **Grundlagen**
 

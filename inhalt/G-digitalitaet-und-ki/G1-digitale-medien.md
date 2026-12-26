@@ -109,7 +109,7 @@ Ein Tandem spricht zwei selbst verfasste Nachrichten mit [au-dessus]{fr} und [au
 
 Bei einer simulierten Videokonferenz planen zwei Schulen ein Sportturnier. Eine Person erklärt den Zeitplan, eine zweite beobachtet den Textchat. Während des Vortrags erscheint [La salle B est fermée jusqu’à midi.]{fr} Anschließend folgt [Qui apporte les ballons ?]{fr} Die Gruppe hat eine Minute für die Entscheidung, was sofort in den Vortrag gehört und was bis zur Fragerunde warten kann.
 
-Die Chatmoderation meldet [Je t’interromps, ça change le programme du matin.]{fr} Die Vortragende ändert den Raum und bestätigt die Änderung schriftlich. Dann wechseln die Rollen. Dieselben Nachrichten können auf Papier eingereicht werden.
+Die Chatmoderation meldet [Je t’interromps, ça change le programme du matin.]{fr} Die vortragende Person ändert den Raum und bestätigt die Änderung schriftlich. Dann wechseln die Rollen. Dieselben Nachrichten können auf Papier eingereicht werden.
 
 Zum Vergleich den Vortrag einmal ohne Nebenkanal hören lassen. Wird der Zeitplan jetzt richtig rekonstruiert, ist der Umgang mit parallelen Informationen eine plausible zusätzliche Hürde. Für eine reine Hörübung Nebenkanäle schließen. Für die Moderation gemeinsam Regeln entwickeln, wann unterbrochen wird und wer die Änderung für später Hinzukommende dokumentiert.
 
@@ -218,7 +218,7 @@ Zum Vergleich den Vortrag einmal ohne Nebenkanal hören lassen. Wird der Zeitpla
 
 **Spracherkennung als Rückmeldung.** Eine [Vergleichsstudie zu automatischer und menschlicher Spracherkennung](https://dspace.uni.lodz.pl/handle/11089/49006?locale-attribute=en) ließ zwölf englischsprachige Personen die englischen Äußerungen von vier französischsprachigen Personen transkribieren und den Verstehensaufwand einschätzen. Das Nebeneinander der Verfahren zeigt eine wichtige Unterscheidung. Ein System liefert eine Wortfolge. Eine Person kann zusätzlich angeben, welche Stelle Mühe bereitet hat. Die kleine Untersuchung in der umgekehrten Sprachrichtung validiert kein Werkzeug für die Benotung französischer Aussprache.
 
-**Eine Meldung beansprucht Aufmerksamkeit.** In einem [Experiment von Stothart, Mitchum und Yehnert](https://pubmed.ncbi.nlm.nih.gov/26121498/) beeinträchtigten bereits Benachrichtigungen die Leistung bei einer Aufmerksamkeitsaufgabe, auch ohne Bedienung des Telefons. Die Untersuchung prüfte keine fremdsprachige Videokonferenz. Die Verteilung der Moderationsrollen ist ein Vorschlag, um im Unterricht den zusätzlichen Aufwand zu untersuchen.
+**Eine Meldung beansprucht Aufmerksamkeit.** In einem [Experiment von Stothart, Mitchum und Yehnert](https://doi.org/10.1037/xhp0000100) beeinträchtigten bereits Benachrichtigungen die Leistung bei einer Aufmerksamkeitsaufgabe, auch ohne Bedienung des Telefons. Die Untersuchung prüfte keine fremdsprachige Videokonferenz. Die Verteilung der Moderationsrollen ist ein Vorschlag, um im Unterricht den zusätzlichen Aufwand zu untersuchen.
 
 
 ## Querverweise
@@ -226,6 +226,8 @@ Zum Vergleich den Vortrag einmal ohne Nebenkanal hören lassen. Wird der Zeitpla
 A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E5 Lehrwerk und Materialauswahl, E10 Projektunterricht und Lernen durch Lehren, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, G3 Erklärvideos und Flipped Classroom, G4 Nachrichten und Desinformation, H1 Unterrichtsplanung
 
 ## Bibliografie
+
+- Stothart, Mitchum & Yehnert (2015). [The attentional cost of receiving a cell phone notification](https://doi.org/10.1037/xhp0000100). *Journal of Experimental Psychology: Human Perception and Performance*.
 
 **Grundlagen**
 

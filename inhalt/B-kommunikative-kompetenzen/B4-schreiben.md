@@ -237,7 +237,7 @@ Zur öffentlichen Mitteilung und zur Chatantwort siehe die Fälle 6 und 7 mit Au
 
 **Was geschieht nach einer Korrektur?** [Mao, Lee und Li (2024)](https://doi.org/10.1017/S0261444823000393) synthetisieren 50 Studien aus der regulären Unterrichtspraxis. Sie unterscheiden Korrekturpraktiken der Lehrkräfte, Reaktionen der Lernenden, Überzeugungen und emotionale Erfahrungen. Die Befunde erklären, warum derselbe Randkommentar sehr verschieden verarbeitet werden kann. Aus den beobachteten Praktiken lässt sich keine allgemeine Rangfolge der Korrekturverfahren ableiten.
 
-**Warum der Nachbarbeitrag täuscht.** [Herring (1999)](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1083-6101.1999.tb00106.x) beschreibt, wie in schriftlicher Onlinekommunikation zusammengehörige Beiträge durch andere Beiträge getrennt werden und mehrere Stränge nebeneinander bestehen. Heutige Antwortmarkierungen verändern die sichtbaren Bezüge. Deshalb denselben Verlauf einmal mit und einmal ohne Zitatfunktion prüfen. Bleibt die Zuständigkeit auch mit Zitat unklar, liegt das Problem tiefer als in der Reihenfolge.
+**Warum der Nachbarbeitrag täuscht.** [Herring (1999)](https://doi.org/10.1111/j.1083-6101.1999.tb00106.x) beschreibt, wie in schriftlicher Onlinekommunikation zusammengehörige Beiträge durch andere Beiträge getrennt werden und mehrere Stränge nebeneinander bestehen. Heutige Antwortmarkierungen verändern die sichtbaren Bezüge. Deshalb denselben Verlauf einmal mit und einmal ohne Zitatfunktion prüfen. Bleibt die Zuständigkeit auch mit Zitat unklar, liegt das Problem tiefer als in der Reihenfolge.
 
 
 ## Querverweise
@@ -245,6 +245,8 @@ Zur öffentlichen Mitteilung und zur Chatantwort siehe die Fälle 6 und 7 mit Au
 A3 Mehrsprachigkeitsdidaktik, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, C4 Orthografie, D2 Literatur, D6 Austausch und Begegnung, D7 Bande dessinée, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, F6 Schülerleistungen vergleichen und fördern
 
 ## Bibliografie
+
+- Herring (1999). [Interactional Coherence in CMC](https://doi.org/10.1111/j.1083-6101.1999.tb00106.x). *Journal of Computer-Mediated Communication*.
 
 **Grundlagen**
 

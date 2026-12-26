@@ -173,6 +173,8 @@ A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A7 Sprac
 
 ## Bibliografie
 
+- Lee, Y.-W. (2005). [Dependability of Scores for a New ESL Speaking Test. Evaluating Prototype Tasks](https://www.ets.org/research/policy_research_reports/publications/report/2005/imdp.html). ETS Research Memorandum RM-04-07.
+
 **Grundlagen**
 
 - Weinert, F. E. (2001). Vergleichende Leistungsmessung in Schulen – eine umstrittene Selbstverständlichkeit. In F. E. Weinert (Hrsg.), *Leistungsmessungen in Schulen* (S. 17–31). Beltz.

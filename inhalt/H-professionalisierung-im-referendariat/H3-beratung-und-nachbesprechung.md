@@ -203,7 +203,7 @@ Die Lehrkraft begründet Szene A aus H2 mit Zeitdruck und dem sprachlichen Stund
 
 **Falls die Unterscheidung der Zeiten zählt.** Die Lehrkraft bietet drei fertig berechnete Zeiten an. [Quelle heure faut-il envoyer à Inès ? Montre le passage qui t’aide.]{fr} Eine zweite Person antwortet absichtlich mit der Abfahrtszeit. Die Lehrkraft übt eine Nachfrage, ohne den Treffpunkt selbst zu nennen.
 
-**Falls das Adressieren zählt.** Beide korrekten Zeiten werden gegeben. Inès schreibt [Je suis devant le collège à 7 h 50. Ça va ?]{fr} Die Lehrkraft lässt eine hilfreiche Nachricht formulieren. Jetzt wäre ein Rechenfehler für das Beratungsziel nachrangig.
+**Falls das Adressieren zählt.** Beide korrekten Zeiten werden gegeben. Inès schreibt [Je ne peux pas être devant le collège avant 7 h 50. Ça va ?]{fr} Die Lehrkraft lässt eine hilfreiche Nachricht formulieren. Jetzt wäre ein Rechenfehler für das Beratungsziel nachrangig.
 
 Für den nächsten Besuch ein Paar auswählen und den ersten Beitrag vor der Hilfe sowie den ersten selbstständigen Beitrag danach protokollieren. In der Folgeberatung zuerst klären, ob sich die ursprüngliche Vermutung bestätigt hat.
 
@@ -245,7 +245,6 @@ Für den nächsten Besuch ein Paar auswählen und den ersten Beitrag vor der Hil
 ## Forschungslage
 
 - Reflexion gilt als Kern professioneller Entwicklung. Strukturierte Zyklen wie ALACT helfen, von der erlebten Situation zu Alternativen zu kommen (Schön 1983; Perrenoud 2001; Korthagen 2001; Korthagen & Vasalos 2005). Professionelles Lernen umfasst dabei auch Emotionen und Motivation (Korthagen 2017).
-- **Coaching wirkt, vor allem als Programm:** Eine Meta-Analyse von 60 Studien mit kausalem Design findet deutliche Effekte von Unterrichtscoaching auf das Unterrichten (0,49 Standardabweichungen) und kleinere auf die Leistungen der Schülerinnen und Schüler (0,18). Große Programme erreichen nur einen Bruchteil der Effekte kleiner (Kraft, Blazar & Hogan 2018). Die Werte gelten für Coachingprogramme, nicht für eine einzelne Nachbesprechung.
 - **Modellieren hilft:** Für angehende Lehrkräfte fand eine Meta-Analyse (quasi-)experimenteller Studien einen kleinen, signifikanten Effekt von Coaching, Mentoring und Supervision auf Unterrichtsplanung und Klarheit der Instruktion (d = 0,41). Deutlich größer war er, wenn Ausbildende ihre Denkprozesse beim Planen und Unterrichten explizit machten und vormachten (d = 0,90; Mok & Staub 2021).
 - In einer quasi-experimentellen Studie übernahmen Praxislehrpersonen nach einer Schulung im fachspezifischen Unterrichtscoaching zentrale Elemente des Modells. Ihre Unterrichtsbesprechungen zeigten bessere Lernindikatoren, und der Unterricht ihrer Studierenden wurde besser bewertet als in der Kontrollgruppe (Kreis & Staub 2011).
 - Ein mäßig direktiver Gesprächsstil, der Studierenden Raum für eigene Themen lässt, unterstützt das Lernen besser als ein stark direktiver. Besonders lernwirksam sind dialogische Sequenzen, in denen Lösungen gemeinsam entwickelt werden (Futter 2017).
@@ -261,7 +260,9 @@ Für den nächsten Besuch ein Paar auswählen und den ersten Beitrag vor der Hil
 
 **Gesprächshandlungen in der Nachbesprechung.** [Vanassche (2023)](https://doi.org/10.1016/j.tate.2023.104301) unterscheidet nach der Analyse von zehn Nachbesprechungen fünf Gesprächsmuster. Die Beteiligten geben Anweisungen, normalisieren Erfahrungen, analysieren, rechtfertigen oder bewerten. Die Muster beschreiben, was die Beteiligten im Austausch tun. Sie bilden keine Rangfolge guter Beratung. Für die Fachleitung stellt sich die Frage, welche eigene Äußerung der Lehrkraft in Ausbildung eine genauere Analyse ermöglicht.
 
-**Wie weit die Coachingforschung trägt.** [Kraft, Blazar und Hogan](https://scholar.harvard.edu/files/mkraft/files/kraft_blazar_hogan_2017_teacher_coaching_meta_analysis_wp.pdf#page=1) synthetisierten 60 Studien mit kausalen Forschungsdesigns. Die mittleren Effekte auf Unterrichtspraxis waren größer als jene auf Schülerleistungen. Ein erheblicher Teil der Evidenz stammt aus frühen Bildungsstufen und der Leseförderung. Daraus lässt sich keine Wirkung eines einzelnen Nachgesprächs ableiten. Die Folgebeobachtung macht die lokale Vermutung zumindest überprüfbar.
+**Wie weit die Coachingforschung trägt.** [Kraft, Blazar und Hogan](https://doi.org/10.3102/0034654318759268) synthetisierten 60 Studien mit kausalen Forschungsdesigns. Die mittleren Effekte waren für die Unterrichtspraxis mit 0,49 Standardabweichungen größer als für Schülerleistungen mit 0,18. Größere Programme erzielten im Mittel geringere Effekte als die untersuchten kleineren Programme. Ein erheblicher Teil der Evidenz stammt aus frühen Bildungsstufen und der Leseförderung. Daraus lässt sich keine Wirkung eines einzelnen Nachgesprächs ableiten. Die Folgebeobachtung macht die lokale Vermutung zumindest überprüfbar.
+
+**Woran merkt man, wem die Reflexion gehört?** Eine [Fallstudie zu Mentoratsgesprächen im ersten Praktikum](https://research.usc.edu.au/esploro/outputs/conferencePaper/Analysing-mentoring-practices-to-understand-how/99451355502621) fand mehr sichtbar reflektierendes Denken, wenn die Mentorin das Gespräch weniger dominierte und fachlich gezielt nachfragte. Das ist eine Beobachtung an einem einzelnen Tandem. Für die eigene Beratung kann die Fachleitung die letzte Minute rekonstruieren. Wer formulierte den vermuteten Zusammenhang, wer die Alternative und wer die Bedingung, unter der sie verworfen werden sollte?
 
 
 ## Querverweise

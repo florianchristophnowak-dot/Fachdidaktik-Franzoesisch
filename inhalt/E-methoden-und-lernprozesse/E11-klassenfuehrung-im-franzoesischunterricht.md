@@ -112,7 +112,7 @@ Korpershoek, de Boer und Mouw (2026) bündeln 76 kontrollierte Interventionsstud
 
 Smith und King (2017) untersuchten Wartezeit im Zweitsprachenunterricht einer britischen Hochschule. Für die Gesprächsstruktur erwies sich auch die Organisation der Redebeiträge als relevant. Für eine Hospitation lässt sich daraus eine Frage ableiten. Wer darf nach einer Pause selbst das Wort ergreifen und wie lange kann diese Person ihren Gedanken entwickeln? Die Altersgruppe und die institutionelle Situation unterscheiden sich deutlich vom Schulunterricht.
 
-**Aktive Aufsicht vorsichtig einordnen.** Der [Forschungsüberblick von Gage und Kollegen](https://journals.sagepub.com/doi/10.1177/0198742919851021) identifizierte zwölf Untersuchungen. Nur vier erfüllten die dort herangezogenen Designstandards, ihre Befunde waren uneinheitlich. Untersucht wurde vor allem Verhalten. Wie viel und wie gehaltvoll die Lernenden anschließend Französisch sprechen, muss im Fachunterricht eigens erhoben werden.
+**Aktive Aufsicht vorsichtig einordnen.** Der [Forschungsüberblick von Gage und Kollegen](https://doi.org/10.1177/0198742919851021) identifizierte zwölf Untersuchungen. Nur vier erfüllten die dort herangezogenen Designstandards, ihre Befunde waren uneinheitlich. Untersucht wurde vor allem Verhalten. Wie viel und wie gehaltvoll die Lernenden anschließend Französisch sprechen, muss im Fachunterricht eigens erhoben werden.
 
 
 ## Querverweise
@@ -121,6 +121,8 @@ A4 Einsprachigkeit und Sprachwahl, A11 Kognitive Aktivierung im Französischunte
 
 
 ## Bibliografie
+
+- Gage et al. (2020). [An Evidence-Based Review and Meta-Analysis of Active Supervision](https://doi.org/10.1177/0198742919851021). *Behavioral Disorders*.
 
 - Korpershoek, H., de Boer, H. & Mouw, J. M. (2026). [An update of the meta-analysis of the effects of classroom management interventions on students’ academic, behavioral, social-emotional, and motivational outcomes](https://doi.org/10.3102/00346543251361903). *Review of Educational Research, 96*(5), 1640–1680.
 - Smith, L. & King, J. (2017). [A dynamic systems approach to wait time in the second language classroom](https://doi.org/10.1016/j.system.2017.05.005). *System, 68*, 1–14.

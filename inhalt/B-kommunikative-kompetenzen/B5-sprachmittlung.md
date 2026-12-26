@@ -25,7 +25,7 @@ Der GeR-Begleitband (Europarat 2020) fasst Mediation weiter, als vierten Modus d
 
 ## Haltung
 
-1. Angemessenheit schlägt Äquivalenz. Sprachmittlung ist kein "Übersetzen light" und kein verdeckter Vokabel- oder Grammatiktest. Nach der funktionalen Translationstheorie entscheiden der Zweck (*skopos*) und die Bedürfnisse der Adressatinnen und Adressaten über Auswahl, Aufbau und sprachliche Gestaltung (Reiß & Vermeer 1984; Reimann 2016; Kolb 2016). Wer einen Sachverhalt verständlich umschreibt, handelt kompetenter als jemand, der an einer wörtlichen Entsprechung scheitert.
+1. **Auswahl und Genauigkeit gemeinsam prüfen.** Ein Aufenthalt ist „bis zu drei Monate“ möglich. Wer daraus eine garantierte Dauer von drei Monaten macht, verändert die Aussage auch in einer sehr flüssigen Nachricht. Welche Informationen erhalten bleiben müssen, richtet sich nach Zweck und Adressat (Reiß & Vermeer 1984, Reimann 2016, Kolb 2016).
 2. Sprachmittlung ist eine lebensnahe Sprachhandlung: Lernende helfen jemandem, der eine Sprache nicht versteht. Mehrsprachige Lernende tun das im Alltag oft schon. Die Aufgabe steht und fällt deshalb mit der Situation; ohne Adressat und Zweck wird sie zur verdeckten Übersetzung.
 3. Sprachmitteln heißt auch Kultur mitteln. Sprachliche Ausdrücke tragen kulturspezifische Konzepte, Wertungen und Diskurstraditionen, und Sprachmittlung ist ein besonderes Feld interkulturellen Lernens (Hallet 2008; Rössler 2008; Böing 2023; siehe D1). Lernende vermitteln nicht nur Wörter, sondern Bedeutungen und Hintergründe. Gelungene Mittlung sieht Verstehenshürden voraus, etwa bei Institutionen und Begriffen wie *laïcité*, *baccalauréat* oder duale Ausbildung oder bei Konventionen wie *tutoiement* und *vouvoiement*, und überbrückt sie für das Gegenüber (Schädlich & Ramisch 2013; Marxl et al. 2024).
 4. Lernende handeln als *acteurs sociaux* mit ihrem ganzen Repertoire. Der handlungsorientierte Ansatz (*approche actionnelle*) misst sie nicht an einer muttersprachlichen Norm, sondern sieht sie als soziale Akteure, die Deutsch, Französisch, Englisch, Herkunftssprachen sowie para- und nonverbale Mittel flexibel einsetzen (Piccardo & North 2019; Coste & Cavalli 2015; Melo-Pfeifer & Schröder-Sura 2018). Mehrsprachigkeit ist Ressource: Deutsch und andere Sprachen haben hier einen geplanten, legitimen Platz (siehe A3, A4).
@@ -132,11 +132,11 @@ Für die Beratung je eine Äußerung markieren, die einen Begriff geklärt hat, 
 
 **Eine Vorlage, zwei unterschiedliche richtige Lösungen**
 
-Fiktiver Hinweis der Schule. „Die Teilnahme ist kostenlos. Für die Materialkiste werden zehn Euro Pfand pro Gruppe erhoben. Rückgabe bis Freitag im Sekretariat. Ab Montag wird das Pfand einbehalten.“
+Fiktiver Hinweis der Schule. „Die Teilnahme ist kostenlos. Für die Materialkiste werden zehn Euro Pfand pro Gruppe erhoben. Bitte die Kiste bis Freitag im Sekretariat zurückgeben. Ab Montag wird das Pfand einbehalten.“
 
-Eine Gastschülerin fragt [Il faut payer dix euros chacun ?]{fr} Eine hilfreiche Antwort unterscheidet Kosten, Pfand und Gruppe. [L’activité est gratuite. On laisse dix euros pour tout le groupe et on les récupère si on rend la caisse à temps.]{fr} Wer die Kiste am Freitag betreut, fragt [Où est-ce que je la rapporte et quand ?]{fr} Hier werden Frist und Ort zentral.
+Eine Gastschülerin fragt [Il faut payer dix euros chacun ?]{fr} Eine hilfreiche Antwort unterscheidet Kosten, Pfand und Gruppe. [L’activité est gratuite. On laisse dix euros pour tout le groupe et on les récupère si on rend la caisse au plus tard vendredi.]{fr} Wer die Kiste am Freitag betreut, fragt [Où est-ce que je la rapporte et quand ?]{fr} Hier werden Frist und Ort zentral.
 
-Der Samstag ist in der Vorlage ungeregelt. Die Nachfrage [Et si je la rends samedi ?]{fr} verlangt eine kenntlich gemachte Lücke und einen Klärungsvorschlag. Eine erfundene Öffnungszeit wiegt schwerer als eine fehlende Nebeninformation. Beim Vergleich der Lösungen das jeweils begründete Weglassen markieren.
+Die Rückgabefrist liegt vor dem Wochenende. Was bei einer verspäteten Abgabe am Samstag tatsächlich passiert, bleibt aber ungeregelt. Die Nachfrage [Et si je la rends samedi ?]{fr} verlangt eine kenntlich gemachte Lücke und einen Klärungsvorschlag. Eine erfundene Öffnungszeit wiegt schwerer als eine fehlende Nebeninformation. Beim Vergleich der Lösungen das jeweils begründete Weglassen markieren.
 
 
 ## Stolpersteine
@@ -151,7 +151,7 @@ Der Samstag ist in der Vorlage ungeregelt. Die Nachfrage [Et si je la rends same
 | Testen statt Lehren | Sprachmittlung taucht erst in der Klassenarbeit auf. Oder der Text wird ausgeteilt und die Lernenden legen sofort los; Phasen zur Textauswahl, zur Aktivierung von Strategien wie dem Paraphrasieren und gezielte Hilfen fehlen. | Sprachmittlung gilt als Prüfungsformat und Produkt, nicht als Prozess, der Strategien braucht und angeleitet werden muss. |
 | Überkorrektur beim Dolmetschen | Die Lehrkraft unterbricht Rollenspiele wegen kleiner Grammatikfehler, obwohl die Verständigung gelingt; Nachfragen, Gestik und Umschreiben werden nicht gewürdigt. | Formfixierung; der kommunikative Erfolg ist nicht als vorrangiges Kriterium etabliert. |
 | Nur schriftlich Deutsch → Französisch | Mündliche, interaktive und intralinguale Formen kommen im Unterricht kaum vor. | Einseitige Ausrichtung auf das Format von Klassenarbeit und Abitur. |
-| Bewertung wie bei einer Übersetzung | Rechtschreibung und Grammatik zählen mehr als gelungene Vermittlung; verständliche, zielgenaue Texte bekommen schlechte Noten. Der Erwartungshorizont enthält feste französische Musterübersetzungen statt Informationspunkten, gelungene Paraphrasen gelten als ungenau, kulturmittelnde Erklärungen werden nicht honoriert. | Äquivalenzlogik statt Adäquatheit im Erwartungshorizont. |
+| Eine einzige Musterlösung dominiert | Eine zutreffende Paraphrase wird allein wegen ihres anderen Wortlauts abgewertet. Zugleich bleibt eine inhaltlich folgenreiche Verschiebung der Frist unbemerkt. | Erforderliche Information, zulässige Wiedergaben und kritische Bedeutungsänderung am selben Beispiel klären. |
 | Doppelte Sanktion | Ein fehlendes Fachwort führt zu starkem Abzug sowohl beim Inhalt als auch bei der Sprachrichtigkeit; Textsorten- und Adressatenbezug fließen gar nicht in die Bewertung ein. | Inhaltliche und sprachliche Leistung sind nicht klar getrennt und gewichtet. |
 | Eine Möglichkeit wird zur Zusage | Nach der Weiterleitung von [prise en charge possible]{fr} glaubt eine Gruppe, die Kosten würden sicher übernommen. | Beim Kürzen ist der Grad der Verbindlichkeit verloren gegangen. Eine Rückfrage könnte das Missverständnis sichtbar machen. |
 
@@ -160,7 +160,7 @@ Der Samstag ist in der Vorlage ungeregelt. Die Nachfrage [Et si je la rends same
 **Beobachten**
 
 - **Aufgabe:** Wussten Lernende, für wen und wozu sie mitteln? Waren Situation, Adressat, Zweck und Textsorte lebensnah, und steuerten sie sichtbar die Auswahl der Informationen?
-- **Abgrenzung zur Übersetzung:** Haben die Lernenden ausgewählt und erklärt oder übersetzt? Lösen sie sich erkennbar von Satz- und Absatzstruktur des Ausgangstextes, bündeln sie Inhalte und paraphrasieren sie?
+- **Genauigkeit bei der Auswahl.** Welche Angabe musste für diesen Adressaten nahezu wörtlich erhalten bleiben? Wo war eine Erklärung hilfreicher? Welche Auslassung würde die nächste Handlung gefährden?
 - **Strategien und Hilfen:** Wurden Umschreibungs- und Erklärstrategien sichtbar geübt? Gab es eine Planungsphase? Standen Redemittel für Rückfragen, Umschreibungen und Gliederung differenziert zur Verfügung, und wurden Strategien ausdrücklich reflektiert?
 - **Kulturelle Dimension:** Wurden kulturspezifische Begriffe oder Konventionen problematisiert und adressatengerecht erläutert? Übernahmen die Lernenden Verantwortung für gelingende Verständigung?
 - **Sprachen als Ressource:** Durften Deutsch und andere Sprachen genutzt werden, und wofür?
@@ -182,7 +182,7 @@ Zur vertraulichen Anfrage mit zwei Adressaten siehe Fall 8 mit Auftrag, drei kon
 
 ## Reflexionsfragen
 
-- Unterscheiden meine Aufgaben und Kriterien klar zwischen Sprachmittlung und Übersetzung? Bewerte ich im Kopf noch nach "möglichst nah am Original" oder nach "möglichst hilfreich und verständlich für das Gegenüber"?
+- Erkennen Lernende am Auftrag, ob eine vollständige Wiedergabe oder eine Auswahl gefragt ist? Würde ich eine wortnahe und eine freie Lösung mit gleicher Funktion gleich sorgfältig prüfen?
 - Besteht meine Aufgabe den Realitätstest: Bräuchte eine reale Person in dieser Situation wirklich eine Sprachmittlung, und wäre der gewählte Zieltext dafür funktional?
 - Was wissen die Adressatinnen und Adressaten meines Szenarios nicht über Deutschland, Frankreich oder die Frankophonie, das beim Mitteln kurz erklärt werden muss?
 - Welche Strategien haben meine Lernenden für fehlende Wörter? Welchen Lernzuwachs beim Auswählen, Paraphrasieren, Nachfragen oder Registerwechsel ermöglicht meine Stunde über das bloße Absolvieren einer Aufgabe hinaus?
@@ -218,7 +218,7 @@ Zur vertraulichen Anfrage mit zwei Adressaten siehe Fall 8 mit Auftrag, drei kon
 
 Der [Europarat zur Mediation](https://www.coe.int/en/web/common-european-framework-reference-languages/mediation) unterscheidet beim gemeinsamen Handeln unter anderem die Erarbeitung von Bedeutung und das Ermöglichen der Verständigung. Auch innerhalb des Französischen kann die Gruppe daran arbeiten, was etwa [équitable]{fr} bedeuten soll. Für eine Prüfung, die ausdrücklich das Übertragen bestimmter Textinformationen verlangt, bleibt die jeweilige Aufgabenanforderung maßgeblich. Die beiden Szenarien unter „Best Practice Französisch“ illustrieren einen breiteren Lernbereich.
 
-**Drei Bezugspunkte für die Abgrenzung.** Der [GeR-Begleitband zur Textmediation](https://rm.coe.int/common-european-framework-%20of-reference-for-languages-learning-teaching/168073ff31#page=28) beschreibt alltagsbezogene Tätigkeiten. Der [METLA-Leitfaden, S. 47](https://www.ecml.at/Portals/1/documents/ECML-resources/METLA-teaching-guide-EN.pdf#page=47) verbindet die Auswahl aus dem Ausgangstext mit der konkreten Aufgabe. Auch die [Übersetzungsleitlinien der Europäischen Kommission](https://translation.ec.europa.eu/languages-and-translation-european-commission/translation-quality_en) beziehen Zweck und Zielpublikum ein. Die verbreitete Gegenüberstellung von „neutralem Kanal“ und „aktivem Mittler“ zeichnet deshalb ein unzutreffendes Bild professioneller Übersetzung.
+**Drei Bezugspunkte für die Abgrenzung.** Der [GeR-Begleitband zur Textmediation](https://rm.coe.int/common-european-framework-%20of-reference-for-languages-learning-teaching/168073ff31#page=28) beschreibt alltagsbezogene Tätigkeiten. Der [METLA-Leitfaden zur Aufgabenentwicklung, S. 47](https://www.ecml.at/Portals/1/documents/ECML-resources/METLA-teaching-guide-EN.pdf#page=47) verbindet die Auswahl aus dem Ausgangstext mit der konkreten Aufgabe. Auch die [Übersetzungsleitlinien der Europäischen Kommission](https://translation.ec.europa.eu/languages-and-translation-european-commission/translation-quality_en) beziehen Zweck und Zielpublikum ein. Die verbreitete Gegenüberstellung von „neutralem Kanal“ und „aktivem Mittler“ zeichnet deshalb ein unzutreffendes Bild professioneller Übersetzung.
 
 
 ## Querverweise

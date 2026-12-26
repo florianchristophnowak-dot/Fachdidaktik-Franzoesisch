@@ -144,7 +144,7 @@ Für eine Lehrwerksanalyse mehrere vergleichbare Szenen heranziehen und unklare 
 
 **Reichweite eines experimentellen Befunds.** [Gygax und Gabriel (2026)](https://doi.org/10.1027/1618-3169/a000671) prüften, wie gut Satzfortsetzungen zu einer vorangegangenen maskulinen Rollenbezeichnung passten. Fortsetzungen mit Bezug auf Frauen wurden seltener und langsamer akzeptiert als solche mit Bezug auf Männer. Eine typografische Hervorhebung hob das Muster nicht auf. Die Ergebnisse betreffen eine Verstehensaufgabe. Sie erlauben weder Rückschlüsse auf die Haltung einzelner Lernender noch die Ableitung einer verbindlichen Schreibnorm.
 
-**Wie weit reicht ein Lehrwerksbefund?** Eine [Analyse dreier FLE-Lehrwerke im Umfeld des CMLF 2026](https://www.shs-conferences.org/articles/shsconf/pdf/2026/06/shsconf_cmlf2026_07027.pdf#page=11) beschreibt Ungleichgewichte in den untersuchten Darstellungen. Ihre Reichweite endet beim analysierten Material und den gewählten Kategorien. Wie eine Lerngruppe Figuren wahrnimmt oder Rollen im Spiel verändert, ist damit nicht erhoben. Der Vergleich von Redeanteil und Einfluss ist ein eigener Unterrichtsvorschlag.
+**Wie weit reicht ein Lehrwerksbefund?** Eine [Analyse dreier in Litauen eingesetzter FLE-Lehrwerke](https://doi.org/10.1051/shsconf/202623207027) beschreibt Ungleichgewichte in den untersuchten Darstellungen. Ihre Reichweite endet beim analysierten Material und den gewählten Kategorien. Wie eine Lerngruppe Figuren wahrnimmt oder Rollen im Spiel verändert, ist damit nicht erhoben. Der Vergleich von Redeanteil und Einfluss ist ein eigener Unterrichtsvorschlag.
 
 
 ## Querverweise
@@ -152,6 +152,8 @@ Für eine Lehrwerksanalyse mehrere vergleichbare Szenen heranziehen und unklare 
 A3 Mehrsprachigkeitsdidaktik, A5 Motivation und Lernerautonomie, A8 Demokratiebildung und Nachhaltigkeit, B5 Sprachmittlung, C4 Orthografie, C5 Pragmatik und Gesprächsstrategien, D1 Inter- und transkulturelle Kompetenz, D2 Literatur, D3 Film und Bildmedien, D4 Chansons, Musik und Slam, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, E4 Kooperatives Lernen und Unterrichtsgespräch, E5 Lehrwerk und Materialauswahl, F4 Oberstufe und Abitur, G4 Nachrichten und Desinformation, H4 Professionelle Identität
 
 ## Bibliografie
+
+- Kazlauskienė & Plochihytė (2026). [Manuels de FLE sur le genre et la sexualité](https://doi.org/10.1051/shsconf/202623207027). *SHS Web of Conferences*.
 
 **Grundlagen**
 

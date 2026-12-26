@@ -170,6 +170,8 @@ A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A8 Demokratiebi
 
 ## Bibliografie
 
+- Europarat. [Autobiography of Intercultural Encounters](https://rm.coe.int/notes-for-facilitators-autobiography-of-intercultural-encounters/168089eb83#page=11). Abschnitt „The other person’s feelings“.
+
 **Grundlagen**
 
 - Kramsch, C. (1993). *Context and Culture in Language Teaching.* Oxford University Press.

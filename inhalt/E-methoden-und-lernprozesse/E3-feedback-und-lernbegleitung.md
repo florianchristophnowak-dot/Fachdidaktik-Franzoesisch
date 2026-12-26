@@ -165,12 +165,16 @@ Die neue Fassung geht ohne mündliche Erläuterung an eine Person ohne eigenes R
 
 **Rückmeldung verarbeiten.** [Carless und Boud (2018)](https://www.tandfonline.com/doi/pdf/10.1080/02602938.2018.1463354#page=6) fassen den Umgang mit Feedback in vier Aspekte. Lernende müssen seinen Wert erkennen, Qualität beurteilen, mit emotionalen Reaktionen umgehen und handeln können. Das ist ein konzeptioneller Beitrag aus der Hochschuldidaktik. Die knappe Einladung überträgt ihn auf eine schulische Entscheidung. Die Zahl übernommener Kommentare wäre dafür ein wenig aussagekräftiges Maß.
 
+**Auch den Gebenden eine Revision ermöglichen.** [Lundstrom und Baker (2009)](https://doi.org/10.1016/j.jslw.2008.06.002) trennten in neun Englisch-Schreibkursen das Geben und Empfangen von Rückmeldungen. Die Lernenden auf der gebenden Seite prüften fremde Texte ohne Gegenkommentar zum eigenen Entwurf. Gerade auf niedrigerem Sprachniveau zeigten sich dort Fortschritte. Für die Einladung heißt das, die Person mit der Rückfrage zum Fahrrad anschließend die eigene Einladung auf eine unausgesprochene Voraussetzung prüfen zu lassen.
+
 
 ## Querverweise
 
 A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, B3 Sprechen, B4 Schreiben, C4 Orthografie, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz
 
 ## Bibliografie
+
+- Lundstrom & Baker (2009). [To give is better than to receive: The benefits of peer review to the reviewer's own writing](https://doi.org/10.1016/j.jslw.2008.06.002). *Journal of Second Language Writing*.
 
 **Grundlagen**
 

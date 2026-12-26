@@ -143,7 +143,7 @@ Im Abschluss getrennt sichern, welche Bezugsgröße gewählt wurde und wie der K
 
 **Fachlernen im Gruppenvergleich.** Eine [Metaanalyse in System (2025)](https://doi.org/10.1016/j.system.2024.103580) bündelte 21 Studien mit 29 unabhängigen Stichproben und insgesamt 36.905 Schülerinnen und Schülern der Sekundarstufe. Der geschätzte mittlere Unterschied beim fachlichen Lernen lag bei 0,09, das 95-Prozent-Konfidenzintervall reichte von −0,11 bis 0,28. Damit bleibt sowohl ein kleiner Nachteil als auch ein Vorteil mit den Daten vereinbar. Fach und Vergleichbarkeit der Gruppen spielten eine Rolle. Das Ergebnis ist weder ein Gleichwertigkeitsnachweis für jedes Fach noch eine spezifische Schätzung für bilinguales Französisch.
 
-**Unterschiedliche Lernverläufe.** In einer [Längsschnittuntersuchung zu bilingualem Geschichtsunterricht](https://phbl-opus.phlb.de/frontdoor/index/index/docId/67) entwickelten sich englisches Hörverstehen, allgemeine Sprachfähigkeit und historisches Sachwissen unterschiedlich. Ein stärkerer Zuwachs zeigte sich beim Hören, bei den beiden anderen Maßen verlief die Entwicklung vergleichbar. Die Trennung der Zielgrößen ist für ein französisches Geographiemodul aufschlussreich. Die Effektstärke lässt sich nicht übertragen.
+**Unterschiedliche Lernverläufe.** In der von Dallinger (2015) und [Dallinger et al. (2016)](https://doi.org/10.1016/j.learninstruc.2015.09.003) ausgewerteten Längsschnittuntersuchung zum bilingualen Geschichtsunterricht entwickelten sich englisches Hörverstehen, allgemeine Sprachfähigkeit und historisches Sachwissen unterschiedlich. Ein stärkerer Zuwachs zeigte sich beim Hören, bei den beiden anderen Maßen verlief die Entwicklung vergleichbar. Die Trennung der Zielgrößen ist für ein französisches Geographiemodul aufschlussreich. Die Effektstärke lässt sich nicht übertragen.
 
 
 ## Querverweise
@@ -151,6 +151,8 @@ Im Abschluss getrennt sichern, welche Bezugsgröße gewählt wurde und wie der K
 A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, A8 Demokratiebildung und Nachhaltigkeit, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B5 Sprachmittlung, C1 Wortschatzarbeit, C2 Grammatikvermittlung, D1 Inter- und transkulturelle Kompetenz, D6 Austausch und Begegnung, D8 Erinnerungskultur und deutsch-französische Beziehungen, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, H5 Sprachenwahl und Fachprofil
 
 ## Bibliografie
+
+- Dallinger, S. (2015). *Die Wirksamkeit bilingualen Sachfachunterrichts. Selektionseffekte, Leistungsentwicklung und die Rolle der Sprachen im deutsch-englischen Geschichtsunterricht.* Dissertation, Pädagogische Hochschule Ludwigsburg. URN urn:nbn:de:bsz:lg1-opus4-677.
 
 **Grundlagen**
 

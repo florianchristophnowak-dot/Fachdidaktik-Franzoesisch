@@ -121,11 +121,11 @@ A sagt [Si le bus arrive à temps, on vient.]{fr} B protokolliert [Ils viennent.
 
 **Wer erledigt die Arbeit? Eine Struktur, drei verschiedene Nachweise**
 
-In einer Werkstatt zeigen zwei Fotos dieselbe Person einmal mit Werkzeug, einmal beim Abholen des Fahrrads. Die Klasse hört [Léa répare son vélo.]{fr} und [Léa fait réparer son vélo.]{fr} Beide Szenen sind plausibel. Das Subjekt allein verrät nicht, wer repariert. Die Lernenden ordnen zu und nennen das sprachliche Signal.
+Zwei Fotos zeigen dieselbe Person einmal bei der Fahrradreparatur, einmal beim Abholen ihres reparierten Fahrrads. Die Klasse hört [Léa répare son vélo.]{fr} und [Léa fait réparer son vélo.]{fr} Beide Szenen sind plausibel. Das Subjekt allein verrät nicht, wer repariert. Die Lernenden ordnen zu und nennen das sprachliche Signal.
 
 Nun folgt [Léa fait réparer son vélo par sa sœur.]{fr} Wer zuvor „in einer Werkstatt“ als Bedeutung von [faire]{fr} festgehalten hat, muss die Hypothese ändern. Die Person veranlasst die Handlung. Der Ort ist offen.
 
-In einer zweiten Aufgabe vergleicht ein Tandem anhand von Preiszetteln, was es selbst erledigt und wofür es jemanden beauftragt. [Je vais chez le garagiste.]{fr} kann das Problem kommunikativ lösen, lässt die Zielstruktur aber offen. Zur Diagnose mit einem neuen Verb gezielt zwei Bildunterschriften kontrastieren lassen. Verstehen, Regelerklärung und Gebrauch separat festhalten.
+In einer zweiten Aufgabe entscheidet ein Tandem anhand von Preiszetteln, was es selbst erledigt und wofür es jemanden beauftragt. [Je vais chez le garagiste.]{fr} kann das Problem kommunikativ lösen, lässt die Zielstruktur aber offen. Zur Diagnose mit einem neuen Verb gezielt zwei Bildunterschriften kontrastieren lassen. Verstehen, Regelerklärung und Gebrauch separat festhalten.
 
 
 ## Stolpersteine
@@ -194,7 +194,7 @@ In einer zweiten Aufgabe vergleicht ein Tandem anhand von Preiszetteln, was es s
 
 **Grammatik im Verstehen und Produzieren.** [Shintani (2015)](https://doi.org/10.1093/applin/amu067) verglich in 42 Experimenten aus 33 Studien gezieltes Verarbeiten des Inputs mit produktionsorientierter Instruktion. Beim Verstehen hatte das Verarbeitungstraining Vorteile. Beim Produzieren waren beide Ansätze insgesamt vergleichbar. Erhielten beide Gruppen die gleichen expliziten Informationen, hatte das produktive Üben bei Produktivtests Vorteile. Das Prüfverfahren gehört damit zur Interpretation des Lernerfolgs.
 
-**Ein Vergleich an genau dieser Konstruktion.** [Allen (2000)](https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/abs/formmeaning-connections-and-the-french-causative/98A4AF5B096BB1F0AB1CBA51F3429A6B) verglich zwei explizite Unterrichtsformen zum französischen Kausativ. Bei der Interpretation waren sie vergleichbar erfolgreich. Bei der Produktion schnitt die traditionell unterrichtete Gruppe besser ab. Die Rangfolge hängt also vom geprüften Können ab. Der Befund entscheidet weder die allgemeine Methodenfrage noch den Vergleich von Induktion und Deduktion.
+**Ein Vergleich an genau dieser Konstruktion.** [Allen (2000)](https://doi.org/10.1017/S0272263100001030) verglich zwei explizite Unterrichtsformen zum französischen Kausativ. Bei der Interpretation waren sie vergleichbar erfolgreich. Bei der Produktion schnitt die traditionell unterrichtete Gruppe besser ab. Die Rangfolge hängt also vom geprüften Können ab. Der Befund entscheidet weder die allgemeine Methodenfrage noch den Vergleich von Induktion und Deduktion.
 
 
 ## Querverweise
@@ -202,6 +202,8 @@ In einer zweiten Aufgabe vergleicht ein Tandem anhand von Preiszetteln, was es s
 A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C4 Orthografie, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, G2 Künstliche Intelligenz, G3 Erklärvideos und Flipped Classroom
 
 ## Bibliografie
+
+- Allen (2000). [Form-meaning connections and the French causative](https://doi.org/10.1017/S0272263100001030). *Studies in Second Language Acquisition*.
 
 **Grundlagen**
 

@@ -161,7 +161,9 @@ Zu Beginn der nächsten Stunde berichtet die Schülerin von einem anderen Ziel. 
 
 **Korrektur in der französischen Immersion.** [Lyster (2004)](https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/abs/differential-effects-of-prompts-and-recasts-in-formfocused-instruction/2C69A2DBB417D64B57EC2A7E3FA682BA) untersuchte mit 179 Kindern in acht Klassen, wie sie das Genus anhand von Nomenendungen lernen. Bei gleicher Ausrichtung auf die Form waren Aufforderungen zur Selbstkorrektur vor allem in den schriftlichen Tests erfolgreicher als korrigierendes Wiederholen oder Unterricht ohne dieses Feedback. Die Unterschiede traten mündlich schwächer hervor. Außerdem war jede Art der Rückmeldung an eine andere Lehrkraft gebunden. Eine generelle Vorrangregel für alle Fehler ergibt sich daraus nicht.
 
-**Reparatur im nächsten Zug.** [Lyster und Mori (2006)](https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/abs/interactional-feedback-and-instructional-counterbalance/74A5D6A472482AEE3E578571261BAAE6) verglichen Immersionsunterricht in Französisch und Japanisch. Der größte Anteil unmittelbarer Reparaturen entfiel im französischen Kontext auf Impulse zur Selbstkorrektur, im japanischen auf Reformulierungen. Gemessen wurde die Reaktion im Gespräch. Daraus ergibt sich weder eine universelle Rangfolge der Verfahren noch ein Nachweis dauerhaften Erwerbs.
+**Reparatur im nächsten Zug.** [Lyster und Mori (2006)](https://doi.org/10.1017/S0272263106060128) verglichen Immersionsunterricht in Französisch und Japanisch. Der größte Anteil unmittelbarer Reparaturen entfiel im französischen Kontext auf Impulse zur Selbstkorrektur, im japanischen auf Reformulierungen. Gemessen wurde die Reaktion im Gespräch. Daraus ergibt sich weder eine universelle Rangfolge der Verfahren noch ein Nachweis dauerhaften Erwerbs.
+
+**Die Zeit bis zur Messung verändert das Urteil.** [Lyster und Izquierdo (2009)](https://doi.org/10.1111/j.1467-9922.2009.00512.x) untersuchten mit 25 Erwachsenen die Genuszuordnung im Französischen. Auf eine gemeinsame Phase gezielter Formenarbeit folgten Zweiergespräche mit Reformulierungen oder Impulsen. Beide Gruppen konnten profitieren. Anders als bei der Auszählung unmittelbarer Reparaturen geht es um die weitere Verfügbarkeit eines eng begrenzten Merkmals. Wer den eigenen Eingriff auswertet, sollte vorher entscheiden, ob die nächste Replik oder eine spätere ungestützte Verwendung zählt.
 
 
 ## Querverweise
@@ -169,6 +171,8 @@ Zu Beginn der nächsten Stunde berichtet die Schülerin von einem anderen Ziel. 
 A3 Mehrsprachigkeitsdidaktik, A6 Bilingualer Sachfachunterricht, A7 Spracherwerb und Lernersprache, B3 Sprechen, B4 Schreiben, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz
 
 ## Bibliografie
+
+- Lyster & Izquierdo (2009). [Prompts Versus Recasts in Dyadic Interaction](https://doi.org/10.1111/j.1467-9922.2009.00512.x). *Language Learning*.
 
 **Grundlagen**
 

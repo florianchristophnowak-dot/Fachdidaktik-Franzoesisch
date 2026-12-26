@@ -102,7 +102,7 @@ Der Referenzrahmen CARAP unterscheidet beim Umgang mit mehreren Sprachen unter a
 
 Swain und Lapkin (1998) untersuchten Gesprächsepisoden von zwei Jugendlichen in einer kanadischen Französisch-Immersionsklasse bei einer arbeitsteiligen Aufgabe. Im gemeinsamen Formulieren wurden sprachliche Probleme zum Gegenstand des Gesprächs. Die Fallanalyse begründet, warum man sich im Unterricht eine solche Episode genauer ansehen kann. Die Übertragbarkeit auf ganze Klassen im deutschen Französischunterricht bleibt begrenzt.
 
-**Variation innerhalb einer Person.** [Dewaele und Regan (2002)](https://www.cambridge.org/core/journals/journal-of-french-language-studies/article/abs/maitriser-la-norme-sociolinguistique-en-interlangue-francaise-le-cas-de-lomission-variable-de-ne/75DB02745E5A3AA1F9C1C6BFB0581802) untersuchten 27 fortgeschrittene niederländischsprachige Französischlernende in formellen und informellen Interviews. Die Analyse verbindet die Verwendung von *ne* mit Erfahrungs- und Situationsmerkmalen. Die Daten stammen aus Gesprächen. Ob Jugendliche in einem Gruppenchat dieselben Varianten wählen, ist eine neue Frage für ein eigenes Korpus.
+**Variation innerhalb einer Person.** [Dewaele und Regan (2002)](https://doi.org/10.1017/S0959269502000212) untersuchten 27 fortgeschrittene niederländischsprachige Französischlernende in formellen und informellen Interviews. Die Analyse verbindet die Verwendung von *ne* mit Erfahrungs- und Situationsmerkmalen. Die Daten stammen aus Gesprächen. Ob Jugendliche in einem Gruppenchat dieselben Varianten wählen, ist eine neue Frage für ein eigenes Korpus.
 
 
 ## Querverweise
@@ -111,6 +111,8 @@ A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und S
 
 
 ## Bibliografie
+
+- Dewaele & Regan (2002). [Maîtriser la norme sociolinguistique en interlangue française: le cas de l'omission variable de ‘ne’](https://doi.org/10.1017/S0959269502000212). *Journal of French Language Studies*.
 
 - Europäisches Fremdsprachenzentrum. [CARAP, Savoir-faire](https://carap.ecml.at/fr/Descriptors/Skills), insbesondere S 1–3.
 - Swain, M. & Lapkin, S. (1998). [Interaction and second language learning. Two adolescent French immersion students working together](https://eric.ed.gov/?id=EJ571980). *The Modern Language Journal, 82*(3), 320–337.

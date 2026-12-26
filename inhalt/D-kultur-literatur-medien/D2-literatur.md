@@ -87,7 +87,7 @@ Vor der gemeinsamen digitalen Annotation einer Kurzgeschichte notiert jede Perso
 
 **Eine leere Stelle, zwei Lesarten – ab dem vierten Lernjahr**
 
-Eigener Kurztext. [J’ai mis deux assiettes. À huit heures, j’en ai rangé une. Quand on a sonné à la porte, j’ai éteint la lumière.]{fr} Vor dem Gespräch jede Person das letzte Verb unterstreichen lassen, das ihre Vorstellung von der Szene verändert hat.
+Eigener Kurztext. [J’ai mis deux assiettes. À huit heures, j’en ai rangé une. Quand on a sonné à la porte, j’ai éteint la lumière.]{fr} Vor dem Gespräch jede Person das Verb unterstreichen lassen, bei dem sich ihre Vorstellung von der Szene am stärksten verändert hat.
 
 Eine Gruppe liest die Szene als enttäuschte Verabredung, eine zweite als bewusstes Versteckspiel. Beide wählen je eine stützende und eine störende Textstelle. Wer behauptet, vor der Tür stehe die erwartete Person, muss zeigen, woher die Erzählinstanz das wissen kann. Das Klingeln allein identifiziert niemanden.
 
@@ -160,7 +160,7 @@ Nun nur die Person wechseln. [Elle a mis deux assiettes…]{fr} Der Text bleibt 
 
 **Innere und gemeinsame Lektüre.** In einer [quasi-experimentellen Untersuchung mit Fünfzehnjährigen](https://doi.org/10.1016/j.learninstruc.2019.101216) verbanden Schrijvers et al. (2019) die persönliche Auseinandersetzung mit Erzählungen und das Gespräch darüber. Die Interventionsgruppe berichtete unter anderem mehr Einsicht in menschliches Verhalten und eine höhere Motivation für den Literaturunterricht. Geprüft wurde ein Unterrichtskonzept mit mehreren Bestandteilen. Der Beitrag einer Einzelmethode und der sprachliche Ertrag im Französischunterricht bleiben offen.
 
-**Erzählperson und Leserreaktion.** In einem [Experiment zu Personalpronomen in literarischen Erzählungen](https://pubmed.ncbi.nlm.nih.gov/27192060/) berichteten Lesende bei Ich-Fassungen stärkere Immersion, besonders beim inneren Vorstellen. Bei der Wertschätzung der Geschichten fand sich dieser Unterschied nicht. Weder Empathie noch Zustimmung zu einer Figur sind aus dem Pronomen allein ableitbar. Perspektivwechsel beim Umschreiben sollte deshalb an Veränderungen der Textwirkung geprüft werden.
+**Erzählperson und Leserreaktion.** In einem [Experiment zu Personalpronomen in literarischen Erzählungen](https://doi.org/10.1371/journal.pone.0154732) berichteten Lesende bei Ich-Fassungen stärkere Immersion, besonders beim inneren Vorstellen. Bei der Wertschätzung der Geschichten fand sich dieser Unterschied nicht. Weder Empathie noch Zustimmung zu einer Figur sind aus dem Pronomen allein ableitbar. Perspektivwechsel beim Umschreiben sollte deshalb an Veränderungen der Textwirkung geprüft werden.
 
 
 ## Querverweise
@@ -168,6 +168,8 @@ Nun nur die Person wechseln. [Elle a mis deux assiettes…]{fr} Der Text bleibt 
 A1 Kompetenzorientierung, B2 Leseverstehen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, D1 Inter- und transkulturelle Kompetenz, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D7 Bande dessinée, E1 Differenzierung und Inklusion, E9 Szenisches Lernen und Theater, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz
 
 ## Bibliografie
+
+- Hartung et al. (2016). [Taking Perspective: Personal Pronouns Affect Experiential Aspects of Literary Reading](https://doi.org/10.1371/journal.pone.0154732). *PLOS ONE*.
 
 **Grundlagen**
 

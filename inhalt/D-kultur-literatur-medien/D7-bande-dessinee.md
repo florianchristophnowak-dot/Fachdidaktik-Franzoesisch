@@ -135,7 +135,9 @@ Die Gruppe verändert nur die Anordnung der Bilder und lässt eine andere Gruppe
 
 **Seitenarchitektur als Leseanforderung.** [Cohn (2013)](https://doi.org/10.3389/fpsyg.2013.00186) ließ leere Panels in unterschiedlichen Seitenanordnungen nummerieren. Die Gruppierung der Bildfelder konnte den erwarteten Leseweg von links nach rechts und von oben nach unten verändern. Gerade das Ausblenden der sprachlichen und bildlichen Inhalte macht den Einfluss der Anordnung untersuchbar. Wie Leserinnen und Leser eine konkrete französische Pointe deuten, wurde damit nicht erhoben.
 
-**Seitenaufbau als eigene Anforderung.** [Cohns Untersuchungen zu Seitenlayouts](https://pubmed.ncbi.nlm.nih.gov/23616776/) und die [Folgestudie zu konkurrierenden Anordnungsprinzipien](https://visuallanguagelab.com/P/NCHC_pagelayouts2.pdf#page=1) zeigen Grenzen der üblichen Leserichtung von links nach rechts und oben nach unten. Die gewählte Reihenfolge liefert einen Anhaltspunkt für die Navigation. Ob aus den Bildern eine tragfähige Handlung erschlossen wurde, erfordert eine zweite Frage.
+**Was ändert sich durch Überlappungen?** In der [Folgestudie zur Seitenanordnung](https://visuallanguagelab.com/P/NCHC_pagelayouts2.pdf#page=1) werden unter anderem überlappende Felder und hohe Randbilder betrachtet. Für die eigene Seite lässt sich daraus eine Gegenprobe ableiten. Die Gruppe legt denselben Brief einmal in ein eigenständiges Bild und einmal als schräg aufgesetztes Detail in das Straßenbild. Wer zählt jetzt ein weiteres Ereignis, wer erkennt eine Vergrößerung desselben Augenblicks?
+
+**Wohin wandert der Blick bei zwei möglichen Wegen?** [Kirtley und Kollegen (2023)](https://doi.org/10.1002/acp.4018) fanden in Blickbewegungsdaten, dass neben der Anordnung der Bildfelder bei mehrdeutigen Seiten auch der Inhalt bedeutsam wird. Die Position von Text beeinflusste bei einem der untersuchten Layouts die Navigation. In der Unterrichtsseite deshalb eine Sprechblase einmal links unten und einmal rechts oben platzieren. Die zuerst gelesene Blase und die angenommene zeitliche Abfolge getrennt vergleichen.
 
 
 ## Querverweise
@@ -143,6 +145,8 @@ Die Gruppe verändert nur die Anordnung der Bilder und lässt eine andere Gruppe
 B2 Leseverstehen, B4 Schreiben, D2 Literatur, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, F1 Leistungsfeststellung und Bewertung, G1 Digitale Medien
 
 ## Bibliografie
+
+- Kirtley et al. (2023). [Navigating the narrative: An eye‐tracking study of readers' strategies when Reading comic page layouts](https://doi.org/10.1002/acp.4018). *Applied Cognitive Psychology*.
 
 **Grundlagen**
 

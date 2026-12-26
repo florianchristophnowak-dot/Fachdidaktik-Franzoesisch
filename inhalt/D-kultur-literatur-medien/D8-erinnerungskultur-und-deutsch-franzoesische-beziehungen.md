@@ -136,6 +136,8 @@ A4 Einsprachigkeit und Sprachwahl, A6 Bilingualer Sachfachunterricht, A8 Demokra
 
 ## Bibliografie
 
+- [Bundesregierung, Verdun am 22. September 1984](https://www.bundesregierung.de/breg-fr/service/archives/mediatheque/verdun-22-septembre-1984-le-chancelier-f%C3%A9d%C3%A9ral-helmut-kohl-et-le-pr%C3%A9sident-fran%C3%A7ais-fran%C3%A7ois-mitterrand-rendent-hommage-aux-soldats-morts-en-14-18-cette-longue-poign%C3%A9e-de-mains-deviendra-le-symbole-de-la-r%C3%A9conciliation-franco-allemande--241846). Bild und französische Beschriftung. Ergänzend [Élysée, Gespräch mit François Mitterrand vom 24. Oktober 1984](https://www.elysee.fr/francois-mitterrand/1984/10/24/interview-de-m-francois-mitterrand-president-de-la-republique-accordee-au-times-londres-mercredi-24-octobre-1984), Passage zur Zeremonie.
+
 **Grundlagen**
 
 - Assmann, A. (2006). *Der lange Schatten der Vergangenheit. Erinnerungskultur und Geschichtspolitik.* C. H. Beck.

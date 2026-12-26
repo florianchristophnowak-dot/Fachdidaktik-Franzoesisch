@@ -136,6 +136,8 @@ A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A5 Motivatio
 
 ## Bibliografie
 
+- France Éducation international. [DELF A2 junior / scolaire, Production orale, Document réservé aux examinateurs](https://www.france-education-international.fr/document/delf-sj-a2-indiv-examinateur#page=1). Ablauf und Vorbereitung. Ergänzend [Manuel du candidat, S. 15](https://www.france-education-international.fr/en/document/manuel-candidat-delf-a2#page=15).
+
 **Grundlagen**
 
 - Alderson, J. C. & Wall, D. (1993). Does washback exist? *Applied Linguistics, 14*(2), 115–129.

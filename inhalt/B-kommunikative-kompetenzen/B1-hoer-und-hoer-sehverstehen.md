@@ -153,7 +153,7 @@ Für das Hör-Sehverstehen die Szene aus Fall 2 spielen. Im neuen Durchgang Tür
 
 **Über welchen Kanal kam die entscheidende Information?**
 
-Ein selbst gedrehter Clip zeigt den Aushang [Départ à 8 h, quai 3.]{fr} Eine Stimme sagt [Attention, le départ est retardé de vingt minutes.]{fr} Eine Hand klebt die Ziffer 5 über die 3. Die Austauschgruppe will wissen, wann und wo sie sein muss.
+Ein selbst gedrehter Clip zeigt zu Beginn den Aushang [Départ à 8 h, quai 3.]{fr} Eine Stimme sagt [Attention, le départ est retardé de vingt minutes.]{fr} Eine Hand klebt die Ziffer 5 über die 3. Die Austauschgruppe will die neue Abfahrtszeit und das neue Gleis wissen.
 
 Als Erstes die Reisemitteilung formulieren lassen. Danach die Belege im Standbild, im Bildverlauf und im Ton verorten. „8.20 Uhr, Gleis 3“ zeigt eine gelungene Zeitrechnung und möglicherweise eine übersehene Bildänderung. „8 Uhr, Gleis 5“ legt eine andere Spur nahe. Wer [vingt minutes]{fr} gehört hat, kann auch am Addieren gescheitert sein. Deshalb die Dauer getrennt erfragen.
 
@@ -241,7 +241,7 @@ Für die nächste Probe einen anderen Clip mit bereits genannter Endzeit einsetz
 
 Montero Perez, Van Den Noortgate und Desmet (2013) werteten 18 Studien zu gleichsprachigen Untertiteln aus, darunter 15 mit Daten zum Hörverstehen. Sie berichten Vorteile für das Verstehen, deren Größe auch mit der Testform zusammenhing. Daraus folgt für eine Unterrichtsbeobachtung die Frage, welcher Kanal eine konkrete Antwort ermöglichte. Eine bessere Lösung mit Schriftunterstützung ist ein wichtiger Lernbefund. Für eine Aussage über rein auditives Verstehen braucht es eine entsprechende zusätzliche Gelegenheit (siehe E1).
 
-**Vollständige oder einzelne Untertitel?** Bei [Montero Perez, Peters und Desmet](https://www.cambridge.org/core/journals/recall/article/abs/is-less-more-effectiveness-and-perceived-usefulness-of-keyword-and-full-captioned-video-for-l2-listening-comprehension/9AD29F86C1752148FDBB500921922223) sahen 226 Studierende drei französische Clips. Mit vollständigen französischen Untertiteln gelangen die Globalfragen besser als mit Schlüsselwörtern oder ohne Untertitel. Bei Detailfragen mit erneutem Zugriff auf einen Audioausschnitt unterschieden sich die Gruppen statistisch nicht. Hier änderten sich Fragetyp und Zugriff zugleich. Daraus folgt keine feste Reihenfolge der Durchgänge für eine sechste Klasse.
+**Vollständige oder einzelne Untertitel?** Bei [Montero Perez, Peters und Desmet](https://doi.org/10.1017/S0958344013000256) sahen 226 Studierende drei französische Clips. Mit vollständigen französischen Untertiteln gelangen die Globalfragen besser als mit Schlüsselwörtern oder ohne Untertitel. Bei Detailfragen mit erneutem Zugriff auf einen Audioausschnitt unterschieden sich die Gruppen statistisch nicht. Hier änderten sich Fragetyp und Zugriff zugleich. Daraus folgt keine feste Reihenfolge der Durchgänge für eine sechste Klasse.
 
 
 ## Querverweise
@@ -249,6 +249,8 @@ Montero Perez, Van Den Noortgate und Desmet (2013) werteten 18 Studien zu gleich
 A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C3 Aussprache und Intonation, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, F6 Schülerleistungen vergleichen und fördern, A9 Sprachlernkompetenz
 
 ## Bibliografie
+
+- Montero Perez, Peters & Desmet (2014). [Is less more? Effectiveness and perceived usefulness of keyword and full captioned video for L2 listening comprehension](https://doi.org/10.1017/S0958344013000256). *ReCALL*.
 
 **Grundlagen**
 

@@ -132,7 +132,7 @@ Für jede Entscheidung einen Beleg markieren. Für Léo ist der Eintritt frei. A
 
 Eine Klasse plant für einen Mittwoch in den Ferien einen Besuch. Die Lerngruppe erhält drei fiktive Bildschirmkarten. Der Suchtreffer lautet [Entrée gratuite le mercredi.]{fr} Die aktuelle Museumsseite präzisiert [Hors vacances scolaires, entrée libre le mercredi après 15 h.]{fr} Auf der Seite für Gruppen steht [Réservation obligatoire pour les groupes, même en cas de gratuité.]{fr}
 
-Vor dem Austausch zu jedem Beleg festhalten, wer etwas worüber sagt, für wen es gilt und wo seine Reichweite endet. Dann zwei Fragen separat entscheiden. Ist kostenloser Eintritt gesichert? Darf die Klasse unangemeldet kommen? Aus der ersten Ausnahme folgt noch kein bestimmter Preis. Die zweite Seite klärt die Reservierung unabhängig davon.
+Vor dem Austausch zu jedem Beleg festhalten, wer etwas worüber sagt, für wen es gilt und wo seine Reichweite endet. Dann zwei Fragen separat entscheiden. Ist kostenloser Eintritt gesichert? Darf die Klasse unangemeldet kommen? Aus der Ferienausnahme folgt noch kein bestimmter Preis. Die Gruppenregel auf der dritten Karte klärt die Reservierung unabhängig davon.
 
 Zur Fehlerklärung alle drei Texte auf einem Blatt anbieten. Wer jetzt sicher entscheidet, brauchte womöglich Hilfe bei der Navigation. Wer weiter [hors]{fr} übersieht, vergleicht zwei Mini-Kalender. Wer „kostenlos“ automatisch mit „ohne Anmeldung“ gleichsetzt, braucht einen Gegenfall aus der dritten Karte.
 
@@ -218,7 +218,7 @@ Zu Quelle und Weiterleitung siehe Fall 3 mit Auftrag, drei konstruierten Leistun
 
 **Querlesen im Netz.** In der [Feldstudie von Wineburg et al.](https://eric.ed.gov/?id=EJ1372738) übten US-amerikanische Highschool-Klassen im Politikunterricht in sechs Unterrichtsstunden, eine zunächst unbekannte Website zu verlassen und sich anhand anderer Quellen über ihren Urheber zu informieren. Ihre Urteile über die Glaubwürdigkeit verbesserten sich im Vergleich zur Kontrollgruppe. Untersucht wurde Quellenprüfung. Wie weit französische Lesefähigkeit diese Strategie trägt, muss im Unterricht gesondert sichtbar werden.
 
-**Quellen und Aussagen zusammenhalten.** [Bråten und Kollegen (2014)](https://pubmed.ncbi.nlm.nih.gov/24547754/) untersuchten das Lesen widersprüchlicher Dokumente und anschließende Essays. Wer Aussagen stärker durch Abgleich mehrerer Quellen absicherte, verknüpfte Quellen und Inhalte auch im Text häufiger, selbst bei Berücksichtigung des Vorwissens. Der Zusammenhang beweist keinen Trainingseffekt. Für die Lesediagnose lohnt sich eine knappe Zuordnung vor dem Schreiben, damit die Textproduktion das Ergebnis weniger überlagert.
+**Quellen und Aussagen zusammenhalten.** [Bråten und Kollegen (2014)](https://doi.org/10.1111/bjep.12005) untersuchten das Lesen widersprüchlicher Dokumente und anschließende Essays. Wer Aussagen stärker durch Abgleich mehrerer Quellen absicherte, verknüpfte Quellen und Inhalte auch im Text häufiger, selbst bei Berücksichtigung des Vorwissens. Der Zusammenhang beweist keinen Trainingseffekt. Für die Lesediagnose lohnt sich eine knappe Zuordnung vor dem Schreiben, damit die Textproduktion das Ergebnis weniger überlagert.
 
 
 ## Querverweise
@@ -226,6 +226,8 @@ Zu Quelle und Weiterleitung siehe Fall 3 mit Auftrag, drei konstruierten Leistun
 A3 Mehrsprachigkeitsdidaktik, B1 Hör- und Hör-Sehverstehen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C3 Aussprache und Intonation, D2 Literatur, E1 Differenzierung und Inklusion, E7 Anfangsunterricht, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, F6 Schülerleistungen vergleichen und fördern
 
 ## Bibliografie
+
+- Bråten et al. (2014). [Students working with multiple conflicting documents on a scientific issue: Relations between epistemic cognition while reading and sourcing and argumentation in essays](https://doi.org/10.1111/bjep.12005). *British Journal of Educational Psychology*.
 
 **Grundlagen**
 

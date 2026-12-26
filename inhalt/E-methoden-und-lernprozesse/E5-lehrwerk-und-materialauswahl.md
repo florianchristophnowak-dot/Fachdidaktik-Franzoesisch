@@ -77,7 +77,7 @@ Ein Lehrwerksdialog fordert zum Aushandeln einer Freizeitaktivität auf. Auf der
 
 Auf einer Doppelseite stehen vier Restaurantanzeigen und vier Personenwünsche. Das Fischsymbol passt nur zu einer Anzeige. Wer die Symbole zuordnet, kann alle Antworten treffen, ohne [uniquement le midi]{fr} oder [sauf le dimanche]{fr} zu lesen. Für das schnelle Auffinden einer Kategorie ist das legitim. Für das Verstehen von Einschränkungen fehlt ein Kontrast.
 
-Beide Fischrestaurants erhalten nun dasselbe Symbol. Eines bietet das Gericht nur mittags an, das andere sonntags gar nicht. Eine Familie möchte am Sonntagabend Fisch essen. Die Option [Aucun des deux.]{fr} zwingt dazu, beide Anzeigen zu prüfen. Am Montagabend ändert sich genau eine Entscheidung.
+Beide Fischrestaurants erhalten nun dasselbe Symbol. Eines bietet das Gericht nur mittags an, das andere jeden Abend außer sonntags. Eine Familie möchte am Sonntagabend Fisch essen. Die Option [Aucun des deux.]{fr} zwingt dazu, beide Anzeigen zu prüfen. Am Montagabend ändert sich genau eine Entscheidung.
 
 Vor dem Einsatz eine Kollegin mit abgedecktem Fließtext lösen lassen. Danach den Auftrag ohne Bilder testen. Welche Information wurde nun gebraucht? Die Bilder bleiben als Orientierung erhalten, wenn der neue Kontrast die genaue Lektüre trägt.
 
@@ -195,7 +195,7 @@ Als Nächstes vorab eine vollständige Unterrichtseinheit je Lernphase und die z
 
 Für jede Lernphase getrennt berichten, bei wie vielen Interaktionsaufträgen eine erneute Bezugnahme verlangt, tatsächlich beobachtet und im Raster erfasst wurde. Die Nenner können verschieden sein. Unbeobachtete Stunden bleiben aus der Auswertung des Verlaufs heraus. Zum Einsatz im Unterrichtsbesuch siehe H2 und B6.
 
-**Vom Aufgabenentwurf zur Bearbeitung.** Der [Beitrag zur Umgestaltung von Lehrwerksmaterial im Anfangsunterricht](https://onlinelibrary.wiley.com/doi/10.1002/ace.20468) beschreibt Ergebnis, Vorbereitung, Rollen und sprachliche Nacharbeit als Planungsentscheidungen. Die Gegenprobe mit abgedecktem Text ergänzt diese Entwurfsperspektive. Ob Lernende den vermuteten Lösungsweg tatsächlich nutzen, zeigt erst ihre Begründung im Unterricht.
+**Vom Aufgabenentwurf zur Bearbeitung.** Der [Beitrag zur Umgestaltung von Lehrwerksmaterial im Anfangsunterricht](https://doi.org/10.1002/ace.20468) beschreibt Ergebnis, Vorbereitung, Rollen und sprachliche Nacharbeit als Planungsentscheidungen. Die Gegenprobe mit abgedecktem Text ergänzt diese Entwurfsperspektive. Ob Lernende den vermuteten Lösungsweg tatsächlich nutzen, zeigt erst ihre Begründung im Unterricht.
 
 
 ## Querverweise
@@ -203,6 +203,8 @@ Für jede Lernphase getrennt berichten, bei wie vielen Interaktionsaufträgen ei
 A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, D1 Inter- und transkulturelle Kompetenz, D5 Frankophonie und Varietäten, D9 Diversität und Repräsentation, E1 Differenzierung und Inklusion, E4 Kooperatives Lernen und Unterrichtsgespräch, E9 Szenisches Lernen und Theater, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung
 
 ## Bibliografie
+
+- Huang (2022). [Task‐based language teaching and rigorous instruction in beginning English as a second language classrooms](https://doi.org/10.1002/ace.20468). *New Directions for Adult and Continuing Education*.
 
 **Grundlagen**
 

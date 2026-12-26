@@ -166,7 +166,7 @@ Die erste Notiz ist eine Planungshilfe. Fehlende Notizen können auch auf fehlen
 
 **Vorfragen als Aufmerksamkeitslenkung.** In [zwei Experimenten mit einer 26-minütigen Onlinevorlesung](https://doi.org/10.1016/j.jarmac.2020.07.004) bearbeitete eine Gruppe vorab Fragen zum noch unbekannten Inhalt, die Vergleichsgruppe Algebraaufgaben. Mit Vorfragen berichteten die Teilnehmenden seltener abschweifende Gedanken und schnitten im anschließenden Test besser ab. Die Befunde liefern einen Anlass, Vorfragen zu erproben. Sie bestimmen weder eine ideale Länge für schulische Kurzvideos noch die Wirkung bei fremdsprachlichem Ton.
 
-**Abrufen während des Sehens.** [Szpunar, Khan und Schacter (2013)](https://pubmed.ncbi.nlm.nih.gov/23576743/) untersuchten eingeschobene Gedächtnisfragen bei Onlinevorlesungen. Die Fragen gingen unter anderem mit weniger gedanklichem Abschweifen und besserem Lernen einher. Ein Stopp mit eingeblendeter Lösung verlangt noch keinen eigenen Abruf. Wie oft ein fremdsprachlicher Clip unterbrochen werden sollte, bleibt vom zu verstehenden Zusammenhang abhängig.
+**Abrufen während des Sehens.** [Szpunar, Khan und Schacter (2013)](https://doi.org/10.1073/pnas.1221764110) untersuchten eingeschobene Gedächtnisfragen bei Onlinevorlesungen. Die Fragen gingen unter anderem mit weniger gedanklichem Abschweifen und besserem Lernen einher. Ein Stopp mit eingeblendeter Lösung verlangt noch keinen eigenen Abruf. Wie oft ein fremdsprachlicher Clip unterbrochen werden sollte, bleibt vom zu verstehenden Zusammenhang abhängig.
 
 
 ## Querverweise
@@ -174,6 +174,8 @@ Die erste Notiz ist eine Planungshilfe. Fehlende Notizen können auch auf fehlen
 A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B4 Schreiben, C2 Grammatikvermittlung, C3 Aussprache und Intonation, D3 Film und Bildmedien, D6 Austausch und Begegnung, E1 Differenzierung und Inklusion, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E8 Üben und Wiederholen, E10 Projektunterricht und Lernen durch Lehren, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, H1 Unterrichtsplanung
 
 ## Bibliografie
+
+- Szpunar, Khan & Schacter (2013). [Interpolated memory tests reduce mind wandering and improve learning of online lectures](https://doi.org/10.1073/pnas.1221764110). *Proceedings of the National Academy of Sciences*.
 
 **Grundlagen**
 

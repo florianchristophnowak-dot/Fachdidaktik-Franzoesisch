@@ -235,7 +235,7 @@ Eine gemeinsame Grenzbeschreibung formulieren. Dann unabhängig eine zweite Lös
 
 **Partnerwechsel und Aussagekraft.** [Davis (2009)](https://doi.org/10.1177/0265532209104667) ließ 20 Studierende einer chinesischen Universität zweimal auf Englisch mit unterschiedlich starken Partnern sprechen. Sprachlich schwächere Personen produzierten mit einem stärkeren Gegenüber mehr Wörter. Auf die statistisch geschätzte Fähigkeit zeigte sich kein erkennbarer Einfluss. Die kleine Untersuchung trennt Umfang und Bewertung der Leistung. Sie belegt keine generelle Unabhängigkeit vom Gegenüber in schulischen Paarprüfungen.
 
-**Strenge, Rangfolge und Übereinstimmung.** [Davis (2016, online 2015)](https://journals.sagepub.com/doi/10.1177/0265532215582282) ließ 20 erfahrene Lehrkräfte aufgezeichnete Sprechleistungen vor und nach einer Schulung beurteilen. Danach stiegen sowohl die Übereinstimmung untereinander als auch die mit Referenzurteilen. Die Referenzen gehörten zu einem standardisierten Englischtest. Für eine eigene Französischaufgabe müssen zunächst passende Kriterien und begründete Vergleichsleistungen vorliegen.
+**Strenge, Rangfolge und Übereinstimmung.** [Davis (2016, online 2015)](https://doi.org/10.1177/0265532215582282) ließ 20 erfahrene Lehrkräfte aufgezeichnete Sprechleistungen vor und nach einer Schulung beurteilen. Danach stiegen sowohl die Übereinstimmung untereinander als auch die mit Referenzurteilen. Die Referenzen gehörten zu einem standardisierten Englischtest. Für eine eigene Französischaufgabe müssen zunächst passende Kriterien und begründete Vergleichsleistungen vorliegen.
 
 
 ## Querverweise
@@ -243,6 +243,8 @@ Eine gemeinsame Grenzbeschreibung formulieren. Dann unabhängig eine zweite Lös
 A1 Kompetenzorientierung, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C4 Orthografie, C5 Pragmatik und Gesprächsstrategien, D1 Inter- und transkulturelle Kompetenz, D2 Literatur, D6 Austausch und Begegnung, D8 Erinnerungskultur und deutsch-französische Beziehungen, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E10 Projektunterricht und Lernen durch Lehren, F2 Diagnose, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern
 
 ## Bibliografie
+
+- Davis (2016). [The influence of training and experience on rater performance in scoring spoken language](https://doi.org/10.1177/0265532215582282). *Language Testing*.
 
 **Grundlagen**
 

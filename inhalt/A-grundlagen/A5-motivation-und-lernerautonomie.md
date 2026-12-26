@@ -158,7 +158,7 @@ Nach der Aufnahme getrennt erheben, wer eine Änderung vorgeschlagen hat und wes
 
 **Wer ein Ziel übernimmt, kann dafür äußere Gründe haben.** Eine [mehrstufige Metaanalyse zur Sprachlernmotivation](https://doi.org/10.1017/S0272263126101958) trennt Freude an der Tätigkeit von unterschiedlichen Formen extrinsischer Motivation. Auch ein persönlich als wichtig anerkanntes Ziel hing positiv mit der Leistung zusammen. Für rein äußeren Druck war der Zusammenhang nahe null. Die Korrelationen belegen keine Wirkung einer einzelnen Wahlaufgabe. Aus einer Anmeldung oder Abwahl allein lässt sich der Beweggrund ebenfalls nicht ablesen.
 
-**Beteiligung aus zwei Perspektiven.** [Jang, Reeve und Deci (2010)](https://eric.ed.gov/?id=EJ892818) untersuchten 133 US-amerikanische Klassen. Struktur und Autonomieunterstützung sagten beobachtbares Engagement vorher. Für das von Jugendlichen selbst berichtete Engagement leistete nur Autonomieunterstützung einen eigenständigen Beitrag. Die Zusammenhänge sind korrelativ. Sie begründen, warum man beim Hospitieren eine stille, konzentrierte Arbeitsphase durch die Sicht der Lernenden ergänzen sollte.
+**Beteiligung aus zwei Perspektiven.** [Jang, Reeve und Deci (2010)](https://doi.org/10.1037/a0019682) untersuchten 133 US-amerikanische Klassen. Struktur und Autonomieunterstützung sagten beobachtbares Engagement vorher. Für das von Jugendlichen selbst berichtete Engagement leistete nur Autonomieunterstützung einen eigenständigen Beitrag. Die Zusammenhänge sind korrelativ. Sie begründen, warum man beim Hospitieren eine stille, konzentrierte Arbeitsphase durch die Sicht der Lernenden ergänzen sollte.
 
 
 ## Querverweise
@@ -166,6 +166,8 @@ Nach der Aufnahme getrennt erheben, wer eine Änderung vorgeschlagen hat und wes
 A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B1 Hör- und Hör-Sehverstehen, B4 Schreiben, C5 Pragmatik und Gesprächsstrategien, D6 Austausch und Begegnung, E1 Differenzierung und Inklusion, E3 Feedback und Lernbegleitung, E6 Gamification und Lernspiele, E7 Anfangsunterricht, E10 Projektunterricht und Lernen durch Lehren, F2 Diagnose, F3 DELF scolaire und Zertifikate, G2 Künstliche Intelligenz, H4 Professionelle Identität, H5 Sprachenwahl und Fachprofil, A9 Sprachlernkompetenz
 
 ## Bibliografie
+
+- Jang, Reeve & Deci (2010). [Engaging students in learning activities: It is not autonomy support or structure but autonomy support and structure](https://doi.org/10.1037/a0019682). *Journal of Educational Psychology*.
 
 **Grundlagen**
 

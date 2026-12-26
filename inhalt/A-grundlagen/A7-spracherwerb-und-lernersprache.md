@@ -129,7 +129,9 @@ Zum Weiterlernen zwei Bestellungen für Einzelne und Gruppen anhören und den Be
 
 **Regelwissen, Variation und tatsächlicher Gebrauch.** Eine [Untersuchung zur französischen Verneinung](https://doi.org/10.1093/applin/amr048) verbindet Erklärungen zur Verwendung von [ne]{fr}, die Analyse unterschiedlicher Texte und Chatprotokolle aus Kleingruppen. Studierende im zweiten Französischjahr an einer US-Universität entwickelten zunehmend bewusste Kontrolle über die Varianten. Das Design regt an, Urteile und Sprachgebrauch getrennt zu beobachten. Für die zeitliche Abfolge bei jüngeren Lernenden ist die Studie kein Stufenplan.
 
-**Wendungen im Längsschnitt.** [Myles, Hooper und Mitchell (1998)](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/0023-8333.00045) verfolgten drei feste Sequenzen bei 16 Kindern im Französischunterricht. Viele Kinder zerlegten sie allmählich und verwendeten Teile produktiv. Das belegt einen möglichen Weg vom gespeicherten Ausdruck zur Analyse. Aus drei untersuchten Sequenzen lässt sich keine allgemeine Reihenfolge für die französische Morphologie gewinnen.
+**Wendungen im Längsschnitt.** [Myles, Hooper und Mitchell (1998)](https://doi.org/10.1111/0023-8333.00045) verfolgten drei feste Sequenzen bei 16 Kindern im Französischunterricht. Viele Kinder zerlegten sie allmählich und verwendeten Teile produktiv. Das belegt einen möglichen Weg vom gespeicherten Ausdruck zur Analyse. Aus drei untersuchten Sequenzen lässt sich keine allgemeine Reihenfolge für die französische Morphologie gewinnen.
+
+**Die Gegenrichtung prüfen.** Bei [französischen Fragekonstruktionen](https://doi.org/10.1017/S0272263199001023) untersuchten Myles, Mitchell und Hooper auch, wie selbst gebildete Formen und gelernte Sequenzen einander beeinflussen. Eine scheinbar einfache Frage wie [Tu viens quand ?]{fr} kann flexibel gebildet sein. Die formal aufwendigere Frage [Comment est-ce que tu t’appelles ?]{fr} kann als Ganzes abgerufen werden. Für die Beobachtung deshalb einmal die erfragte Information und einmal die Person wechseln. Strukturelle Länge allein wäre ein irreführendes Fortschrittsmaß.
 
 
 ## Querverweise
@@ -137,6 +139,8 @@ Zum Weiterlernen zwei Bestellungen für Einzelne und Gruppen anhören und den Be
 A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, A6 Bilingualer Sachfachunterricht, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, E7 Anfangsunterricht, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, H3 Beratung und Nachbesprechung
 
 ## Bibliografie
+
+- Myles, Mitchell & Hooper (1999). [Interrogative chunks in French L2](https://doi.org/10.1017/S0272263199001023). *Studies in Second Language Acquisition*.
 
 **Grundlagen**
 

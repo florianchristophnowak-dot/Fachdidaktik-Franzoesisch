@@ -197,7 +197,9 @@ Ein richtiges Ergebnis nach einer Hilfe erlaubt eine Aussage über die Nutzung d
 
 **Dynamische Diagnostik.** [Poehner und Wang](https://www.cambridge.org/core/journals/language-teaching/article/abs/dynamic-assessment-and-second-language-development/6926234FDE72C27BF93941383DCB6388) beschreiben den diagnostischen Wert der Reaktion auf Hilfen. Zwei Personen können dieselbe Aufgabe selbstständig verfehlen und sich darin unterscheiden, ob bereits ein Hinweis zur Aufmerksamkeit genügt oder ob ein sprachliches Modell benötigt wird. Eine solche Beobachtung erschließt einen möglichen nächsten Lernschritt. Die unterstützte Lösung und eine selbstständig erbrachte Prüfungsleistung haben unterschiedliche Aussagekraft.
 
-**Diagnose endet mit einer überprüfbaren Förderentscheidung.** [Harding, Alderson und Brunfaut (2015)](https://journals.sagepub.com/doi/abs/10.1177/0265532214564505) arbeiten für Lesen und Hören heraus, wie diagnostisches Urteil, Beteiligte, Rückmeldung und Intervention zusammenhängen. Der Fall setzt diesen Zusammenhang als kleine Abfolge um. Weil die zweite Probe sprachlich anspruchsvoller ist, eignet sie sich zur Erkundung des Transfers, nicht zur Berechnung eines Lernzuwachses aus zwei Punktwerten.
+**Diagnose endet mit einer überprüfbaren Förderentscheidung.** [Harding, Alderson und Brunfaut (2015)](https://doi.org/10.1177/0265532214564505) arbeiten für Lesen und Hören heraus, wie diagnostisches Urteil, Beteiligte, Rückmeldung und Intervention zusammenhängen. Der Fall setzt diesen Zusammenhang als kleine Abfolge um. Weil die zweite Probe sprachlich anspruchsvoller ist, eignet sie sich zur Erkundung des Transfers, nicht zur Berechnung eines Lernzuwachses aus zwei Punktwerten.
+
+**Wie viel sagt ein starker Zusammenhang über eine einzelne Person?** In der [Metaanalyse von Jeon und Yamashita (2014)](https://doi.org/10.1111/lang.12034) standen insbesondere Grammatik- und Wortschatzwissen sowie Dekodieren mit dem fremdsprachlichen Textverstehen in Zusammenhang. Diese Gruppenbefunde liefern plausible Ansatzpunkte für Gegenproben. Sie entscheiden nicht, ob die fehlerhafte Buswahl dieser Schülerin auf [ne… que]{fr}, auf [sauf]{fr} oder auf den Umgang mit dem Kalender zurückgeht.
 
 
 ## Querverweise
@@ -205,6 +207,8 @@ Ein richtiges Ergebnis nach einer Hilfe erlaubt eine Aussage über die Nutzung d
 A3 Mehrsprachigkeitsdidaktik, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern, A9 Sprachlernkompetenz, A11 Kognitive Aktivierung im Französischunterricht
 
 ## Bibliografie
+
+- Jeon & Yamashita (2014). [L2 Reading Comprehension and Its Correlates: A Meta‐Analysis](https://doi.org/10.1111/lang.12034). *Language Learning*.
 
 **Grundlagen**
 

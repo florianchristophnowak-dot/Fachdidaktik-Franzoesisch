@@ -63,7 +63,7 @@ Die Gruppe bittet eine Freundin und den Empfang des Museums um dieselbe Änderun
 
 **Das kleine Wort am Ende verändert die Anrede**
 
-Vor einer Probe ist der Schlüssel zum Musikraum verschwunden. Im ersten Durchlauf bittet eine Schülerin eine Freundin, im zweiten eine bislang unbekannte Mitarbeiterin um Hilfe. Beide dürfen mit [On cherche la clé de la salle de musique.]{fr} beginnen. Erst die Fortsetzung macht eine Anrede zwingend, etwa [Tu sais où elle est ?]{fr} oder [Est-ce que vous savez où elle est ?]{fr}
+Vor einer Probe ist der Schlüssel zum Musikraum verschwunden. Im ersten Durchlauf bittet eine Schülerin eine Freundin, im zweiten eine bislang unbekannte Mitarbeiterin um Hilfe. Beide dürfen mit [On cherche la clé de la salle de musique.]{fr} beginnen. Erst eine direkte Frage an das Gegenüber macht die Anrede hier sichtbar, etwa [Tu sais où elle est ?]{fr} oder [Est-ce que vous savez où elle est ?]{fr}
 
 Eine Aufzeichnung endet mit [Vous pouvez ouvrir, s’il te plaît ?]{fr} Vor der Korrektur klären, ob sich die Sprecherin nacheinander an zwei Personen wendet. Bleibt die Zielperson gleich, das ganze Satzende variieren lassen und nachfragen, welche Anrede bereits in der Höflichkeitsformel steckt.
 
@@ -120,7 +120,7 @@ In der nächsten Runde bietet das Gegenüber [On peut se tutoyer.]{fr} an. Die K
 
 **Was misst eine Ergänzungsaufgabe?** Eine [Meta-Analyse zur Vermittlung pragmatischer Kompetenz](https://eric.ed.gov/?id=EJ1414309) fand die größten Effekte bei schriftlichen Aufgaben, in denen eine Äußerung zu einer vorgegebenen Situation ergänzt wurde. Die Effekte für mündliche Produktion und Auswahlaufgaben fielen kleiner aus. Der Unterschied zwischen expliziter und impliziter Instruktion war in dieser Analyse statistisch nicht gesichert. Eine vorbereitete Bitte zeigt nur einen Ausschnitt der Fähigkeit, sie im Gespräch anzupassen.
 
-**Eine fehlende Anrede ist mehrdeutig.** Eine [Untersuchung zu Anredeentscheidungen finnischer und französischer Teilnehmender](https://www.sciencedirect.com/science/article/pii/S2215039022000030) zeigt, dass die Wahl zwischen *tu* und *vous* in Bitten mitunter nur in einer festen Höflichkeitsformel sichtbar wird. Eine einzelne passende Formel belegt deshalb noch keine frei verfügbare Anredeentscheidung. Umgekehrt kann eine Äußerung ganz ohne sichtbare Adressform auskommen.
+**Eine fehlende Anrede ist mehrdeutig.** Eine [Untersuchung zu Anredeentscheidungen finnischer und französischer Teilnehmender](https://doi.org/10.1016/j.amper.2022.100084) zeigt, dass die Wahl zwischen *tu* und *vous* in Bitten mitunter nur in einer festen Höflichkeitsformel sichtbar wird. Eine einzelne passende Formel belegt deshalb noch keine frei verfügbare Anredeentscheidung. Umgekehrt kann eine Äußerung ganz ohne sichtbare Adressform auskommen.
 
 
 ## Querverweise
@@ -128,6 +128,8 @@ In der nächsten Runde bietet das Gegenüber [On peut se tutoyer.]{fr} an. Die K
 A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, D1 Inter- und transkulturelle Kompetenz, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, E4 Kooperatives Lernen und Unterrichtsgespräch, E6 Gamification und Lernspiele, E7 Anfangsunterricht, E9 Szenisches Lernen und Theater, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, C1 Wortschatzarbeit, A10 Sprachbewusstheit
 
 ## Bibliografie
+
+- Holttinen & Isosävi (2022). [Forms of address choices among Finnish and French university students and French teachers](https://doi.org/10.1016/j.amper.2022.100084). *Ampersand*.
 
 **Grundlagen**
 

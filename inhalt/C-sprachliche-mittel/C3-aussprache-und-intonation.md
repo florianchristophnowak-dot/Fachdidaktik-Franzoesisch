@@ -83,7 +83,7 @@ Eine Person nennt [deux heures]{fr} oder [douze heures]{fr} im Satz. Die andere 
 
 Zwei Bildkarten für Rad und Straße liegen bereit. Zuerst klären, ob beide Wörter bekannt sind. Dann ohne sichtbares Mundbild in zufälliger Folge kurze Aufnahmen von [roue]{fr} und [rue]{fr} abspielen. Die Lernenden zeigen verdeckt auf ein Bild. Mit einer zweiten Stimme und anschließend mit [tout]{fr} und [tu]{fr} prüfen, ob der Unterschied auch in anderer Umgebung hörbar bleibt.
 
-Wird zuverlässig unterschieden, aber eine Partnerin erkennt die selbst gesprochenen Wörter nicht, lohnt gezielte Artikulationshilfe. Für [y] von [i] ausgehen, die Zunge vorn halten und die Lippen runden. Für [u] die Zunge bei gerundeten Lippen weiter hinten positionieren. Ein Gegenüber ohne Sicht auf die gewählte Karte ordnet neu zu.
+Wird zuverlässig unterschieden, aber eine Partnerin erkennt die selbst gesprochenen Wörter nicht, lohnt gezielte Artikulationshilfe. Für /y/ von /i/ ausgehen, die Zunge vorn halten und die Lippen runden. Für /u/ die Zunge bei gerundeten Lippen weiter hinten positionieren. Ein Gegenüber ohne Sicht auf die gewählte Karte ordnet neu zu.
 
 Erst jetzt die Schreibungen einblenden. Treten Fehler erst beim Vorlesen auf, gehört die nächste Übung der Zuordnung von *u* und *ou*. Ein geglücktes Nachsprechen allein trennt diese drei Ursachen kaum.
 
@@ -196,7 +196,7 @@ Erst jetzt die Schreibungen einblenden. Treten Fehler erst beim Vorlesen auf, ge
 
 **Wie hören Laien Französisch?** In einer [Untersuchung zu französischen Vorleseproben](https://doi.org/10.1075/jslp.00005.lap) beurteilten 40 Personen aus Frankreich die Aufnahmen von zehn englischsprachigen kanadischen Studierenden. Die Urteile über Akzent und Verstehensaufwand hingen hier eng zusammen. Lautabweichungen und Sprechtempo fielen den Hörenden besonders auf. Diese kleine Stichprobe aus einer Vorleseaufgabe liefert keine allgemeine Rangfolge der Ausspracheziele für spontane Gespräche.
 
-**Kontrast und Lautumgebung.** [Levy und Strange (2008)](https://www.sciencedirect.com/science/article/pii/S0095447007000150) ließen US-amerikanische Erwachsene französische Vokale in Kunstwörtern unterscheiden. Mehr Französischerfahrung ging bei mehreren Kontrasten mit besseren Ergebnissen einher, bei /u/ und /y/ zeigte sich dieser Gruppenunterschied nicht. Auch die lautliche Umgebung spielte eine Rolle. Das begründet die Variation der Hörprobe. Deutschsprachige Lernende haben teils andere Vorerfahrungen mit gerundeten Vorderzungenvokalen.
+**Kontrast und Lautumgebung.** [Levy und Strange (2008)](https://doi.org/10.1016/j.wocn.2007.03.001) ließen US-amerikanische Erwachsene französische Vokale in Kunstwörtern unterscheiden. Mehr Französischerfahrung ging bei mehreren Kontrasten mit besseren Ergebnissen einher, bei /u/ und /y/ zeigte sich dieser Gruppenunterschied nicht. Auch die lautliche Umgebung spielte eine Rolle. Das begründet die Variation der Hörprobe. Deutschsprachige Lernende haben teils andere Vorerfahrungen mit gerundeten Vorderzungenvokalen.
 
 
 ## Querverweise
@@ -204,6 +204,8 @@ Erst jetzt die Schreibungen einblenden. Treten Fehler erst beim Vorlesen auf, ge
 B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C4 Orthografie, D4 Chansons, Musik und Slam, D5 Frankophonie und Varietäten, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E7 Anfangsunterricht, E9 Szenisches Lernen und Theater, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz
 
 ## Bibliografie
+
+- Levy & Strange (2008). [Perception of French vowels by American English adults with and without French language experience](https://doi.org/10.1016/j.wocn.2007.03.001). *Journal of Phonetics*.
 
 **Grundlagen**
 

@@ -140,6 +140,8 @@ A3 Mehrsprachigkeitsdidaktik, A5 Motivation und Lernerautonomie, A6 Bilingualer 
 
 ## Bibliografie
 
+- Leibniz-Institut für Deutsche Sprache (2024). [Sprachreport, Heft 2](https://pub.ids-mannheim.de/laufend/sprachreport/pdf/sr24-2.pdf#page=19). Angaben zur Deutschland-Erhebung 2017 und zu gewünschten Schulfremdsprachen.
+
 **Grundlagen**
 
 - Bittner, C. (2003). Der Teilnehmerschwund im Französischunterricht. Eine unabwendbare Entwicklung? Eine empirische Studie am Beispiel der gymnasialen Oberstufe. *Französisch heute, 34*(4), 338–353. [fachportal-paedagogik.de](https://www.fachportal-paedagogik.de/literatur/vollanzeige.html?FId=2827053)

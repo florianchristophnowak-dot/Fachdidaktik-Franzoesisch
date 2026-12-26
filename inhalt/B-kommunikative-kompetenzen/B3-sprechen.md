@@ -215,7 +215,7 @@ Für eine weitere Beobachtung die Information auf zwei Rollen verteilen. Nur ein
 
 **Zuhören als Teil der Interaktionsleistung.** In der [Analyse von Paarprüfungen durch Galaczi (2014)](https://eric.ed.gov/?id=EJ1047498) unterscheiden sich die Niveaus auch darin, wie die Beteiligten einander beim Sprechen unterstützen und den Sprecherwechsel gestalten. Eine Strichliste der Wortmeldungen kann diese Unterschiede verdecken. Da beide an derselben Sequenz mitwirken, ist bei der Beurteilung einer einzelnen Person entscheidend, welche Gelegenheit ihr das Gegenüber tatsächlich gab.
 
-**Was der Partner verändert.** [Davis (2009)](https://journals.sagepub.com/doi/10.1177/0265532209104667) untersuchte 20 Studierende an einer chinesischen Universität. Mit stärkeren Partnern produzierten schwächere Teilnehmende mehr Wörter. Für die modellierten Fähigkeitswerte war kein entsprechender Partnereffekt erkennbar. Unterschiedliche Redeanteile und unterschiedliche Bewertungen sind also getrennte Fragen. Die kleine Untersuchung garantiert keine Vergleichbarkeit für ein einzelnes Prüfungspaar.
+**Was der Partner verändert.** [Davis (2009)](https://doi.org/10.1177/0265532209104667) untersuchte 20 Studierende an einer chinesischen Universität. Mit stärkeren Partnern produzierten schwächere Teilnehmende mehr Wörter. Für die modellierten Fähigkeitswerte war kein entsprechender Partnereffekt erkennbar. Ein größerer Redeanteil lässt daher noch keinen Schluss auf eine bessere Bewertung zu. Die kleine Untersuchung garantiert keine Vergleichbarkeit für ein einzelnes Prüfungspaar.
 
 
 ## Querverweise
@@ -223,6 +223,8 @@ Für eine weitere Beobachtung die Information auf zwei Rollen verteilen. Nur ein
 A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A8 Demokratiebildung und Nachhaltigkeit, B1 Hör- und Hör-Sehverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C3 Aussprache und Intonation, C5 Pragmatik und Gesprächsstrategien, D4 Chansons, Musik und Slam, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, E9 Szenisches Lernen und Theater, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern
 
 ## Bibliografie
+
+- Davis (2009). [The influence of interlocutor proficiency in a paired oral assessment](https://doi.org/10.1177/0265532209104667). *Language Testing*.
 
 **Grundlagen**
 
