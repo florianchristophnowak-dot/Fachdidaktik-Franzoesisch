@@ -9,7 +9,7 @@ In der zweiten Fremdsprache ist die Sprechzeit pro Person knapp und die Lücke z
 - **Begriffe:** production orale en continu, monologue suivi, interaction orale, interaction à plusieurs, message vocal, prise de parole, tour de parole, négociation du sens, étayage, aisance, correction, rétroaction corrective orale, anxiété langagière (frz.); spoken production, spoken interaction, interactional competence, fluency, accuracy, complexity, scaffolding, formulaic sequences, oral corrective feedback, willingness to communicate, speaking anxiety (engl.)
 - **Abgrenzung:** Flüssigkeit (Redefluss, Pausen, Länge zusammenhängender Phasen) und Korrektheit (lexikalisch, grammatisch, phonologisch richtig) sind getrennte Qualitätsdimensionen. Der GeR nennt daneben Spektrum, Interaktion und Kohärenz. Gesprächsstrategien und angemessenes Sprechen siehe C5.
 - **Tags:** #FKK #Unterrichtsbesuch #Prüfung #SekI #SekII #Abitur
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 **Wichtige Unterscheidungen**
 
@@ -28,7 +28,7 @@ In der zweiten Fremdsprache ist die Sprechzeit pro Person knapp und die Lücke z
 ## Haltung
 
 1. Sprechen lernt man durch häufiges, kooperatives Sprechen, aber nicht durch mehr Lärm im Raum. Im fragend-entwickelnden Plenumsgespräch bleibt einer einzelnen Person oft weniger als eine Minute echte Sprechzeit pro Stunde. Sprechzeit wirkt, wenn Aufgaben eine echte Lücke enthalten, Anschlusskommunikation auslösen, wiederholt werden und eine erkennbare Progression haben; die mehrfache Bewältigung verlagert Aufmerksamkeit von der Inhaltsplanung zur flüssigen Formulierung (siehe A2).
-2. Interaktion wird eigens gelehrt: Zuhörersignale, Nachfragen, Anschluss, Sprecherwechsel, Reparatur, Themenentwicklung.
+2. **Interaktion als gemeinsame Leistung untersuchen.** Eine Rückfrage braucht eine klärungsbedürftige Stelle und Raum für einen eigenen Zug. Im Protokoll festhalten, wer eine Gelegenheit eröffnet, wie die andere Person sie nutzt und was sich anschließend an der gemeinsamen Entscheidung ändert.
 3. Echte Mündlichkeit statt vertonter Schriftlichkeit. Die frankophone *didactique de l'oral* kritisiert, dass Schule Mündlichkeit oft an schriftsprachlichen Normen misst. Wer Dialoge vollständig aufschreiben und dann ablesen lässt, übt Vorlesen, nicht Sprechen. Mündlichkeit braucht Stichworte statt Volltext, Arbeit an der Prosodie und Gesprächsroutinen wie Konnektoren, Füllwörter (*euh*, *ben*, *alors*) und Rückversicherungssignale.
 4. Gerüste sollen Kommunikation ermöglichen, nicht ersetzen. Redemittel und *chunks* sind für Anfänger keine Krücke, sondern frühe Handlungsfähigkeit. Sie werden differenziert angeboten und schrittweise abgebaut (fading), damit Lernende in freien Situationen und in Prüfungen nicht an der Hilfe hängen bleiben.
 5. Flüssigkeit und Korrektheit brauchen getrennte Phasen. Die Aufmerksamkeit ist begrenzt: Wer im freien Gespräch ständig auf Formen achten muss, verliert den Redefluss (Trade-off-Hypothese nach Skehan). Gezieltes, zur Phase passendes Korrekturfeedback bleibt aber für den Erwerb wichtig (Lyster, Saito & Sato 2013). Deshalb wechseln flüssigkeitsorientierte Phasen, fokussierte Formarbeit und erneutes Sprechen, und die Lernenden wissen, welche Phase gerade gilt.
@@ -170,6 +170,14 @@ Vier Personen beraten über die Handynutzung an der Partnerschule. Die vierte sc
 
 Zu Wegauskunft und Aushandlung siehe die Fälle 4 und 5 mit Auftrag, drei konstruierten Leistungen und kommentierten Fördervorschlägen (siehe F6).
 
+**Derselbe Redeanteil, eine andere Gesprächsleistung**
+
+Zwei kurze Ausschnitte aus einer Wegplanung. A sagt [On passe par le pont ?]{fr} B antwortet [Oui. Et après, on va au musée.]{fr} Im zweiten Gespräch sagt A [Le pont est fermé.]{fr} B fragt [Même à pied ?]{fr} A präzisiert [Non, seulement pour les voitures.]{fr} B schließt [Alors, on peut passer.]{fr}
+
+Im zweiten Fall hat B durch eine knappe Frage den Geltungsbereich der Sperrung geklärt. A hat die erste Aussage eingegrenzt. Diese zwei Leistungen getrennt notieren. Im ersten Fall gab es keinen erkennbaren Anlass für eine Reparatur. Eine fehlende Nachfrage rechtfertigt dort keinen Abzug.
+
+Für eine weitere Beobachtung die Information auf zwei Rollen verteilen. Nur eine kennt die Einschränkung, die andere kennt das Verkehrsmittel. Nach dem Wechsel eine neue Einschränkung einsetzen. Wenn jemand die gesamte Lösung vorwegnimmt, den anderen Beitrag als noch unbeobachtet markieren und später erneut prüfen.
+
 
 ## Reflexionsfragen
 
@@ -206,6 +214,9 @@ Zu Wegauskunft und Aushandlung siehe die Fälle 4 und 5 mit Auftrag, drei konstr
 - **Offen:** welche Mischung aus Gerüst, Wiederholung und Abbau für welche Lernstände passt, wie sich Interaktionskompetenz valide und ökonomisch bewerten lässt und wie der Übergang von gestütztem zu spontanem Sprechen gelingt. Ein Großteil der Forschung stammt aus dem universitären Englischunterricht; Längsschnittstudien zu Französisch als zweiter Fremdsprache an deutschen Schulen, etwa zur Rückwirkung der Kommunikationsprüfung auf den Unterricht (*washback*), sind selten.
 
 **Zuhören als Teil der Interaktionsleistung.** In der [Analyse von Paarprüfungen durch Galaczi (2014)](https://eric.ed.gov/?id=EJ1047498) unterscheiden sich die Niveaus auch darin, wie die Beteiligten einander beim Sprechen unterstützen und den Sprecherwechsel gestalten. Eine Strichliste der Wortmeldungen kann diese Unterschiede verdecken. Da beide an derselben Sequenz mitwirken, ist bei der Beurteilung einer einzelnen Person entscheidend, welche Gelegenheit ihr das Gegenüber tatsächlich gab.
+
+**Was der Partner verändert.** [Davis (2009)](https://journals.sagepub.com/doi/10.1177/0265532209104667) untersuchte 20 Studierende an einer chinesischen Universität. Mit stärkeren Partnern produzierten schwächere Teilnehmende mehr Wörter. Für die modellierten Fähigkeitswerte war kein entsprechender Partnereffekt erkennbar. Unterschiedliche Redeanteile und unterschiedliche Bewertungen sind also getrennte Fragen. Die kleine Untersuchung garantiert keine Vergleichbarkeit für ein einzelnes Prüfungspaar.
+
 
 ## Querverweise
 

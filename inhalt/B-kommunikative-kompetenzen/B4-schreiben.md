@@ -9,14 +9,14 @@ Gute Schreibdidaktik entlastet deshalb gezielt: durch situierte Aufträge mit Ad
 - **Begriffe:** production écrite, interaction écrite, discussion de groupe, compétence rédactionnelle, approche processuelle, brouillon, réécriture, genre textuel, écriture créative, écriture d'invention, évaluation par les pairs, commentaire (frz.); process writing, genre-based writing, revision, peer feedback, written corrective feedback, writing-to-learn, AI-assisted writing (engl.)
 - **Abgrenzung:** prozessorientiert (Planen, Entwurf, Überarbeiten), textsortenorientiert (Konventionen des Produkts), kreativ (Ausdruck, Perspektivwechsel). Im Unterricht ergänzen sich die drei Zugänge. Übungen zur Sicherung von Orthografie und Grammatik (*exercices écrits*) bauen sprachliche Mittel auf, sind aber noch keine kommunikative Textproduktion (siehe C2 und C4). Bei der schriftlichen Sprachmittlung geht es um die adressatengerechte Übertragung fremder Inhalte, nicht um eigene Positionen (siehe B5).
 - **Tags:** #FKK #TMK #Prüfung #SekI #SekII #Abitur
-- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026)
+- **Stand:** Entwurf Claude, ergänzt um Deep Research (Oktober und November 2026) · Kommunikationskonstellationen ergänzt und Vertiefung mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
 
 **Wichtige Unterscheidungen**
 
 | Begriff | Bedeutung für den Französischunterricht |
 | --- | --- |
 | Schreibkompetenz (*compétence rédactionnelle*, *production écrite*) | Fähigkeit, kohärente Texte adressaten-, situations- und textsortengerecht zu planen, zu verfassen und zu überarbeiten. |
-| Schriftliche Interaktion (*interaction écrite*) | Dialogisches Schreiben, etwa im Chat, per E-Mail, im Forum oder in einem gemeinsamen Dokument. Der GeR-Begleitband trennt sie klar von der monologischen Produktion. |
+| Schriftliche Interaktion (*interaction écrite*) | Ein Beitrag knüpft an einen anderen an und eröffnet oder schließt Handlungsmöglichkeiten. Auch ein langer Forenbeitrag kann interaktiv sein. Ein in Sprechblasen gesetzter Einzeltext belegt noch keine wechselseitige Anpassung. |
 | Prozessorientiertes Schreiben (*approche processuelle*, *travail du brouillon*) | Im Mittelpunkt steht der Entstehungsweg mit Entwurf, Feedbackschleifen und Überarbeitung, nicht allein die Bewertung des Endprodukts (*approche centrée sur le produit*, product approach). Der Entwurf (*brouillon*, *avant-texte*) gilt als Denk- und Lernraum. |
 | Textsortenkompetenz (*maîtrise des genres textuels*; genre-based pedagogy) | Kenntnis und funktionale Umsetzung der sprachlichen, strukturellen und pragmatischen Muster einer Textsorte. |
 | Kreatives Schreiben (*écriture créative*, *écriture d'invention*, *atelier d'écriture*) | Gestaltender, spielerischer oder perspektivwechselnder Umgang mit Sprache, oft über gezielte Impulse und Beschränkungen wie bei Oulipo oder über das Fortschreiben literarischer Texte. |
@@ -145,6 +145,15 @@ Bei der Auswertung ist [Du rendez-vous.]{fr} als Antwort präzise. Das idiomatis
 
 Eine Redaktion schreibt [Rendez-vous devant le collège à 17 h.]{fr} Eine zweite Gruppe kennt das Gebäude und kommentiert [Quelle entrée ? Il y en a deux.]{fr} Die Redaktion prüft die Lage und ergänzt die Einladung. Eine dritte Person kennt nur die Endfassung und zeigt den Treffpunkt auf einem Plan. Den Kommentar, die begründete Überarbeitung und die Verständlichkeit der Endfassung getrennt würdigen (siehe F1).
 
+**Schreibwerkstatt · Zwei Antworten haben sich überkreuzt**
+
+Vier Nachrichten erscheinen einzeln. Lina schreibt [Je commande les billets ?]{fr} Tom fragt [On se retrouve devant le cinéma ?]{fr} Dann sendet Inès [Oui, pour quatre.]{fr} und Tom ergänzt [Trop tard, j’en ai déjà pris deux.]{fr} Wer auf welche Nachricht reagiert, markieren die Lernenden mit Pfeilen. Die Anzeigezeit verrät nicht, welche Beiträge beim Tippen schon sichtbar waren.
+
+Zwei Personen schreiben getrennt weiter. Eine soll eine Doppelbestellung verhindern, die andere den Treffpunkt sichern. Erst nach dem Absenden sehen sie den jeweils anderen Beitrag. Nun gemeinsam die erste Nachricht so überarbeiten, dass auch eine später hinzukommende Person handeln kann. Etwa [Lina, attends ! Tom, tes deux billets sont pour qui ? Pour le rendez-vous, le parvis me va.]{fr}
+
+Die Lehrkraft vergleicht Entwurf, eingetroffene Zwischenmeldung und Revision. Ein Namenszusatz kann den Bezug klären. Ob noch Karten fehlen, entscheidet erst die Antwort. Eine vorschnelle Bestellung kann orthografisch tadellos sein und trotzdem die Aufgabe verfehlen.
+
+
 ## Stolpersteine
 
 | Stolperstein | Woran man es erkennt | Was dahintersteckt |
@@ -227,6 +236,9 @@ Zur öffentlichen Mitteilung und zur Chatantwort siehe die Fälle 6 und 7 mit Au
 - **Offen:** langfristige Lerneffekte KI-gestützten Schreibens, besonders auf Schreibkompetenz und Schreibmotivation in Französisch als zweiter Fremdsprache auf A1 bis B1, denn bisherige KI-Schreibstudien stammen überwiegend aus dem universitären Englischunterricht; faire und valide Prüfungsformate, die eigenständige Schreibkompetenz und kritische KI-Nutzung zugleich erfassen; ein arbeitsökonomisches Zusammenspiel von Peer-, KI- und Lehrkraftfeedback bei oft nur drei Wochenstunden Französisch in der Sek I; die Rolle mehrsprachiger Schreibstrategien (*approches plurilingues*) für Textsorten- und Orthografiekompetenz in sprachlich heterogenen Klassen.
 
 **Was geschieht nach einer Korrektur?** [Mao, Lee und Li (2024)](https://doi.org/10.1017/S0261444823000393) synthetisieren 50 Studien aus der regulären Unterrichtspraxis. Sie unterscheiden Korrekturpraktiken der Lehrkräfte, Reaktionen der Lernenden, Überzeugungen und emotionale Erfahrungen. Die Befunde erklären, warum derselbe Randkommentar sehr verschieden verarbeitet werden kann. Aus den beobachteten Praktiken lässt sich keine allgemeine Rangfolge der Korrekturverfahren ableiten.
+
+**Warum der Nachbarbeitrag täuscht.** [Herring (1999)](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1083-6101.1999.tb00106.x) beschreibt, wie in schriftlicher Onlinekommunikation zusammengehörige Beiträge durch andere Beiträge getrennt werden und mehrere Stränge nebeneinander bestehen. Heutige Antwortmarkierungen verändern die sichtbaren Bezüge. Deshalb denselben Verlauf einmal mit und einmal ohne Zitatfunktion prüfen. Bleibt die Zuständigkeit auch mit Zitat unklar, liegt das Problem tiefer als in der Reihenfolge.
+
 
 ## Querverweise
 
