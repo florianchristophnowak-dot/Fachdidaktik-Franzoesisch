@@ -92,14 +92,28 @@ async function seitlich(page, label) {
   await gehe(m, 'querschnitt');
   const quer = await m.evaluate(() => Array.from(document.querySelectorAll('.q-rubs a')).map((a) => a.getAttribute('href').slice(1)));
   const ziele = ['start', 'benutzung'].concat(quer, ids);
+  const sprungziele = new Set();
+  const abschnitte = new Set();
   for (const h of ziele) {
     const vorher = meldungen.length;
     await gehe(m, h);
+    // Ein Sprung aus dem Artikel oder Fallverzeichnis soll auch offline
+    // genau den angegebenen Abschnitt erreichen. Die Navigation fällt bei
+    // fehlenden Unterüberschriften sonst auf die ganze Rubrik zurück.
+    const links = await m.evaluate(() => ({
+      ziele: Array.from(document.querySelectorAll('#view .body a[href^="#"]'), a => a.hash)
+        .filter(hash => /^#[a-h]\d+-/.test(hash)),
+      ids: Array.from(document.querySelectorAll('.e-main .sec[id], .e-main .sub[id]'), el => '#' + el.id)
+    }));
+    links.ziele.forEach(z => sprungziele.add(z));
+    links.ids.forEach(id => abschnitte.add(id));
     await seitlich(m, '#' + h + ' (360 px)');
     await axe(m, '#' + h + ' (360 px)');
     if (meldungen.length > vorher) fail('#' + h + ': Skriptfehler ' + meldungen.slice(vorher).join(' | '));
     geprueft++;
   }
+  for (const ziel of sprungziele) if (!abschnitte.has(ziel)) fail('Sprungziel fehlt: ' + ziel);
+  console.log(sprungziele.size + ' interne Sprungziele geprüft.');
   // Wird eine Tabelle erst nach dem Zeichnen breiter (etwa wenn die Schriften fertig geladen sind),
   // muss sie trotzdem mit der Tastatur erreichbar werden und danach wieder richtig markiert sein.
   await gehe(m, 'benutzung');

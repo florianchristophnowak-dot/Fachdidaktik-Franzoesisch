@@ -9,6 +9,7 @@ Diese Enzyklopädie bündelt für die Französisch-Fachleitung zentrale Themen d
 - **Aufbau:** Diese Datei erklärt Vorlage, Systematik und Tags. Jeder Bereich (A bis H) hat einen eigenen Ordner mit einer Datei je Eintrag.
 - **Unterricht planen und beraten.** Eine Jahresplanung mit einer Folge von sechs Stunden verbindet Planung, Hospitation und Nachbesprechung (siehe H1, H2 und H3). Für Klassenführung und kognitive Aktivierung siehe E11 und A11. Für Lernstrategien und Sprachreflexion siehe A9 und A10.
 - **Kommunikation über die Lernjahre.** Vom ersten Austausch bis zur Moderation einer Gruppe zeigen acht Entwicklungsverläufe, welche sprachliche Handlung hinzukommt (siehe B6). Dazu passen die Sprechabsichten nach Lernjahren (siehe C1) und die Analyse von sechs veröffentlichten Aufgaben (siehe E5).
+- **Kommunikationsformen vergleichen.** Eine Sprechabsicht durch verschiedene Zeiten und Situationen verfolgen (siehe B7). Die Auswahl umfasst 120 Situationen von der Geste am Tisch bis zum Aushandeln einer Entscheidung mit einem KI-Assistenten.
 - **Leistungen vergleichen.** Acht Aufträge mit 24 konstruierten Beispielen und kommentierten Förderentscheidungen stehen in der Vergleichssammlung (siehe F6), drei längere Texte in der Schreibwerkstatt (siehe F1). Den Ablauf für eine Seminarsitzung und Hilfen für die einzelnen Fälle bieten die Beiträge zur Fachseminardidaktik und Differenzierung (siehe H6 und E1).
 - **Thüringen.** Die Lehrplanverweise im Bestand folgen der Erprobungsfassung Französisch für das Gymnasium 2026, meist Kapitel 3 für die zweite Fremdsprache. Ihre Geltung für einzelne Jahrgänge und die Staffelung konnten hier nicht unabhängig bestätigt werden. Für Planung, Leistungsnachweise, BLF und Abitur die Übersicht mit den jeweils geprüften Fundstellen nutzen (siehe F5).
 - **Bibliografie:** Quellen aus den Deep-Research-Berichten werden vor der Übernahme per Websuche geprüft. Was sich nicht bestätigen ließ, steht mit dem Vermerk "nicht verifiziert" da. Bei Entwürfen ist die Quellenprüfung im jeweiligen Eintrag ausgewiesen, sofern sie bereits erfolgt ist. Einträge mit dem Stand „Entwurf Claude mit eigener Recherche“ hat Claude ohne Deep-Research-Bericht selbst recherchiert; am Ende jedes dieser Einträge steht, welche Quellen einzeln geprüft wurden.
@@ -16,7 +17,7 @@ Diese Enzyklopädie bündelt für die Französisch-Fachleitung zentrale Themen d
 - **Deep Research:** Ergebnisse aus ChatGPT werden pro Eintrag eingearbeitet. Der Status in der Systematik zeigt, wo das schon geschehen ist.
 - **Eigene Ergänzungen:** Direkt in der Datei auf GitHub ändern (auf der Website über „Auf GitHub bearbeiten“) oder Claude damit beauftragen. Gute Beispiele aus Unterrichtsbesuchen lassen sich unter "Best Practice" anhängen.
 
-- **Zweite fachliche Durchsicht vom 26. Dezember 2026.** Jeder der 58 Beiträge enthält einen ausgearbeiteten Fall und eine quellenbezogene Einordnung. Das [Fallverzeichnis](#fallverzeichnis) führt direkt zur jeweiligen Stelle auf der Website. Zum Vergleich von Unterrichtsszenen eignen sich besonders H1, H2, H3 und H6. Alle konstruierten Lernäußerungen dienen der Diskussion. Die älteren Statusangaben kennzeichnen, wie die erste Fassung entstanden ist.
+- **Zweite fachliche Durchsicht vom 26. Dezember 2026.** Jeder der damals 58 Beiträge enthält einen ausgearbeiteten Fall und eine quellenbezogene Einordnung. Das [Fallverzeichnis](#fallverzeichnis) führt direkt zur jeweiligen Stelle auf der Website. Zum Vergleich von Unterrichtsszenen eignen sich besonders H1, H2, H3 und H6. Alle konstruierten Lernäußerungen dienen der Diskussion. Die älteren Statusangaben kennzeichnen, wie die erste Fassung entstanden ist.
 
 ## Eintragsvorlage
 
@@ -38,7 +39,7 @@ Jeder Eintrag hat dieselben elf Rubriken. Leere Rubriken bleiben stehen, damit L
 
 ## Systematik
 
-58 Einträge in acht Bereichen. Das Kürzel dient als Querverweis, der Status kennzeichnet die bisherige Einarbeitung von Rechercheberichten. Die Vertiefung vom Dezember 2026 ist zusätzlich im Stand jedes Artikels vermerkt.
+59 Einträge in acht Bereichen. Das Kürzel dient als Querverweis, der Status kennzeichnet die bisherige Einarbeitung von Rechercheberichten. Der Stand im jeweiligen Artikel gibt Auskunft über spätere Ergänzungen.
 
 | Kürzel | Eintrag | Bereich | Status |
 | --- | --- | --- | --- |
@@ -59,6 +60,7 @@ Jeder Eintrag hat dieselben elf Rubriken. Leere Rubriken bleiben stehen, damit L
 | B4 | Schreiben | Kommunikative Kompetenzen | Deep Research eingearbeitet |
 | B5 | Sprachmittlung | Kommunikative Kompetenzen | Deep Research eingearbeitet |
 | B6 | Kommunikationskonstellationen im Wandel | Kommunikative Kompetenzen | Entwurf mit Quellenprüfung (Dezember 2026) |
+| B7 | Kommunikationsformen gestern, heute und morgen | Kommunikative Kompetenzen | Entwurf mit Quellenprüfung (Dezember 2026) |
 | C1 | Wortschatzarbeit | Sprachliche Mittel | Deep Research eingearbeitet |
 | C2 | Grammatikvermittlung | Sprachliche Mittel | Deep Research eingearbeitet |
 | C3 | Aussprache und Intonation | Sprachliche Mittel | Deep Research eingearbeitet |
@@ -124,6 +126,7 @@ Für einen Unterrichtsbesuch vorab zwei mögliche Deutungen eines Schülerbeitra
 | B4 · Schreiben | [Schreibwerkstatt · Zwei Antworten haben sich überkreuzt](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b4-praxis-4) | [Forschung B4](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b4-forschung) |
 | B5 · Sprachmittlung | [Eine Vorlage, zwei unterschiedliche richtige Lösungen](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b5-praxis-5) | [Forschung B5](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b5-forschung) |
 | B6 · Kommunikationskonstellationen im Wandel | [Wer schuldet wem nach dem Medienwechsel noch eine Antwort?](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b6-handlung-9) | [Forschung B6](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b6-forschung) |
+| B7 · Kommunikationsformen | [Ein KI-Chatbot empfiehlt den falschen Workshop](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b7-praxis-3) | [Forschung B7](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b7-forschung) |
 | C1 · Wortschatzarbeit | [Drei Karten für denselben Ausdruck](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#c1-handlung-7) | [Forschung C1](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#c1-forschung) |
 | C2 · Grammatikvermittlung | [Wer erledigt die Arbeit? Eine Struktur, drei verschiedene Nachweise](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#c2-praxis-2) | [Forschung C2](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#c2-forschung) |
 | C3 · Aussprache und Intonation | [Roue oder rue – wo beginnt die Verwechslung?](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#c3-handlung-7) | [Forschung C3](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#c3-forschung) |
@@ -211,6 +214,9 @@ Die Suche auf der Website findet neben dem eingegebenen Wort auch die gleichbede
 | GeR | Gemeinsamer europäischer Referenzrahmen, CECRL, CEFR |
 | Sprachmittlung | Mediation |
 | Kommunikationskonstellationen | Kommunikationskonstellation, Gesprächskonstellation |
+| Kommunikationsformen | Kommunikationsform, Kommunikationsarten, Kommunikationsart, Arten der Kommunikation, formes de communication |
+| KI-Chat | KI-Chats, Chatbot, Chatbots, KI-Chatbot, agent conversationnel |
+| Phatische Kommunikation | Beziehungspflege, Kontaktpflege |
 | Dialogisches Schreiben | schriftliche Interaktion, interaction écrite, interaktionsorientiertes Schreiben |
 | Gruppenchat | Gruppen-Chat, discussion de groupe |
 | Polylog | polylogisch, Mehrpersonengespräch |
