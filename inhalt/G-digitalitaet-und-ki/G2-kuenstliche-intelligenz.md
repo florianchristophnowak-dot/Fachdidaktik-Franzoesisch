@@ -11,6 +11,8 @@ Generative KI und maschinelle Übersetzung verändern das Fremdsprachenlernen gr
 | Gegenstand | Funktionsweise, Grenzen, Verzerrungen, Urheberrecht | Braucht eigene Unterrichtszeit. |
 | Eigenständigkeit | Schreiben, Sprechen und Sprachmitteln, wenn KI nicht verfügbar oder nicht zugelassen ist | Braucht geplante KI-freie Phasen und Transferaufgaben. |
 
+Wie verändert sich die eigene Antwort, wenn ein Chatbot selbst angesprochen wird, für jemanden formuliert oder einen Auftrag ausführen soll? Zwanzig Situationen und ein verzweigter Dialog mit einem KI-Chatbot stehen im Beitrag zu den Kommunikationsformen (siehe B7).
+
 - **Begriffe:** intelligence artificielle générative (IAG), grand modèle de langage, invite ou requête (prompt), traduction automatique (TA), traduction automatique neuronale (TAN), post-édition, outil d'aide à la rédaction, agent conversationnel, littératie en IA, littératie de la rétroaction (frz.); generative AI, large language model (LLM), prompt, machine translation (MT), neural machine translation (NMT), post-editing, automated writing evaluation (AWE), intelligent tutoring system (ITS), chatbot, AI literacy, prompt literacy, critical digital literacy, feedback literacy (engl.)
 - **Abgrenzung:** Digitale Medien allgemein siehe G1, Erklärvideos siehe G3; KI-Feedback zu Schülertexten siehe B4 und E3, Rechtschreibprüfung siehe C4; Deepfakes und Desinformation siehe G4. Übersetzen ist nicht Sprachmitteln: Sprachmittlung wählt adressaten- und situationsgerecht aus und erklärt, statt Satz für Satz zu übertragen (siehe B5). KI-Kompetenz umfasst Verständnis, begründete Werkzeugwahl, Prüfung von Ergebnissen und den Umgang mit Daten und Grenzen; gutes Prompten ist nur ein Teil davon. Fachdidaktisch werden AI Literacy, Prompt Literacy und Critical Digital Literacy unterschieden (siehe Tabelle).
 - **Tags:** #Planung #Fachseminar #TMK #kontrovers
@@ -235,7 +237,7 @@ Für die Beratung reichen Ausgangssatz, verworfene Änderung, Grund und eigenst�
 
 ## Querverweise
 
-B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C4 Orthografie, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, G1 Digitale Medien, G3 Erklärvideos und Flipped Classroom, G4 Nachrichten und Desinformation, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen
+B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, B7 Kommunikationsformen gestern, heute und morgen, C4 Orthografie, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, G1 Digitale Medien, G3 Erklärvideos und Flipped Classroom, G4 Nachrichten und Desinformation, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen
 
 ## Bibliografie
 

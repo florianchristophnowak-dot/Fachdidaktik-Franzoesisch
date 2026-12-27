@@ -58,6 +58,12 @@ SIEHE_RE = re.compile(
 )
 CODE_RE = re.compile(CODE)
 LINK_RE = re.compile(r"\[([^\]]+)\]\((https?://[^\s)]+(?:\([^\s)]*\)[^\s)]*)*)\)")
+# Auf GitHub brauchen Sprungziele die volle Adresse. Innerhalb der Enzyklopädie
+# genügt der Anker, damit der Link auch in der heruntergeladenen Datei bleibt.
+INTERN_RE = re.compile(
+    r"\[([^\]]+)\]\(https://florianchristophnowak-dot\.github\.io/Fachdidaktik-Franzoesisch/"
+    r"(#[a-h][1-9][0-9]?-[a-z]+(?:-[1-9][0-9]*)?)\)"
+)
 # Nackte Adressen im Text, etwa DOIs in der Bibliografie; Satzzeichen am Ende gehören nicht dazu.
 BARE_RE = re.compile(r"https?://[^\s<>\"]+")
 
@@ -116,6 +122,7 @@ class Renderer:
               .replace("\\*", "\x00AST\x00").replace("\\|", "\x00PIPE\x00"))
         s = html.escape(s, quote=False)
         s = LANG_RE.sub(r'<span lang="\2">\1</span>', s)
+        s = INTERN_RE.sub(r'<a href="\2">\1</a>', s)
         s = LINK_RE.sub(
             lambda m: '<a class="ext" href="%s" target="_blank" rel="noopener">%s</a>'
             % (m.group(2).replace('"', "%22"), m.group(1)),

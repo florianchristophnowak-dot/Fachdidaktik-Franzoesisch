@@ -229,7 +229,8 @@ main{min-height:60vh;display:block}
 .toc a:hover{color:var(--ink)}
 .toc a.on{color:var(--ink);text-decoration:underline wavy var(--accent);text-decoration-thickness:1.5px;text-underline-offset:.36em;text-decoration-skip-ink:none}
 /* Unterüberschriften nur bei der Rubrik, in der man gerade liest */
-.toc .subs{margin:.05rem 0 .35rem .1rem;padding-left:.75rem;border-left:1px solid var(--line)}
+.toc .subs{margin:.05rem 0 .35rem .1rem;padding-left:.75rem;border-left:1px solid var(--line);
+  max-height:clamp(7rem,calc(100vh - var(--header-h) - 26rem),46vh);overflow-y:auto}
 .toc .subs a{font-size:.8125rem;padding:.22rem 0}
 .toc li:not(.open)>.subs{display:none}
 .e-main{min-width:0}
