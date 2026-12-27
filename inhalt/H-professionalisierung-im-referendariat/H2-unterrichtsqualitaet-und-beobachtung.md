@@ -49,7 +49,7 @@ Im Französischunterricht kommen fachspezifische Fragen hinzu: Wie verständlich
 
 | Bereich | Sek I | Sek II |
 | --- | --- | --- |
-| Zielklarheit | Eine überprüfbare Sprachhandlung: "Du kannst eine Verabredung aushandeln und auf einen Gegenvorschlag reagieren." | Text-, Sprach- und Urteilsanforderungen verbinden: "Du kannst eine Deutung mit Textbelegen vertreten und eine Gegenposition prüfen." Größere Einheiten vom Zielprodukt her planen (*tâche finale*, etwa eine Podcast-Debatte, ein offener Brief oder eine Podiumsdiskussion) und Textarbeit, Wortschatz und Grammatik darauf ausrichten (siehe A2). |
+| Zielklarheit | Eine überprüfbare Sprachhandlung: "*Du kannst eine Verabredung aushandeln und auf einen Gegenvorschlag reagieren.*" | Text-, Sprach- und Urteilsanforderungen verbinden: "*Du kannst eine Deutung mit Textbelegen vertreten und eine Gegenposition prüfen.*" Größere Einheiten vom Zielprodukt her planen (*tâche finale*, etwa eine Podcast-Debatte, ein offener Brief oder eine Podiumsdiskussion) und Textarbeit, Wortschatz und Grammatik darauf ausrichten (siehe A2). |
 | Klassenführung | Wenige französische Routinen für Arbeitsbeginn, Partnerwechsel und Hilfesuche; Material und Aufträge übersichtlich. | Längere Arbeitsphasen mit Zwischenprodukten; Verantwortlichkeiten und Gesprächsrollen klären. |
 | Kognitive Aktivierung | Informationen verteilen, Entscheidungen an Bedingungen knüpfen, Vermutungen am Hör- oder Lesetext überprüfen; Regeln an Beispielsätzen selbst entdecken, Entscheidungs- und Meinungsfragen (*Tu préfères … ? Pourquoi ?*), Vergleiche mit Deutsch, Englisch und Herkunftssprachen. | Perspektiven und Quellen vergleichen, Mehrdeutigkeiten untersuchen, Argumente gewichten, eigene Deutungen revidieren; Problemfragen, Dilemmata und Perspektivwechsel statt chronologischer Nacherzählung (*Et toi, qu'aurais-tu fait à ma place ?*; Franke 2016, nicht verifiziert). |
 | Input und Verstehen | Verständlicher, korrekter und gehaltvoller Input; Hörziele vorgeben; globales, selektives oder detailliertes Verstehen nach Ziel. | Anspruchsvollere authentische Texte über Vorwissen, Strukturierung und gezielte Wortschatzhilfen erschließen; verschiedene Register und frankophone Stimmen. |
@@ -81,7 +81,7 @@ Im Französischunterricht kommen fachspezifische Fragen hinzu: Wie verständlich
 
 **Drei Beiträge und ihre Wirkung protokollieren**
 
-Ein Mitglied schreibt [Ça marche !]{fr} Eine zweite Person fragt nach, welche von zwei Fragen gemeint ist. Die erste präzisiert. Für das Beobachtungsprotokoll alle drei Beiträge festhalten und gesondert notieren, welcher Punkt noch offen ist. Im Gespräch mit der Lehrkraft zuerst nach der Wirkung der Rückfrage fragen. Dann klären, welche Formulierung selbst gewählt und welche durch eine Rollenkarte vorgegeben war. Die Kopiervorlage unter „Beobachten und beraten“ im Eintrag zu Kommunikationskonstellationen enthält ein ausgefülltes Beispiel (siehe B6).
+Ein Mitglied schreibt [*Ça marche !*]{fr} Eine zweite Person fragt nach, welche von zwei Fragen gemeint ist. Die erste präzisiert. Für das Beobachtungsprotokoll alle drei Beiträge festhalten und gesondert notieren, welcher Punkt noch offen ist. Im Gespräch mit der Lehrkraft zuerst nach der Wirkung der Rückfrage fragen. Dann klären, welche Formulierung selbst gewählt und welche durch eine Rollenkarte vorgegeben war. Die Kopiervorlage unter „Beobachten und beraten“ im Eintrag zu Kommunikationskonstellationen enthält ein ausgefülltes Beispiel (siehe B6).
 
 **Den ersten Eindruck an einer zweiten Szene prüfen**
 
@@ -109,21 +109,21 @@ Fünf Unterrichtsbeispiele zeigen, woran sich kognitive Aktivierung und Lernertr
 
 **Fall für die Hospitation · Ein guter Abschluss trotz ungeklärter Rückfrage**
 
-Fiktiver Ausschnitt aus Klasse 8, drittes Lernjahr. Der Entwurf nennt als Schwerpunkt schriftliche Interaktion. Die Lernenden sollen eine geänderte Vereinbarung für eine später hinzukommende Person klären. Der Arbeitsauftrag auf der Folie lautet [Préparez ensemble un message final pour le groupe.]{fr} Die Lehrkraft stellt die Neuerung erst nach dem ersten Entwurf bereit. Eine Beobachterin protokolliert eine Gruppe. Vor der Deutung nur die ersten beiden Spalten lesen.
+Fiktiver Ausschnitt aus Klasse 8, drittes Lernjahr. Der Entwurf nennt als Schwerpunkt schriftliche Interaktion. Die Lernenden sollen eine geänderte Vereinbarung für eine später hinzukommende Person klären. Der Arbeitsauftrag auf der Folie lautet [*Préparez ensemble un message final pour le groupe.*]{fr} Die Lehrkraft stellt die Neuerung erst nach dem ersten Entwurf bereit. Eine Beobachterin protokolliert eine Gruppe. Vor der Deutung nur die ersten beiden Spalten lesen.
 
 | Zeitpunkt | Wortlaut oder Handlung | Was ist damit belegt? |
 | --- | --- | --- |
-| 10.12 | Inès schreibt [Devant le musée à 15 h 15.]{fr} | Neue Uhrzeit vorhanden, Eingang offen. |
-| 10.13 | Noé liest seine Karte vor und schreibt [Alors, à 15 h devant l’entrée principale ?]{fr} | Die Gruppe bekommt eine konkrete Gelegenheit zum Klären. |
-| 10.13 | Lou sagt zu Inès [Mets « côté cour ».]{fr} Inès ergänzt die Nachricht. | Lou greift die Ortsfrage auf. Die Gruppe spricht über den Text. |
-| 10.14 | Die Lehrkraft sagt [Il vous reste trente secondes. Envoyez le message.]{fr} | Das Signal richtet die Aufmerksamkeit auf die Abgabe. |
-| 10.14 | Im Gruppenchat steht [Samedi, à 15 h 15, entrée côté cour, Gartenstraße.]{fr} Noé öffnet die Nachricht erst nach dem Wechsel ins Plenum. | Die Nachricht enthält beide Korrekturen. Ob Noé sie verstanden hat, wurde nicht beobachtet. |
+| 10.12 | Inès schreibt [*Devant le musée à 15 h 15.*]{fr} | Neue Uhrzeit vorhanden, Eingang offen. |
+| 10.13 | Noé liest seine Karte vor und schreibt [*Alors, à 15 h devant l’entrée principale ?*]{fr} | Die Gruppe bekommt eine konkrete Gelegenheit zum Klären. |
+| 10.13 | Lou sagt zu Inès [*Mets « côté cour ».*]{fr} Inès ergänzt die Nachricht. | Lou greift die Ortsfrage auf. Die Gruppe spricht über den Text. |
+| 10.14 | Die Lehrkraft sagt [*Il vous reste trente secondes. Envoyez le message.*]{fr} | Das Signal richtet die Aufmerksamkeit auf die Abgabe. |
+| 10.14 | Im Gruppenchat steht [*Samedi, à 15 h 15, entrée côté cour, Gartenstraße.*]{fr} Noé öffnet die Nachricht erst nach dem Wechsel ins Plenum. | Die Nachricht enthält beide Korrekturen. Ob Noé sie verstanden hat, wurde nicht beobachtet. |
 
 **Auswertungsauftrag für zwei Beobachtende**
 
 Eine Person sammelt Belege für das Textprodukt, die zweite für den Gesprächsverlauf. Beide kennzeichnen, welcher Beitrag eindeutig einer Person zuzuordnen ist. Liegt in der Endnachricht schon eine indirekte Antwort auf Noé? Welche Schlussfolgerung würde zu weit gehen? Für die Nachbesprechung und eine zweite Probe siehe H3.
 
-Als Gegenfall eine andere Gruppe betrachten, in der Noé sofort [D’accord, côté cour à 15 h 15.]{fr} schreibt. Die Endnachricht kann in beiden Gruppen identisch sein. Der Unterschied liegt im verfügbaren Beleg für die Verständigung.
+Als Gegenfall eine andere Gruppe betrachten, in der Noé sofort [*D’accord, côté cour à 15 h 15.*]{fr} schreibt. Die Endnachricht kann in beiden Gruppen identisch sein. Der Unterschied liegt im verfügbaren Beleg für die Verständigung.
 
 
 ## Stolpersteine
@@ -136,11 +136,11 @@ Die Tabellen beschreiben typische Muster, keine empirisch gesicherte Rangfolge. 
 | --- | --- | --- |
 | Aktivität gilt als Lernen | Viele Stationen, Spiele, Medien oder digitale Werkzeuge in schnellem Wechsel, aber unklarer fachlicher Ertrag; Aufgaben bleiben bei Abschreiben, Vorlesen oder oberflächlichem Zusammenfassen. | Für jede Phase die nötige Denk- oder Sprachhandlung benennen; Sicht- und Tiefenstruktur unterscheiden. |
 | Pseudokommunikation | Alle kennen die Antworten; Dialoge werden nur vorgelesen. Geschlossene Prüffragen (*display questions* wie *De quelle couleur est la voiture ?*) ernten Einzelwörter, die Lehrkraft wiederholt jede Antwort und spricht den größten Teil der Zeit. | Informations-, Entscheidungs- oder Deutungsspielraum einbauen; echte Fragen stellen und Antworten nicht bloß wiederholen. |
-| Ungestützte Einsprachigkeit | Komplexe Aufträge werden hastig und ohne Visualisierung auf Französisch erklärt; nach dem Startsignal folgen Unruhe, Nachfragen auf Deutsch ("Was sollen wir machen?") und Leerlauf. | Aufträge vormachen, visualisieren und das Verständnis prüfen; Qualität nicht mit hundert Prozent Französisch der Lehrkraft gleichsetzen (siehe A4). |
+| Ungestützte Einsprachigkeit | Komplexe Aufträge werden hastig und ohne Visualisierung auf Französisch erklärt; nach dem Startsignal folgen Unruhe, Nachfragen auf Deutsch ("*Was sollen wir machen?*") und Leerlauf. | Aufträge vormachen, visualisieren und das Verständnis prüfen; Qualität nicht mit hundert Prozent Französisch der Lehrkraft gleichsetzen (siehe A4). |
 | Denkanspruch wird zur sprachlichen Überforderung | Lernende scheitern schon am Auftrag oder an unverzichtbarer Lexik. | Denkanspruch erhalten, sprachliche Zugänge erleichtern. |
 | Lehrkraft ergänzt zu früh | Abgebrochene Schüleräußerungen; die Lehrkraft beantwortet ihre Fragen selbst. | Denkzeit, Vorbereitung und gezielte Rückfragen ermöglichen. |
 | Sprechzeit ungleich verteilt | Wenige dominante Lernende; über die anderen gibt es keine Daten. | Paarphasen, Rollenwechsel und individuelle Anschlussprodukte nutzen. |
-| Schein-Differenzierung | Differenzierung besteht aus Zusatzaufgaben für Schnelle ("Wer fertig ist, macht Aufgabe 5"); schwächere Lernende scheitern ohne Hilfe oder kommen nicht ins Sprechen. | Gestufte Hilfen (*étayage*) für Schwächere und qualitativ anspruchsvollere Aufgaben für Stärkere planen (siehe E1). |
+| Schein-Differenzierung | Differenzierung besteht aus Zusatzaufgaben für Schnelle ("*Wer fertig ist, macht Aufgabe 5*"); schwächere Lernende scheitern ohne Hilfe oder kommen nicht ins Sprechen. | Gestufte Hilfen (*étayage*) für Schwächere und qualitativ anspruchsvollere Aufgaben für Stärkere planen (siehe E1). |
 | Korrektur verdrängt das Gespräch | Inhaltliche Reaktionen enden zugunsten jeder kleinen Formkorrektur; Lernende werden beim freien Sprechen wegen kleiner Genus- oder Endungsfehler unterbrochen. | Korrekturfokus und Zeitpunkt am Lernziel ausrichten (siehe E2); ständige Unterbrechungen schüren Sprechangst. |
 | Fehlerfreundlichkeit bleibt unverbindlich | Wertschätzende Atmosphäre, aber wiederkehrende Fehler werden nicht bearbeitet; selbst sinnentstellende Aussprache- oder Strukturfehler bleiben in der Sicherung unkommentiert. | Kurzes gezieltes Feedback mit einem neuen Anwendungsversuch verbinden, damit sich Fehler nicht verfestigen. |
 | Hörverstehen wird zur Lese- oder Schreibprüfung | Das Transkript liegt von Anfang an vor; lange schriftliche Antworten dominieren. | Hörziel klären, Schreiblast begrenzen, Hörbelege sichern. |
@@ -156,7 +156,7 @@ Die Tabellen beschreiben typische Muster, keine empirisch gesicherte Rangfolge. 
 | Vorschnelles Urteil | Die Notizen sind schon Wertungen ("langweiliger Einstieg"). | Beschreibung und Deutung trennen, Belege notieren. |
 | Alles beobachten | Lange Mängellisten ohne Schwerpunkt. | Ein bis zwei vereinbarte Beobachtungsfragen. |
 | Nur die Lehrkraft im Blick | Beobachtet wird das Lehren, nicht das Lernen. | Einzelne Lernende verfolgen, Lernprodukte einsehen. |
-| Eigene Vorlieben als Maßstab | "Ich hätte das anders gemacht" ersetzt Kriterien. | Kriterien vorab offenlegen und gemeinsam anwenden. |
+| Eigene Vorlieben als Maßstab | "*Ich hätte das anders gemacht*" ersetzt Kriterien. | Kriterien vorab offenlegen und gemeinsam anwenden. |
 | Häufigkeit gilt als Qualität | "Zwölf Fragen gestellt" wird schon als Aktivierung gewertet. | Prüfen, was die Fragen bei den Lernenden ausgelöst haben. |
 | Nicht Beobachtbares gilt als schwach | Ein Bereich wird bemängelt, obwohl die Stunde einen anderen Schwerpunkt hatte. | "Nicht beobachtbar" und "gering ausgeprägt" unterscheiden. |
 | Instrument als Notenschlüssel | Werte aus UFB oder EMU werden in eine Note übersetzt. | Instrumente für Entwicklung nutzen; die Bewertung folgt den Prüfungsregelungen. |
@@ -177,16 +177,16 @@ Die Tabellen beschreiben typische Muster, keine empirisch gesicherte Rangfolge. 
 
 - **Zum Raster:** eine forschungsinformierte Synthese, kein amtlicher Thüringer Bewertungsbogen und keine validierte Skala. Pro Dimension Beobachtung, mögliche Deutung und offene Frage getrennt festhalten. Mögliche Schwerpunkte sind Klassenführung, kognitive Aktivierung, Unterstützung, sprachliche Qualität und Aufgabenorientierung. Im Vorgespräch einen davon auswählen.
 - **Fragen an die eigenen Notizen:** Welche Daten habe ich zum vereinbarten Schwerpunkt? Woran habe ich kognitive Aktivierung erkannt, und woran nicht? Wie viel Französisch haben die Lernenden gesprochen, und in welcher Qualität?
-- **Beschreibung vor Bewertung:** im Gespräch beobachtbare Szenen ("Bei Minute 18 fragten drei Tische nach dem Auftrag.") von ihrer fachdidaktischen Deutung trennen.
-- **Daten statt Etiketten, ein Beispiel:** "Im zwölfminütigen Plenum kamen vier von 25 Lernenden zu Wort. Die übrigen haben wir hinsichtlich ihres Verständnisses nicht erfasst. Welche Daten brauchen wir, um die Beteiligung besser einzuschätzen?" Vereinbart werden vorbereitete Paaräußerungen und eine individuelle Kurzantwort. Die Beobachtung belegt eine ungleiche sichtbare Beteiligung, nicht, dass 21 Lernende nichts gelernt haben.
-- **Lernzeit:** "An welcher Stelle ist heute Lernzeit verloren gegangen, und welche kleine Routine oder Visualisierung hätte den Übergang entlastet?"
-- **Denkarbeit:** "Wo genau mussten die Lernenden heute selbst denken oder Hypothesen bilden, und wo haben Sie ihnen die Denkarbeit unbewusst abgenommen?"
-- **Korrekturentscheidung:** "Wie haben Sie in diesem Moment entschieden, ob und wie Sie korrigieren? Welche Alternativen wären denkbar gewesen, etwa eine Aufforderung zur Selbstkorrektur, eine Umformulierung oder verzögertes Feedback?"
-- **Sprechzeit:** "Wie schätzen Sie das Verhältnis von Lehrer- zu Schülersprechzeit ein? Welche Aufgabe hätte mehr Lernende gleichzeitig ins Sprechen gebracht?"
-- **Zielerreichung:** "Woran konnten Sie am Ende der Stunde erkennen, dass die Lernenden das geplante Teilziel erreicht haben?"
+- **Beschreibung vor Bewertung:** im Gespräch beobachtbare Szenen ("*Bei Minute 18 fragten drei Tische nach dem Auftrag.*") von ihrer fachdidaktischen Deutung trennen.
+- **Daten statt Etiketten, ein Beispiel:** "*Im zwölfminütigen Plenum kamen vier von 25 Lernenden zu Wort. Die übrigen haben wir hinsichtlich ihres Verständnisses nicht erfasst. Welche Daten brauchen wir, um die Beteiligung besser einzuschätzen?*" Vereinbart werden vorbereitete Paaräußerungen und eine individuelle Kurzantwort. Die Beobachtung belegt eine ungleiche sichtbare Beteiligung, nicht, dass 21 Lernende nichts gelernt haben.
+- **Lernzeit:** "*An welcher Stelle ist heute Lernzeit verloren gegangen, und welche kleine Routine oder Visualisierung hätte den Übergang entlastet?*"
+- **Denkarbeit:** "*Wo genau mussten die Lernenden heute selbst denken oder Hypothesen bilden, und wo haben Sie ihnen die Denkarbeit unbewusst abgenommen?*"
+- **Korrekturentscheidung:** "*Wie haben Sie in diesem Moment entschieden, ob und wie Sie korrigieren? Welche Alternativen wären denkbar gewesen, etwa eine Aufforderung zur Selbstkorrektur, eine Umformulierung oder verzögertes Feedback?*"
+- **Sprechzeit:** "*Wie schätzen Sie das Verhältnis von Lehrer- zu Schülersprechzeit ein? Welche Aufgabe hätte mehr Lernende gleichzeitig ins Sprechen gebracht?*"
+- **Zielerreichung:** "*Woran konnten Sie am Ende der Stunde erkennen, dass die Lernenden das geplante Teilziel erreicht haben?*"
 - **Wenige Hebelpunkte:** höchstens zwei bis drei zentrale Entwicklungsfelder statt einer erschöpfenden Mängelliste; die Besprechung endet mit einem überprüfbaren Transferziel für den nächsten Besuch (siehe H3).
 - **Lehrproben:** Fachliche Richtigkeit, begründete Zielsetzung, Passung zu den Lernvoraussetzungen, Qualität der Aufgaben und Interaktionen, lernförderliche Unterstützung, Diagnose und adaptive Entscheidungen sind tragfähige fachliche Prüffragen. Verbindlich sind die geltenden Ausbildungs- und Prüfungsregelungen; aus UFB-, EMU- oder TIOS-Werten lässt sich kein Notenschlüssel ableiten. Eine begründete Abweichung vom Entwurf kann angemessen sein (siehe H3). Transparent machen, welche Kriterien im Unterrichtsbesuch dem Erproben und gemeinsamen Analysieren dienen und welche Mindestanforderungen in der benoteten Lehrprobe unverzichtbar sind. Als mögliche Beobachtungsschwerpunkte vorab das Sprachmodell, die Steuerung des Gesprächs oder die Klarheit des Ziels vereinbaren.
-- Leitfrage: "Woran haben Sie gemerkt, dass die Lernenden etwas gelernt haben, und bei wem?"
+- Leitfrage: "*Woran haben Sie gemerkt, dass die Lernenden etwas gelernt haben, und bei wem?*"
 
 **Was der Auftrag ermöglichte und was die Gruppe tat**
 
@@ -196,9 +196,9 @@ Eine beobachtende Person markiert die Stelle im Auftrag, die ein zweites Eingehe
 
 Im Fall aus H1 lautet ein erster Protokolleintrag „Die Klasse kommt mit einer Hilfsfrage selbst auf die Lösung.“ Zwei mögliche Mitschriften zeigen, wie viel darin offenbleibt.
 
-**Szene A.** Lernender [À huit heures.]{fr} Lehrkraft [Vingt minutes avant huit heures, donc à sept heures quarante, d’accord ?]{fr} Drei Stimmen [Oui.]{fr} Belegt ist die Zustimmung zu einer vorgegebenen Lösung. Wer beide Angaben verknüpft hätte, bleibt offen.
+**Szene A.** Lernender [*À huit heures.*]{fr} Lehrkraft [*Vingt minutes avant huit heures, donc à sept heures quarante, d’accord ?*]{fr} Drei Stimmen [*Oui.*]{fr} Belegt ist die Zustimmung zu einer vorgegebenen Lösung. Wer beide Angaben verknüpft hätte, bleibt offen.
 
-**Szene B.** Lernender [À huit heures.]{fr} Lehrkraft [À huit heures, qu’est-ce qui se passe ?]{fr} Lernender [Le car part. Ah, il faut être là avant. À sept heures quarante.]{fr} Hier lässt sich der veränderte Bezug im Beitrag derselben Person verfolgen.
+**Szene B.** Lernender [*À huit heures.*]{fr} Lehrkraft [*À huit heures, qu’est-ce qui se passe ?*]{fr} Lernender [*Le car part. Ah, il faut être là avant. À sept heures quarante.*]{fr} Hier lässt sich der veränderte Bezug im Beitrag derselben Person verfolgen.
 
 In beiden Szenen steht am Ende dieselbe Uhrzeit an der Tafel. Für eine Aussage über die Lerngruppe zusätzlich zwei individuelle Nachrichten vor der öffentlichen Lösung sichern. Für die Nachbesprechung in H3 einen Satz zur beobachteten Person und eine offene Frage zur übrigen Klasse mitbringen.
 

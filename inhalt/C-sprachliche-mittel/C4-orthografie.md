@@ -56,7 +56,7 @@ Rechtschreibung dient der Verständlichkeit und gehört zur sprachlichen Korrekt
 
 **Überarbeiten und Hilfsmittel**
 
-- **Überarbeiten mit Fokus:** statt "Lies noch einmal durch" gezielte Durchgänge: Verben und ihre Subjekte, Nomengruppen, Akzente, Homophone, mit einer Checkliste weniger Punkte. Der Lehrplan führt vom Kontrollieren und Korrigieren "unter Anleitung" in Klassenstufe 6 (Abschnitt 3.1.4) bis zum selbstständigen Kontrollieren, Korrigieren und Überarbeiten, "ggf. mit Künstlicher Intelligenz", in der Qualifikationsphase (Abschnitt 5.1).
+- **Überarbeiten mit Fokus:** statt "*Lies noch einmal durch*" gezielte Durchgänge: Verben und ihre Subjekte, Nomengruppen, Akzente, Homophone, mit einer Checkliste weniger Punkte. Der Lehrplan führt vom Kontrollieren und Korrigieren "unter Anleitung" in Klassenstufe 6 (Abschnitt 3.1.4) bis zum selbstständigen Kontrollieren, Korrigieren und Überarbeiten, "ggf. mit Künstlicher Intelligenz", in der Qualifikationsphase (Abschnitt 5.1).
 - **Fehler nach Art ordnen:** Im Fehlerprotokoll nicht jeden Fehler notieren, sondern zwei oder drei wiederkehrende Muster (siehe E2). Catachs Typologie hilft beim Ordnen: Fehler bei Laut-Buchstaben-Zuordnungen, bei stummen grammatischen oder lexikalischen Zeichen, bei Homophonen, bei Großschreibung und Zeichensetzung (Catach 1980; siehe F2).
 - **Rechtschreibprüfung und KI kritisch nutzen:** erst die eigene Überarbeitung, dann das Werkzeug, dann eine begründete Entscheidung (siehe G2). Die KMK-Standards sehen vor, dass Lernende (digitale) Hilfsmittel "zur Sicherstellung weitgehender orthographischer Korrektheit" nutzen, beim Ersten Schulabschluss mitunter mit Hinweisen und Unterstützung, beim Mittleren Schulabschluss "in der Regel selbstständig" (KMK 2023); der Lehrplan verlangt in Klassenstufe 10, eigene Texte mit Hilfe von KI zu überarbeiten (Abschnitt 3.4.4). Die Grenzen zeigen: Kongruenzen über mehrere Wörter und Homophone bleiben oft unentdeckt.
 
@@ -73,7 +73,7 @@ Rechtschreibung dient der Verständlichkeit und gehört zur sprachlichen Korrekt
 
 **Was muss in der Schrift ausdrücklich werden?**
 
-Die Lerngruppe hört die am Satzende unterschiedlich gesprochenen Varianten von [J’en veux plus.]{fr} und vergleicht sie mit einer Chatnachricht ohne Kontext (siehe C3). Die Gruppe soll beide Absichten eindeutig verschriftlichen. Beim Verneinen kann das Ergänzen von [ne]{fr} den Sinn sichern. Für die andere Bedeutung hilft [encore]{fr}.
+Die Lerngruppe hört die am Satzende unterschiedlich gesprochenen Varianten von [*J’en veux plus.*]{fr} und vergleicht sie mit einer Chatnachricht ohne Kontext (siehe C3). Die Gruppe soll beide Absichten eindeutig verschriftlichen. Beim Verneinen kann das Ergänzen von [ne]{fr} den Sinn sichern. Für die andere Bedeutung hilft [encore]{fr}.
 
 Auch die umgekehrte Richtung ist ergiebig. [Il arrive.]{fr} und [Ils arrivent.]{fr} unterscheiden sich hörbar durch die Liaison im Plural vor dem Vokal. Bei [Il parle.]{fr} und [Ils parlent.]{fr} fehlt dieser Hinweis. Eine Nachricht soll nun festhalten, ob ein Gast oder mehrere Gäste sprechen. Woran erkennt man die Zahl im Verlauf und in der Schreibung (siehe B6)?
 
@@ -83,7 +83,7 @@ Für die Austauschseite entstehen zwei Bildunterschriften. Die erste lautet [Le 
 
 **Was beim Schreiben sichtbar werden muss**
 
-Zwei mögliche Helfergruppen stehen auf dem Plan. Eine Aufnahme mit [Elle arrive demain.]{fr} oder [Elles arrivent demain.]{fr} kann im Französischen gleich klingen. Die Zahl der Personen erfragen, dann die Bestätigung mit passendem Pronomen und Verb schreiben. Zuerst klären, was bekannt war, dann die Schreibung beurteilen. Weitere Sprechabsichten nach Lernjahren siehe C1.
+Zwei mögliche Helfergruppen stehen auf dem Plan. Eine Aufnahme mit [*Elle arrive demain.*]{fr} oder [*Elles arrivent demain.*]{fr} kann im Französischen gleich klingen. Die Zahl der Personen erfragen, dann die Bestätigung mit passendem Pronomen und Verb schreiben. Zuerst klären, was bekannt war, dann die Schreibung beurteilen. Weitere Sprechabsichten nach Lernjahren siehe C1.
 
 
 ## Best Practice Französisch
@@ -124,7 +124,7 @@ Zwei mögliche Helfergruppen stehen auf dem Plan. Eine Aufnahme mit [Elle arrive
 
 - Diktatphasen im Unterrichtsbesuch nicht nach Ruhe und Fehlerzahl beurteilen, sondern danach, wie viel die Lernenden über Schreibungen nachgedacht und gesprochen haben.
 - In der Nachbesprechung an einem Schülertext zeigen, welche Fehler wiederkehren und welche Probe gefehlt hat; daraus einen Schwerpunkt für die nächsten Wochen ableiten.
-- **Leitfrage:** Woran haben die Lernenden in dieser Stunde gemerkt, warum ein Wort so geschrieben wird, und was können sie beim nächsten Text selbst prüfen?
+- **Leitfrage:** *Woran haben die Lernenden in dieser Stunde gemerkt, warum ein Wort so geschrieben wird, und was können sie beim nächsten Text selbst prüfen?*
 
 **Fehlt die Regel oder geht das Subjekt unterwegs verloren?**
 

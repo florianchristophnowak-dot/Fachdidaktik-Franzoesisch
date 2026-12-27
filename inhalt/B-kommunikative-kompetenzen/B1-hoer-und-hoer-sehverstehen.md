@@ -46,7 +46,7 @@ Hör-Sehverstehen (audiovisuelles Verstehen) verarbeitet zusätzlich Bild, Mimik
 - **Vom Globalen zum Detail:** Der erste Durchgang gilt dem Globalverstehen (*Qui ? Où ? De quoi s'agit-il ?*), der zweite mit neuem Auftrag Einzelinformationen, Stimmungen oder Haltungen.
 - **Partnerabgleich zwischen den Durchgängen:** Nach dem ersten Hören tauschen sich die Lernenden kurz zu zweit über Ergebnisse und offene Fragen aus (Goh & Vandergrift 2022). Das senkt den Stress und lenkt den zweiten Durchgang auf die noch ungeklärten Stellen.
 - **Video in Kanäle zerlegen:** erst stumm ansehen (*silent viewing*) und Hypothesen bilden, dann nur den Ton hören (*sound only*) und auf Akustik und Prosodie achten, Standbilder (*freeze frame*) zu Mimik, Raum und Kameraeinstellung besprechen, dann vollständig ansehen. So wird sichtbar, welche Information aus welcher Quelle stammt. Aufgaben zur Beziehung von Bild und Ton gehören dazu.
-- **Nach dem Hören oder Sehen (*après l'écoute / le visionnage*):** Das Gehörte in einem sinnvollen Anschluss nutzen, etwa Stellung nehmen, weitererzählen, sprachmitteln oder ein Rollenspiel. Nicht nur Lösungen vergleichen, sondern fragen: Woran hast du das erkannt? Wo hat es gehakt?
+- **Nach dem Hören oder Sehen (*après l'écoute / le visionnage*):** Das Gehörte in einem sinnvollen Anschluss nutzen, etwa Stellung nehmen, weitererzählen, sprachmitteln oder ein Rollenspiel. Nicht nur Lösungen vergleichen, sondern fragen: *Woran hast du das erkannt? Wo hat es gehakt?*
 - **Mikro-Hörfokus:** Eine knifflige Stelle von zehn bis fünfzehn Sekunden gezielt noch einmal abspielen, gegebenenfalls mit Transkriptausschnitt, um liaison, Reduktionen oder Intonation hörbar zu machen, und kurz besprechen, welche Strategie geholfen hat. Transkripte erst nach einem eigenen Hörversuch einsetzen.
 - **Kurz, häufig, prozessorientiert:** lieber mehrmals pro Woche fünf Minuten als einmal im Monat eine Hörstunde.
 
@@ -83,15 +83,15 @@ Hör-Sehverstehen (audiovisuelles Verstehen) verarbeitet zusätzlich Bild, Mimik
 
 Bei einer Durchsage kann ich mir die entscheidende Angabe merken oder sie notieren. Am Telefon kann ich um genau die fehlende Information bitten. Bei einer Sprachnachricht kann ich die kritische Stelle erneut anhören und auf einen Nachtrag im Chat beziehen. Dieselbe Aussage unter zwei dieser Bedingungen anbieten. Festhalten, welche Verstehenslücke die Hörenden selbst erkennen und wie sie diese schließen (siehe B6).
 
-Für das Hör-Sehverstehen die Aufnahme zunächst ohne eingeblendeten Kommentar zeigen. Dann die kommentierte Fassung vergleichen. Wem gehört welches Urteil? Im Videogespräch kann eine sichtbare Reaktion ihrerseits zum Anlass für eine Rückfrage werden. [Yanis, on ne t’entend plus. Tu voulais ajouter quelque chose ?]{fr} Bei automatischen Untertiteln unterscheiden, was hörbar, sichtbar und lesbar war.
+Für das Hör-Sehverstehen die Aufnahme zunächst ohne eingeblendeten Kommentar zeigen. Dann die kommentierte Fassung vergleichen. Wem gehört welches Urteil? Im Videogespräch kann eine sichtbare Reaktion ihrerseits zum Anlass für eine Rückfrage werden. [*Yanis, on ne t’entend plus. Tu voulais ajouter quelque chose ?*]{fr} Bei automatischen Untertiteln unterscheiden, was hörbar, sichtbar und lesbar war.
 
 **Was hat die Untertitelung geklärt?**
 
-Zwei Freunde planen einen Ausflug. Im Clip hört man [On devait partir à huit heures, mais le car a du retard.]{fr} Auf dem Bild steht weiterhin 8 Uhr. Jede Person hält fest, was geplant war und was jetzt sicher ist. Beim zweiten Durchgang kann sie französische Untertitel hinzunehmen und markiert die Stelle, die ihre Entscheidung stützt. Wer [huit heures]{fr} richtig hört und als neue Abfahrt meldet, braucht Arbeit am Verhältnis von Plan und Änderung. Wer erst mit Schrift [devait]{fr} erkennt, vergleicht Klang und Schrift an einer zweiten Äußerung. Benötigte Zugangshilfen bleiben verfügbar.
+Zwei Freunde planen einen Ausflug. Im Clip hört man [*On devait partir à huit heures, mais le car a du retard.*]{fr} Auf dem Bild steht weiterhin 8 Uhr. Jede Person hält fest, was geplant war und was jetzt sicher ist. Beim zweiten Durchgang kann sie französische Untertitel hinzunehmen und markiert die Stelle, die ihre Entscheidung stützt. Wer [huit heures]{fr} richtig hört und als neue Abfahrt meldet, braucht Arbeit am Verhältnis von Plan und Änderung. Wer erst mit Schrift [devait]{fr} erkennt, vergleicht Klang und Schrift an einer zweiten Äußerung. Benötigte Zugangshilfen bleiben verfügbar.
 
 **Dieselbe Änderung hören und sehen**
 
-Die Lehrkraft sagt [On passe par là, enfin, par la porte du fond.]{fr} Zwei Türen sind eingezeichnet. Erst wird nur gehört, dann kommt ein Zeigen auf die vordere Tür bei [là]{fr} hinzu. Für die spätere Variante zeigt das Standbild noch die alte Geste, während die Sprecherin sich korrigiert. Wer jetzt die hintere Tür wählt und die Korrektur lokalisiert, kann widersprechende Hinweise gewichten. Wenn unklar bleibt, ob [du fond]{fr} verstanden wurde, mit einem zweiten Raum ohne Geste prüfen.
+Die Lehrkraft sagt [*On passe par là, enfin, par la porte du fond.*]{fr} Zwei Türen sind eingezeichnet. Erst wird nur gehört, dann kommt ein Zeigen auf die vordere Tür bei [là]{fr} hinzu. Für die spätere Variante zeigt das Standbild noch die alte Geste, während die Sprecherin sich korrigiert. Wer jetzt die hintere Tür wählt und die Korrektur lokalisiert, kann widersprechende Hinweise gewichten. Wenn unklar bleibt, ob [du fond]{fr} verstanden wurde, mit einem zweiten Raum ohne Geste prüfen.
 
 
 ## Best Practice Französisch
@@ -135,7 +135,7 @@ Die Lehrkraft sagt [On passe par là, enfin, par la porte du fond.]{fr} Zwei Tü
 
 **2./3. Lernjahr · Le car part à quelle heure ?**
 
-Die Gruppe hört [On devait partir à neuf heures, mais finalement le car part à neuf heures et demie. Rendez-vous à neuf heures et quart.]{fr} Auf zwei Uhren Treffzeit und Abfahrt markieren. Eine Hälfte hört die Mitteilung als Anruf und kann nachfragen. Die andere bekommt eine Aufnahme und entscheidet selbst, welche Stelle sie erneut hört. Danach treffen beide auf den Nachtrag [Finalement, rendez-vous à 9 h 10.]{fr} Was muss auf den Uhren verändert werden? Die Abfahrt bleibt bei 9.30 Uhr.
+Die Gruppe hört [*On devait partir à neuf heures, mais finalement le car part à neuf heures et demie. Rendez-vous à neuf heures et quart.*]{fr} Auf zwei Uhren Treffzeit und Abfahrt markieren. Eine Hälfte hört die Mitteilung als Anruf und kann nachfragen. Die andere bekommt eine Aufnahme und entscheidet selbst, welche Stelle sie erneut hört. Danach treffen beide auf den Nachtrag [*Finalement, rendez-vous à 9 h 10.*]{fr} Was muss auf den Uhren verändert werden? Die Abfahrt bleibt bei 9.30 Uhr.
 
 Bei einer falschen Zeit zuerst klären, ob die Lautfolge [neuf heures]{fr}, die Korrektur durch [finalement]{fr} oder die Unterscheidung zwischen [départ]{fr} und [rendez-vous]{fr} Schwierigkeiten machte. In einer zweiten Runde Rollen und Zeiten wechseln. Wer das Hören prüfen möchte, lässt den Nachtrag erst nach der ersten Sicherung lesen.
 
@@ -143,19 +143,19 @@ Bei einer falschen Zeit zuerst klären, ob die Lautfolge [neuf heures]{fr}, die 
 
 Für den ersten Hörgang den Text aus Fall 1 der Vergleichssammlung vorlesen (siehe F6). Die Gruppe zeigt, ob die Abfahrtszeit bestätigt oder verändert wird. Im zweiten Hörgang trägt jedes Kind die beiden Zeiten ein. Als Auswahl zusätzlich 8.30 Uhr anbieten. Diese Ablenkung prüft die Verarbeitung der Selbstkorrektur. Wer beide endgültigen Zeiten vertauscht, braucht eine andere Hilfe als jemand, der am ersten Wert festhält.
 
-Bei Bedarf als Zwischenschritt nur [Soyez devant le collège…]{fr} und [Il part…]{fr} vorsprechen. Die Lernenden wählen ein Symbol für Treffpunkt oder Abfahrt. Anschließend die ursprüngliche Aufnahme oder den Vorlesetext erneut anbieten. Eine nach dieser Hilfe gelöste Aufgabe als solche vermerken.
+Bei Bedarf als Zwischenschritt nur [*Soyez devant le collège…*]{fr} und [*Il part…*]{fr} vorsprechen. Die Lernenden wählen ein Symbol für Treffpunkt oder Abfahrt. Anschließend die ursprüngliche Aufnahme oder den Vorlesetext erneut anbieten. Eine nach dieser Hilfe gelöste Aufgabe als solche vermerken.
 
 **Transfer und Auswertung**
 
-Nach einigen Tagen ohne eingeblendete Zeiten vorlesen. [Rendez-vous à la gare à dix heures. Le train part à dix heures vingt. Ah, attendez, je vérifie… Le départ est à dix heures quarante. Pour le rendez-vous, on ne change rien.]{fr} Erwartet werden 10 Uhr und 10.40 Uhr. 10.20 Uhr bezeichnet die verworfene Abfahrt. Bei dieser Probe bleibt die zuerst genannte Zeit gültig. So lässt sich die bloße Strategie „immer die erste Zahl streichen“ erkennen.
+Nach einigen Tagen ohne eingeblendete Zeiten vorlesen. [*Rendez-vous à la gare à dix heures. Le train part à dix heures vingt. Ah, attendez, je vérifie… Le départ est à dix heures quarante. Pour le rendez-vous, on ne change rien.*]{fr} Erwartet werden 10 Uhr und 10.40 Uhr. 10.20 Uhr bezeichnet die verworfene Abfahrt. Bei dieser Probe bleibt die zuerst genannte Zeit gültig. So lässt sich die bloße Strategie „immer die erste Zahl streichen“ erkennen.
 
-Für das Hör-Sehverstehen die Szene aus Fall 2 spielen. Im neuen Durchgang Türen und alte Einblendung beibehalten, die Sprecherin zeigt nun auf Tür 1 und sagt [Les groupes passent par ici. Les autres prennent la deuxième porte.]{fr} Welcher Hinweis war für die Entscheidung der Klasse ausschlaggebend?
+Für das Hör-Sehverstehen die Szene aus Fall 2 spielen. Im neuen Durchgang Türen und alte Einblendung beibehalten, die Sprecherin zeigt nun auf Tür 1 und sagt [*Les groupes passent par ici. Les autres prennent la deuxième porte.*]{fr} Welcher Hinweis war für die Entscheidung der Klasse ausschlaggebend?
 
 **Über welchen Kanal kam die entscheidende Information?**
 
-Ein selbst gedrehter Clip zeigt zu Beginn den Aushang [Départ à 8 h, quai 3.]{fr} Eine Stimme sagt [Attention, le départ est retardé de vingt minutes.]{fr} Eine Hand klebt die Ziffer 5 über die 3. Die Austauschgruppe will die neue Abfahrtszeit und das neue Gleis wissen.
+Ein selbst gedrehter Clip zeigt zu Beginn den Aushang [Départ à 8 h, quai 3.]{fr} Eine Stimme sagt [*Attention, le départ est retardé de vingt minutes.*]{fr} Eine Hand klebt die Ziffer 5 über die 3. Die Austauschgruppe will die neue Abfahrtszeit und das neue Gleis wissen.
 
-Als Erstes die Reisemitteilung formulieren lassen. Danach die Belege im Standbild, im Bildverlauf und im Ton verorten. „8.20 Uhr, Gleis 3“ zeigt eine gelungene Zeitrechnung und möglicherweise eine übersehene Bildänderung. „8 Uhr, Gleis 5“ legt eine andere Spur nahe. Wer [vingt minutes]{fr} gehört hat, kann auch am Addieren gescheitert sein. Deshalb die Dauer getrennt erfragen.
+Als Erstes die Reisemitteilung formulieren lassen. Danach die Belege im Standbild, im Bildverlauf und im Ton verorten. „*8.20 Uhr, Gleis 3*“ zeigt eine gelungene Zeitrechnung und möglicherweise eine übersehene Bildänderung. „*8 Uhr, Gleis 5*“ legt eine andere Spur nahe. Wer [vingt minutes]{fr} gehört hat, kann auch am Addieren gescheitert sein. Deshalb die Dauer getrennt erfragen.
 
 Für die nächste Probe einen anderen Clip mit bereits genannter Endzeit einsetzen. Wenn französische Untertitel mitlaufen, ist ein richtiger Treffpunkt ein Beleg für das Nutzen der verfügbaren Quellen. Ob die Person [retardé]{fr} in verbundener Rede erkennt, bleibt eine eigene Frage.
 
@@ -194,12 +194,12 @@ Für die nächste Probe einen anderen Clip mit bereits genannter Endzeit einsetz
 
 **Beraten**
 
-- Lernziel: "Welchen Zuwachs im Hören oder Hör-Sehen sollten die Lernenden heute erzielen, und woran haben Sie gesehen, dass sie verstehen lernen und nicht nur ein Ergebnis abliefern?"
-- Belastung: "An welcher Stelle mussten die Lernenden gleichzeitig lesen, hören, sehen und schreiben? Wie ließe sich das Arbeitsblatt so entschlacken, dass das Zuhören im Mittelpunkt steht?"
-- Prozess: "In Minute X sind mehrere Lernende ausgestiegen. Wie hätten Sie diesen Moment nutzen können, etwa mit einem Mikro-Hörfokus von zehn Sekunden oder einer kurzen Frage nach Strategien?"
-- Bild: "Welche Rolle spielte das Bild für Ihre Aufgaben? Welche Aufgabe ließe sich nur lösen, wenn man Bild und Ton aufeinander bezieht?"
-- Authentizität: "Welche Merkmale gesprochenen Französischs kamen im Material vor, und wie bauen Sie für diese Gruppe die Brücke vom Lehrwerkstext zu echten Stimmen?"
-- Leitfrage: "Was können Ihre Lernenden nach dieser Stunde beim nächsten unbekannten Hörtext besser?"
+- Lernziel: "*Welchen Zuwachs im Hören oder Hör-Sehen sollten die Lernenden heute erzielen, und woran haben Sie gesehen, dass sie verstehen lernen und nicht nur ein Ergebnis abliefern?*"
+- Belastung: "*An welcher Stelle mussten die Lernenden gleichzeitig lesen, hören, sehen und schreiben? Wie ließe sich das Arbeitsblatt so entschlacken, dass das Zuhören im Mittelpunkt steht?*"
+- Prozess: "*In Minute X sind mehrere Lernende ausgestiegen. Wie hätten Sie diesen Moment nutzen können, etwa mit einem Mikro-Hörfokus von zehn Sekunden oder einer kurzen Frage nach Strategien?*"
+- Bild: "*Welche Rolle spielte das Bild für Ihre Aufgaben? Welche Aufgabe ließe sich nur lösen, wenn man Bild und Ton aufeinander bezieht?*"
+- Authentizität: "*Welche Merkmale gesprochenen Französischs kamen im Material vor, und wie bauen Sie für diese Gruppe die Brücke vom Lehrwerkstext zu echten Stimmen?*"
+- Leitfrage: "*Was können Ihre Lernenden nach dieser Stunde beim nächsten unbekannten Hörtext besser?*"
 
 ## Reflexionsfragen
 
@@ -211,7 +211,7 @@ Für die nächste Probe einen anderen Clip mit bereits genannter Endzeit einsetz
 - Welche Hilfe hätte ich erst nach dem ersten Hörversuch geben sollen?
 - Nutzt mein Video Mimik, Gestik, Situation und Bildsprache, und ist meine Entscheidung für oder gegen Untertitel begründet?
 - Welches Bild von "richtigem Französisch" vermitteln meine Hörtexte? Bereiten sie auf echtes, lebendiges Französisch einschließlich der Varietäten vor, ohne die Gruppe im jetzigen Lernjahr zu frustrieren?
-- Wie reagiere ich, wenn jemand nach dem ersten Durchgang "Ich habe nichts verstanden!" ruft, und wie mache ich Teilerfolge sichtbar?
+- Wie reagiere ich, wenn jemand nach dem ersten Durchgang "*Ich habe nichts verstanden!*" ruft, und wie mache ich Teilerfolge sichtbar?
 - Wie viel französischen Hörinput bekommen die Lernenden außerhalb von Hörphasen, etwa durch meine Unterrichtssprache?
 - Wie würde sich meine Aufgabe verändern, wenn die Lernenden die Sprecherin unterbrechen könnten oder nur eine Aufnahme für später hätten?
 

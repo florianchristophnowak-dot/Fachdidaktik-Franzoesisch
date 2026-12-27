@@ -72,15 +72,15 @@ Weitere Problemfelder sind der Teilungsartikel und die Angleichung des *particip
 
 **Grammatik beim Wechsel vom Gespräch zur Meldung**
 
-Ein Team hört [On va réserver les places.]{fr} Im gemeinsamen Dokument schreibt jemand [On a réservé les places.]{fr} Ein drittes Mitglied entscheidet, ob es noch etwas erledigen muss. Die Klasse rekonstruiert, an welcher Verbform die Entscheidung hängt. Im zweiten Versuch bestätigt die erste Gruppe die Buchung tatsächlich. Die Redaktion aktualisiert ihre Notiz. So werden [futur proche]{fr} und [passé composé]{fr} beim Wechsel von der Absicht zum Bericht funktional unterscheidbar (siehe B6).
+Ein Team hört [*On va réserver les places.*]{fr} Im gemeinsamen Dokument schreibt jemand [*On a réservé les places.*]{fr} Ein drittes Mitglied entscheidet, ob es noch etwas erledigen muss. Die Klasse rekonstruiert, an welcher Verbform die Entscheidung hängt. Im zweiten Versuch bestätigt die erste Gruppe die Buchung tatsächlich. Die Redaktion aktualisiert ihre Notiz. So werden [futur proche]{fr} und [passé composé]{fr} beim Wechsel von der Absicht zum Bericht funktional unterscheidbar (siehe B6).
 
 **Wer lädt wen ein?**
 
-Zwei Einladungen im Gruppenchat betreffen dieselben Personen. [Léa invite Sami et Noé. Elle les invite samedi.]{fr} Später steht dort [Ils l’invitent dimanche.]{fr} Auf einem Wochenplan tragen die Lernenden für jeden Tag Gäste und Gastgeber ein. Die zweite Nachricht erzwingt die Zuordnung der Pronomen. Anschließend vertauscht ein Tandem die Rollen und berichtet einer abwesenden Person, ohne die Namen ständig zu wiederholen. Wer den Plan richtig führt, aber bei der Mitteilung alle Namen wiederholt, hat die Beziehungen verstanden. Für die eigene Verwendung der Pronomen braucht es einen weiteren Anlass.
+Zwei Einladungen im Gruppenchat betreffen dieselben Personen. [*Léa invite Sami et Noé. Elle les invite samedi.*]{fr} Später steht dort [*Ils l’invitent dimanche.*]{fr} Auf einem Wochenplan tragen die Lernenden für jeden Tag Gäste und Gastgeber ein. Die zweite Nachricht erzwingt die Zuordnung der Pronomen. Anschließend vertauscht ein Tandem die Rollen und berichtet einer abwesenden Person, ohne die Namen ständig zu wiederholen. Wer den Plan richtig führt, aber bei der Mitteilung alle Namen wiederholt, hat die Beziehungen verstanden. Für die eigene Verwendung der Pronomen braucht es einen weiteren Anlass.
 
 **Von der Bedingung zur Zusage**
 
-A sagt [Si le bus arrive à temps, on vient.]{fr} B protokolliert [Ils viennent.]{fr} Die Gruppe zeigt, welche Voraussetzung verloren ging. Alternativen mit [si]{fr} und [à condition que]{fr} vergleichen. Erst danach die Verbformen ordnen. Weitere Sprechabsichten nach Lernjahren siehe C1.
+A sagt [*Si le bus arrive à temps, on vient.*]{fr} B protokolliert [*Ils viennent.*]{fr} Die Gruppe zeigt, welche Voraussetzung verloren ging. Alternativen mit [si]{fr} und [à condition que]{fr} vergleichen. Erst danach die Verbformen ordnen. Weitere Sprechabsichten nach Lernjahren siehe C1.
 
 
 ## Best Practice Französisch
@@ -121,11 +121,11 @@ A sagt [Si le bus arrive à temps, on vient.]{fr} B protokolliert [Ils viennent.
 
 **Wer erledigt die Arbeit? Eine Struktur, drei verschiedene Nachweise**
 
-Zwei Fotos zeigen dieselbe Person einmal bei der Fahrradreparatur, einmal beim Abholen ihres reparierten Fahrrads. Die Klasse hört [Léa répare son vélo.]{fr} und [Léa fait réparer son vélo.]{fr} Beide Szenen sind plausibel. Das Subjekt allein verrät nicht, wer repariert. Die Lernenden ordnen zu und nennen das sprachliche Signal.
+Zwei Fotos zeigen dieselbe Person einmal bei der Fahrradreparatur, einmal beim Abholen ihres reparierten Fahrrads. Die Klasse hört [*Léa répare son vélo.*]{fr} und [*Léa fait réparer son vélo.*]{fr} Beide Szenen sind plausibel. Das Subjekt allein verrät nicht, wer repariert. Die Lernenden ordnen zu und nennen das sprachliche Signal.
 
-Nun folgt [Léa fait réparer son vélo par sa sœur.]{fr} Wer zuvor „in einer Werkstatt“ als Bedeutung von [faire]{fr} festgehalten hat, muss die Hypothese ändern. Die Person veranlasst die Handlung. Der Ort ist offen.
+Nun folgt [*Léa fait réparer son vélo par sa sœur.*]{fr} Wer zuvor „in einer Werkstatt“ als Bedeutung von [faire]{fr} festgehalten hat, muss die Hypothese ändern. Die Person veranlasst die Handlung. Der Ort ist offen.
 
-In einer zweiten Aufgabe entscheidet ein Tandem anhand von Preiszetteln, was es selbst erledigt und wofür es jemanden beauftragt. [Je vais chez le garagiste.]{fr} kann das Problem kommunikativ lösen, lässt die Zielstruktur aber offen. Zur Diagnose mit einem neuen Verb gezielt zwei Bildunterschriften kontrastieren lassen. Verstehen, Regelerklärung und Gebrauch separat festhalten.
+In einer zweiten Aufgabe entscheidet ein Tandem anhand von Preiszetteln, was es selbst erledigt und wofür es jemanden beauftragt. [*Je vais chez le garagiste.*]{fr} kann das Problem kommunikativ lösen, lässt die Zielstruktur aber offen. Zur Diagnose mit einem neuen Verb gezielt zwei Bildunterschriften kontrastieren lassen. Verstehen, Regelerklärung und Gebrauch separat festhalten.
 
 
 ## Stolpersteine
@@ -134,7 +134,7 @@ In einer zweiten Aufgabe entscheidet ein Tandem anhand von Preiszetteln, was es 
 | --- | --- | --- |
 | Grammatikstunde ohne Funktion | Regel, Tabelle, Lückentext, Ende. Oder ein Text wird nur gewählt, weil er 15 Beispiele des *subjonctif* enthält: drei Minuten Inhalt, 35 Minuten Tabellen. Das Stundenziel nennt nur die Form ("Die Lernenden bilden den *subjonctif*"). | Focus on FormS im Tarnanzug; kein kommunikativer Zweck erkennbar. |
 | Pseudo-induktiv oder induktiver Zwang | Die Lehrkraft fragt so lange, bis jemand die Regel sagt, die sie hören will. Oder komplexe Phänomene wie *lequel* oder Ausnahmen der Angleichung des *participe passé* sollen streng induktiv erarbeitet werden: Die Klasse rät eine Viertelstunde, am Ende fehlt die Zeit für die Anwendung. | Die Methode passt nicht zur Struktur; Entdecken wird vorgetäuscht oder überdehnt. |
-| Zu lang, zu viel | 30 Minuten Erklärung, 5 Minuten Anwendung. Einführung, Regel, Sonderfälle und freie Anwendung in einer Stunde; nach der ersten Regel folgen sofort Ausnahmen ("Aber Achtung, bei *espérer*…"). | Überlastung des Arbeitsgedächtnisses; fehlende didaktische Reduktion. |
+| Zu lang, zu viel | 30 Minuten Erklärung, 5 Minuten Anwendung. Einführung, Regel, Sonderfälle und freie Anwendung in einer Stunde; nach der ersten Regel folgen sofort Ausnahmen ("*Aber Achtung, bei espérer…*"). | Überlastung des Arbeitsgedächtnisses; fehlende didaktische Reduktion. |
 | Unklare Metasprache, schwache Sicherung | Fachlich korrekte, aber für die siebte Klasse unverständliche Erklärungen ("präverbale Proklise des direkten Objekts") oder unscharfe Regeln; das Tafelbild zeigt isolierte Formen statt Mustersätzen. Entdeckt wurde viel, aufgeschrieben nichts. | Keine Sicherung mit vollständigen, bedeutungsvollen Beispielsätzen. |
 | Bruch zwischen Übung und Transfer | Lückentexte gelingen fehlerfrei, weil nur eine Form passt; in der freien Aufgabe scheitern die Lernenden oder vermeiden die Struktur (*avoidance*). | Es fehlt die Stufe halboffener, gebrauchsorientierter Übungen. |
 | Zu früh, zu viel | Eine neue Struktur, bevor die Grundlagen sicher sind; viele Lernende sind verunsichert. | Vorkenntnisse und Erwerbsstand wurden nicht geprüft (siehe A7, F2). |
@@ -154,12 +154,12 @@ In einer zweiten Aufgabe entscheidet ein Tandem anhand von Preiszetteln, was es 
 
 **Beraten**
 
-- Funktion: "Welche kommunikative Handlung hat diese Struktur heute notwendig gemacht, und hätten die Lernenden die Aufgabe auch ohne sie lösen können?"
-- Methode: "Warum haben Sie die Struktur induktiv oder deduktiv eingeführt? Wie bewerten Sie im Rückblick das Verhältnis von Erarbeitungszeit und Übungszeit?"
-- Verstehen: "Woran haben Sie gesehen, dass die Lernenden nicht nur die Form erkannt, sondern auch das Wann und Warum verstanden haben?"
-- Übungsqualität: "In welcher Übung mussten die Lernenden über die Bedeutung nachdenken, um die richtige Form zu wählen?"
-- Erwerb: "Welche der heutigen Fehler gehen auf noch nicht stabile Erwerbsstufen zurück, und wie greifen Sie die Struktur in den nächsten Stunden wieder auf?"
-- Leitfrage: "In welcher Situation werden Ihre Lernenden diese Struktur nächste Woche brauchen?"
+- Funktion: "*Welche kommunikative Handlung hat diese Struktur heute notwendig gemacht, und hätten die Lernenden die Aufgabe auch ohne sie lösen können?*"
+- Methode: "*Warum haben Sie die Struktur induktiv oder deduktiv eingeführt? Wie bewerten Sie im Rückblick das Verhältnis von Erarbeitungszeit und Übungszeit?*"
+- Verstehen: "*Woran haben Sie gesehen, dass die Lernenden nicht nur die Form erkannt, sondern auch das Wann und Warum verstanden haben?*"
+- Übungsqualität: "*In welcher Übung mussten die Lernenden über die Bedeutung nachdenken, um die richtige Form zu wählen?*"
+- Erwerb: "*Welche der heutigen Fehler gehen auf noch nicht stabile Erwerbsstufen zurück, und wie greifen Sie die Struktur in den nächsten Stunden wieder auf?*"
+- Leitfrage: "*In welcher Situation werden Ihre Lernenden diese Struktur nächste Woche brauchen?*"
 
 ## Reflexionsfragen
 

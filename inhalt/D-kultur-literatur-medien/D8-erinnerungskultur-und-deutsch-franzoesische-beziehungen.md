@@ -23,7 +23,7 @@ Erinnerungskultur meint die Formen, in denen eine Gesellschaft ihre Vergangenhei
 
 ## Haltung
 
-1. Erinnerung ist Gegenwart. Menschen erinnern im Rahmen sozialer Gruppen, und Gruppen formen ihre Vergangenheit nach den Bedürfnissen der Gegenwart (Halbwachs 1925). Erinnerungskultur ist deshalb kein Anhang zur Landeskunde, sondern zeigt, wie eine Gesellschaft sich selbst versteht. Der Unterricht fragt nicht nur "Was geschah?", sondern auch "Wer erinnert heute woran, und wozu?".
+1. Erinnerung ist Gegenwart. Menschen erinnern im Rahmen sozialer Gruppen, und Gruppen formen ihre Vergangenheit nach den Bedürfnissen der Gegenwart (Halbwachs 1925). Erinnerungskultur ist deshalb kein Anhang zur Landeskunde, sondern zeigt, wie eine Gesellschaft sich selbst versteht. Der Unterricht fragt nicht nur "*Was geschah?*", sondern auch "*Wer erinnert heute woran, und wozu?*".
 2. Zwei Länder, mehrere Gedächtnisse. Derselbe Tag bedeutet in Frankreich und in Deutschland Verschiedenes, und in keinem der beiden Länder gibt es nur eine Erinnerung. Frankreich hat lange gebraucht, um neben der Résistance auch Vichy zu sehen (Rousso 1987), und in Deutschland erinnerten Bundesrepublik und DDR verschieden. Der Vergleich arbeitet deshalb mit einzelnen Stimmen und Quellen, nicht mit "den Franzosen" und "den Deutschen".
 3. Versöhnung ist keine abgeschlossene Erfolgsgeschichte. Die Erzählung von der "Erbfeindschaft" zur Freundschaft ist beliebt, aber sie glättet. Die Annäherung begann vor 1963 in der Zivilgesellschaft, sie blieb konfliktreich und ist nach dem Urteil der Geschichtswissenschaft "kein abgeschlossener Prozess" (Defrance & Pfeil 2013). Lernende sollen Gesten und Festreden untersuchen, nicht nachsprechen.
 4. Sprache und Sache brauchen einander, aber die Sache darf nicht zum bloßen Sprachanlass schrumpfen. Ein Zeugnis aus Buchenwald ist kein Übungstext für das *imparfait*. Zugleich ist Französisch hier mehr als ein Werkzeug: Es öffnet Quellen und Sichtweisen, die auf Deutsch nicht zugänglich sind. Die Sprachwahl wird bewusst geregelt: Französisch für klar umrissene Aufgaben, Deutsch dort, wo Betroffenheit oder schwierige Urteile sonst unausgesprochen blieben (siehe A4).
@@ -49,7 +49,7 @@ Erinnerungskultur meint die Formen, in denen eine Gesellschaft ihre Vergangenhei
 
 **Eine Biografie für eine französische Besuchergruppe erschließen**
 
-In der Oberstufe markieren Lernende auf der deutschsprachigen Seite je eine biografische Angabe, eine erinnerte Beobachtung und eine offene Frage. Für einen französischen Audioguide unterscheiden sie [D’après la notice biographique du mémorial…]{fr} und [Dans son témoignage, Jean-Henry Tauzin évoque…]{fr} Eine zweite Gruppe prüft am Ausgangstext, ob eine Vermutung zur Tatsache geworden ist. Eine eigene französische Wiedergabe einer deutsch vorliegenden Passage bleibt indirekte Rede. Sie darf nicht als französischer Originalwortlaut des Überlebenden erscheinen. Zum Schluss legen die Lernenden ihre Quellenangabe neben die Aufnahme.
+In der Oberstufe markieren Lernende auf der deutschsprachigen Seite je eine biografische Angabe, eine erinnerte Beobachtung und eine offene Frage. Für einen französischen Audioguide unterscheiden sie [*D’après la notice biographique du mémorial…*]{fr} und [*Dans son témoignage, Jean-Henry Tauzin évoque…*]{fr} Eine zweite Gruppe prüft am Ausgangstext, ob eine Vermutung zur Tatsache geworden ist. Eine eigene französische Wiedergabe einer deutsch vorliegenden Passage bleibt indirekte Rede. Sie darf nicht als französischer Originalwortlaut des Überlebenden erscheinen. Zum Schluss legen die Lernenden ihre Quellenangabe neben die Aufnahme.
 
 ## Best Practice Französisch
 
@@ -76,14 +76,14 @@ Erst zuletzt die amtliche Bildunterschrift dazunehmen. Sie kennt die spätere Be
 | --- | --- |
 | Versöhnungskitsch | Die Reihe endet mit Händedruck und Europaflagge; Konflikte, Rückschläge und Gegenwart fehlen; die Lernenden geben Festformeln wieder. |
 | Chronik statt Erinnerung | Eine Zeitleiste wird abgefragt; niemand fragt, wer heute woran erinnert und warum. |
-| Nationale Schubladen | "Die Franzosen denken", "die Deutschen fühlen"; Unterschiede innerhalb der Länder, zwischen Ost und West und zwischen Familien verschwinden. |
+| Nationale Schubladen | "*Die Franzosen denken*", "*die Deutschen fühlen*"; Unterschiede innerhalb der Länder, zwischen Ost und West und zwischen Familien verschwinden. |
 | Überwältigung | Schockbilder, Filme ohne Vorbereitung, die Erwartung sichtbarer Betroffenheit; einzelne Lernende ziehen sich zurück oder wehren ab. |
 | Sprachliche Überforderung | Lange authentische Texte ohne Entlastung; die Lernenden schweigen oder wechseln ins Deutsche, die Lehrkraft spricht allein. |
 | Trivialisierung durch Aufgaben | Kreative Aufgaben lassen Opfer oder Täter nachspielen (Tagebuch aus dem Lager, Rollenspiel zur Deportation); Quiz- und Spielformate zu Leid. |
 | Fiktion als Quelle | Szenen aus dem Spielfilm gelten als Tatsachen; Zeugnis, Roman und Film werden nicht unterschieden. |
 | Gedenkstätte als Ausflug | Besuch ohne Vor- und Nachbereitung, womöglich am Schuljahresende; die Erwartung, er mache immun gegen Menschenfeindlichkeit. |
 | Die DDR fehlt | Die Erzählung beginnt 1963 in Paris und Bonn; ostdeutsche Familiengeschichten und das Gedenken in der DDR kommen nicht vor. |
-| Schuld statt Verantwortung | Lernende fühlen sich angeklagt und fragen: "Was habe ich damit zu tun?" |
+| Schuld statt Verantwortung | Lernende fühlen sich angeklagt und fragen: "*Was habe ich damit zu tun?*" |
 
 ## Beobachten und beraten
 
@@ -94,7 +94,7 @@ Erst zuletzt die amtliche Bildunterschrift dazunehmen. Sie kennt die spätere Be
 - Wie geht die Lehrkraft mit Betroffenheit, Abwehr oder provozierenden Äußerungen um?
 - Werden Zeugnis, Rede, Sachtext und Fiktion als verschiedene Quellenarten behandelt?
 - Führt die Stunde in die Gegenwart der Lernenden, ohne zu moralisieren?
-- Leitfrage: "Woran könnten die Lernenden nach dieser Stunde erklären, dass man dasselbe Ereignis in Frankreich anders erinnert als hier?"
+- Leitfrage: "*Woran könnten die Lernenden nach dieser Stunde erklären, dass man dasselbe Ereignis in Frankreich anders erinnert als hier?*"
 
 ## Reflexionsfragen
 

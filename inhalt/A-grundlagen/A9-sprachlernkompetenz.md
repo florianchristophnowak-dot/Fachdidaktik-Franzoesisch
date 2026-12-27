@@ -34,30 +34,30 @@ Sprachlernkompetenz umfasst das Planen, Steuern und Auswerten des eigenen Sprach
 
 | Problemstelle | Meine Entscheidung | Wirkung am Ergebnis | Nächstes Mal |
 | --- | --- | --- | --- |
-| Zwei Zeiten in der Aufnahme | [Je réécoute après « finalement ».]{fr} | Ich habe die Änderung gefunden, aber die Bedeutung der anderen Zeit noch nicht geklärt. | [Je note aussi le verbe.]{fr} |
+| Zwei Zeiten in der Aufnahme | [*Je réécoute après « finalement ».*]{fr} | *Ich habe die Änderung gefunden, aber die Bedeutung der anderen Zeit noch nicht geklärt.* | [*Je note aussi le verbe.*]{fr} |
 
 Für den Einstieg genügt es, auf die Problemstelle zu zeigen und eine Hilfekarte zu wählen. Eine ausführliche Reflexion auf Französisch kann das Urteil über den Strategiegebrauch verzerren. Bei Bedarf die Begründung auf Deutsch zulassen.
 
 **Hörprotokoll mit einer widerlegbaren Vorhersage**
 
-Im zweiten Lernjahr hören alle eine Nachricht. [Pour samedi, on avait prévu le cinéma. Finalement, on se retrouve au parc. S’il pleut, on ira chez moi.]{fr} Vor dem Austausch notiert jede Person Zielort bei Sonne, Sicherheit und ein gehörtes Signal. Anschließend vergleichen zwei Lernende nur ihre Belege, ohne sich auf eine Lösung einigen zu müssen.
+Im zweiten Lernjahr hören alle eine Nachricht. [*Pour samedi, on avait prévu le cinéma. Finalement, on se retrouve au parc. S’il pleut, on ira chez moi.*]{fr} Vor dem Austausch notiert jede Person Zielort bei Sonne, Sicherheit und ein gehörtes Signal. Anschließend vergleichen zwei Lernende nur ihre Belege, ohne sich auf eine Lösung einigen zu müssen.
 
 Die nächste Hörabsicht hängt von der ersten Spur ab. Wer drei Orte nennt, markiert alten Plan, geltenden Plan und Bedingung mit den drei Beschriftungen „zuerst“, „jetzt“ und „falls“. Wer nur [cinéma]{fr} erkannt hat, sucht zunächst, wo die Stimme den nächsten Sinnabschnitt beginnt. Wer bereits sicher ist, sucht gezielt nach einer Stelle, die der eigenen Deutung widersprechen könnte.
 
-Im nächsten Hörtext wird die Planänderung anders markiert. [On laisse tomber la piscine.]{fr} Die Lehrkraft beobachtet, wer von sich aus revidiert. Eine unveränderte richtige Lösung kann mit besserer Begründung ebenfalls einen Fortschritt zeigen.
+Im nächsten Hörtext wird die Planänderung anders markiert. [*On laisse tomber la piscine.*]{fr} Die Lehrkraft beobachtet, wer von sich aus revidiert. Eine unveränderte richtige Lösung kann mit besserer Begründung ebenfalls einen Fortschritt zeigen.
 
 
 ## Best Practice Französisch
 
 **1.–2. Lernjahr · Encore une fois ou une question ?**
 
-Zwei Mitteilungen getrennt vorsprechen. [On se retrouve à la piscine à seize heures… enfin, à seize heures trente.]{fr} und [On se retrouve à l’heure habituelle devant la piscine.]{fr} Die neue Austauschpartnerin kennt die übliche Uhrzeit nicht. Je zwei Lernende wählen vor dem zweiten Durchgang eine Karte, [réécouter]{fr} oder [demander]{fr}. Wer die zweite wählt, erhält nur auf eine passende Frage eine Antwort.
+Zwei Mitteilungen getrennt vorsprechen. [*On se retrouve à la piscine à seize heures… enfin, à seize heures trente.*]{fr} und [*On se retrouve à l’heure habituelle devant la piscine.*]{fr} Die neue Austauschpartnerin kennt die übliche Uhrzeit nicht. Je zwei Lernende wählen vor dem zweiten Durchgang eine Karte, [réécouter]{fr} oder [demander]{fr}. Wer die zweite wählt, erhält nur auf eine passende Frage eine Antwort.
 
 Beim ersten Text kann die Gruppe die korrigierte Zeit wiederfinden. Im zweiten muss sie fehlendes gemeinsames Wissen erkennen. Auch eine passende Rückfrage zum ersten Text ist vertretbar, wenn ein Gegenüber erreichbar ist. In der Folgewoche mit [comme d’habitude]{fr} und einem unbekannten Treffpunkt wiederholen. Beobachten, ob die Gruppe ihre Wahl der Situation anpasst.
 
 **Sek II · Wie viel Wörterbuch brauche ich?**
 
-Material sind zwei kurze Meldungen. [La mairie envisage de rendre le centre piéton le samedi. La mesure reste à l’étude.]{fr} und [Le conseil municipal a adopté la mesure. Elle entrera en vigueur en juin.]{fr} Auftrag für die Redaktion. [Pouvons-nous déjà annoncer une décision ? Justifiez votre titre.]{fr}
+Material sind zwei kurze Meldungen. [La mairie envisage de rendre le centre piéton le samedi. La mesure reste à l’étude.]{fr} und [Le conseil municipal a adopté la mesure. Elle entrera en vigueur en juin.]{fr} Auftrag für die Redaktion. [*Pouvons-nous déjà annoncer une décision ? Justifiez votre titre.*]{fr}
 
 Jede Person schreibt eine erste Überschrift, markiert ihr unsicherstes Wort und wählt eine Überprüfung im Kontext, im Wörterbuch oder im Gespräch. Dann vergleicht sie die beiden Überschriften. Wer zunächst [Le centre sera piéton]{fr} geschrieben hatte, zeigt, welche Prüfung zur vorsichtigeren Formulierung führte. Als neue Probe dient [Le projet a été reporté.]{fr} Ist die Maßnahme endgültig aufgegeben? Welche Information wäre für diese Aussage noch nötig?
 
@@ -76,9 +76,9 @@ Jede Person schreibt eine erste Überschrift, markiert ihr unsicherstes Wort und
 
 **Drei Fragen für die Nachbesprechung**
 
-- „An welcher Stelle hat sich das Vorgehen eines Lernenden verändert? Was hat den Wechsel ausgelöst?“
-- „Welche Hilfe lag bereit, welche wurde tatsächlich genutzt und welche Information lieferte sie?“
-- „Welche neue Aufgabe erlaubt der Lerngruppe, das Verfahren selbst auszuwählen?“
+- „*An welcher Stelle hat sich das Vorgehen eines Lernenden verändert? Was hat den Wechsel ausgelöst?*“
+- „*Welche Hilfe lag bereit, welche wurde tatsächlich genutzt und welche Information lieferte sie?*“
+- „*Welche neue Aufgabe erlaubt der Lerngruppe, das Verfahren selbst auszuwählen?*“
 
 Für zwei Lernende je ein Paar aus erster und späterer Bearbeitung mitbringen. Gemeinsam erst die Änderung beschreiben, anschließend eine zweite Erklärung erwägen, etwa größere Wortschatzvertrautheit. Zur Überprüfung siehe F2.
 

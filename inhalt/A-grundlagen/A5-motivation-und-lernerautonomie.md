@@ -2,7 +2,7 @@
 
 ## Auf einen Blick
 
-Motivation ist kein festes Merkmal ("die Klasse ist unmotiviert"), sondern ein veränderbares Gefüge aus Zielen, Selbstbildern, Emotionen und konkreten Unterrichtserfahrungen. Sie bestimmt mit, ob Lernende eine Sprache wählen, wie viel Anstrengung sie investieren und wie lange sie dranbleiben. Lernerautonomie heißt, Verantwortung für das eigene Lernen zu übernehmen: Ziele setzen, Wege wählen, Fortschritt beobachten, Ergebnisse bewerten (Holec). Sie ist nicht Alleinlernen oder Freiarbeit, sondern entsteht im Austausch mit Lehrkraft und Mitlernenden (Little). In der Schule passt *autonomisation* besser: schrittweise, begleitete Übertragung von Verantwortung.
+Motivation ist kein festes Merkmal ("*die Klasse ist unmotiviert*"), sondern ein veränderbares Gefüge aus Zielen, Selbstbildern, Emotionen und konkreten Unterrichtserfahrungen. Sie bestimmt mit, ob Lernende eine Sprache wählen, wie viel Anstrengung sie investieren und wie lange sie dranbleiben. Lernerautonomie heißt, Verantwortung für das eigene Lernen zu übernehmen: Ziele setzen, Wege wählen, Fortschritt beobachten, Ergebnisse bewerten (Holec). Sie ist nicht Alleinlernen oder Freiarbeit, sondern entsteht im Austausch mit Lehrkraft und Mitlernenden (Little). In der Schule passt *autonomisation* besser: schrittweise, begleitete Übertragung von Verantwortung.
 
 | Modell | Kern | Konsequenz für den Unterricht |
 | --- | --- | --- |
@@ -20,7 +20,7 @@ Motivation ist kein festes Merkmal ("die Klasse ist unmotiviert"), sondern ein v
 ## Haltung
 
 1. Motivation ist veränderbar und vom Unterricht mitbedingt. Die Lernerfahrung im Unterricht hat eigenes Gewicht.
-2. Französisch braucht eine eigene Relevanz jenseits des Englischen. Englisch ist für Jugendliche alltäglich und braucht kaum Begründung; Französisch fehlt diese Selbstverständlichkeit (Dörnyei & Al-Hoorie 2017). Erfolgserlebnisse und Begegnungen mit konkreten Menschen, Orten und Nutzungsszenarien wiegen deshalb schwerer als "das braucht ihr später".
+2. Französisch braucht eine eigene Relevanz jenseits des Englischen. Englisch ist für Jugendliche alltäglich und braucht kaum Begründung; Französisch fehlt diese Selbstverständlichkeit (Dörnyei & Al-Hoorie 2017). Erfolgserlebnisse und Begegnungen mit konkreten Menschen, Orten und Nutzungsszenarien wiegen deshalb schwerer als "*das braucht ihr später*".
 3. Autonomie ist Ziel, nicht Voraussetzung, und braucht Struktur statt pädagogischen Rückzug. Die Lehrkraft bleibt Diagnostikerin, Modell und Ressource und überträgt Verantwortung schrittweise (*accompagnement*).
 4. Kompetenzerleben ist der stärkste Hebel: Lernende müssen sehen, dass ihr Handeln zu Fortschritt führt. Wahl ohne Kompetenz- und Kontrollerleben frustriert, enge Fremdsteuerung ohne Wahl erstickt Eigeninitiative.
 5. Beteiligung, Reflexion und Zielsprache gehören zusammen: Lernende entscheiden über Ziele und Aufgaben mit, denken regelmäßig über ihr Lernen nach und tun beides möglichst auf Französisch (Little, Dam & Legenhausen 2017).
@@ -30,7 +30,7 @@ Motivation ist kein festes Merkmal ("die Klasse ist unmotiviert"), sondern ein v
 
 **Für alle Lernjahre**
 
-- Grundbedürfnisse unterstützen: Sinn und Relevanz einer Aufgabe zeigen, echte Wahl anbieten (Thema, Textsorte, Sozialform, Hilfestufe), informierend statt kontrollierend sprechen, etwa "Mit dieser Strategie kommst du an Wortlücken vorbei" statt "Das müsst ihr für die Arbeit können".
+- Grundbedürfnisse unterstützen: Sinn und Relevanz einer Aufgabe zeigen, echte Wahl anbieten (Thema, Textsorte, Sozialform, Hilfestufe), informierend statt kontrollierend sprechen, etwa "*Mit dieser Strategie kommst du an Wortlücken vorbei*" statt "*Das müsst ihr für die Arbeit können*".
 - Lern- und Leistungssituationen trennen und Rückmeldungen an Kann-Beschreibungen ausrichten, damit Noten nicht der einzige Antrieb sind (siehe E3).
 - Strategien integriert vermitteln, nicht "auf Vorrat": vormachen mit lautem Denken, gemeinsam an einer echten Französischaufgabe erproben, auswählen und anwenden, Wirkung kurz auswerten.
 - Über das Lernen auch auf Französisch sprechen, mit festen Redemitteln: *Pour réussir cette tâche, j'ai utilisé ... · Ce qui était difficile pour moi, c'était ... · La prochaine fois, je vais essayer ...*
@@ -56,7 +56,7 @@ Motivation ist kein festes Merkmal ("die Klasse ist unmotiviert"), sondern ein v
 
 **Wahlmöglichkeiten mit persönlicher Bedeutung verbinden**
 
-Zu Beginn einer Reihe im dritten Lernjahr ergänzen alle privat [J’aimerais pouvoir … parce que …]{fr} Zur Auswahl stehen etwa eine Frage im Austauschgespräch wieder aufnehmen oder beim Hören eines Interviews trotz einer Lücke weiterkommen. Jede Person hält eine konkrete Ausgangsleistung fest und wählt eine Übungsform. Nach zwei Wochen bearbeitet sie eine vergleichbare Aufgabe und zeigt an einer Stelle, was nun gelingt.
+Zu Beginn einer Reihe im dritten Lernjahr ergänzen alle privat [*J’aimerais pouvoir … parce que …*]{fr} Zur Auswahl stehen etwa eine Frage im Austauschgespräch wieder aufnehmen oder beim Hören eines Interviews trotz einer Lücke weiterkommen. Jede Person hält eine konkrete Ausgangsleistung fest und wählt eine Übungsform. Nach zwei Wochen bearbeitet sie eine vergleichbare Aufgabe und zeigt an einer Stelle, was nun gelingt.
 
 Im Beratungsgespräch unterscheiden, ob die Person über das Thema, das Anspruchsniveau oder den Lernweg entschieden hat. Wer die Übung der Lehrkraft übernimmt, kann dies selbstbestimmt tun. Die Begründung der Wahl und ein eigener Vorschlag für den nächsten Schritt sind aussagekräftiger als die Zahl der angebotenen Produkte.
 
@@ -78,17 +78,17 @@ Im Beratungsgespräch unterscheiden, ob die Person über das Thema, das Anspruch
 
 | Stolperstein | Woran man es erkennt |
 | --- | --- |
-| Autonomie = Offenheit | Viele Stationen und Apps, aber niemand kann Ziel oder Kriterium nennen. Bei "Sucht euch was im Internet und macht eine Präsentation" fragen Lernende ständig nach Erwartungen, übersetzen maschinell, Schwächere steigen aus. |
-| Scheinwahl | Gewählt wird nur Dekoratives wie die Farbe des Plakats; Ziel, Weg und Produkt sind festgelegt. Die Reflexion bleibt bei "Es hat Spaß gemacht". |
+| Autonomie = Offenheit | Viele Stationen und Apps, aber niemand kann Ziel oder Kriterium nennen. Bei "*Sucht euch was im Internet und macht eine Präsentation*" fragen Lernende ständig nach Erwartungen, übersetzen maschinell, Schwächere steigen aus. |
+| Scheinwahl | Gewählt wird nur Dekoratives wie die Farbe des Plakats; Ziel, Weg und Produkt sind festgelegt. Die Reflexion bleibt bei "*Es hat Spaß gemacht*". |
 | Zu viel Wahl zu früh | Anfänger verbringen mehr Zeit mit Entscheiden als mit Französisch. |
 | Motivierung = Unterhaltung | Attraktiver Einstieg ohne Bezug zum Lernziel; die Aktivierung bricht in der Erarbeitung ab. |
 | "Unmotiviert" ersetzt Diagnose | Aufgabe, Erfolgserwartung, Feedback und Relevanz werden nicht analysiert. |
 | Reflexion als Pflichtübung | Smileys in den letzten zwei Minuten, ohne Begründung und ohne Folgen für die nächste Stunde. |
 | Portfolio = Sammelmappe | Arbeitsblätter abgeheftet, Ziele und nächste Schritte fehlen; oder ein dicker Ordner wird auf einmal eingeführt und bleibt leer. |
 | Strategien als Liste | "10 Tipps zum Vokabellernen" besprochen, nie erprobt. |
-| Noten als Hauptmotivator | "Das braucht ihr für die Arbeit" ist das häufigste Argument, "Kommt das dran?" die häufigste Frage; beim Sprechen herrscht vorsichtiges Minimalverhalten. |
+| Noten als Hauptmotivator | "*Das braucht ihr für die Arbeit*" ist das häufigste Argument, "*Kommt das dran?*" die häufigste Frage; beim Sprechen herrscht vorsichtiges Minimalverhalten. |
 | Lernorganisation nur auf Deutsch | Aufträge, Strategietipps und Reflexion laufen ganz auf Deutsch; Französisch bleibt Lehrbuchsprache (siehe A4). |
-| Defizitnarrative | "Sonst stirbt das Fach", Abwertung von Spanisch. |
+| Defizitnarrative | "*Sonst stirbt das Fach*", Abwertung von Spanisch. |
 
 ## Beobachten und beraten
 
@@ -107,12 +107,12 @@ Im Beratungsgespräch unterscheiden, ob die Person über das Thema, das Anspruch
 
 **Beraten**
 
-- **Grundbedürfnisse:** Wo konnten die Lernenden heute Selbstwirksamkeit erleben, und wo haben enge Vorgaben Eigeninitiative gebremst?
-- **Wert der Aufgabe:** Welchen Sinn hatte die Aufgabe aus Sicht von Lernenden, die wenig Lust auf Französisch haben, jenseits der Klassenarbeit?
-- **Autonomisierung:** Welche Entscheidung, die heute noch Sie getroffen haben (Textauswahl, Fehlerkontrolle, Gruppenbildung, Hilfsmittel), können Sie in den nächsten drei Wochen an die Lerngruppe abgeben, und welche Unterstützung braucht es dafür?
-- **Strategien:** Viele kamen beim Hören oder Schreiben ins Stocken. Welche Strategie hätte entlastet, und wie machen Sie sie in der nächsten Stunde sichtbar?
-- **Reflexion:** Was machen Sie und die Lernenden in der nächsten Stunde mit den Ergebnissen der heutigen Selbsteinschätzung?
-- **Erklärungen:** Wenn jemand nicht gearbeitet hat: Welche Erklärungen außer fehlender Motivation bietet die Stunde?
+- **Grundbedürfnisse:** *Wo konnten die Lernenden heute Selbstwirksamkeit erleben, und wo haben enge Vorgaben Eigeninitiative gebremst?*
+- **Wert der Aufgabe:** *Welchen Sinn hatte die Aufgabe aus Sicht von Lernenden, die wenig Lust auf Französisch haben, jenseits der Klassenarbeit?*
+- **Autonomisierung:** *Welche Entscheidung, die heute noch Sie getroffen haben (Textauswahl, Fehlerkontrolle, Gruppenbildung, Hilfsmittel), können Sie in den nächsten drei Wochen an die Lerngruppe abgeben, und welche Unterstützung braucht es dafür?*
+- **Strategien:** *Viele kamen beim Hören oder Schreiben ins Stocken. Welche Strategie hätte entlastet, und wie machen Sie sie in der nächsten Stunde sichtbar?*
+- **Reflexion:** *Was machen Sie und die Lernenden in der nächsten Stunde mit den Ergebnissen der heutigen Selbsteinschätzung?*
+- **Erklärungen:** *Wenn jemand nicht gearbeitet hat: Welche Erklärungen außer fehlender Motivation bietet die Stunde?*
 
 **Wer darf was entscheiden? Eine Gegenprobe zur Wahlaufgabe**
 
@@ -120,7 +120,7 @@ Zwei Gruppen produzieren einen Audioguide. Gruppe A wählt zwischen sechs Sehens
 
 In Gruppe B bleibt das Ziel verbindlich. Eine Empfehlung soll sich auf ein sichtbares Detail stützen. Zwei Modellanfänge und eine Probeaufnahme sind verfügbar. Wer lieber mit einem Gegenbeispiel beginnt, darf diesen Weg begründen.
 
-Nach der Aufnahme getrennt erheben, wer eine Änderung vorgeschlagen hat und wessen Idee tatsächlich aufgenommen wurde. Ein kurzer privater Rückblick ergänzt die Beobachtung. „Welche Entscheidung war dir wichtig? Wo hast du nur mitgemacht?“ Auch ein engagiert vorgetragener fremder Text kann als fremdbestimmt erlebt werden.
+Nach der Aufnahme getrennt erheben, wer eine Änderung vorgeschlagen hat und wessen Idee tatsächlich aufgenommen wurde. Ein kurzer privater Rückblick ergänzt die Beobachtung. „*Welche Entscheidung war dir wichtig? Wo hast du nur mitgemacht?*“ Auch ein engagiert vorgetragener fremder Text kann als fremdbestimmt erlebt werden.
 
 
 ## Reflexionsfragen
@@ -129,7 +129,7 @@ Nach der Aufnahme getrennt erheben, wer eine Änderung vorgeschlagen hat und wes
 - Welche Erklärung nutze ich spontan, wenn wenig mitgearbeitet wird?
 - Wo durften Lernende heute entscheiden, und war die Entscheidung bedeutsam oder dekorativ?
 - Wo halte ich aus Sorge vor Zeitverlust oder Kontrollverlust die Zügel fest, obwohl ein begrenzter Spielraum das Engagement erhöhen würde?
-- Welche Strategie habe ich zuletzt nicht nur genannt, sondern modelliert und auswerten lassen? Wenn ich "Lernt die Vokabeln besser!" sage, habe ich vorher gezeigt, wie?
+- Welche Strategie habe ich zuletzt nicht nur genannt, sondern modelliert und auswerten lassen? Wenn ich "*Lernt die Vokabeln besser!*" sage, habe ich vorher gezeigt, wie?
 - Woran merken meine Lernenden am Ende einer Reihe, dass sie mehr auf Französisch tun können als vorher, abseits der Note?
 - Welche Lernenden erleben in meinem Unterricht häufig Kompetenz, welche selten? Welche Signale bekommen die, die sich als "nicht gut in Französisch" erleben?
 - Welche Bilder von Frankreich und Frankophonie reproduziere ich, und treffen meine Themen die unterschiedlichen Interessen der Klasse?

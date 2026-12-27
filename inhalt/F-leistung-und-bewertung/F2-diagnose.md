@@ -66,7 +66,7 @@ Diagnose erhebt, was Lernende schon können und wo sie stehen, um Unterricht und
 
 - Im ersten und zweiten Lernjahr niedrigschwellig diagnostizieren statt lange zu testen: eine Minute Lautlesen in Partnerarbeit (Zuordnung von Schrift und Laut), ein *billet de sortie* mit drei Sätzen oder eine kleine Zuordnungsaufgabe zu Vorerfahrungen aus Deutsch, Englisch und Herkunftssprachen (siehe A3).
 - Ich-kann-Sätze immer an Belege (*preuves*) koppeln. Abstrakte Aussagen wie "Ich kann über meine Freizeit sprechen" überfordern; besser sind konkrete Mikrohandlungen ("Ich kann drei Hobbys nennen und begründen, warum ich sie mag") direkt neben einer kurzen Aufgabe. Erst nach deren Lösung kreuzen die Lernenden an.
-- Fehlerprofile statt Fehlerzählung: typische Fehlerquellen mit Kürzeln bündeln (etwa A für *accord*, T für *temps*, V für *vocabulaire*, O für *orthographe*) und daraus einen klar begrenzten Förderauftrag ableiten ("Dein Fokus bis Freitag: Endungen im *passé composé* mit *être*").
+- Fehlerprofile statt Fehlerzählung: typische Fehlerquellen mit Kürzeln bündeln (etwa A für *accord*, T für *temps*, V für *vocabulaire*, O für *orthographe*) und daraus einen klar begrenzten Förderauftrag ableiten ("*Dein Fokus bis Freitag: Endungen im passé composé mit être*").
 - Freigegebene Aufgaben nach ihrer diagnostischen Funktion auswählen. Die freigegebenen IQB-Aufgaben Französisch mit Schwerpunkt A2 bis B1 eignen sich ab dem späten dritten oder vierten Lernjahr als kriterienorientierte Diagnose des Hör- und Leseverstehens. Wo es Ergebnisse gibt, sie in der Fachkonferenz besprechen.
 - Das Portfolio schlank und ritualisiert anlegen: ein *dossier de français*, analog oder digital, in das pro Einheit höchstens ein oder zwei ausgewählte Produkte kommen, etwa Entwurf und Endfassung eines Textes oder einer Sprachnachricht, mit einer kurzen Reflexionskarte.
 - Förderzeit nach jeder Diagnose fest einplanen (*temps d'entraînement individualisé*), etwa in zwei oder drei Niveaus (*coup de pouce*, *niveau standard*, *défi*), mit Tandembögen zur Partnerkorrektur oder gestuften Hilfekarten (*boîtes à outils*; siehe E1).
@@ -86,7 +86,7 @@ Ein ähnlicher Beitrag mit anderer Stimme und neuen Zeiten zeigt später, ob die
 
 **Diagnostizieren, welche Hilfe etwas verändert**
 
-Eine Schülerin entnimmt [Le car ne partira qu’à midi.]{fr}, der Bus fahre gar nicht. Zuerst fragt die Lehrkraft [Quelle heure est indiquée ?]{fr} Dann markiert sie gegebenenfalls [ne… que]{fr} und bietet erst zuletzt die Umschreibung [seulement à midi]{fr} an. Sie notiert den ersten wirksamen Hinweis. Am folgenden Tag steht im Programm [Le musée n’ouvre qu’à dix heures.]{fr} Jetzt zeigt sich, ob die Schülerin die Einschränkung selbst erkennt. Für die Beratung die beiden Antworten mit der jeweils verwendeten Hilfe dokumentieren.
+Eine Schülerin entnimmt [*Le car ne partira qu’à midi.*]{fr}, der Bus fahre gar nicht. Zuerst fragt die Lehrkraft [*Quelle heure est indiquée ?*]{fr} Dann markiert sie gegebenenfalls [ne… que]{fr} und bietet erst zuletzt die Umschreibung [*seulement à midi*]{fr} an. Sie notiert den ersten wirksamen Hinweis. Am folgenden Tag steht im Programm [Le musée n’ouvre qu’à dix heures.]{fr} Jetzt zeigt sich, ob die Schülerin die Einschränkung selbst erkennt. Für die Beratung die beiden Antworten mit der jeweils verwendeten Hilfe dokumentieren.
 
 **Ein falsches Kreuz und drei plausible Erklärungen**
 
@@ -136,16 +136,16 @@ Für die erneute Probe einen Schwimmbadplan verwenden. [Ouvert tous les jours sa
 - **Diagnose im Unterrichtsgespräch:** Nutzt die Lehrkraft Fehler, Stockungen und Nachfragen als diagnostische Fenster, statt die Lösung vorzusagen oder über Fehler hinwegzugehen? Bietet sie gestufte Hilfen an, und hat sie im Verlauf auf beobachtete Schwierigkeiten reagiert?
 - **Rückmeldung und Förderung:** Welche diagnostischen Informationen lieferte die Stunde, etwa Schülerprodukte oder typische Fehler? Bezieht sich das Feedback auf Kriterien und den nächsten Lernschritt (*feed-forward*) statt auf ein pauschales *Très bien !*? Gibt es im Anschluss passende, differenzierte Übungen?
 - **Beteiligung der Lernenden:** Kontrollieren die Lernenden selbst, analysieren sie Fehlerursachen, geben sie Peer-Feedback und formulieren sie Ziele? Wird ihre Selbsteinschätzung mit Kriterien oder Lösungen abgeglichen?
-- Leitfrage: "Woran haben Sie erkannt, was die Lerngruppe schon kann, und was folgt daraus für die nächste Stunde?"
+- Leitfrage: "*Woran haben Sie erkannt, was die Lerngruppe schon kann, und was folgt daraus für die nächste Stunde?*"
 
 **Beraten**
 
-- **Funktion:** "Welche Informationen über den Lernstand einzelner Schülerinnen und Schüler haben Sie heute gewonnen, die Sie vor der Stunde noch nicht hatten?"
-- **Förderung:** "Wenn Sie auf die drei Lernenden schauen, bei denen heute eine Hürde sichtbar wurde: Was ist Ihr nächster, diagnostisch begründeter Schritt in der Folgestunde?"
-- **Selbsteinschätzung:** "Woran konnten die Lernenden prüfen, ob ihr Kreuz auf dem Ich-kann-Bogen zu ihrem tatsächlichen Können passt?"
-- **Fehlerkultur:** "Welche Signale haben den Lernenden gezeigt, dass Fehler in dieser Phase erwünschte Lernhinweise sind und kein Risiko für die Note?"
-- **Ökonomie:** "Welcher Teil Ihres Instruments hat den größten Informationsgewinn pro Minute gebracht, und worauf ließe sich im Schulalltag verzichten?"
-- **Sprachspezifik:** "Hat Ihre Diagnose gezeigt, ob die Schwierigkeit im Verstehen (Wortschatz, Segmentieren beim Hören), im Formulieren oder in der Aufgabenstellung lag?"
+- **Funktion:** "*Welche Informationen über den Lernstand einzelner Schülerinnen und Schüler haben Sie heute gewonnen, die Sie vor der Stunde noch nicht hatten?*"
+- **Förderung:** "*Wenn Sie auf die drei Lernenden schauen, bei denen heute eine Hürde sichtbar wurde: Was ist Ihr nächster, diagnostisch begründeter Schritt in der Folgestunde?*"
+- **Selbsteinschätzung:** "*Woran konnten die Lernenden prüfen, ob ihr Kreuz auf dem Ich-kann-Bogen zu ihrem tatsächlichen Können passt?*"
+- **Fehlerkultur:** "*Welche Signale haben den Lernenden gezeigt, dass Fehler in dieser Phase erwünschte Lernhinweise sind und kein Risiko für die Note?*"
+- **Ökonomie:** "*Welcher Teil Ihres Instruments hat den größten Informationsgewinn pro Minute gebracht, und worauf ließe sich im Schulalltag verzichten?*"
+- **Sprachspezifik:** "*Hat Ihre Diagnose gezeigt, ob die Schwierigkeit im Verstehen (Wortschatz, Segmentieren beim Hören), im Formulieren oder in der Aufgabenstellung lag?*"
 
 **Vom ersten Fehler zur überprüfbaren Vermutung**
 

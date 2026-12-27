@@ -50,7 +50,7 @@ Darf ein französisches Partnergespräch die Klausur ersetzen? Die Antwort häng
 
 **Operatoren ab Prüfungsjahr 2027**
 
-Im [Grundstock Französisch des IQB](https://www.iqb.hu-berlin.de/media/documents/F_Grundstock_von_Operatoren_-_neu.pdf#page=1) haben die aufgeführten Operatoren eine festgelegte Bedeutung. Ein weiterer Operator ist möglich, wenn sein üblicher Sinn und der konkrete Auftrag die erwartete Bearbeitung hinreichend klären. Bei [Analysez comment la journaliste met en doute cette promesse.]{fr} müssen die Lernenden sprachliche Verfahren mit ihrer Wirkung verbinden. Zwei passende Zitate allein reichen dafür noch nicht. Zur Gegenüberstellung von Aufträgen siehe F4.
+Im [Grundstock Französisch des IQB](https://www.iqb.hu-berlin.de/media/documents/F_Grundstock_von_Operatoren_-_neu.pdf#page=1) haben die aufgeführten Operatoren eine festgelegte Bedeutung. Ein weiterer Operator ist möglich, wenn sein üblicher Sinn und der konkrete Auftrag die erwartete Bearbeitung hinreichend klären. Bei [*Analysez comment la journaliste met en doute cette promesse.*]{fr} müssen die Lernenden sprachliche Verfahren mit ihrer Wirkung verbinden. Zwei passende Zitate allein reichen dafür noch nicht. Zur Gegenüberstellung von Aufträgen siehe F4.
 
 
 ## Best Practice Französisch
@@ -76,9 +76,9 @@ Zwei Lernende vergleichen einen französischen Radiobeitrag mit einer Gegendarst
 
 | Kurzschluss | Klärung |
 | --- | --- |
-| „Drei Nachweise bedeuten drei schriftliche Arbeiten.“ | Im Wortlaut die Oberkategorie und die ausdrücklich genannten Fächer markieren. |
-| „Der Pool legt unsere nächste Klausur fest.“ | Unterrichtsziel, landesspezifische Vorgabe und Beispielaufgabe nebeneinanderlegen. |
-| „Mit Nachteilsausgleich fällt die Rechtschreibung weg.“ | Zugangsbedingung, fachliche Anforderung und gesonderte Entscheidung über Noten unterscheiden (§ 59 Abs. 5–6, siehe E1). |
+| „*Drei Nachweise bedeuten drei schriftliche Arbeiten.*“ | Im Wortlaut die Oberkategorie und die ausdrücklich genannten Fächer markieren. |
+| „*Der Pool legt unsere nächste Klausur fest.*“ | Unterrichtsziel, landesspezifische Vorgabe und Beispielaufgabe nebeneinanderlegen. |
+| „*Mit Nachteilsausgleich fällt die Rechtschreibung weg.*“ | Zugangsbedingung, fachliche Anforderung und gesonderte Entscheidung über Noten unterscheiden (§ 59 Abs. 5–6, siehe E1). |
 
 
 ## Beobachten und beraten

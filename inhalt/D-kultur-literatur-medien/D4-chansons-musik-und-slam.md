@@ -39,7 +39,7 @@ Chanson, Rap, Musikvideo und Slam unterscheiden sich darin, wie stark Stimme, Rh
 - **Grammatik im Kontext:** Lieder mit wiederkehrenden Strukturen wählen, etwa *futur proche*, Verneinung oder *conditionnel*. Die Form erst nach dem Verstehen in den Blick nehmen und von der Aussage ausgehen: Mit welchen Mitteln drückt das Lied Appell, Erinnerung, Wunsch oder Kritik aus?
 - **Ritual:** eine regelmäßige *chanson de la semaine* oder *pause musicale* zu Stundenbeginn, abwechselnd von Lernenden vorgestellt.
 - **Slam und Rap in Sek II:** Texte etwa von Grand Corps Malade oder Abd al Malik auf Bilder, Klang, Wiederholung und Rhythmus untersuchen, dann eigene Texte schreiben, in einer Schreibkonferenz überarbeiten und in einer *scène ouverte* vortragen. Der Vortrag bleibt freiwillig; eine Audioaufnahme ist eine gleichwertige Alternative.
-- **Kreativ schreiben mit Gerüst:** Vor dem eigenen Rap oder Slam ein Muster untersuchen, Redemittel und Satzanfänge bereitstellen und Zeit für die Überarbeitung einplanen; der Auftrag "Schreibt einen Rap" allein überfordert. Ein Mini-Slam gelingt schon im 3. oder 4. Lernjahr: ungewöhnliche Fragen sammeln (*Est-ce que le silence peut faire du bruit ?*), Frageformen, Anaphern und Gegensätze üben, sechs bis zehn Zeilen schreiben, Pausen, Betonung und Tempo erproben und freiwillig vortragen oder aufnehmen.
+- **Kreativ schreiben mit Gerüst:** Vor dem eigenen Rap oder Slam ein Muster untersuchen, Redemittel und Satzanfänge bereitstellen und Zeit für die Überarbeitung einplanen; der Auftrag "*Schreibt einen Rap*" allein überfordert. Ein Mini-Slam gelingt schon im 3. oder 4. Lernjahr: ungewöhnliche Fragen sammeln (*Est-ce que le silence peut faire du bruit ?*), Frageformen, Anaphern und Gegensätze üben, sechs bis zehn Zeilen schreiben, Pausen, Betonung und Tempo erproben und freiwillig vortragen oder aufnehmen.
 - **Frankophonie:** Lieder aus Belgien, Québec, der Schweiz oder afrikanischen Ländern nutzen, um Varietäten, Themen und Lebenswelten zu entdecken (siehe D5). Akzente, *français familier* und regionale Wörter sind Gegenstand des Verstehens, keine Fehler. Ein Lied zeigt eine Perspektive, kein Abbild eines Landes; Leitfrage: *Qu'est-ce que cette chanson nous apprend sur un point de vue particulier, et qu'est-ce qu'elle ne permet pas de généraliser ?*
 - **Rechte beachten:** Vorführen im Unterricht, Kopieren, Bereitstellen auf einer geschlossenen Lernplattform und Veröffentlichen sind rechtlich getrennte Vorgänge (§ 60a UrhG). Für Liedtexte und Noten gilt der Pauschalvertrag der Länder mit der VG Musikedition: Für den Unterricht dürfen Werke von höchstens sechs Seiten vollständig kopiert werden, von größeren Werken bis zu 15 Prozent und höchstens 20 Seiten, jeweils unverändert und mit Quellenangabe; Kopien für Chor oder Ensemble deckt der Vertrag nicht ([VG Musikedition](https://vg-musikedition.de/nutzer/vervielfaeltigungen/schulen)). Schülerproduktionen mit fremder Musik auf der Schulwebsite oder in sozialen Medien zu zeigen, deckt die Unterrichtserlaubnis nicht; bei Aufführungen in Schulveranstaltungen gegebenenfalls GEMA beachten. Im Zweifel bei Schulleitung oder Medienzentrum nachfragen.
 
@@ -49,9 +49,9 @@ Zu einem für die Klasse verfügbaren Chanson wählt die Lehrkraft zwei wiederke
 
 **Vom Mitsingen zum selbstständigen Sprechen**
 
-Im Anfangsunterricht sechs bereits im Lied gehörte Körperteile auswählen. Die Lerngruppe zeigt zunächst im vertrauten Ablauf auf die genannten Stellen. Anschließend hört sie ohne Musik dieselben Wörter in anderer Reihenfolge. Zum Schluss beschreibt eine Person einer anderen, wo ihrer gezeichneten Figur etwas wehtut, etwa [J’ai mal au genou.]{fr} Das Gegenüber markiert die Stelle auf einer verdeckten Kopie.
+Im Anfangsunterricht sechs bereits im Lied gehörte Körperteile auswählen. Die Lerngruppe zeigt zunächst im vertrauten Ablauf auf die genannten Stellen. Anschließend hört sie ohne Musik dieselben Wörter in anderer Reihenfolge. Zum Schluss beschreibt eine Person einer anderen, wo ihrer gezeichneten Figur etwas wehtut, etwa [*J’ai mal au genou.*]{fr} Das Gegenüber markiert die Stelle auf einer verdeckten Kopie.
 
-Wer nur in der ersten Runde richtig zeigt, könnte die Bewegungsfolge erinnern. Wer auch bei veränderter Reihenfolge richtig zeigt, aber beim Sprechen stockt, braucht Gelegenheit zum produktiven Abruf. Bei der konstruierten Lernäußerung [J’ai mal à le genou]{fr} ist das Körperteil verfügbar. Der nächste Impuls gilt der Verbindung mit dem Artikel.
+Wer nur in der ersten Runde richtig zeigt, könnte die Bewegungsfolge erinnern. Wer auch bei veränderter Reihenfolge richtig zeigt, aber beim Sprechen stockt, braucht Gelegenheit zum produktiven Abruf. Bei der konstruierten Lernäußerung [*J’ai mal à le genou*]{fr} ist das Körperteil verfügbar. Der nächste Impuls gilt der Verbindung mit dem Artikel.
 
 Nach einigen Tagen mit einer neuen Zeichnung beginnen. Erst danach das Stück wieder aufgreifen. Wer nicht singen möchte, kann zeigen, rhythmisch sprechen oder eine Anweisung übernehmen. Die Einzelprobe bleibt für alle dieselbe.
 
@@ -83,7 +83,7 @@ Nach einigen Tagen mit einer neuen Zeichnung beginnen. Erst danach das Stück wi
 | Inhalt nicht geprüft | Gewalt, Sexismus oder Drogen im Text fallen erst im Unterricht auf. |
 | Bild statt Ton | Die Höraufgabe lässt sich vollständig aus den Bildern des Clips lösen. |
 | Grammatik ohne Funktion | Lernende markieren Verbformen, können aber nicht sagen, wozu sie im Lied dienen. |
-| Kreativauftrag ohne Gerüst | "Schreibt einen Rap" ohne Muster, Redemittel und Zeit zum Überarbeiten. |
+| Kreativauftrag ohne Gerüst | "*Schreibt einen Rap*" ohne Muster, Redemittel und Zeit zum Überarbeiten. |
 | Frankophonie als Dekoration | Ein Titel aus Québec oder Westafrika dient nur als exotischer Einstieg; Herkunft, Sprachwahl und Perspektive bleiben unbesprochen, regionale Formen werden als Fehler korrigiert. |
 | Rechte zu spät bedacht | Liedtexte, Clips oder Aufnahmen mit fremder Musik landen ungeprüft auf offenen Plattformen. |
 
@@ -96,8 +96,8 @@ Nach einigen Tagen mit einer neuen Zeichnung beginnen. Erst danach das Stück wi
 - Welche Informationen haben die Lernenden tatsächlich gehört, welche nur gelesen oder im Clip gesehen?
 - Gab es Raum für unterschiedliche, mit Text, Klang oder Bild begründete Deutungen?
 - Konnten auch Lernende erfolgreich mitarbeiten, die nicht singen oder auftreten wollen?
-- Ein überprüfbares Entwicklungsziel vereinbaren, etwa: "In der nächsten Chanson-Stunde trenne ich das erste globale Hören von der Textarbeit und prüfe an den Antworten, ob die Kernaussage vor Ausgabe des Liedtextes verstanden wurde."
-- Leitfrage: "Was können Ihre Lernenden nach diesem Lied sagen, verstehen oder schreiben, was sie vorher nicht konnten?"
+- Ein überprüfbares Entwicklungsziel vereinbaren, etwa: "*In der nächsten Chanson-Stunde trenne ich das erste globale Hören von der Textarbeit und prüfe an den Antworten, ob die Kernaussage vor Ausgabe des Liedtextes verstanden wurde.*"
+- Leitfrage: "*Was können Ihre Lernenden nach diesem Lied sagen, verstehen oder schreiben, was sie vorher nicht konnten?*"
 
 ## Reflexionsfragen
 

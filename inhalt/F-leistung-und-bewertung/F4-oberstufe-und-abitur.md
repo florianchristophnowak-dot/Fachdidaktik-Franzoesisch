@@ -42,13 +42,13 @@ In der gymnasialen Oberstufe wird Französisch vom Lehrwerksfach zum Fach der Th
 
 **Dieselben Quellen, zwei verschiedene Denkhandlungen**
 
-Der [IQB-Grundstock Französisch ab Prüfungsjahr 2027](https://www.iqb.hu-berlin.de/media/documents/F_Grundstock_von_Operatoren_-_neu.pdf#page=1) erlaubt es, die geforderte Denkhandlung an zwei Aufträgen zu verdeutlichen. Zu zwei Stellungnahmen über Handyregeln schreiben die Lernenden zunächst zu [Comparez les positions des deux auteurs.]{fr} Sie ordnen Gemeinsamkeiten und Unterschiede nach denselben Gesichtspunkten. Danach bearbeiten sie [Discutez la proposition d’interdire les portables pendant les récréations.]{fr} Jetzt wägen sie Vor- und Nachteile ab und ziehen einen begründeten Schluss. Eine Partnergruppe markiert den Satz, an dem aus der Gegenüberstellung eine Abwägung wird. Die Beispiele sind eigens formulierte Übungsaufträge.
+Der [IQB-Grundstock Französisch ab Prüfungsjahr 2027](https://www.iqb.hu-berlin.de/media/documents/F_Grundstock_von_Operatoren_-_neu.pdf#page=1) erlaubt es, die geforderte Denkhandlung an zwei Aufträgen zu verdeutlichen. Zu zwei Stellungnahmen über Handyregeln schreiben die Lernenden zunächst zu [*Comparez les positions des deux auteurs.*]{fr} Sie ordnen Gemeinsamkeiten und Unterschiede nach denselben Gesichtspunkten. Danach bearbeiten sie [*Discutez la proposition d’interdire les portables pendant les récréations.*]{fr} Jetzt wägen sie Vor- und Nachteile ab und ziehen einen begründeten Schluss. Eine Partnergruppe markiert den Satz, an dem aus der Gegenüberstellung eine Abwägung wird. Die Beispiele sind eigens formulierte Übungsaufträge.
 
 **Eine veröffentlichte Poolaufgabe rückwärts lesen**
 
 Im [IQB-Beispiel Französisch 2024, erhöhtes Niveau, Hörverstehen](https://www.iqb.hu-berlin.de/media/exercise_files/Abituraufgaben_Franz%C3%B6sisch/2024FH%C3%B6rverstehenerh%C3%B6ht2_Aufgabe.pdf#page=1) zunächst nur die Materialbeschreibung und anschließend den [Erwartungshorizont auf Seite 6](https://www.iqb.hu-berlin.de/media/exercise_files/Abituraufgaben_Franz%C3%B6sisch/2024FH%C3%B6rverstehenerh%C3%B6ht2_Aufgabe.pdf#page=6) öffnen. Bei der ersten Teilaufgabe steht eine Reihe von Auswahlentscheidungen. An anderer Stelle unterscheidet der Schlüssel zwischen Antwortalternativen und fakultativen Ergänzungen. Die Lerngruppe erklärt anhand der Zeichen, wie viele Aussagen eine einzelne Lösung tatsächlich enthalten muss.
 
-Für die Vorbereitung eine eigene Durchsage nutzen. [La visite est maintenue, mais elle commencera une demi-heure plus tard.]{fr} Auf die Frage nach der Änderung reichen „späterer Beginn“ und „30 Minuten später“ je nach geforderter Genauigkeit unterschiedlich weit. Auf die Frage nach der genauen Verzögerung reicht nur die zweite Aussage. Die Klasse entwirft zu beiden Fragen je eine knappe französische Lösung und einen plausiblen Grenzfall.
+Für die Vorbereitung eine eigene Durchsage nutzen. [*La visite est maintenue, mais elle commencera une demi-heure plus tard.*]{fr} Auf die Frage nach der Änderung reichen „*späterer Beginn*“ und „*30 Minuten später*“ je nach geforderter Genauigkeit unterschiedlich weit. Auf die Frage nach der genauen Verzögerung reicht nur die zweite Aussage. Die Klasse entwirft zu beiden Fragen je eine knappe französische Lösung und einen plausiblen Grenzfall.
 
 Im Gespräch klären, ob der Unterschied im Hören, in der Präzision des Auftrags oder beim Verschriftlichen lag. Den selbst erstellten Schlüssel erst danach an einer fremden Antwort erproben.
 
@@ -93,7 +93,7 @@ Im Gespräch klären, ob der Unterschied im Hören, in der Präzision des Auftra
 - Ist die Stunde in eine Reihe mit Themenfeld, Textsorte und Lernprodukt eingebettet?
 - Wo wird differenziert, etwa durch Wortschatzhilfen, Wahlaufgaben oder unterschiedliche Textlängen?
 - Für Lehrproben im Oberstufenkurs: Wird das Niveau der Oberstufe sichtbar (Analyse, Urteil, Diskussion), ohne dass die Stunde zur Klausursimulation wird (siehe H1)?
-- Leitfrage: "Was können Ihre Lernenden am Ende der Reihe, das über die nächste Klausur hinausreicht?"
+- Leitfrage: "*Was können Ihre Lernenden am Ende der Reihe, das über die nächste Klausur hinausreicht?*"
 
 ## Reflexionsfragen
 

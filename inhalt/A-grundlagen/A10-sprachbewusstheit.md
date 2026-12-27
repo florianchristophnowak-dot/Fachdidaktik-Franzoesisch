@@ -2,7 +2,7 @@
 
 ## Auf einen Blick
 
-[Tu viens.]{fr} und [Tu viens ?]{fr} können am Telefon durch die Stimme, im Chat durch das Fragezeichen und in beiden Fällen durch den bisherigen Verlauf unterschieden werden. Wer bemerkt, weshalb ein Gegenüber eine Frage als Festlegung versteht, und die eigene Äußerung passend verändert, zeigt Sprachbewusstheit.
+[*Tu viens.*]{fr} und [*Tu viens ?*]{fr} können am Telefon durch die Stimme, im Chat durch das Fragezeichen und in beiden Fällen durch den bisherigen Verlauf unterschieden werden. Wer bemerkt, weshalb ein Gegenüber eine Frage als Festlegung versteht, und die eigene Äußerung passend verändert, zeigt Sprachbewusstheit.
 
 Sprachbewusstheit umfasst die Aufmerksamkeit für Formen, Bedeutungen, Varietäten und die soziale Wirkung sprachlicher Entscheidungen. Explizites Regelwissen kann helfen. Ein Kind kann aber auch ohne grammatischen Fachbegriff zwei Lesarten erproben und die eindeutigere Form wählen. Sprachlernkompetenz betrifft die Steuerung des Lernens selbst (siehe A9).
 
@@ -25,40 +25,40 @@ Sprachbewusstheit umfasst die Aufmerksamkeit für Formen, Bedeutungen, Varietät
 
 | Lernphase | Kontrast | Beobachtbare Entscheidung |
 | --- | --- | --- |
-| Anfang | [Tu viens ?]{fr} neben [Tu viens !]{fr} | Zwei Lesarten sprechen und eine passende Antwort auswählen. |
-| Mittlere Sek I | [J’ai quinze ans.]{fr} neben „Ich bin fünfzehn.“ und einer weiteren freiwillig gewählten Sprache | Die Wendung als Ganzes vergleichen und anschließend nach einem anderen Alter fragen. |
-| Späte Sek I | [On se voit demain.]{fr} in einer am Montag geschriebenen und am Dienstag weitergeleiteten Nachricht | Den Bezug von [demain]{fr} begründen und für die Weiterleitung ein Datum einsetzen. |
+| Anfang | [*Tu viens ?*]{fr} neben [*Tu viens !*]{fr} | Zwei Lesarten sprechen und eine passende Antwort auswählen. |
+| Mittlere Sek I | [*J’ai quinze ans.*]{fr} neben „*Ich bin fünfzehn.*“ und einer weiteren freiwillig gewählten Sprache | Die Wendung als Ganzes vergleichen und anschließend nach einem anderen Alter fragen. |
+| Späte Sek I | [*On se voit demain.*]{fr} in einer am Montag geschriebenen und am Dienstag weitergeleiteten Nachricht | Den Bezug von [demain]{fr} begründen und für die Weiterleitung ein Datum einsetzen. |
 | Sek II | [La ville ferme le foyer.]{fr} neben [Le foyer serait fermé.]{fr} | Handlungsverantwortung und Grad der Gewissheit getrennt untersuchen. Für eine belastbare Meldung Quelle und Kontext ergänzen. |
 
 **Vier Impulse im Unterrichtsgespräch**
 
-- [Qu’est-ce qui change quand je le dis comme ça ?]{fr}
-- [Qui pourrait comprendre autre chose ? Pourquoi ?]{fr}
-- [Dans quelle situation cette formulation convient-elle ?]{fr}
-- [Comment le dirais-tu à quelqu’un qui n’a pas lu le premier message ?]{fr}
+- [*Qu’est-ce qui change quand je le dis comme ça ?*]{fr}
+- [*Qui pourrait comprendre autre chose ? Pourquoi ?*]{fr}
+- [*Dans quelle situation cette formulation convient-elle ?*]{fr}
+- [*Comment le dirais-tu à quelqu’un qui n’a pas lu le premier message ?*]{fr}
 
 Lehrkräfte können die Frage anfangs durch zwei vorgespielte Reaktionen ersetzen. Eine korrekte grammatische Benennung ist nur dann ein eigenes Kriterium, wenn sie ausdrücklich Lernziel war.
 
-**„Im Chat fällt das ne weg“ als prüfbare Behauptung**
+### „*Im Chat fällt das ne weg*“ als prüfbare Behauptung
 
-Für vier konstruierte Belege zunächst den Kommunikationsweg abdecken. [Je sais pas.]{fr} steht in der Transkription eines Gesprächs unter Freunden. [Je ne sais pas encore.]{fr} steht im Familienchat. [On a pas reçu la réponse.]{fr} sagt jemand spontan im Interview. [Nous n’avons pas reçu votre réponse.]{fr} steht in einer vorbereiteten Mail.
+Für vier konstruierte Belege zunächst den Kommunikationsweg abdecken. [*Je sais pas.*]{fr} steht in der Transkription eines Gesprächs unter Freunden. [*Je ne sais pas encore.*]{fr} steht im Familienchat. [*On a pas reçu la réponse.*]{fr} sagt jemand spontan im Interview. [*Nous n’avons pas reçu votre réponse.*]{fr} steht in einer vorbereiteten Mail.
 
-Nach Aufdecken der Kontexte den Satz „Im Chat fehlt immer das *ne*“ anhand des Gegenfalls prüfen. Dann die schwierigere Frage stellen. Welche Unterschiede könnten ebenso gut am Verhältnis der Beteiligten, an der Vorbereitung oder am Ausdruck [je sais pas]{fr} liegen? Vier erfundene Beispiele liefern keine Häufigkeiten.
+Nach Aufdecken der Kontexte den Satz „*Im Chat fehlt immer das ne*“ anhand des Gegenfalls prüfen. Dann die schwierigere Frage stellen. *Welche Unterschiede könnten ebenso gut am Verhältnis der Beteiligten, an der Vorbereitung oder am Ausdruck [je sais pas]{fr} liegen?* Vier erfundene Beispiele liefern keine Häufigkeiten.
 
-Für eine kleine Untersuchung zwei gleich lange Ausschnitte derselben Person vergleichen. Als Nenner alle vergleichbaren Verneinungen mit finitem Verb und [pas]{fr} zählen. [Pas maintenant.]{fr} separat erfassen. Hier fehlt das Verb und damit eine vergleichbare Einsetzstelle für [ne]{fr}.
+Für eine kleine Untersuchung zwei gleich lange Ausschnitte derselben Person vergleichen. Als Nenner alle vergleichbaren Verneinungen mit finitem Verb und [pas]{fr} zählen. [*Pas maintenant.*]{fr} separat erfassen. Hier fehlt das Verb und damit eine vergleichbare Einsetzstelle für [ne]{fr}.
 
 
 ## Best Practice Französisch
 
 **2. Lernjahr · [Vous]{fr} für eine oder mehrere Personen?**
 
-Drei Karten zeigen eine einzelne unbekannte Erwachsene, zwei enge Freundinnen und eine einzelne Freundin aus der Partnerklasse. Die Lernenden hören [Vous venez aussi ?]{fr} und wählen alle passenden Karten für die in ihrer Gruppe verabredeten Anredeformen. Beim Nachspielen ruft die Freundin eine weitere Person hinzu. Was wechselt im Satz, was bleibt an der Beziehung gleich?
+Drei Karten zeigen eine einzelne unbekannte Erwachsene, zwei enge Freundinnen und eine einzelne Freundin aus der Partnerklasse. Die Lernenden hören [*Vous venez aussi ?*]{fr} und wählen alle passenden Karten für die in ihrer Gruppe verabredeten Anredeformen. Beim Nachspielen ruft die Freundin eine weitere Person hinzu. Was wechselt im Satz, was bleibt an der Beziehung gleich?
 
-Als Gegenprobe folgt [Madame, vous venez avec nous ?]{fr} Die Anrede kann die Deutung verändern. Mit [Et vous deux ?]{fr} die Mehrzahl ausdrücklich markieren. Wenn eine Schülerin in ihrem Umfeld eine andere Anrede gewohnt ist, Bedingungen des Gebrauchs vergleichen. Keine starre nationale Höflichkeitsregel ableiten.
+Als Gegenprobe folgt [*Madame, vous venez avec nous ?*]{fr} Die Anrede kann die Deutung verändern. Mit [*Et vous deux ?*]{fr} die Mehrzahl ausdrücklich markieren. Wenn eine Schülerin in ihrem Umfeld eine andere Anrede gewohnt ist, Bedingungen des Gebrauchs vergleichen. Keine starre nationale Höflichkeitsregel ableiten.
 
 **Klassen 9–10 · Wer ist mit [on]{fr} gemeint?**
 
-Drei Mitteilungen zur Fahrt stehen nebeneinander. [En France, on peut prendre le train avec son vélo sur certaines lignes.]{fr} – [Léa et moi, on prend le train de neuf heures.]{fr} – [On m’a dit que le train était complet.]{fr} Für die Aufgabe sind dies fingierte Beispielsätze. Für jeden Satz eine mögliche Sprechergruppe zeichnen und markieren, wo sie unbestimmt bleibt. Was würde sich durch [nous]{fr} ändern? Die Gruppe schreibt fürs schwarze Brett eine Nachricht mit einer überprüfbaren Quelle. Bei der dritten Aussage fehlt diese Quelle noch.
+Drei Mitteilungen zur Fahrt stehen nebeneinander. [*En France, on peut prendre le train avec son vélo sur certaines lignes.*]{fr} – [*Léa et moi, on prend le train de neuf heures.*]{fr} – [*On m’a dit que le train était complet.*]{fr} Für die Aufgabe sind dies fingierte Beispielsätze. Für jeden Satz eine mögliche Sprechergruppe zeichnen und markieren, wo sie unbestimmt bleibt. Was würde sich durch [nous]{fr} ändern? Die Gruppe schreibt fürs schwarze Brett eine Nachricht mit einer überprüfbaren Quelle. Bei der dritten Aussage fehlt diese Quelle noch.
 
 **Sek II · Eine Überschrift unter Vorbehalt**
 
@@ -79,7 +79,7 @@ Die Redaktion erhält [D’après un témoin, la mairie aurait annulé le concer
 
 Eine Sequenz aus Ausgangsform, Schülervermutung, Gegenbeispiel und eigener Neufassung protokollieren. Für die Nachbesprechung einen Moment auswählen, in dem das Gegenbeispiel eine Entscheidung verändert hat.
 
-„Woran konnte die Person die zweite Lesart erkennen? Hätte dieselbe Erklärung auch ohne den fachsprachlichen Ausdruck funktioniert? Welche Form hätte sie einer anderen Person gegenüber gewählt?“ Einen möglichen Transfer am nächsten Text vereinbaren.
+„*Woran konnte die Person die zweite Lesart erkennen? Hätte dieselbe Erklärung auch ohne den fachsprachlichen Ausdruck funktioniert? Welche Form hätte sie einer anderen Person gegenüber gewählt?*“ Einen möglichen Transfer am nächsten Text vereinbaren.
 
 
 ## Reflexionsfragen

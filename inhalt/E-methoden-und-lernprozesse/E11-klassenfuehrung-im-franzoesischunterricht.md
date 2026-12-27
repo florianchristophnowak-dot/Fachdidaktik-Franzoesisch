@@ -25,12 +25,12 @@ Klassenführung umfasst die vorausschauende Gestaltung von Zeit, Raum, Beziehung
 
 | Moment | Möglicher Wortlaut | Was die Lehrkraft beobachtet |
 | --- | --- | --- |
-| Aufmerksamkeit | [Posez les cartes. Regardez l’exemple.]{fr} | Erst anfangen, wenn auch die letzte Gruppe das Modell sehen oder hören kann. |
-| Rollen | [A, tu proposes une heure. B, tu regardes ton agenda.]{fr} | Zwei Personen spielen nur den ersten Schritt. Die Lehrkraft lässt die Antwort offen. |
-| Informationslücke | [Gardez votre agenda pour vous.]{fr} | Die Karten bleiben getrennt. Wer sie nebeneinanderlegt, kann die Aufgabe ohne Gespräch lösen. |
-| Verständnis | [Qui commence ? Qu’est-ce que vous notez à la fin ?]{fr} | Eine Person zeigt den Beginn, die andere den leeren Platz für die Vereinbarung. |
-| Hilfe | [Si tu bloques, montre la carte « Un coup de main ? ».]{fr} | Ein Hilfesignal steht auch den Lernenden zur Verfügung, die sich mündlich kaum einschalten. |
-| Abschluss | [Finissez votre phrase. Puis échangez les rôles.]{fr} | Zeit für die letzte Antwort lassen und beim zweiten Durchgang die eröffnende Person wechseln. |
+| Aufmerksamkeit | [*Posez les cartes. Regardez l’exemple.*]{fr} | Erst anfangen, wenn auch die letzte Gruppe das Modell sehen oder hören kann. |
+| Rollen | [*A, tu proposes une heure. B, tu regardes ton agenda.*]{fr} | Zwei Personen spielen nur den ersten Schritt. Die Lehrkraft lässt die Antwort offen. |
+| Informationslücke | [*Gardez votre agenda pour vous.*]{fr} | Die Karten bleiben getrennt. Wer sie nebeneinanderlegt, kann die Aufgabe ohne Gespräch lösen. |
+| Verständnis | [*Qui commence ? Qu’est-ce que vous notez à la fin ?*]{fr} | Eine Person zeigt den Beginn, die andere den leeren Platz für die Vereinbarung. |
+| Hilfe | [*Si tu bloques, montre la carte « Un coup de main ? ».*]{fr} | Ein Hilfesignal steht auch den Lernenden zur Verfügung, die sich mündlich kaum einschalten. |
+| Abschluss | [*Finissez votre phrase. Puis échangez les rôles.*]{fr} | Zeit für die letzte Antwort lassen und beim zweiten Durchgang die eröffnende Person wechseln. |
 
 Neue Wendungen sparsam einführen und durch Gesten oder ein Beispiel sichern. Scheitert der Einstieg weiter, die eine unklare Bedingung gezielt klären, gegebenenfalls kurz auf Deutsch. Dann den ersten französischen Schritt erneut vormachen (siehe A4).
 
@@ -42,8 +42,8 @@ Bei einer Redaktionssitzung übernimmt die Moderation jeweils eine offene Frage.
 
 | Beobachtung | Kurze Reaktion | Was anschließend zu prüfen ist |
 | --- | --- | --- |
-| Ein Paar schweigt. | Auf den ersten Schritt zeigen und fragen [Qu’est-ce qui vous manque ?]{fr} | Fehlen Information, Wort, Vorbereitungszeit oder Sicherheit? |
-| Ein Schüler antwortet für beide. | [Une seconde, on écoute d’abord Inès.]{fr} Der anderen Person Zeit geben und nötigenfalls einen schriftlichen Einstieg anbieten. | Kommt das nächste Angebot von der zuvor übergangenen Person? |
+| Ein Paar schweigt. | Auf den ersten Schritt zeigen und fragen [*Qu’est-ce qui vous manque ?*]{fr} | Fehlen Information, Wort, Vorbereitungszeit oder Sicherheit? |
+| Ein Schüler antwortet für beide. | [*Une seconde, on écoute d’abord Inès.*]{fr} Der anderen Person Zeit geben und nötigenfalls einen schriftlichen Einstieg anbieten. | Kommt das nächste Angebot von der zuvor übergangenen Person? |
 | Mehrere Paare besprechen die Lösung auf Deutsch. | Ein Paar den ersten Vorschlag mit einer französischen Wendung erneut spielen lassen. | War die Aufgabe auch ohne französische Verständigung vollständig lösbar? |
 | Lachen nach einem Aussprachefehler | Abwertung stoppen, den Beitrag inhaltlich aufnehmen, der betroffenen Person die Wahl zum Weitersprechen lassen. | Kann sie sich sicher beteiligen? Ist ein vertrauliches Folgegespräch erforderlich? |
 | Der digitale Raum fällt aus. | Nummerierte Nachrichtenkarten verteilen. Zeitversetzte Antworten mit einer verdeckten Zusatzkarte auslösen. | Bleibt das Kommunikationsproblem erhalten? |
@@ -52,7 +52,7 @@ Bei einer Redaktionssitzung übernimmt die Moderation jeweils eine offene Frage.
 
 Im Informationsaustausch zur Wohnungssuche werden drei Paare laut. Die Lehrkraft geht zunächst so durch den Raum, dass sie jeweils einen vollständigen Gesprächswechsel hört. Paar A verhandelt engagiert auf Französisch. Paar B hat zweimal Karte A erhalten. Bei Paar C liest eine Person alle Anzeigen vor, während die andere auf eine Aufgabe wartet.
 
-A braucht Raum für die Aushandlung, B die fehlende Gegenkarte. Bei C genügt möglicherweise [Et toi, quel est ton budget ?]{fr} Danach tritt die Lehrkraft zurück. Beim nächsten Vorbeigehen prüft sie, ob beide jetzt Informationen beitragen, die für die Entscheidung gebraucht werden.
+A braucht Raum für die Aushandlung, B die fehlende Gegenkarte. Bei C genügt möglicherweise [*Et toi, quel est ton budget ?*]{fr} Danach tritt die Lehrkraft zurück. Beim nächsten Vorbeigehen prüft sie, ob beide jetzt Informationen beitragen, die für die Entscheidung gebraucht werden.
 
 In der Nachbesprechung zwei Zeitpunkte festhalten. Was geschah unmittelbar vor dem Eingriff? Welche sprachliche Handlung folgte, als die Lehrkraft weg war? Ein sinkender Geräuschpegel kann auch bedeuten, dass ein produktiver Austausch abgebrochen ist.
 
@@ -61,7 +61,7 @@ In der Nachbesprechung zwei Zeitpunkte festhalten. Was geschah unmittelbar vor d
 
 **Klasse 6 · Ein Wechsel in zwei Minuten**
 
-A hat Montag und Donnerstag frei, B Dienstag und Donnerstag. Pro Person eine Karte und ein verdecktes Ersatzpaar vorbereiten. Zuerst eine Vereinbarung vormachen. Dann gehen die B-Personen auf ein sichtbares Signal einen Platz weiter, A bleibt sitzen. Wer den Platz nicht wechseln möchte oder kann, tauscht die Karte. Für den zweiten Durchgang andere freie Tage vergeben. [Quel jour est-ce que vous pouvez jouer ensemble ?]{fr} Auf den ersten verständlichen Vorschlag und die inhaltliche Reaktion achten. Bei vier gleichzeitig erhobenen Händen den gemeinsamen Stolperstein kurz modellieren, bei einer einzelnen Frage am Tisch bleiben.
+A hat Montag und Donnerstag frei, B Dienstag und Donnerstag. Pro Person eine Karte und ein verdecktes Ersatzpaar vorbereiten. Zuerst eine Vereinbarung vormachen. Dann gehen die B-Personen auf ein sichtbares Signal einen Platz weiter, A bleibt sitzen. Wer den Platz nicht wechseln möchte oder kann, tauscht die Karte. Für den zweiten Durchgang andere freie Tage vergeben. [*Quel jour est-ce que vous pouvez jouer ensemble ?*]{fr} Auf den ersten verständlichen Vorschlag und die inhaltliche Reaktion achten. Bei vier gleichzeitig erhobenen Händen den gemeinsamen Stolperstein kurz modellieren, bei einer einzelnen Frage am Tisch bleiben.
 
 **Klasse 9 · Das Stoppsignal ist kein Gesprächsende**
 
@@ -75,7 +75,7 @@ Drei Tischgruppen mit sechs, sechs und fünf Plätzen bilden ein offenes U. Die 
 ## Stolpersteine
 
 - Eine lautstarke Phase wird pauschal als unruhig beurteilt. Bei zwei Gruppen kurz den Inhalt und die Verteilung der Beiträge festhalten.
-- Auf [Vous avez compris ?]{fr} folgt ein Nicken, danach suchen fünf Personen das Material. Den ersten Handgriff und das Zielprodukt zeigen lassen.
+- Auf [*Vous avez compris ?*]{fr} folgt ein Nicken, danach suchen fünf Personen das Material. Den ersten Handgriff und das Zielprodukt zeigen lassen.
 - Eine schnelle Gruppe löst schon die nächste Aufgabe für alle. Einen Zusatzauftrag vorbereiten, der die offene Entscheidung einer anderen Gruppe respektiert.
 - Die Lehrkraft übersetzt jede Anweisung routinemäßig. Beim nächsten Mal erst eine Handlung abwarten und gezielt die fehlende Information klären.
 

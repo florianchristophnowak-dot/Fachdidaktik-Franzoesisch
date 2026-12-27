@@ -4,7 +4,7 @@
 
 Eine Kommunikationskonstellation beschreibt, wer sich mit wem, wann, über welche Kanäle und vor welchem Publikum verständigt. Eine Sprachnachricht kann ein kurzer Monolog sein und zugleich im Verlauf eines Gesprächs eine Frage beantworten.
 
-Eine Schülerin schreibt im Gruppenchat [Ça marche !]{fr} Zwei Fragen sind noch offen. Bestätigt sie den Treffpunkt oder übernimmt sie den Kartenkauf? Der Bezug kann eindeutig sein, wenn sie eine Frage zitiert. Haben sich die Nachrichten gekreuzt, sehen andere Beteiligte womöglich zwei plausible Bezüge. Die Fähigkeit, solche Bezüge zu erkennen und selbst herzustellen, lässt sich an mehreren aufeinanderfolgenden Äußerungen beobachten.
+Eine Schülerin schreibt im Gruppenchat [*Ça marche !*]{fr} Zwei Fragen sind noch offen. Bestätigt sie den Treffpunkt oder übernimmt sie den Kartenkauf? Der Bezug kann eindeutig sein, wenn sie eine Frage zitiert. Haben sich die Nachrichten gekreuzt, sehen andere Beteiligte womöglich zwei plausible Bezüge. Die Fähigkeit, solche Bezüge zu erkennen und selbst herzustellen, lässt sich an mehreren aufeinanderfolgenden Äußerungen beobachten.
 
 - **Begriffe:** situation de communication, interaction écrite, interaction en ligne, échange à plusieurs, message vocal, prise de tour, négociation du sens, médiation (frz.); participation framework, written interaction, online interaction, turn-taking, repair, multimodality, collaborative writing (engl.)
 - **Tags:** #FKK #TMK #IKK #SB #SLK #SekI #SekII #Planung #Unterrichtsbesuch #Fachseminar #Praxiswissen
@@ -28,15 +28,15 @@ Eine Schülerin schreibt im Gruppenchat [Ça marche !]{fr} Zwei Fragen sind no
 - **Synchron, quasi-synchron und asynchron.** Im direkten Gespräch können Zuhörende schon beim Sprechen Zustimmung signalisieren. Beim dialogischen Schreiben in einem schnellen Chat wird der Beitrag in der Regel erst nach dem Absenden sichtbar. Antworten können sich kreuzen. Bei einer Nachricht am Folgetag muss man womöglich den früheren Bezug erneut herstellen. Innerhalb desselben Chats kann das Tempo wechseln.
 - **Einzelbeitrag und Gespräch.** Eine Person kann beide Seiten eines gelungenen Dialogs entwerfen. Ob sie auf einen unerwarteten Einwand eingehen kann, zeigt sich, wenn eine andere Person die Fortsetzung mitbestimmt.
 - **Dialog und Polylog.** Zu zweit ist meist erkennbar, wer angesprochen ist. Im Mehrpersonengespräch können mehrere Fragen zugleich offen sein. Eine Nachricht an eine Einzelne ist möglicherweise für alle sichtbar.
-- **Gemeinsamer Text und Verständigung darüber.** Wer [Tu veux dire les élèves ou les parents ?]{fr} an den Rand schreibt, kann die Einladung entscheidend verbessern, ohne im Endtext ein Wort beizusteuern. Der Kommentar und der veröffentlichte Text erfüllen unterschiedliche Funktionen.
+- **Gemeinsamer Text und Verständigung darüber.** Wer [*Tu veux dire les élèves ou les parents ?*]{fr} an den Rand schreibt, kann die Einladung entscheidend verbessern, ohne im Endtext ein Wort beizusteuern. Der Kommentar und der veröffentlichte Text erfüllen unterschiedliche Funktionen.
 - **Menschen und digitale Systeme.** Rückfragen an einen Buchungsassistenten können helfen, ein Anliegen zu präzisieren. Wechselt die Gruppe in ein Gespräch mit dem Kundenservice, muss sie klären, was dort bereits bekannt ist. Ob Lernende auf die persönliche Erfahrung eines Menschen Rücksicht nehmen, lässt sich an einem automatisierten Dialog nur begrenzt erkennen (siehe G2).
 
 ## Haltung
 
 1. **Die Situation gehört ins Lernziel.** „Die Lernenden können auf Französisch einen Ort beschreiben“ lässt offen, ob sie auf etwas zeigen können, ob die andere Person den Ausgangspunkt kennt und ob sie Rückfragen stellen kann. Eine dieser Bedingungen bewusst verändern und beobachten, wie die Lernenden darauf reagieren.
-2. **Rezeption kann den Verlauf steuern.** Eine Hörerin hält an der richtigen Stelle an, ein Leser findet die Nachricht, auf die sich ein [oui]{fr} bezieht. Beide können verhindern, dass die Gruppe einen falschen Schluss zieht. Für ein rezeptives Ziel darf eine Markierung oder eine Handlung als Beleg genügen.
+2. **Rezeption kann den Verlauf steuern.** Eine Hörerin hält an der richtigen Stelle an, ein Leser findet die Nachricht, auf die sich ein [*oui*]{fr} bezieht. Beide können verhindern, dass die Gruppe einen falschen Schluss zieht. Für ein rezeptives Ziel darf eine Markierung oder eine Handlung als Beleg genügen.
 3. **Verständigung ist eine gemeinsame Leistung.** Eine kurze Frage kann für das Gespräch wichtiger sein als ein langer Beitrag. Für individuelles Feedback festhalten, wer etwas geklärt hat und woran man die Wirkung erkennt.
-4. **Sprachliche Genauigkeit hat eine Funktion.** Zwischen [on a réservé]{fr} und [on va réserver]{fr} liegt ein anderer Stand der Planung. Eine Ellipse wie [À la gare.]{fr} kann dagegen genau die vollständige Auskunft geben, die gefragt war.
+4. **Sprachliche Genauigkeit hat eine Funktion.** Zwischen [*on a réservé*]{fr} und [*on va réserver*]{fr} liegt ein anderer Stand der Planung. Eine Ellipse wie [*À la gare.*]{fr} kann dagegen genau die vollständige Auskunft geben, die gefragt war.
 5. **Konzentriertes Lesen, längeres Zuhören und zusammenhängendes Darstellen behalten ihren Platz.** In einer Reihe dürfen Lernende erst eine eigene Deutung entwickeln und diese später mit Reaktionen anderer abgleichen. Wer beides gleichzeitig verlangt, erschwert es, die Einzelleistungen zu erkennen.
 
 ## Handlungshinweise
@@ -56,9 +56,9 @@ Eine Schülerin schreibt im Gruppenchat [Ça marche !]{fr} Zwei Fragen sind no
 
 **Die übergreifenden Kompetenzen sichtbar machen**
 
-- Für Wortschatz und Grammatik eine Absicht in mehreren Situationen wieder aufgreifen. Wer [Je vais essayer.]{fr} durch [C’est promis.]{fr} ersetzt, verändert die Verbindlichkeit. Die Empfänger sagen, womit sie jetzt rechnen (siehe C1 und C2).
-- Für Aussprache, Orthografie und Sprachbewusstheit vergleichen, was bei einer Verschriftlichung hörbarer Unterschiede geschieht. Bei [J’en veux plus.]{fr} kann ein fehlendes [ne]{fr} im informellen Französisch die getippte Fassung mehrdeutig machen (siehe C3 und C4).
-- Für interkulturelles Lernen und Mehrsprachigkeit mindestens zwei Deutungen einer irritierenden Äußerung prüfen. Wer ein knappes [OK.]{fr} als abweisend liest, sucht auch nach Hinweisen auf Zeitdruck, die Beziehung oder persönliche Schreibgewohnheiten (siehe A3, D1 und D5).
+- Für Wortschatz und Grammatik eine Absicht in mehreren Situationen wieder aufgreifen. Wer [*Je vais essayer.*]{fr} durch [*C’est promis.*]{fr} ersetzt, verändert die Verbindlichkeit. Die Empfänger sagen, womit sie jetzt rechnen (siehe C1 und C2).
+- Für Aussprache, Orthografie und Sprachbewusstheit vergleichen, was bei einer Verschriftlichung hörbarer Unterschiede geschieht. Bei [*J’en veux plus.*]{fr} kann ein fehlendes [ne]{fr} im informellen Französisch die getippte Fassung mehrdeutig machen (siehe C3 und C4).
+- Für interkulturelles Lernen und Mehrsprachigkeit mindestens zwei Deutungen einer irritierenden Äußerung prüfen. Wer ein knappes [*OK.*]{fr} als abweisend liest, sucht auch nach Hinweisen auf Zeitdruck, die Beziehung oder persönliche Schreibgewohnheiten (siehe A3, D1 und D5).
 - Für Text- und Medienkompetenz eine kommentierte Textstelle noch einmal im Werk lesen. Welche Stimme lenkt die erste Deutung? Was lässt der ursprüngliche Kontext offen (siehe D2 und D3)?
 - Für Sprachlernkompetenz und digitale Kompetenz die Lernenden eine Hilfe auswählen, deren Wirkung benennen und die gewählte Strategie mit neuem Material erproben lassen. Auch eine ungeeignete Übersetzung begründet zu verwerfen ist eine Leistung (siehe G1 und G2).
 
@@ -76,13 +76,13 @@ Für den ersten Versuch genügen erfundene Rollen und nacheinander ausgetauschte
 
 **Wann ist die Buchung verbindlich?**
 
-Eine Dreiergruppe wählt im Klassenchat einen Workshop. Nur eine Person sieht die automatische Antwort [Demande reçue. Votre inscription sera confirmée après réception de la liste des participants.]{fr} Eine zweite schreibt [Super, c’est réservé !]{fr} Die dritte benötigt für die Austauschklasse eine verlässliche Auskunft. Die Gruppe berichtigt den Status, verteilt den nächsten Schritt und formuliert eine Zwischenmeldung. Erst danach erhält sie [Inscription confirmée.]{fr} Für die Auswertung zwei Textstellen sichern. Wo wird aus dem gemeinsamen Wunsch eine Anfrage? Welcher Beleg rechtfertigt die verbindliche Zusage? Eine Simulation mit Nachrichtenzetteln genügt.
+Eine Dreiergruppe wählt im Klassenchat einen Workshop. Nur eine Person sieht die automatische Antwort [*Demande reçue. Votre inscription sera confirmée après réception de la liste des participants.*]{fr} Eine zweite schreibt [*Super, c’est réservé !*]{fr} Die dritte benötigt für die Austauschklasse eine verlässliche Auskunft. Die Gruppe berichtigt den Status, verteilt den nächsten Schritt und formuliert eine Zwischenmeldung. Erst danach erhält sie [*Inscription confirmée.*]{fr} Für die Auswertung zwei Textstellen sichern. Wo wird aus dem gemeinsamen Wunsch eine Anfrage? Welcher Beleg rechtfertigt die verbindliche Zusage? Eine Simulation mit Nachrichtenzetteln genügt.
 
 **Wie sich acht kommunikative Handlungen entwickeln**
 
 Für die Fachkonferenz mit Französisch ab Klasse 6. Die vier Stationen sind Vorschläge für wiederkehrende Lerngelegenheiten. Sie beschreiben weder verbindliche Klassenstufenziele noch eine Zuordnung zu GeR-Niveaus. Bei späterem Beginn die Lernzeit und eine kurze Eingangsaufgabe zugrunde legen.
 
-Ein roter Faden für die Reihe ist die Frage [Qu’est-ce qui a changé et qui doit le savoir ?]{fr} Die Anforderungen wachsen, wenn eine Information weniger ausdrücklich formuliert ist, wenn mehrere Perspektiven zusammentreffen oder wenn jemand ohne Vorwissen handeln soll. Für einen diagnostischen Vergleich jeweils nur eine dieser Bedingungen verändern.
+Ein roter Faden für die Reihe ist die Frage [*Qu’est-ce qui a changé et qui doit le savoir ?*]{fr} Die Anforderungen wachsen, wenn eine Information weniger ausdrücklich formuliert ist, wenn mehrere Perspektiven zusammentreffen oder wenn jemand ohne Vorwissen handeln soll. Für einen diagnostischen Vergleich jeweils nur eine dieser Bedingungen verändern.
 
 | Handlung | Klasse 6 · mit Modell | Klassen 7–8 · mit Auswahl | Klassen 9–10 · selbstständig | Qualifikationsphase · begründet entscheiden |
 | --- | --- | --- | --- | --- |
@@ -97,7 +97,7 @@ Ein roter Faden für die Reihe ist die Frage [Qu’est-ce qui a changé et qui d
 
 **Eine Lernspur über mehrere Jahre**
 
-1. Zwei Arbeitsproben aufbewahren. In Klasse 6 schickt Léa [À quelle heure ?]{fr} und erhält [À trois heures. Et toi, tu viens ?]{fr} In Klasse 8 stehen zwei Fragen im Verlauf. Welches Wort zeigt jetzt, auf welche Frage sich die Antwort bezieht?
+1. Zwei Arbeitsproben aufbewahren. In Klasse 6 schickt Léa [*À quelle heure ?*]{fr} und erhält [*À trois heures. Et toi, tu viens ?*]{fr} In Klasse 8 stehen zwei Fragen im Verlauf. Welches Wort zeigt jetzt, auf welche Frage sich die Antwort bezieht?
 2. In Klasse 10 kommt nach dem Beschluss eine abweichende Nachricht. Erst den bisherigen Stand notieren, dann den Beitrag lesen. An welcher Stelle muss die Gruppe ihre Entscheidung wirklich ändern?
 3. In der Qualifikationsphase eine Person aus einer anderen Gruppe die Zusammenfassung lesen lassen. Sie benennt Entscheidung, noch strittigen Punkt und nächsten Schritt. Ein fehlerfreier Text kann an dieser Stelle zu wenig Auskunft geben.
 4. Eine Woche später das Kommunikationsproblem mit anderem Wortschatz wieder aufnehmen. Für jede Probe Datum, Aufgabe, verfügbare Hilfe, belegte Handlung und die nächste offene Frage vermerken. Ein kürzerer, eindeutig adressierter Beitrag kann einen Fortschritt zeigen.
@@ -106,11 +106,11 @@ Zur Aufgabenanalyse an sechs veröffentlichten Beispielen siehe E5. Für Stunden
 
 **Wer schuldet wem nach dem Medienwechsel noch eine Antwort?**
 
-Eine Austauschgruppe plant den Einlass für ein Schulfest. Im Gruppenchat steht [Qui peut ouvrir la salle à huit heures ?]{fr} Eine private Sprachnachricht an Zoé lautet [Moi, je peux prendre la clé, mais j’arrive à huit heures et demie. J’ai un rendez-vous médical avant.]{fr} Zoé reagiert privat mit einem Daumen. Im Gruppenchat bleibt es still.
+Eine Austauschgruppe plant den Einlass für ein Schulfest. Im Gruppenchat steht [*Qui peut ouvrir la salle à huit heures ?*]{fr} Eine private Sprachnachricht an Zoé lautet [*Moi, je peux prendre la clé, mais j’arrive à huit heures et demie. J’ai un rendez-vous médical avant.*]{fr} Zoé reagiert privat mit einem Daumen. Im Gruppenchat bleibt es still.
 
 Drei Perspektiven rekonstruieren. Die Absenderin weiß, dass Zoé reagiert hat. Zoé kennt Angebot und Einschränkung. Die Gruppe kennt beides noch nicht. Die private Reaktion regelt weder die Öffnung um acht noch die Weitergabe des persönlichen Grundes.
 
-Zoé fragt privat [Je peux dire au groupe que tu arrives à huit heures et demie avec la clé ?]{fr} Nach Zustimmung schreibt sie öffentlich [La clé arrive à huit heures et demie. Pour huit heures, il nous manque encore quelqu’un. Qui a le double ?]{fr} Eine spätere Antwort muss auch klären, wer den zweiten Schlüssel holt.
+Zoé fragt privat [*Je peux dire au groupe que tu arrives à huit heures et demie avec la clé ?*]{fr} Nach Zustimmung schreibt sie öffentlich [*La clé arrive à huit heures et demie. Pour huit heures, il nous manque encore quelqu’un. Qui a le double ?*]{fr} Eine spätere Antwort muss auch klären, wer den zweiten Schlüssel holt.
 
 Als Gegenprobe mit einem neuen, ausdrücklich für alle bestimmten Hörbeitrag ohne privaten Grund arbeiten. Einer Rolle ist nur Text zugänglich. Jetzt fehlt der Gruppe eine auffindbare schriftliche Vereinbarung. Die Lernenden vergleichen, welche Information sie jeweils zusammenfassen, zurückhalten und rückbestätigen müssen.
 
@@ -119,9 +119,9 @@ Als Gegenprobe mit einem neuen, ausdrücklich für alle bestimmten Hörbeitrag o
 
 **1./2. Lernjahr · À qui est la trousse ?**
 
-Drei ähnliche Federmäppchen, ein Blatt mit ihren Abbildungen und zwei Rollen reichen für zehn Minuten. Im ersten Durchgang stehen beide am Fundtisch. [C’est celle-là ?]{fr} und eine Zeigegeste genügen. Dann sieht nur das Fundbüro die drei Gegenstände. Die andere Person beschreibt im Chat ihr Mäppchen aus dem Gedächtnis. Zwei Mäppchen sind blau, nur eines der beiden hat weiße Sterne. Das Fundbüro braucht ein weiteres Merkmal. [Avec ou sans étoiles ?]{fr} Die andere Person bestätigt oder korrigiert die Auswahl. Erst dann wird das Bild gezeigt.
+Drei ähnliche Federmäppchen, ein Blatt mit ihren Abbildungen und zwei Rollen reichen für zehn Minuten. Im ersten Durchgang stehen beide am Fundtisch. [*C’est celle-là ?*]{fr} und eine Zeigegeste genügen. Dann sieht nur das Fundbüro die drei Gegenstände. Die andere Person beschreibt im Chat ihr Mäppchen aus dem Gedächtnis. Zwei Mäppchen sind blau, nur eines der beiden hat weiße Sterne. Das Fundbüro braucht ein weiteres Merkmal. [*Avec ou sans étoiles ?*]{fr} Die andere Person bestätigt oder korrigiert die Auswahl. Erst dann wird das Bild gezeigt.
 
-Sprachhilfe bei Bedarf mit [C’est une trousse …]{fr}, [Il y a …]{fr}, [De quelle couleur ?]{fr} und einem Streifen mit Mustern. In der Auswertung zeigen beide die Stelle, an der die Zuordnung eindeutig wurde. Auch [Avec.]{fr} kann eine präzise Antwort sein. Im nächsten Durchgang wechseln Rollen und Gegenstände.
+Sprachhilfe bei Bedarf mit [*C’est une trousse …*]{fr}, [*Il y a …*]{fr}, [*De quelle couleur ?*]{fr} und einem Streifen mit Mustern. In der Auswertung zeigen beide die Stelle, an der die Zuordnung eindeutig wurde. Auch [*Avec.*]{fr} kann eine präzise Antwort sein. Im nächsten Durchgang wechseln Rollen und Gegenstände.
 
 **3.–5. Lernjahr · On se retrouve où, finalement ?**
 
@@ -129,32 +129,32 @@ Eine deutsch-französische Austauschgruppe organisiert einen Museumsbesuch. Für
 
 | Wann und für wen? | Eigener Materialvorschlag |
 | --- | --- |
-| Erste Person, ursprünglicher Gruppenchat | [Samedi, rendez-vous à 15 h devant l’entrée principale du musée. J’apporte les billets.]{fr} |
-| Zweite Person, spätere Sprachnachricht derselben Organisatorin | [Petite correction pour samedi. La visite est à quinze heures trente. On se retrouve un quart d’heure avant. J’ai toujours les billets.]{fr} |
+| Erste Person, ursprünglicher Gruppenchat | [*Samedi, rendez-vous à 15 h devant l’entrée principale du musée. J’apporte les billets.*]{fr} |
+| Zweite Person, spätere Sprachnachricht derselben Organisatorin | [*Petite correction pour samedi. La visite est à quinze heures trente. On se retrouve un quart d’heure avant. J’ai toujours les billets.*]{fr} |
 | Dritte Person, Aushang am Museum | „Haupteingang am Samstag geschlossen. Gruppen bitte durch den Hofeingang in der Gartenstraße.“ |
-| Vierte Person, verzögerte Reaktion nach der ersten Klärung | [Super, je vous attends à 15 h devant l’entrée principale !]{fr} |
+| Vierte Person, verzögerte Reaktion nach der ersten Klärung | [*Super, je vous attends à 15 h devant l’entrée principale !*]{fr} |
 
-1. Die ersten drei gleichen die Informationen ab. [Mettez-vous d’accord sur l’heure et le lieu du rendez-vous. Qu’est-ce qui a changé ? Qu’est-ce qui reste comme prévu ?]{fr} Wer eine Angabe noch braucht, fragt gezielt nach.
+1. Die ersten drei gleichen die Informationen ab. [*Mettez-vous d’accord sur l’heure et le lieu du rendez-vous. Qu’est-ce qui a changé ? Qu’est-ce qui reste comme prévu ?*]{fr} Wer eine Angabe noch braucht, fragt gezielt nach.
 2. Jetzt sendet die vierte Person ihre Nachricht. Die Gruppe entscheidet, wer ihr worauf antwortet. Erst nach dieser Antwort trägt die vierte Person die Zeiten für Treffen und Besuch auf zwei Uhren ein und markiert den Eingang auf einer Skizze.
-3. Eine bisher unbeteiligte Person aus einer anderen Gruppe hört nur die abschließende Sprachnachricht. Kann sie sich ebenfalls orientieren? Eine mögliche Fassung lautet [Samedi, on se retrouve à 15 h 15 à l’entrée côté cour, Gartenstraße. La visite commence à 15 h 30. Les billets, c’est réglé.]{fr}
+3. Eine bisher unbeteiligte Person aus einer anderen Gruppe hört nur die abschließende Sprachnachricht. Kann sie sich ebenfalls orientieren? Eine mögliche Fassung lautet [*Samedi, on se retrouve à 15 h 15 à l’entrée côté cour, Gartenstraße. La visite commence à 15 h 30. Les billets, c’est réglé.*]{fr}
 
 **Drei Varianten derselben Aufgabe**
 
 | Anforderung | Was die Lehrkraft variiert | Worauf die Rückmeldung zielt |
 | --- | --- | --- |
-| A1/A2 mit Hilfen | Zwei Personen, eine Uhr und zwei Eingänge auf einer Skizze. Die neue Treffzeit wird direkt als [quinze heures quinze]{fr} genannt. Die spätere Nachricht entfällt. | Eine Person erfragt die fehlende Angabe. Beide zeigen denselben Ort und dieselbe Zeit. |
+| A1/A2 mit Hilfen | Zwei Personen, eine Uhr und zwei Eingänge auf einer Skizze. Die neue Treffzeit wird direkt als [*quinze heures quinze*]{fr} genannt. Die spätere Nachricht entfällt. | Eine Person erfragt die fehlende Angabe. Beide zeigen denselben Ort und dieselbe Zeit. |
 | B1 mit Lesezeit | Alle vier Karten gestaffelt ausgeben. Das Team entscheidet, ob es einen Beitrag zitiert, eine Person direkt anspricht oder den Stand für alle zusammenfasst. | Der Beitrag berichtigt eine veraltete Angabe und lässt weiterhin Gültiges bestehen. |
-| B2 mit wechselndem Publikum | Zusätzlich erhält die organisierende Person privat [Je connais pas la ville et j’ai peur de me perdre. Tu peux venir me chercher à l’arrêt ? Ça reste entre nous, d’accord ?]{fr} | Die Gruppe bekommt die nötigen Angaben. Die organisierende Person klärt Haltestelle und Abholzeit vertraulich und prüft, ob der Weg rechtzeitig zu schaffen ist. |
+| B2 mit wechselndem Publikum | Zusätzlich erhält die organisierende Person privat [*Je connais pas la ville et j’ai peur de me perdre. Tu peux venir me chercher à l’arrêt ? Ça reste entre nous, d’accord ?*]{fr} | Die Gruppe bekommt die nötigen Angaben. Die organisierende Person klärt Haltestelle und Abholzeit vertraulich und prüft, ob der Weg rechtzeitig zu schaffen ist. |
 
 Die Niveaus sind Planungsvorschläge. Für eine Hörstunde genügt die Unterscheidung der beiden Zeiten. In einer Stunde zum dialogischen Schreiben liegt der Schwerpunkt auf der Reaktion auf die verspätete Nachricht. Für Sprachmittlung zählt, ob die Gäste nach der Erklärung des deutschen Aushangs den richtigen Eingang finden. Die jeweils anderen Tätigkeiten unterstützen das Lernziel.
 
 **Sek II · Qui parle au nom de qui ?**
 
-Eine Schülerzeitung erwägt, einen Ausschnitt aus einem gefilmten Gespräch zu übernehmen. Material für etwa 25 Minuten sind drei selbst erstellte Karten oder eine kurze nachgestellte Szene. Zuerst sagt ein Schüler [Dans ma classe, plusieurs élèves aimeraient commencer plus tard.]{fr} Die Einblendung lautet [Tout le lycée veut changer les horaires.]{fr} Eine andere Klasse kommentiert [Vous avez interrogé qui, au juste ?]{fr}
+Eine Schülerzeitung erwägt, einen Ausschnitt aus einem gefilmten Gespräch zu übernehmen. Material für etwa 25 Minuten sind drei selbst erstellte Karten oder eine kurze nachgestellte Szene. Zuerst sagt ein Schüler [*Dans ma classe, plusieurs élèves aimeraient commencer plus tard.*]{fr} Die Einblendung lautet [Tout le lycée veut changer les horaires.]{fr} Eine andere Klasse kommentiert [*Vous avez interrogé qui, au juste ?*]{fr}
 
 - Zuerst hören die Lernenden die Äußerung und markieren, für wen der Sprecher eine Aussage macht. Dann sehen sie die Einblendung. Welche Wörter verändern die Reichweite der Aussage?
 - Ein Redaktionsteam formuliert eine Überschrift. Ein zweites Team hat nur die Überschrift gesehen und stellt im Forum eine Rückfrage. Erst dann erhält es Zugang zum Original.
-- Die Redaktion antwortet öffentlich und fragt privat beim Interviewten nach. [Dans ton témoignage, tu parles de ta classe. Comment as-tu recueilli ces avis ?]{fr} Der Interviewte kennt eine zusätzliche Information, etwa [J’en ai parlé avec cinq personnes pendant la récréation.]{fr}
+- Die Redaktion antwortet öffentlich und fragt privat beim Interviewten nach. [*Dans ton témoignage, tu parles de ta classe. Comment as-tu recueilli ces avis ?*]{fr} Der Interviewte kennt eine zusätzliche Information, etwa [*J’en ai parlé avec cinq personnes pendant la récréation.*]{fr}
 - Am Ende vergleicht die Klasse die Einblendung mit einer präziseren Überschrift. [Plusieurs élèves d’une classe souhaitent commencer plus tard.]{fr} Welche Information gehört in den Artikel, welche in die Antwort im Forum? Die Gruppe nennt jeweils den Adressaten und den Beleg.
 
 ## Stolpersteine
@@ -178,9 +178,9 @@ Für den Unterrichtsbesuch eine Person oder ein Tandem und ein bis zwei Kriterie
 | Beobachtung | Notiz am Beispiel | Eigene Notiz |
 | --- | --- | --- |
 | Aufgabe, Beteiligte, Kanal und verfügbare Hilfe | Drei Lernende, Gruppenchat, zwei offene Fragen, keine Vorgabe für die Antwort | … |
-| Ausgangsbeitrag | Nach einer Frage zum Treffpunkt fragt jemand nach den Fahrkarten. Eine dritte Person schreibt [Ça marche !]{fr} | … |
-| Anschluss | [Tu parles du rendez-vous ou des billets ?]{fr} | … |
-| Wirkung | [Du rendez-vous. Pour les billets, je peux pas.]{fr} Die Übernahme des Kartenkaufs ist weiterhin offen. | … |
+| Ausgangsbeitrag | Nach einer Frage zum Treffpunkt fragt jemand nach den Fahrkarten. Eine dritte Person schreibt [*Ça marche !*]{fr} | … |
+| Anschluss | [*Tu parles du rendez-vous ou des billets ?*]{fr} | … |
+| Wirkung | [*Du rendez-vous. Pour les billets, je peux pas.*]{fr} Die Übernahme des Kartenkaufs ist weiterhin offen. | … |
 | Individuelle Leistung und genutzte Hilfe | Die Rückfrage trennt selbstständig zwei Anliegen. Die andere Person präzisiert ihre Antwort. | … |
 | Nächster Versuch | Eine angekündigte Abwesenheit kommt hinzu. Kann das Team einen Beschluss für die fehlende Person festhalten? | … |
 
@@ -206,10 +206,10 @@ Ein technisch unterbrochener Kontakt rechtfertigt für sich kein Urteil über di
 
 **Im Beratungsgespräch**
 
-- „An welcher Stelle hätte die Reaktion des Gegenübers eine andere Fortsetzung möglich gemacht?“
-- „Welche Information hatten Sie als Lehrkraft, die einer Figur in der Aufgabe fehlte?“
-- „Wessen Beitrag hat etwas am Ergebnis verändert, obwohl er in der Endfassung fehlt?“
-- „Welche einzelne Bedingung verändern wir im zweiten Durchgang, damit wir unsere Vermutung überprüfen können?“
+- „*An welcher Stelle hätte die Reaktion des Gegenübers eine andere Fortsetzung möglich gemacht?*“
+- „*Welche Information hatten Sie als Lehrkraft, die einer Figur in der Aufgabe fehlte?*“
+- „*Wessen Beitrag hat etwas am Ergebnis verändert, obwohl er in der Endfassung fehlt?*“
+- „*Welche einzelne Bedingung verändern wir im zweiten Durchgang, damit wir unsere Vermutung überprüfen können?*“
 
 Für drei unterschiedlich gelungene Reaktionen auf die verspätete Museumsnachricht siehe Fall 7 mit Auftrag, drei konstruierten Leistungen und kommentierten Fördervorschlägen (siehe F6).
 

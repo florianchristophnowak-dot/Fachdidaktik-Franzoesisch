@@ -91,8 +91,8 @@ Bei einer Schreibkonferenz oder einem Gruppenchat vorab festlegen, welche Leistu
 
 | Beleg | Welche Leistung er zeigt | Was noch offen ist |
 | --- | --- | --- |
-| [Du rendez-vous.]{fr} nach einer konkreten Rückfrage | Die Person ordnet ihre frühere Zustimmung eindeutig zu. | Kann sie eine Absprache für Abwesende zusammenhängend formulieren? |
-| [Quelle entrée ? Il y en a deux.]{fr} am Rand eines Entwurfs | Sie erkennt eine Lücke aus Sicht der Leserschaft. | Kann sie die Einladung selbst präzisieren? |
+| [*Du rendez-vous.*]{fr} nach einer konkreten Rückfrage | Die Person ordnet ihre frühere Zustimmung eindeutig zu. | Kann sie eine Absprache für Abwesende zusammenhängend formulieren? |
+| [*Quelle entrée ? Il y en a deux.*]{fr} am Rand eines Entwurfs | Sie erkennt eine Lücke aus Sicht der Leserschaft. | Kann sie die Einladung selbst präzisieren? |
 | Eine sorgfältig geschnittene Sprachnachricht | Die Endfassung kann verständlich aufgebaut und ausgesprochen sein. | Wie reagiert die Person spontan auf eine neue Rückfrage? |
 
 Beobachtbare Leistung, gewährte Hilfe und fehlende Gelegenheit getrennt dokumentieren. Eine mehrdeutige Formulierung, die die Person selbst klärt, erlaubt Rückmeldung zu Genauigkeit und Reparatur. Wer in einer Teilaufgabe keine Rückfrage bekommen hat, braucht für dieses Kriterium eine weitere Gelegenheit. Dieses Verfahren dient der formativen Rückmeldung.
@@ -154,7 +154,7 @@ Im Seminar zuerst nur Auftrag und Texte austeilen. Die drei Texte sind konstruie
 | Unklare oder überladene Aufgabenstellung | Viele Lernende bearbeiten die Aufgabe anders als gedacht. Ein Auftrag häuft mehrere Operatoren (*Résumez, analysez et commentez …*), lässt den Umfang offen oder verlangt Anforderungsbereich III, der vorher nicht geübt wurde. | Ein Operator pro Teilaufgabe, Umfang angeben, die Aufgabe selbst bearbeiten oder gegenlesen lassen. |
 | Fehlerzählen und Scheinobjektivität | Die Note hängt fast nur an der Zahl der Fehler; ein gewagter, kommunikativ gelungener Text schneidet schlechter ab als ein inhaltsleerer, fehlerarmer Minimaltext. Oder ein Raster für das Prüfungsgespräch hat 25 Einzelkriterien mit halben Punkten, die niemand parallel beobachten kann. | Wenige, klar beschriebene Kriterien; Inhalt, Textgestaltung und Sprache gewichten; Ankerbeispiele nutzen. |
 | Mündliche Noten nach Gefühl | Keine Notizen, keine Kriterien, die Halbjahresnote überrascht Lernende und Eltern. Die Note folgt fast nur der Meldehäufigkeit; stille Lernende, die in Partnerarbeit und schriftlichen Zwischenprodukten stark sind, fallen ab, und auf Nachfrage lässt sich das Urteil nicht belegen (Halo-, Recency- und Extrovertiertheitseffekt). | Kriterien bekannt geben, reihum gezielt beobachten, zeitnah notieren und zur Quartalsmitte rückmelden. |
-| Dauerbewertung | Jeder Beitrag wird benotet; schon in der ersten Übungsphase macht die Lehrkraft sichtbar Striche auf der Sitzplanliste. Lernende trauen sich nichts mehr zu, melden sich nur bei leichten Fragen und fragen: "Zählt das jetzt zur Note?" | Lern- und Leistungsphasen ankündigen und trennen; in Übungsphasen Feedback statt Noten. |
+| Dauerbewertung | Jeder Beitrag wird benotet; schon in der ersten Übungsphase macht die Lehrkraft sichtbar Striche auf der Sitzplanliste. Lernende trauen sich nichts mehr zu, melden sich nur bei leichten Fragen und fragen: "*Zählt das jetzt zur Note?*" | Lern- und Leistungsphasen ankündigen und trennen; in Übungsphasen Feedback statt Noten. |
 | Hilfen während der Prüfung | Einzelne Lernende bekommen während der Klassenarbeit Tipps, die Bedingungen sind nicht mehr für alle gleich. | Erlaubte Hilfen vorher festlegen und allen gleich anbieten; ein Nachteilsausgleich regelt die Bedingungen, nicht die Anforderungen. |
 | Mündliche Prüfung ohne Übung | Format und Ablauf sind neu, etwa eine Paarprüfung oder ein Hör-Sehverstehen; die Aufregung überdeckt die sprachliche Leistung. | Probelauf ohne Note mit demselben Raster; Ablauf und Redemittel vorher üben. |
 
@@ -167,15 +167,15 @@ Im Seminar zuerst nur Auftrag und Texte austeilen. Die drei Texte sind konstruie
 - **Diagnostische Wahrnehmung:** Erkennt die Lehrkraft während der Stunde typische sprachliche Hürden, etwa Genusfehler, fehlende *liaison* oder falsch gebrauchte Konnektoren, und steuert sie nach (siehe F2)?
 - **Passung zum Leistungsnachweis:** Bildet die Reihe die Kompetenzen und Strategien ab, die in der anstehenden Klassenarbeit, Klausur oder mündlichen Prüfung verlangt werden? Gibt es einen Erwartungshorizont und ein Raster, und kennen die Lernenden die Kriterien?
 - **Sonstige Mitarbeit:** Wie werden mündliche und laufende Unterrichtsleistungen erhoben und dokumentiert?
-- Leitfrage: "Welche Aufgabe Ihrer Klassenarbeit haben die Lernenden in ähnlicher Form schon im Unterricht bearbeitet?"
+- Leitfrage: "*Welche Aufgabe Ihrer Klassenarbeit haben die Lernenden in ähnlicher Form schon im Unterricht bearbeitet?*"
 
 **Beraten**
 
-- **Lernen und Leisten:** "An welcher Stelle der Stunde wussten die Lernenden sicher, dass sie sprachlich experimentieren dürfen, ohne Nachteile für ihre Note befürchten zu müssen?"
-- **Konstruktvalidität:** "Welche Teilkompetenz wollten Sie mit dieser Aufgabe überprüfen, und welche anderen Fähigkeiten, etwa Lese- oder Schreibtempo, haben das Ergebnis möglicherweise mitbestimmt?"
-- **Bewertungslogik:** "Wie gewichten Sie bei diesem Schülerprodukt die kommunikative Zielerreichung gegenüber der formalen Sprachrichtigkeit, und woran erkennen die Lernenden diesen Maßstab vorab?"
-- **Sonstige Mitarbeit:** "Auf welcher Grundlage könnten Sie einer zurückhaltenden Schülerin nach dieser Stunde nachvollziehbar begründen, wo sie steht und wie sie sich verbessern kann?"
-- **Nachbereitung:** "Welche Konsequenzen ziehen Sie aus den typischen Fehlermustern dieser Klassenarbeit für die Planung der nächsten Reihe?"
+- **Lernen und Leisten:** "*An welcher Stelle der Stunde wussten die Lernenden sicher, dass sie sprachlich experimentieren dürfen, ohne Nachteile für ihre Note befürchten zu müssen?*"
+- **Konstruktvalidität:** "*Welche Teilkompetenz wollten Sie mit dieser Aufgabe überprüfen, und welche anderen Fähigkeiten, etwa Lese- oder Schreibtempo, haben das Ergebnis möglicherweise mitbestimmt?*"
+- **Bewertungslogik:** "*Wie gewichten Sie bei diesem Schülerprodukt die kommunikative Zielerreichung gegenüber der formalen Sprachrichtigkeit, und woran erkennen die Lernenden diesen Maßstab vorab?*"
+- **Sonstige Mitarbeit:** "*Auf welcher Grundlage könnten Sie einer zurückhaltenden Schülerin nach dieser Stunde nachvollziehbar begründen, wo sie steht und wie sie sich verbessern kann?*"
+- **Nachbereitung:** "*Welche Konsequenzen ziehen Sie aus den typischen Fehlermustern dieser Klassenarbeit für die Planung der nächsten Reihe?*"
 
 **Calibrer la grille · Drei Vergleichsurteile**
 
@@ -183,7 +183,7 @@ Für diese Übung unterscheiden wir Position und Argumentation, Umgang mit dem E
 
 | Text | Inhalt und kommunikative Wirkung | Sprache und nächste Überarbeitung |
 | --- | --- | --- |
-| A | Teilweise erfüllt. Das Ruhebedürfnis ist anschaulich erklärt. Die Ausweichmöglichkeit im Hof greift die Vorgabe auf, scheitert aber bei Regen. Das Schild regelt den Lärm, der Einwand bleibt unbearbeitet. | Klarer Aufbau und sichere Verknüpfungen können die inhaltliche Lücke verdecken. [Et les jours de pluie, où iront les autres ?]{fr} Die letzten zwei Sätze umarbeiten. |
+| A | Teilweise erfüllt. Das Ruhebedürfnis ist anschaulich erklärt. Die Ausweichmöglichkeit im Hof greift die Vorgabe auf, scheitert aber bei Regen. Das Schild regelt den Lärm, der Einwand bleibt unbearbeitet. | Klarer Aufbau und sichere Verknüpfungen können die inhaltliche Lücke verdecken. [*Et les jours de pluie, où iront les autres ?*]{fr} Die letzten zwei Sätze umarbeiten. |
 | B | Für die genannten Tage weitgehend erfüllt. Erkennt den Einwand an, prüft Raumnutzung und plant eine Rückmeldung. Für die übrigen Tage ist der Vorschlag noch zu präzisieren. | Der Gedankengang bleibt trotz zweier Kongruenzfehler verständlich. [Plusieurs élèves ont]{fr} und [ceux qui veulent]{fr} gemeinsam herleiten. Den begrenzten Geltungsbereich der Probe explizit machen. |
 | C | Überzeugend erfüllt. Der Einstieg nimmt das Gegenargument ernst. Aufsicht, befristete Erprobung und eine beobachtbare Entscheidungsgrundlage machen den Vorschlag überprüfbar. Die Verfügbarkeit des Raumes müsste noch geklärt werden. | Leseransprache und Bedingung sind funktional eingesetzt. Für eine anschließende kurze Mail an die Schulleitung den ersten Satz und die Bitte um Aufsicht adressatengerecht neu fassen. |
 

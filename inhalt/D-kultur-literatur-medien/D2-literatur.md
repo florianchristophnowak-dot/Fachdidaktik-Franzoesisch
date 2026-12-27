@@ -63,11 +63,11 @@ Literarische Texte sind im Französischunterricht mehr als Sprechanlass: Sie erm
 
 **Eine Deutung vor und nach dem Lesen fremder Kommentare**
 
-Ein für diese Übung erfundener Zweizeiler lautet [Elle a posé deux tasses sur la table. Puis elle en a rangé une.]{fr} Eine Hälfte der Klasse erhält zusätzlich einen Kommentar [C’est la fin de leur histoire.]{fr} Beide Gruppen halten zunächst für sich fest, was sie wissen, was sie vermuten und was im Text offenbleibt. Dann bekommen alle den vorangehenden Satz [Le train de sa sœur avait du retard.]{fr} Sie entscheiden mit Textbeleg, welche Lesarten sich jetzt verändern. Die erste Notiz aufheben. Im Vergleich erkennt man, wie der Kommentar das eigene Lesen beeinflusst haben könnte (siehe B2 und B6).
+Ein für diese Übung erfundener Zweizeiler lautet [Elle a posé deux tasses sur la table. Puis elle en a rangé une.]{fr} Eine Hälfte der Klasse erhält zusätzlich einen Kommentar [*C’est la fin de leur histoire.*]{fr} Beide Gruppen halten zunächst für sich fest, was sie wissen, was sie vermuten und was im Text offenbleibt. Dann bekommen alle den vorangehenden Satz [Le train de sa sœur avait du retard.]{fr} Sie entscheiden mit Textbeleg, welche Lesarten sich jetzt verändern. Die erste Notiz aufheben. Im Vergleich erkennt man, wie der Kommentar das eigene Lesen beeinflusst haben könnte (siehe B2 und B6).
 
 **Eine Deutung vor und nach dem Lesegespräch**
 
-Vor der gemeinsamen digitalen Annotation einer Kurzgeschichte notiert jede Person verdeckt eine Deutung zu einer Leerstelle. [Pourquoi ne répond-elle pas à sa sœur ?]{fr} Anschließend werden zwei widersprechende Randnotizen sichtbar. Die Gruppe sucht zu beiden eine stützende und eine irritierende Textstelle. Zum Abschluss überarbeitet jede Person die erste Notiz oder verteidigt sie gegen einen konkreten Einwand. [Au début, je pensais que… Le mot … me fait hésiter.]{fr} Bewertbar ist die Beziehung zwischen Textbefund und Deutung. Eine persönliche Familiengeschichte muss niemand preisgeben.
+Vor der gemeinsamen digitalen Annotation einer Kurzgeschichte notiert jede Person verdeckt eine Deutung zu einer Leerstelle. [*Pourquoi ne répond-elle pas à sa sœur ?*]{fr} Anschließend werden zwei widersprechende Randnotizen sichtbar. Die Gruppe sucht zu beiden eine stützende und eine irritierende Textstelle. Zum Abschluss überarbeitet jede Person die erste Notiz oder verteidigt sie gegen einen konkreten Einwand. [*Au début, je pensais que… Le mot … me fait hésiter.*]{fr} Bewertbar ist die Beziehung zwischen Textbefund und Deutung. Eine persönliche Familiengeschichte muss niemand preisgeben.
 
 ## Best Practice Französisch
 
@@ -103,7 +103,7 @@ Nun nur die Person wechseln. [Elle a mis deux assiettes…]{fr} Der Text bleibt 
 | Totanalysieren | Die Stunde besteht aus einer Kette geschlossener Detailfragen (*Que fait X à la ligne 12 ?*); die Lernenden suchen Zitate, statt über Deutungen zu sprechen. |
 | Deutung vorgegeben | Die Lehrkraft kennt die eine richtige Interpretation, übergeht originelle, am Text plausible Deutungen und lenkt mit Suggestivfragen, bis das gewünschte Stichwort für das Tafelbild fällt. |
 | Analyse ohne Erfahrung | Die Erzählperspektive wird bestimmt, bevor jemand reagieren durfte. |
-| Kreativität ohne Textbezug | Ein Schreib- oder Spielauftrag wie "Schreib einen Brief an die Hauptfigur" kommt ohne Kriterien; die Ergebnisse werden beklatscht, aber nie auf den Text zurückbezogen. |
+| Kreativität ohne Textbezug | Ein Schreib- oder Spielauftrag wie "*Schreib einen Brief an die Hauptfigur*" kommt ohne Kriterien; die Ergebnisse werden beklatscht, aber nie auf den Text zurückbezogen. |
 | Überforderung bei der Ganzschrift | Ganzschrift zu früh oder zu lang, ohne Hilfen; in der Sek II bricht die Stunde zusammen, weil die Hälfte des Kurses nicht gelesen hat und kein Sicherungsformat bereitsteht. |
 | Schematische Charakterisierung | Jede Figur nach demselben Raster, keine ästhetische Frage. |
 | BD unterschätzt | BD gilt als leichte Unterhaltung; Aufgaben beziehen sich nur auf die Sprechblasen, Bildkomposition, Perspektive, Farbe und die Leerstellen zwischen den Panels bleiben unbeachtet. |
@@ -122,13 +122,13 @@ Nun nur die Person wechseln. [Elle a mis deux assiettes…]{fr} Der Text bleibt 
 
 **Beraten**
 
-- **Text:** Welche Leerstelle oder Reibungsfläche dieses Textes war der Kern Ihrer Stunde? Welche Hürden haben die Lernenden tatsächlich gebremst: die Sprache, fehlendes Weltwissen oder die Struktur des Textes?
-- **Übergang:** An welcher Stelle durften die Lernenden zunächst als *sujets lecteurs* reagieren, und wie gelang der Übergang von der persönlichen Meinung zur Analyse mit Textbeleg?
-- **Kreativität:** Woran hätte man gemerkt, dass ein kreatives Produkt nur mit genauer Textkenntnis entstehen konnte, und wie ließe sich die Auswertung stärker auf den literarischen Erkenntnisgewinn zuspitzen?
-- **Sprache:** Welche Mittel fehlten den Lernenden genau in dem Moment, als sie eine differenziertere Deutung formulieren wollten, und wie hätten Sie diese knapp bereitstellen können?
-- **Gattung:** Warum haben Sie diese Gattung gewählt, und wie spiegelt sich ihre Eigenlogik in Ihren Aufgaben?
-- **Gespräch:** Als eine unerwartete Deutung kam: Was hat Sie bewogen, sie zu korrigieren oder weiterzugeben, und wo hätten die Lernenden direkt miteinander streiten können?
-- **Leitfrage:** "Was hat Ihre Lerngruppe an diesem Text irritiert oder berührt?"
+- **Text:** *Welche Leerstelle oder Reibungsfläche dieses Textes war der Kern Ihrer Stunde? Welche Hürden haben die Lernenden tatsächlich gebremst: die Sprache, fehlendes Weltwissen oder die Struktur des Textes?*
+- **Übergang:** *An welcher Stelle durften die Lernenden zunächst als sujets lecteurs reagieren, und wie gelang der Übergang von der persönlichen Meinung zur Analyse mit Textbeleg?*
+- **Kreativität:** *Woran hätte man gemerkt, dass ein kreatives Produkt nur mit genauer Textkenntnis entstehen konnte, und wie ließe sich die Auswertung stärker auf den literarischen Erkenntnisgewinn zuspitzen?*
+- **Sprache:** *Welche Mittel fehlten den Lernenden genau in dem Moment, als sie eine differenziertere Deutung formulieren wollten, und wie hätten Sie diese knapp bereitstellen können?*
+- **Gattung:** *Warum haben Sie diese Gattung gewählt, und wie spiegelt sich ihre Eigenlogik in Ihren Aufgaben?*
+- **Gespräch:** *Als eine unerwartete Deutung kam: Was hat Sie bewogen, sie zu korrigieren oder weiterzugeben, und wo hätten die Lernenden direkt miteinander streiten können?*
+- **Leitfrage:** "*Was hat Ihre Lerngruppe an diesem Text irritiert oder berührt?*"
 
 ## Reflexionsfragen
 

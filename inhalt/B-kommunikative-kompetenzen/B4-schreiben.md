@@ -26,7 +26,7 @@ Gute Schreibdidaktik entlastet deshalb gezielt: durch situierte Aufträge mit Ad
 ## Haltung
 
 1. Schreiben ist ein erlernbarer Prozess, kein einmaliges Produkt. Geübte Schreibende schreiben nicht linear herunter, sondern pendeln zwischen Planen, Formulieren und Überarbeiten (Flower & Hayes 1981). Die frankophone Schreibdidaktik wertet den Entwurf als Denk- und Lernraum auf, in dem Fehler produktive Durchgangsstadien sind (Bucheton 2014; Kervyn & Faux 2014). Überarbeiten gehört deshalb in den Unterricht, nicht nur in die Hausaufgabe.
-2. Schreiben braucht Adressat und Zweck. "Schreibe einen Text über ..." ist kein Schreibanlass. Tragfähige Schreibprozesse entstehen, wenn die Aufgabe klärt, wer was warum für wen in welcher Textsorte schreibt (Becker-Mrotzek & Böttcher 2006). Ohne diesen Rahmen bleibt Schreiben eine Grammatikübung ohne Kontext.
+2. Schreiben braucht Adressat und Zweck. "*Schreibe einen Text über ...*" ist kein Schreibanlass. Tragfähige Schreibprozesse entstehen, wenn die Aufgabe klärt, wer was warum für wen in welcher Textsorte schreibt (Becker-Mrotzek & Böttcher 2006). Ohne diesen Rahmen bleibt Schreiben eine Grammatikübung ohne Kontext.
 3. Textsorten haben Konventionen, die man an Modellen explizit lernen kann (E-Mail, Brief, Blogbeitrag, *courrier des lecteurs*, *commentaire*, *résumé*). Die Genfer Didaktik beschreibt dafür das *modèle didactique du genre* (De Pietro & Schneuwly 2003).
 4. Gerüste entlasten das Arbeitsgedächtnis. Fremdsprachliches Schreiben verlangt, Inhalt, Aufbau, Wortschatz, Grammatik und die im Französischen besonders anspruchsvolle Orthografie (*orthographe lexicale et grammaticale*) gleichzeitig zu steuern. Inhaltliche, strukturelle und sprachliche Hilfen werden deshalb gestuft angeboten und schrittweise abgebaut. Zugleich fördert Schreiben das Sprachlernen (writing to learn), weil es Zeit für Formfokus lässt.
 5. Feedback wirkt, wenn Lernende damit weiterarbeiten. Peer-Feedback wirkt vor allem auf Inhalt und Aufbau und braucht Kriterien und Übung (Yu & Lee 2016; Vuogan & Li 2023). Fokussierte, lernstandsgerechte Fehlerrückmeldung wirkt stärker als das Markieren aller Fehler (Kang & Han 2015; Mao et al. 2024).
@@ -71,7 +71,7 @@ Drei Aufgaben mit derselben Chatansicht auseinanderhalten. Wer Nachrichten liest
 | Konstellation | Was sich üben lässt |
 | --- | --- |
 | Zu zweit, nahezu gleichzeitig | Eine offene Angabe erfragen, den Anschluss erkennbar machen, eine Korrektur aufnehmen. |
-| Zu zweit, zeitversetzt | Nach einer Pause den Bezug erneuern, etwa [Pour ton idée de samedi, j’ai une question.]{fr} |
+| Zu zweit, zeitversetzt | Nach einer Pause den Bezug erneuern, etwa [*Pour ton idée de samedi, j’ai une question.*]{fr} |
 | Gruppenchat mit mehreren Gesprächsfäden | Adressaten ansprechen, eine Nachricht zitieren, konkurrierende Anliegen auseinanderhalten und offene Zuständigkeiten klären. |
 | Öffentliches Forum | Eine fremde Position fair wiedergeben, begründet antworten und den Beitrag für Mitlesende einordnen. |
 | Gemeinsames Dokument | Im Kommentarbereich eine Unklarheit ansprechen, Formulierungen aushandeln und die Entscheidung im Zieltext umsetzen. |
@@ -84,7 +84,7 @@ Im gemeinsamen Reisetagebuch ändert eine Mitschülerin [elle est parti]{fr} zu 
 
 **Ein Verlauf, zwei Schreibziele**
 
-Ausgangsfrage [On réserve pour douze ?]{fr} Erst die Zahl mit Begründung bestätigen. Dann trifft eine neue Nachricht ein. [Avec les deux correspondantes, on est quatorze.]{fr} Eine Person klärt im Chat, ob schon reserviert wurde. Eine andere schreibt anschließend eine eigenständig verständliche Anfrage an das Restaurant. Beim Chat zählt, was die Rückmeldung auslöst. Beim zweiten Text muss die Empfängerin ohne Chat wissen, für wann, wie viele Personen und unter welchem Namen angefragt wird. Fehlende Angaben vorher einholen. Die Textsorten in der Oberstufe um eine öffentliche Mitteilung mit begrenzter Platzzahl erweitern.
+Ausgangsfrage [*On réserve pour douze ?*]{fr} Erst die Zahl mit Begründung bestätigen. Dann trifft eine neue Nachricht ein. [*Avec les deux correspondantes, on est quatorze.*]{fr} Eine Person klärt im Chat, ob schon reserviert wurde. Eine andere schreibt anschließend eine eigenständig verständliche Anfrage an das Restaurant. Beim Chat zählt, was die Rückmeldung auslöst. Beim zweiten Text muss die Empfängerin ohne Chat wissen, für wann, wie viele Personen und unter welchem Namen angefragt wird. Fehlende Angaben vorher einholen. Die Textsorten in der Oberstufe um eine öffentliche Mitteilung mit begrenzter Platzzahl erweitern.
 
 
 ## Best Practice Französisch
@@ -106,7 +106,7 @@ Ausgangsfrage [On réserve pour douze ?]{fr} Erst die Zahl mit Begründung bes
 | 15 Min. | Textverstehen und Leerstellenanalyse: die Ausgangssituation erschließen und gemeinsam herausarbeiten, was die Nebenfigur verschweigt. |
 | 10 Min. | Ideensammlung in der Rolle (*remue-méninges*) zu zweit, mit Fokus auf Gefühle und innere Widersprüche. |
 | 25 Min. | Schreibphase: den inneren Monolog von 120 bis 150 Wörtern verfassen und dabei typische Stilmittel nutzen (rhetorische Fragen, Ellipsen, Ausrufe). |
-| 20 Min. | Textlupe in Dreiergruppen: vorlesen, Rückmeldung zu zwei Leitfragen ("Passt die Stimme glaubwürdig zur Vorlage?" und "Welche Formulierung macht die Gefühle besonders spürbar?"), danach gezielte Feinkorrektur ausgewählter Stellen. |
+| 20 Min. | Textlupe in Dreiergruppen: vorlesen, Rückmeldung zu zwei Leitfragen ("*Passt die Stimme glaubwürdig zur Vorlage?*" und "*Welche Formulierung macht die Gefühle besonders spürbar?*"), danach gezielte Feinkorrektur ausgewählter Stellen. |
 
 **Qualifikationsphase, B1+/B2: "Faut-il interdire les smartphones au lycée ?".** Lernziel ist ein adressatengerechter *courrier des lecteurs* für eine frankophone Jugendzeitschrift. Die Lernenden nutzen eine KI gezielt als Feedbackpartnerin, nicht zur Textgenerierung, und begründen ihre Überarbeitungsentscheidungen. Material sind ein kurzer authentischer Zeitungsartikel aus einer frankophonen Quelle zum Handyverbot an Schulen (*pause numérique*), ein Analyseraster zu den Merkmalen des *courrier des lecteurs* (Bezug auf den Artikel, klare Position, zwei bis drei entfaltete Argumente mit Beispielen, Appell oder Fazit, angemessenes Register), ein vorbereiteter Rahmen für den Feedback-Prompt und ein Überarbeitungsprotokoll (*carnet de révision*). Ablauf in zwei Doppelstunden:
 
@@ -130,26 +130,26 @@ Die ersten drei Beiträge im Kurschat oder auf Papierstreifen vorgeben. Die rest
 
 | Zeit und Person | Gruppenchat |
 | --- | --- |
-| 16.02 Uhr, Lina | [On se retrouve à 17 h devant la gare ?]{fr} |
-| 16.03 Uhr, Sami | [Quelqu’un peut acheter les billets ?]{fr} |
-| 16.03 Uhr, Zoé | [Ça marche !]{fr} |
-| 16.04 Uhr, Lina | [Zoé, tu parles du rendez-vous ou des billets ?]{fr} |
-| 16.05 Uhr, Zoé | [Du rendez-vous. Pour les billets, je peux pas, désolée.]{fr} |
-| 16.08 Uhr, Sami | [OK, je m’en occupe. Vous êtes combien ?]{fr} |
+| 16.02 Uhr, Lina | [*On se retrouve à 17 h devant la gare ?*]{fr} |
+| 16.03 Uhr, Sami | [*Quelqu’un peut acheter les billets ?*]{fr} |
+| 16.03 Uhr, Zoé | [*Ça marche !*]{fr} |
+| 16.04 Uhr, Lina | [*Zoé, tu parles du rendez-vous ou des billets ?*]{fr} |
+| 16.05 Uhr, Zoé | [*Du rendez-vous. Pour les billets, je peux pas, désolée.*]{fr} |
+| 16.08 Uhr, Sami | [*OK, je m’en occupe. Vous êtes combien ?*]{fr} |
 
-Drei Lernende führen den Austausch ab 16.04 Uhr selbst weiter. Die Lehrkraft verteilt getrennte Rollenkarten. Zoé hat dem Treffpunkt zugestimmt und kann keine Karten kaufen. Sami hat Geld für vier Karten. Lina plant zunächst mit drei Personen und erfährt erst während des Schreibens, dass noch zwei Gäste mitkommen. Die Gruppe entscheidet, wer wie viele Karten kauft und wie sie die fünfte Karte bezahlt. Ein neu hinzukommendes Mitglied rekonstruiert die Absprache und prüft, ob noch etwas offen ist. Im nächsten Durchgang ist [Ça marche !]{fr} sichtbar mit genau einer Nachricht verknüpft. Welche Nachfrage erübrigt sich?
+Drei Lernende führen den Austausch ab 16.04 Uhr selbst weiter. Die Lehrkraft verteilt getrennte Rollenkarten. Zoé hat dem Treffpunkt zugestimmt und kann keine Karten kaufen. Sami hat Geld für vier Karten. Lina plant zunächst mit drei Personen und erfährt erst während des Schreibens, dass noch zwei Gäste mitkommen. Die Gruppe entscheidet, wer wie viele Karten kauft und wie sie die fünfte Karte bezahlt. Ein neu hinzukommendes Mitglied rekonstruiert die Absprache und prüft, ob noch etwas offen ist. Im nächsten Durchgang ist [*Ça marche !*]{fr} sichtbar mit genau einer Nachricht verknüpft. Welche Nachfrage erübrigt sich?
 
-Bei der Auswertung ist [Du rendez-vous.]{fr} als Antwort präzise. Das idiomatische [Ça marche !]{fr} ließ zuvor zwei Bezüge zu. Ein ganzer Satz erhält keinen automatischen Vorrang. Eine Nachfrage verdient Rückmeldung, wenn sie die weitere Planung ermöglicht.
+Bei der Auswertung ist [*Du rendez-vous.*]{fr} als Antwort präzise. Das idiomatische [*Ça marche !*]{fr} ließ zuvor zwei Bezüge zu. Ein ganzer Satz erhält keinen automatischen Vorrang. Eine Nachfrage verdient Rückmeldung, wenn sie die weitere Planung ermöglicht.
 
 **Sek II · Du commentaire au texte commun**
 
-Eine Redaktion schreibt [Rendez-vous devant le collège à 17 h.]{fr} Eine zweite Gruppe kennt das Gebäude und kommentiert [Quelle entrée ? Il y en a deux.]{fr} Die Redaktion prüft die Lage und ergänzt die Einladung. Eine dritte Person kennt nur die Endfassung und zeigt den Treffpunkt auf einem Plan. Den Kommentar, die begründete Überarbeitung und die Verständlichkeit der Endfassung getrennt würdigen (siehe F1).
+Eine Redaktion schreibt [*Rendez-vous devant le collège à 17 h.*]{fr} Eine zweite Gruppe kennt das Gebäude und kommentiert [*Quelle entrée ? Il y en a deux.*]{fr} Die Redaktion prüft die Lage und ergänzt die Einladung. Eine dritte Person kennt nur die Endfassung und zeigt den Treffpunkt auf einem Plan. Den Kommentar, die begründete Überarbeitung und die Verständlichkeit der Endfassung getrennt würdigen (siehe F1).
 
 **Schreibwerkstatt · Zwei Antworten haben sich überkreuzt**
 
-Vier Nachrichten erscheinen einzeln. Lina schreibt [Je commande les billets ?]{fr} Tom fragt [On se retrouve devant le cinéma ?]{fr} Dann sendet Inès [Oui, pour quatre.]{fr} und Tom ergänzt [Trop tard, j’en ai déjà pris deux.]{fr} Wer auf welche Nachricht reagiert, markieren die Lernenden mit Pfeilen. Die Anzeigezeit verrät nicht, welche Beiträge beim Tippen schon sichtbar waren.
+Vier Nachrichten erscheinen einzeln. Lina schreibt [*Je commande les billets ?*]{fr} Tom fragt [*On se retrouve devant le cinéma ?*]{fr} Dann sendet Inès [*Oui, pour quatre.*]{fr} und Tom ergänzt [*Trop tard, j’en ai déjà pris deux.*]{fr} Wer auf welche Nachricht reagiert, markieren die Lernenden mit Pfeilen. Die Anzeigezeit verrät nicht, welche Beiträge beim Tippen schon sichtbar waren.
 
-Zwei Personen schreiben getrennt weiter. Eine soll eine Doppelbestellung verhindern, die andere den Treffpunkt sichern. Erst nach dem Absenden sehen sie den jeweils anderen Beitrag. Nun gemeinsam die erste Nachricht so überarbeiten, dass auch eine später hinzukommende Person handeln kann. Etwa [Lina, attends ! Tom, tes deux billets sont pour qui ? Pour le rendez-vous, le parvis me va.]{fr}
+Zwei Personen schreiben getrennt weiter. Eine soll eine Doppelbestellung verhindern, die andere den Treffpunkt sichern. Erst nach dem Absenden sehen sie den jeweils anderen Beitrag. Nun gemeinsam die erste Nachricht so überarbeiten, dass auch eine später hinzukommende Person handeln kann. Etwa [*Lina, attends ! Tom, tes deux billets sont pour qui ? Pour le rendez-vous, le parvis me va.*]{fr}
 
 Die Lehrkraft vergleicht Entwurf, eingetroffene Zwischenmeldung und Revision. Ein Namenszusatz kann den Bezug klären. Ob noch Karten fehlen, entscheidet erst die Antwort. Eine vorschnelle Bestellung kann orthografisch tadellos sein und trotzdem die Aufgabe verfehlen.
 
@@ -159,12 +159,12 @@ Die Lehrkraft vergleicht Entwurf, eingetroffene Zwischenmeldung und Revision. Ei
 | Stolperstein | Woran man es erkennt | Was dahintersteckt |
 | --- | --- | --- |
 | Schreiben als Hausaufgabe | Die Schreibphase beginnt fünf Minuten vor Stundenende und wird "schnell als Hausaufgabe" ausgelagert. Hilfe, Planung und Überarbeitung gibt es im Unterricht nicht. | Überfrachtete Erarbeitungsphasen und ein unterschätzter Zeitbedarf beim Schreiben in der zweiten Fremdsprache. |
-| Kein Adressat, unklarer Auftrag | Lernende schreiben für die Lehrkraft und die Note, fragen sofort nach ("Wie lang?", "Für wen?", "Aus welcher Sicht?") oder liefern sehr unterschiedliche Kurztexte ohne Textsortenprofil ab. | Situation, Textsorte und Kriterien sind nicht geklärt. |
+| Kein Adressat, unklarer Auftrag | Lernende schreiben für die Lehrkraft und die Note, fragen sofort nach ("*Wie lang?*", "*Für wen?*", "*Aus welcher Sicht?*") oder liefern sehr unterschiedliche Kurztexte ohne Textsortenprofil ab. | Situation, Textsorte und Kriterien sind nicht geklärt. |
 | Zu große Aufträge | Viele unfertige oder sehr kurze Texte, Frust. | Umfang und Anspruch passen nicht zu Lernstand und verfügbarer Zeit. |
 | Zu wenig Gerüst | Lernende starren minutenlang auf das leere Blatt (*syndrome de la page blanche*). | Inhaltliche, strukturelle oder sprachliche Hilfen fehlen. |
 | Über-Scaffolding | Alle Texte klingen wie identische Lückentext-Klone. | Starre Einheitsschablonen statt wählbarer, gestufter Hilfen; die Hilfen werden nicht abgebaut. |
 | Rotstiftkorrektur | Texte sind flächendeckend rot markiert, inhaltliche Stärken bleiben unkommentiert, Lernende lesen nur die Note und legen den Text weg. | Produkt- und Defizitorientierung statt förderorientierter Rückmeldung nach Kriterien. |
-| Peer-Feedback ohne Kriterien | Hefte werden getauscht, als Rückmeldung kommt "War gut", ein Emoji oder eine vereinzelte, oft falsche Rechtschreibkorrektur. Danach wird nicht überarbeitet. | Kriterien, Training und Zeit für die Überarbeitung fehlen. |
+| Peer-Feedback ohne Kriterien | Hefte werden getauscht, als Rückmeldung kommt "*War gut*", ein Emoji oder eine vereinzelte, oft falsche Rechtschreibkorrektur. Danach wird nicht überarbeitet. | Kriterien, Training und Zeit für die Überarbeitung fehlen. |
 | Keine zweite Fassung | Überarbeitung findet nie statt. | Schreiben gilt als einmalige Leistung; Überarbeitungszeit ist nicht eingeplant. |
 | KI verschwiegen oder pauschal verboten | Das Thema wird nicht besprochen. Hausaufgabentexte klingen plötzlich nach C1 bei einem Lernstand von B1, der Entstehungsprozess bleibt unsichtbar. | Lern- und Leistungsraum sind nicht getrennt, die Aufgaben nicht angepasst; ein Verbot ersetzt keine Regeln. |
 | KI ohne Lernzuwachs | KI wird im Unterricht eingesetzt, erzeugt aber komplette Texte, die die Lernenden übernehmen. | Prompt, kritische Prüfung und Überarbeitung stehen nicht im Mittelpunkt. |
@@ -188,10 +188,10 @@ Die Lehrkraft vergleicht Entwurf, eingetroffene Zwischenmeldung und Revision. Ei
 - Am Lernerprodukt beraten: zwei bis drei Schülertexte aus der gesehenen Stunde, möglichst mit Entwurf und Überarbeitungsspuren, gemeinsam ansehen, statt abstrakt über "die Schreibphase" zu sprechen.
 - Vom Produkt zum Prozess zurückfragen: Fallen die Endprodukte schwach aus, gemeinsam klären, ob der Engpass in der Aufgabenstellung, der Planung, den sprachlichen Mitteln oder in fehlender Überarbeitungszeit lag.
 - Korrekturaufwand verhältnismäßig halten: zwischen korrigierten Leistungsnachweisen und niedrigschwellig, selektiv rückgemeldeten Übungstexten unterscheiden.
-- Teilprozesse: "Welche Teilprozesse des Schreibens haben Sie heute gezielt angeleitet, und wie hat sich die Zeitverteilung auf die Textqualität ausgewirkt?"
-- Hilfen: "An welchen Stellen brauchten einzelne Lernende noch Unterstützung, und wo hätten Sie Hilfen schon zurücknehmen können?"
-- Überarbeitung: "Schauen wir auf zwei Texte, Erstfassung und Überarbeitung: Welche Impulse haben zu substanziellen Änderungen geführt?"
-- Leitfrage: "Was haben Ihre Lernenden über das Schreiben gelernt, nicht nur über diesen Text?"
+- Teilprozesse: "*Welche Teilprozesse des Schreibens haben Sie heute gezielt angeleitet, und wie hat sich die Zeitverteilung auf die Textqualität ausgewirkt?*"
+- Hilfen: "*An welchen Stellen brauchten einzelne Lernende noch Unterstützung, und wo hätten Sie Hilfen schon zurücknehmen können?*"
+- Überarbeitung: "*Schauen wir auf zwei Texte, Erstfassung und Überarbeitung: Welche Impulse haben zu substanziellen Änderungen geführt?*"
+- Leitfrage: "*Was haben Ihre Lernenden über das Schreiben gelernt, nicht nur über diesen Text?*"
 
 **Zwei Texte, zwei Arten von Selbstständigkeit**
 

@@ -50,7 +50,7 @@ Lernen durch Lehren (LdL) ist im Französischunterricht entstanden. Jean-Pol Mar
 
 - **Herumgehen und nachfragen:** In Arbeitsphasen geht die Lehrkraft von Gruppe zu Gruppe, fragt nach dem Stand, gibt Sprachhilfen und notiert häufige Fehler für das nächste Sprachfenster.
 - **Helfen, ohne zu übernehmen:** Sitzt eine Gruppe fest, helfen Fragen und Beispiele weiter, nicht die fertige Lösung. Gerät das Ziel in Gefahr, wird der Plan gemeinsam geändert.
-- **Abschluss gestalten:** Das Projekt endet mit der Präsentation vor dem Publikum und einer Auswertung: Was hat funktioniert, was haben wir auf Französisch gelernt, was machen wir beim nächsten Mal anders?
+- **Abschluss gestalten:** Das Projekt endet mit der Präsentation vor dem Publikum und einer Auswertung: *Was hat funktioniert, was haben wir auf Französisch gelernt, was machen wir beim nächsten Mal anders?*
 
 **Lernen durch Lehren einführen**
 
@@ -78,7 +78,7 @@ Lernen durch Lehren (LdL) ist im Französischunterricht entstanden. Jean-Pol Mar
 
 **Woran erkennt man Lernen beim Erklären?**
 
-Im Projekt [Erfurt à pied]{fr} erstellt eine Gruppe einen Audioguide. Jede Person erklärt einem anderen Tandem anhand einer Karte, wie eine Station erreichbar ist. Nach der Rückfrage [Et si le pont est fermé ?]{fr} muss sie die Route anpassen. In der Folgestunde beschreibt jede Person einen neuen Weg und begründet eine Entscheidung. Das fertige Tonprodukt, die dokumentierte Überarbeitung nach der Rückfrage und die neue Einzelleistung zeigen verschiedene Seiten des Lernens. Benötigte Zugangshilfen stehen auch bei der zweiten Erklärung bereit.
+Im Projekt [Erfurt à pied]{fr} erstellt eine Gruppe einen Audioguide. Jede Person erklärt einem anderen Tandem anhand einer Karte, wie eine Station erreichbar ist. Nach der Rückfrage [*Et si le pont est fermé ?*]{fr} muss sie die Route anpassen. In der Folgestunde beschreibt jede Person einen neuen Weg und begründet eine Entscheidung. Das fertige Tonprodukt, die dokumentierte Überarbeitung nach der Rückfrage und die neue Einzelleistung zeigen verschiedene Seiten des Lernens. Benötigte Zugangshilfen stehen auch bei der zweiten Erklärung bereit.
 
 ## Best Practice Französisch
 
@@ -92,9 +92,9 @@ Im Projekt [Erfurt à pied]{fr} erstellt eine Gruppe einen Audioguide. Jede Pers
 
 **Eine Erklärung muss eine Fehlvorstellung überstehen**
 
-Ein Tandem gestaltet für eine andere Klasse eine Station zu [depuis]{fr}. Die Lernenden kennen [J’habite ici depuis deux ans.]{fr} und sollen erklären, ob die Person noch dort wohnt. Das Lehrtandem bereitet eine Zeitlinie und einen Gegenfall vor. [J’ai habité ici pendant deux ans, puis j’ai déménagé.]{fr}
+Ein Tandem gestaltet für eine andere Klasse eine Station zu [depuis]{fr}. Die Lernenden kennen [*J’habite ici depuis deux ans.*]{fr} und sollen erklären, ob die Person noch dort wohnt. Das Lehrtandem bereitet eine Zeitlinie und einen Gegenfall vor. [*J’ai habité ici pendant deux ans, puis j’ai déménagé.*]{fr}
 
-Bei der Probe antwortet jemand „Zwei Jahre sind vergangen, also muss beides Vergangenheit sein“. Das Tandem darf die Regel jetzt nicht einfach wiederholen. Es lässt die beiden Personen auf einer Karte am heutigen Wohnort platzieren und fragt, welche Textstelle die Entscheidung stützt. Die Fachlehrkraft prüft, ob die Erklärung beim konkreten Kontrast bleibt und keine pauschale Tempusregel entsteht.
+Bei der Probe antwortet jemand „*Zwei Jahre sind vergangen, also muss beides Vergangenheit sein*“. Das Tandem darf die Regel jetzt nicht einfach wiederholen. Es lässt die beiden Personen auf einer Karte am heutigen Wohnort platzieren und fragt, welche Textstelle die Entscheidung stützt. Die Fachlehrkraft prüft, ob die Erklärung beim konkreten Kontrast bleibt und keine pauschale Tempusregel entsteht.
 
 Abschließend bearbeiten Lehrende und Lernende einzeln ein neues Beispiel mit einem Sportverein. Entwurf, Änderung nach der Rückfrage und Einzelantwort zeigen verschiedene Erträge. Ein aufwendig gestaltetes Stationsblatt allein zeigt keinen davon.
 
@@ -126,7 +126,7 @@ Abschließend bearbeiten Lehrende und Lernende einzeln ein neues Beispiel mit ei
 
 - Für einen Unterrichtsbesuch eignet sich eine Stunde, in der ein Projektschritt sichtbar abgeschlossen wird: ein Sprachfenster mit anschließender Arbeitsphase, ein Fixpunkt mit Zwischenpräsentationen oder die Präsentation vor Publikum. Der Entwurf erklärt den Platz der Stunde im Projektplan (siehe H1).
 - In der Nachbesprechung Plan und Verlauf vergleichen: Wo hat die Gruppe Französisch gebraucht, wo ist sie ins Deutsche gewechselt, und welche Hilfe hätte das verhindert?
-- **Leitfrage:** Was hat jede und jeder heute auf Französisch gelernt, und woran war das zu sehen?
+- **Leitfrage:** *Was hat jede und jeder heute auf Französisch gelernt, und woran war das zu sehen?*
 
 ## Reflexionsfragen
 

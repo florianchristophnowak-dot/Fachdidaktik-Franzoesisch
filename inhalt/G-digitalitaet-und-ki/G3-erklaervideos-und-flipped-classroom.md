@@ -87,13 +87,13 @@ Eine Typologie aus der frankophonen Forschung unterscheidet drei Typen. Für Typ
 
 **Die erste Frage kommt vor dem Video**
 
-Vor einem kurzen Clip über [depuis]{fr} und [pendant]{fr} entscheiden die Lernenden, welche Person noch in Lyon wohnt. [J’habite à Lyon depuis deux ans.]{fr} steht neben [J’ai habité à Lyon pendant deux ans.]{fr} Sie markieren ihre erste Vermutung auf einem Zeitstrahl. Nach dem Clip ergänzen sie den Hinweis, der ihre Zuordnung stützt oder ändert. In der Präsenzphase formulieren sie zu einer neuen Biografie eine Rückfrage. Die erste Vermutung wird nicht benotet. An ihr erkennt die Lehrkraft, ob Dauer, Fortbestehen oder Zusammenspiel mit der Verbzeit noch unklar ist.
+Vor einem kurzen Clip über [depuis]{fr} und [pendant]{fr} entscheiden die Lernenden, welche Person noch in Lyon wohnt. [*J’habite à Lyon depuis deux ans.*]{fr} steht neben [*J’ai habité à Lyon pendant deux ans.*]{fr} Sie markieren ihre erste Vermutung auf einem Zeitstrahl. Nach dem Clip ergänzen sie den Hinweis, der ihre Zuordnung stützt oder ändert. In der Präsenzphase formulieren sie zu einer neuen Biografie eine Rückfrage. Die erste Vermutung wird nicht benotet. An ihr erkennt die Lehrkraft, ob Dauer, Fortbestehen oder Zusammenspiel mit der Verbzeit noch unklar ist.
 
 **Was folgt am nächsten Morgen aus dem Videostopp?**
 
-Ein kurzes Erklärvideo zeigt eine Straße im Regen. An der Haltestelle steht eine Person. Danach hält ein Taxi. Vor der Erklärung stoppt der Film. Die Lernenden halten ohne Auswahlvorgaben einen Satz fest. Anschließend hören sie [J’attendais le bus quand un taxi s’est arrêté.]{fr} und markieren im Bild, was beim Anhalten des Taxis bereits im Gang war.
+Ein kurzes Erklärvideo zeigt eine Straße im Regen. An der Haltestelle steht eine Person. Danach hält ein Taxi. Vor der Erklärung stoppt der Film. Die Lernenden halten ohne Auswahlvorgaben einen Satz fest. Anschließend hören sie [*J’attendais le bus quand un taxi s’est arrêté.*]{fr} und markieren im Bild, was beim Anhalten des Taxis bereits im Gang war.
 
-Am nächsten Morgen beginnt die Stunde mit einer neuen Szene, bevor die Lösung wiederholt wird. [Je traversais la rue quand…]{fr} Wer nur die Verbendungen vergleicht, ordnet zuerst zwei Standbilder einem Zeitstrahl zu. Wer den Verlauf versteht, aber die Form sucht, erhält eine kleine Verbkarte. Wer beides verbindet, erzählt das Geschehen aus Sicht einer zweiten Figur.
+Am nächsten Morgen beginnt die Stunde mit einer neuen Szene, bevor die Lösung wiederholt wird. [*Je traversais la rue quand…*]{fr} Wer nur die Verbendungen vergleicht, ordnet zuerst zwei Standbilder einem Zeitstrahl zu. Wer den Verlauf versteht, aber die Form sucht, erhält eine kleine Verbkarte. Wer beides verbindet, erzählt das Geschehen aus Sicht einer zweiten Figur.
 
 Die erste Notiz ist eine Planungshilfe. Fehlende Notizen können auch auf fehlenden Zugang zurückgehen. Der kurze Ausschnitt steht daher an einer Station bereit. Ein Abspielprotokoll ersetzt keine der drei Entscheidungen.
 
@@ -135,7 +135,7 @@ Die erste Notiz ist eine Planungshilfe. Fehlende Notizen können auch auf fehlen
 
 - Für einen Unterrichtsbesuch eignet sich die Präsenzstunde eines Flipped Classroom, wenn der Entwurf die Vorbereitungsphase beschreibt (Video, Auftrag, Zugang, Plan B) und die Stunde mit einer Sicherung beginnt. Das Video gehört in den Anhang (siehe H1).
 - In der Nachbesprechung Video und Stunde getrennt betrachten: Was hat das Video geleistet, und was hat die gemeinsame Zeit möglich gemacht, das ohne Video nicht möglich gewesen wäre?
-- **Leitfrage:** Wofür wurde die gemeinsame Zeit genutzt, die das Video frei gemacht hat?
+- **Leitfrage:** *Wofür wurde die gemeinsame Zeit genutzt, die das Video frei gemacht hat?*
 
 ## Reflexionsfragen
 

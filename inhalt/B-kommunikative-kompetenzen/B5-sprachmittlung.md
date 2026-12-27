@@ -37,7 +37,7 @@ Der GeR-Begleitband (Europarat 2020) fasst Mediation weiter, als vierten Modus d
 **Für alle Lernjahre**
 
 - **Fünf Prüfsteine für Aufgaben:** eine lebensnahe Situation, in der wirklich eine Sprach- oder Kulturbarriere besteht; ein klar beschriebener Adressat (Alter, Vorwissen, Beziehung, kultureller Hintergrund), der Register und Erklärungsbedarf steuert; ein eindeutiger Zweck, der Auswahl und Gewichtung steuert; eine passende Zieltextsorte und Form (E-Mail, Blogbeitrag, Sprachnachricht, Gespräch, Infoflyer); ein Ausgangstext mit Elementen, die eingeordnet oder erklärt werden müssen (Rössler 2008; Pfeiffer 2013; IQB 2023).
-- **Auftrag vollständig formulieren:** Situation, Rolle, Adressat, Zweck, Textsorte und Umfang nennen. Beispiel: *Ta correspondante veut savoir comment fonctionne le Pfand en Allemagne. Explique-lui dans un mail ...* Ideal sind eine interkulturelle Frage und ein Textsortenwechsel. Dekontextualisierte Aufträge ("Gib den Inhalt auf Französisch wieder") und schriftliches "Dolmetschen" vermeiden (Reimann 2018).
+- **Auftrag vollständig formulieren:** Situation, Rolle, Adressat, Zweck, Textsorte und Umfang nennen. Beispiel: *Ta correspondante veut savoir comment fonctionne le Pfand en Allemagne. Explique-lui dans un mail ...* Ideal sind eine interkulturelle Frage und ein Textsortenwechsel. Dekontextualisierte Aufträge ("*Gib den Inhalt auf Französisch wieder*") und schriftliches "Dolmetschen" vermeiden (Reimann 2018).
 - **Transparent bewerten, schon beim Üben:** mit Kriterien zu Inhalt und Informationsauswahl, Adressaten- und Textsortenbezug, Kulturmittlung sowie sprachlicher Verständlichkeit und Korrektheit arbeiten, etwa im Peer-Feedback mit vereinfachten Bewertungshinweisen des Abiturpools (IQB 2021). Rückmeldungen gelten zuerst dem kommunikativen Erfolg, dann der Sprachrichtigkeit (siehe E2).
 
 **Sek I**
@@ -65,11 +65,11 @@ Bei einer einmaligen Sprachmittlung bleibt oft offen, wie die Zielperson die Inf
 
 **Von der privaten Bitte zur Gruppenentscheidung**
 
-Ein Gast schreibt [C’est trop cher pour moi. Tu peux garder ça pour toi ?]{fr} Die organisierende Person fragt privat, welche Unterstützung erwünscht ist. Im deutschsprachigen Organisationsteam kann sie eine günstigere Lösung anregen, ohne den Gast zu benennen. Anschließend erklärt sie ihm auf Französisch, was in der Alternative enthalten ist. Drei Leistungen unterscheiden. Wurde die Bitte verstanden? Blieb die Vertraulichkeit gewahrt? Liegt eine für den Gast nutzbare Auskunft vor? Eine Variante für den Austausch bietet der Eintrag zu den Kommunikationskonstellationen (siehe B6).
+Ein Gast schreibt [*C’est trop cher pour moi. Tu peux garder ça pour toi ?*]{fr} Die organisierende Person fragt privat, welche Unterstützung erwünscht ist. Im deutschsprachigen Organisationsteam kann sie eine günstigere Lösung anregen, ohne den Gast zu benennen. Anschließend erklärt sie ihm auf Französisch, was in der Alternative enthalten ist. Drei Leistungen unterscheiden. Wurde die Bitte verstanden? Blieb die Vertraulichkeit gewahrt? Liegt eine für den Gast nutzbare Auskunft vor? Eine Variante für den Austausch bietet der Eintrag zu den Kommunikationskonstellationen (siehe B6).
 
 **Welche Rückfrage verändert die Vermittlung?**
 
-Eine französische Gastschülerin fragt per Sprachnachricht, ob sie beim Ausflug mitfahren darf. Auf dem deutschen Zettel steht „Teilnahme nur mit Einverständniserklärung. Abgabe bis Mittwoch, Foto genügt.“ Nach einer ersten Antwort schreibt sie [Mes parents sont en déplacement.]{fr} Jetzt wird der Übermittlungsweg zentral. [Ils peuvent signer le formulaire et t’en envoyer une photo.]{fr} Anschließend bittet die Lehrkraft auf Deutsch um eine Rückmeldung, was noch fehlt. Im Protokoll stehen für beide Richtungen die entscheidende Information und die Handlung, die sie ermöglicht. Eine zusätzliche Fristverlängerung wäre eine unbelegte Zusage.
+Eine französische Gastschülerin fragt per Sprachnachricht, ob sie beim Ausflug mitfahren darf. Auf dem deutschen Zettel steht „Teilnahme nur mit Einverständniserklärung. Abgabe bis Mittwoch, Foto genügt.“ Nach einer ersten Antwort schreibt sie [*Mes parents sont en déplacement.*]{fr} Jetzt wird der Übermittlungsweg zentral. [*Ils peuvent signer le formulaire et t’en envoyer une photo.*]{fr} Anschließend bittet die Lehrkraft auf Deutsch um eine Rückmeldung, was noch fehlt. Im Protokoll stehen für beide Richtungen die entscheidende Information und die Handlung, die sie ermöglicht. Eine zusätzliche Fristverlängerung wäre eine unbelegte Zusage.
 
 ## Best Practice Französisch
 
@@ -79,10 +79,10 @@ Eine französische Gastschülerin fragt per Sprachnachricht, ob sie beim Ausflug
 | --- | --- |
 | 10 Min. | Vorentlastung: Lebensmittel und Redemittel für Rückfragen aktivieren; die Rolle der mittelnden Person klären (Blickkontakt zu beiden Seiten, Nachfragen erlaubt, kein Wort-für-Wort-Zwang). |
 | 15 Min. | Simulation in Dreiergruppen: B bringt eine unerwartete Information ein (*les financiers sont faits avec de la poudre d'amandes*), sodass C nachfragen und erklären muss. Danach Rollenwechsel mit einem zweiten Szenario, etwa einem vegetarischen Sandwich. |
-| 15 Min. | Präsentation und Reflexion: Eine Gruppe spielt vor, die Klasse beobachtet mit Aufträgen ("Wie hat C unbekannte Wörter umschrieben?", "Wie hat C die Höflichkeit gewahrt?"). |
+| 15 Min. | Präsentation und Reflexion: Eine Gruppe spielt vor, die Klasse beobachtet mit Aufträgen ("*Wie hat C unbekannte Wörter umschrieben?*", "*Wie hat C die Höflichkeit gewahrt?*"). |
 | 5 Min. | Sicherung: Die Lernenden ergänzen ihre *boîte à outils de médiation* um Redemittel für Rückfragen und Umschreibungen. |
 
-**4. Lernjahr, A2+/B1: "Le règlement intérieur".** Lernziel ist eine Sprachmittlung Französisch → Deutsch mit hohem Anteil an Kulturmittlung, schriftlich oder als Sprachnachricht: Handyregeln und *vie scolaire* erklären. Material sind ein authentischer, behutsam gekürzter Auszug aus dem *règlement intérieur* eines französischen *collège* (Regeln zu *téléphone portable*, *carnet de correspondance* und *heures de colle*, Ansprechperson *CPE*, also *conseiller principal d'éducation*) und eine kurze deutsche Chatnachricht, in der die jüngere Schwester oder ein Mitschüler vor dem ersten Frankreichaustausch fragt: "Darf ich in der Pause mein Handy benutzen? Und was passiert, wenn ich zu spät komme?" Ablauf in 60 Minuten:
+**4. Lernjahr, A2+/B1: "Le règlement intérieur".** Lernziel ist eine Sprachmittlung Französisch → Deutsch mit hohem Anteil an Kulturmittlung, schriftlich oder als Sprachnachricht: Handyregeln und *vie scolaire* erklären. Material sind ein authentischer, behutsam gekürzter Auszug aus dem *règlement intérieur* eines französischen *collège* (Regeln zu *téléphone portable*, *carnet de correspondance* und *heures de colle*, Ansprechperson *CPE*, also *conseiller principal d'éducation*) und eine kurze deutsche Chatnachricht, in der die jüngere Schwester oder ein Mitschüler vor dem ersten Frankreichaustausch fragt: "*Darf ich in der Pause mein Handy benutzen? Und was passiert, wenn ich zu spät komme?*" Ablauf in 60 Minuten:
 
 | Zeit | Lernhandlung |
 | --- | --- |
@@ -110,22 +110,22 @@ Eine französische Gastschülerin fragt per Sprachnachricht, ob sie beim Ausflug
 
 In einer Aufgabe des IQB-Abiturpools 2024 erklären die Lernenden einem französischen Sportverein per E-Mail unter anderem die Unterstützung durch den Bürgerfonds. Im damaligen Ausgangstext ist von einer Förderung bis zu 80 Prozent die Rede. Der Betrag dient hier ausschließlich der Arbeit am Prüfungsmaterial.
 
-**Eigene Fortsetzung für den Unterricht.** Der Verein fragt als Sprachnachricht zurück. [Donc, si le projet coûte 1 000 euros, on est sûrs de recevoir 800 euros ?]{fr} Zu zweit am Ausgangstext prüfen, was belegt und was noch offen ist. Eine mögliche Antwort lautet [Pas forcément. D’après le texte, 800 euros, c’est le maximum. Il faut encore vérifier combien on pourrait obtenir.]{fr}
+**Eigene Fortsetzung für den Unterricht.** Der Verein fragt als Sprachnachricht zurück. [*Donc, si le projet coûte 1 000 euros, on est sûrs de recevoir 800 euros ?*]{fr} Zu zweit am Ausgangstext prüfen, was belegt und was noch offen ist. Eine mögliche Antwort lautet [*Pas forcément. D’après le texte, 800 euros, c’est le maximum. Il faut encore vérifier combien on pourrait obtenir.*]{fr}
 
-Die französische Seite formuliert jetzt eine konkrete Rückfrage zum Vorhaben. Die mittelnde Person gibt diese auf Deutsch an die Kontaktstelle weiter. Für die letzte Runde erhält nur die Kontaktstelle eine erfundene Antwortkarte „Die Entscheidung steht noch aus. Bitte reichen Sie zuerst die Kostenaufstellung ein.“ Die Gruppe entscheidet nach der erneuten Vermittlung, was sie als Nächstes tun kann. Beobachten, ob Obergrenze, ausstehende Entscheidung und nächster Schritt beim Sprach- und Kanalwechsel erhalten bleiben.
+Die französische Seite formuliert jetzt eine konkrete Rückfrage zum Vorhaben. Die mittelnde Person gibt diese auf Deutsch an die Kontaktstelle weiter. Für die letzte Runde erhält nur die Kontaktstelle eine erfundene Antwortkarte „*Die Entscheidung steht noch aus. Bitte reichen Sie zuerst die Kostenaufstellung ein.*“ Die Gruppe entscheidet nach der erneuten Vermittlung, was sie als Nächstes tun kann. Beobachten, ob Obergrenze, ausstehende Entscheidung und nächster Schritt beim Sprach- und Kanalwechsel erhalten bleiben.
 
 **Klassen 8–9 · Was heißt hier kostenlos?**
 
-Die Austauschgruppe hört [L’entrée est gratuite, mais il faut laisser une caution de cinq euros pour l’audioguide. On vous rend l’argent à la sortie.]{fr} Eine Person kommentiert [Donc, la visite coûte cinq euros.]{fr} Zwei andere halten „gratis“ für „ohne Geld hingehen“. Zu dritt mit fünf Spielmünzen beide Lesarten erproben. Eine Person erklärt, was man vorübergehend braucht und was man am Ende bezahlt. Danach fragt ein Gast [Et si je ne prends pas d’audioguide ?]{fr}
+Die Austauschgruppe hört [*L’entrée est gratuite, mais il faut laisser une caution de cinq euros pour l’audioguide. On vous rend l’argent à la sortie.*]{fr} Eine Person kommentiert [*Donc, la visite coûte cinq euros.*]{fr} Zwei andere halten „gratis“ für „ohne Geld hingehen“. Zu dritt mit fünf Spielmünzen beide Lesarten erproben. Eine Person erklärt, was man vorübergehend braucht und was man am Ende bezahlt. Danach fragt ein Gast [*Et si je ne prends pas d’audioguide ?*]{fr}
 
 Beobachten, wer aus den widersprüchlichen Deutungen die Unterscheidung zwischen Preis und Pfand entwickelt. Als Verstehensprobe die Gruppe zwei getrennte Felder ausfüllen lassen. Mit Audioguide braucht man vor Ort fünf Euro und bezahlt bei Rückgabe für den beschriebenen Besuch null Euro. Für den Transfer eine kostenlose Führung mit kostenpflichtigem Schließfach anbieten.
 
 **Sek II · Wer entscheidet, was fair ist?**
 
-Die Gruppe hat zwei Plätze für ein Austauschprojekt. A fordert [Les deux qui parlent le mieux pourront représenter la classe.]{fr} B entgegnet [Justement, d’autres ont davantage besoin de pratiquer.]{fr} C erhält auf Deutsch den Einwand, dass eine Person bisher keine Fahrt finanzieren konnte und vertraulich beraten werden möchte. C darf diese Information nicht einzelnen Personen zuordnen.
+Die Gruppe hat zwei Plätze für ein Austauschprojekt. A fordert [*Les deux qui parlent le mieux pourront représenter la classe.*]{fr} B entgegnet [*Justement, d’autres ont davantage besoin de pratiquer.*]{fr} C erhält auf Deutsch den Einwand, dass eine Person bisher keine Fahrt finanzieren konnte und vertraulich beraten werden möchte. C darf diese Information nicht einzelnen Personen zuordnen.
 
 1. Zunächst formuliert die Moderation auf Französisch zwei Kriterien, etwa Vertretung der Klasse und Zugang zu Lerngelegenheiten. Beide Seiten bestätigen oder korrigieren die Wiedergabe. Das ist die Arbeit an den Begriffen.
-2. B zieht sich mit [Bon, laissez tomber.]{fr} zurück. Die Moderation bietet einen neuen Zugang an, etwa eine private Notiz oder ein späteres Wort, ohne B zur Offenlegung zu drängen. Die Gruppe prüft, wie vertrauliche Anliegen eingebracht werden können.
+2. B zieht sich mit [*Bon, laissez tomber.*]{fr} zurück. Die Moderation bietet einen neuen Zugang an, etwa eine private Notiz oder ein späteres Wort, ohne B zur Offenlegung zu drängen. Die Gruppe prüft, wie vertrauliche Anliegen eingebracht werden können.
 3. Das Protokoll enthält ein gemeinsam verstandenes Kriterium, eine offene Differenz und einen nächsten Entscheidungsschritt. Eine Einigung ist möglich, aber keine Bedingung für gelungene Mediation.
 
 Für die Beratung je eine Äußerung markieren, die einen Begriff geklärt hat, und eine, die einer Person die Beteiligung erleichtert hat. Woran zeigt der nächste Beitrag eine Wirkung? Ein bloßes Zusammenfassen der Standpunkte lässt diese Frage noch offen.
@@ -134,17 +134,17 @@ Für die Beratung je eine Äußerung markieren, die einen Begriff geklärt hat, 
 
 Fiktiver Hinweis der Schule. „Die Teilnahme ist kostenlos. Für die Materialkiste werden zehn Euro Pfand pro Gruppe erhoben. Bitte die Kiste bis Freitag im Sekretariat zurückgeben. Ab Montag wird das Pfand einbehalten.“
 
-Eine Gastschülerin fragt [Il faut payer dix euros chacun ?]{fr} Eine hilfreiche Antwort unterscheidet Kosten, Pfand und Gruppe. [L’activité est gratuite. On laisse dix euros pour tout le groupe et on les récupère si on rend la caisse au plus tard vendredi.]{fr} Wer die Kiste am Freitag betreut, fragt [Où est-ce que je la rapporte et quand ?]{fr} Hier werden Frist und Ort zentral.
+Eine Gastschülerin fragt [*Il faut payer dix euros chacun ?*]{fr} Eine hilfreiche Antwort unterscheidet Kosten, Pfand und Gruppe. [*L’activité est gratuite. On laisse dix euros pour tout le groupe et on les récupère si on rend la caisse au plus tard vendredi.*]{fr} Wer die Kiste am Freitag betreut, fragt [*Où est-ce que je la rapporte et quand ?*]{fr} Hier werden Frist und Ort zentral.
 
-Die Rückgabefrist liegt vor dem Wochenende. Was bei einer verspäteten Abgabe am Samstag tatsächlich passiert, bleibt aber ungeregelt. Die Nachfrage [Et si je la rends samedi ?]{fr} verlangt eine kenntlich gemachte Lücke und einen Klärungsvorschlag. Eine erfundene Öffnungszeit wiegt schwerer als eine fehlende Nebeninformation. Beim Vergleich der Lösungen das jeweils begründete Weglassen markieren.
+Die Rückgabefrist liegt vor dem Wochenende. Was bei einer verspäteten Abgabe am Samstag tatsächlich passiert, bleibt aber ungeregelt. Die Nachfrage [*Et si je la rends samedi ?*]{fr} verlangt eine kenntlich gemachte Lücke und einen Klärungsvorschlag. Eine erfundene Öffnungszeit wiegt schwerer als eine fehlende Nebeninformation. Beim Vergleich der Lösungen das jeweils begründete Weglassen markieren.
 
 
 ## Stolpersteine
 
 | Stolperstein | Woran man es erkennt | Was dahintersteckt |
 | --- | --- | --- |
-| Verdeckte Übersetzung | Lernende übertragen Satz für Satz, die Bewertung honoriert Vollständigkeit. Der Auftrag lautet etwa "Gib den gesamten Text auf Französisch wieder", der Erwartungshorizont fragt alle Details des Originals ab. | Sprachmittlung wird mit Übersetzung oder *résumé* verwechselt; ein Auswahlkriterium fehlt. |
-| Keine oder unplausible Situation | "Gib den Inhalt des Textes auf Französisch wieder." Es entsteht ein allgemeiner Bericht ohne Rolle, Anrede und Register. Oder der Adressat ist unlogisch: "Fasse diesen deutschen Text für deinen deutschen Austauschpartner auf Französisch zusammen." | Situation, Adressat und Zweck wurden nicht als Steuerungsgrößen geplant. |
+| Verdeckte Übersetzung | Lernende übertragen Satz für Satz, die Bewertung honoriert Vollständigkeit. Der Auftrag lautet etwa "*Gib den gesamten Text auf Französisch wieder*", der Erwartungshorizont fragt alle Details des Originals ab. | Sprachmittlung wird mit Übersetzung oder *résumé* verwechselt; ein Auswahlkriterium fehlt. |
+| Keine oder unplausible Situation | "*Gib den Inhalt des Textes auf Französisch wieder.*" Es entsteht ein allgemeiner Bericht ohne Rolle, Anrede und Register. Oder der Adressat ist unlogisch: "*Fasse diesen deutschen Text für deinen deutschen Austauschpartner auf Französisch zusammen.*" | Situation, Adressat und Zweck wurden nicht als Steuerungsgrößen geplant. |
 | Zu langer Ausgangstext | Lernende scheitern am Verstehen, nicht am Mitteln. | Umfang und Schwierigkeit des Ausgangstextes passen nicht zum Lernstand. |
 | Keine kulturelle Tiefe | Der Ausgangstext besteht aus allgemeinen Fakten ohne kulturspezifische Konzepte; die Aufgabe verlangt nur Wortschatztransfer. | Kulturelles Mittlungspotenzial war kein Kriterium bei der Textauswahl (zur Kritik Melo-Pfeifer & Schröder-Sura 2018). |
 | Kulturbegriffe ignoriert | *Ausbildung* oder *Jobcenter* werden einfach übernommen statt erklärt. | Erklärstrategien und ein Bewusstsein für Realia fehlen. |
@@ -170,12 +170,12 @@ Die Rückgabefrist liegt vor dem Wochenende. Was bei einer verspäteten Abgabe a
 
 **Beraten**
 
-- Aufgabe: "Welches Informationsbedürfnis hatte der Adressat, und welche Passagen des Ausgangstextes durften oder mussten die Lernenden deshalb weglassen?"
-- Abgrenzung: "An welcher Stelle der Stunde war sichtbar, dass die Lernenden gemittelt und nicht Satz für Satz übersetzt haben? Wie hat Ihr Auftrag das begünstigt oder erschwert?"
-- Strategien: "Welche Strategien brauchten leistungsschwächere Lernende, als ihnen ein Schlüsselbegriff fehlte, und welche Hilfen hätten sie zum eigenständigen Umschreiben befähigt?"
-- Kultur: "Wo lagen die kulturellen Verstehenshürden im Ausgangstext? Wie können wir Aufgaben wählen, bei denen Kulturmittlung unverzichtbar ist?"
-- Rückmeldung: "Wenn Sie das Schülerprodukt aus Sicht der Zielperson lesen oder hören: Hat die Kommunikation ihr Ziel erreicht? Wie spiegelt Ihre Rückmeldung diese Priorität?"
-- Leitfrage: "Was hätte die französische Person am Ende gewusst, was sie vorher nicht wusste?"
+- Aufgabe: "*Welches Informationsbedürfnis hatte der Adressat, und welche Passagen des Ausgangstextes durften oder mussten die Lernenden deshalb weglassen?*"
+- Abgrenzung: "*An welcher Stelle der Stunde war sichtbar, dass die Lernenden gemittelt und nicht Satz für Satz übersetzt haben? Wie hat Ihr Auftrag das begünstigt oder erschwert?*"
+- Strategien: "*Welche Strategien brauchten leistungsschwächere Lernende, als ihnen ein Schlüsselbegriff fehlte, und welche Hilfen hätten sie zum eigenständigen Umschreiben befähigt?*"
+- Kultur: "*Wo lagen die kulturellen Verstehenshürden im Ausgangstext? Wie können wir Aufgaben wählen, bei denen Kulturmittlung unverzichtbar ist?*"
+- Rückmeldung: "*Wenn Sie das Schülerprodukt aus Sicht der Zielperson lesen oder hören: Hat die Kommunikation ihr Ziel erreicht? Wie spiegelt Ihre Rückmeldung diese Priorität?*"
+- Leitfrage: "*Was hätte die französische Person am Ende gewusst, was sie vorher nicht wusste?*"
 
 Zur vertraulichen Anfrage mit zwei Adressaten siehe Fall 8 mit Auftrag, drei konstruierten Leistungen und kommentierten Fördervorschlägen (siehe F6).
 

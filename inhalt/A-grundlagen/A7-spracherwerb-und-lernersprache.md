@@ -24,7 +24,7 @@ Die Zweitspracherwerbsforschung untersucht, wie Menschen eine weitere Sprache le
 
 1. Lernersprache ist ein System, kein fehlerhaftes Französisch. Lernende bilden eigene Regeln, prüfen sie und bauen sie um (Selinker 1972). Ein Satz wie *j'ai le vu* ist kein Zufall: Das Objektpronomen steht schon vor dem Partizip, aber noch nicht vor dem Hilfsverb. In Erwerbsstudien ist das eine typische Zwischenstufe (Bartning & Schlyter 2004). Wer Fehler so liest, sieht auch Fortschritte, die eine reine Fehlerzählung verdeckt (siehe E2).
 2. Input, Interaktion und Output wirken zusammen. Ohne viel verständlichen Input gibt es keinen Erwerb (Krashen 1982). Input allein reicht aber nicht: Kanadische Lernende im Immersionsunterricht verstanden nach mehreren Jahren Unterricht auf Französisch sehr gut, sprachen und schrieben aber deutlich weniger zielsprachlich (siehe A6). Swain (1985) folgerte daraus, dass Lernende auch zum genauen eigenen Formulieren gedrängt werden müssen. In der Interaktion verbinden sich beide Seiten: Nachfragen machen Input verständlich, Rückmeldungen lenken die Aufmerksamkeit auf Formen (Long 1996).
-3. Wissen ist nicht Können. Explizites Regelwissen und die Fähigkeit, eine Form spontan zu verwenden, sind verschiedene Dinge und lassen sich getrennt messen (Ellis 2005). Explizite Vermittlung wirkt (siehe C2), aber erst Übung macht aus Wissen verfügbares Können (DeKeyser 2007; siehe E8). Wie direkt explizites Wissen in spontan verfügbares übergeht, ist umstritten. "Die Klasse hat die Regel verstanden" ist darum eine andere Aussage als "Die Klasse kann es".
+3. Wissen ist nicht Können. Explizites Regelwissen und die Fähigkeit, eine Form spontan zu verwenden, sind verschiedene Dinge und lassen sich getrennt messen (Ellis 2005). Explizite Vermittlung wirkt (siehe C2), aber erst Übung macht aus Wissen verfügbares Können (DeKeyser 2007; siehe E8). Wie direkt explizites Wissen in spontan verfügbares übergeht, ist umstritten. "*Die Klasse hat die Regel verstanden*" ist darum eine andere Aussage als "*Die Klasse kann es*".
 4. Eingeführt ist nicht erworben. Verneinung, Objektpronomen, Verbformen und *subjonctif* folgen typischen Erwerbsabfolgen, die auch Unterricht kaum umstellt (Pienemann 1998; Bartning & Schlyter 2004). In einer großen Studie mit französischsprachigen Lernenden des Deutschen in Genf folgte der Erwerb von Verbstellung und Kasus nicht der Reihenfolge des Unterrichts; Diehl (1999) folgert, die schulische Grammatikprogression sei "zu steil". Erwartungen an Korrektheit müssen das berücksichtigen. Auch der GeR beschreibt Lernende auf A2, die "noch systematisch elementare Fehler" machen (siehe Bezüge).
 5. Vorhandene Sprachen wirken immer mit. Deutsch, Englisch und Herkunftssprachen beeinflussen das Französischlernen, im Wortschatz offensichtlich, aber auch in Grammatik und Aussprache. Beim Erwerb einer dritten Sprache kann die zuvor gelernte Fremdsprache stärker durchschlagen als die Erstsprache (Bardel & Falk 2007), und die typologische Nähe der Sprachen spielt eine Rolle (Rothman 2011). Transfer ist deshalb Ressource und Fehlerquelle zugleich und gehört bewusst in den Unterricht (siehe A3).
 
@@ -45,7 +45,7 @@ Die Zweitspracherwerbsforschung untersucht, wie Menschen eine weitere Sprache le
 
 **Ist eine Form schon produktiv verfügbar?**
 
-Eine Lernerin schreibt [Je ne sais pas.]{fr}, sagt im improvisierten Gespräch [Je sais pas.]{fr} und setzt in einer neuen Aussage die Negation falsch. Aus diesen drei Belegen lässt sich noch nicht erkennen, wie frei sie die Struktur bildet. Drei kurze Anlässe unterscheiden die Hypothesen.
+Eine Lernerin schreibt [*Je ne sais pas.*]{fr}, sagt im improvisierten Gespräch [*Je sais pas.*]{fr} und setzt in einer neuen Aussage die Negation falsch. Aus diesen drei Belegen lässt sich noch nicht erkennen, wie frei sie die Struktur bildet. Drei kurze Anlässe unterscheiden die Hypothesen.
 
 | Anlass | Was der Vergleich klären kann |
 | --- | --- |
@@ -69,14 +69,14 @@ Erst weitere Äußerungen mit einem neuen Verb zeigen, ob die Form über die fes
 
 | Stolperstein | Woran man es erkennt |
 | --- | --- |
-| "Durchgenommen" mit "gekonnt" verwechseln | Eine Struktur wird eingeführt, geübt, getestet und abgehakt; in späteren Stunden und freien Texten fehlt sie oder ist falsch, und die Lehrkraft ist enttäuscht: "Das hatten wir doch." |
+| "Durchgenommen" mit "gekonnt" verwechseln | Eine Struktur wird eingeführt, geübt, getestet und abgehakt; in späteren Stunden und freien Texten fehlt sie oder ist falsch, und die Lehrkraft ist enttäuscht: "*Das hatten wir doch.*" |
 | Regelwissen mit Können verwechseln | Die Lernenden sagen die Regel auf und lösen Lückentexte, wenden die Form im Gespräch aber nicht an; die Stunde endet nach der Regelphase. |
 | Zu wenig Input | Die Lehrkraft spricht viel Deutsch, Hörtexte laufen einmal, gelesen wird nur das Lehrwerk; in der Stunde hören die Lernenden wenig zusammenhängendes Französisch. |
 | Interaktion nur zum Schein | Dialoge werden abgelesen, Rollenspiele auswendig vorgetragen; niemand muss etwas erfragen, das er oder sie nicht weiß, und niemand fragt nach. |
 | Alle Fehler gleich behandeln | Erwerbsfehler werden wie Nachlässigkeit korrigiert, viele Korrekturen betreffen Strukturen, die noch nicht dran sind; die Lernenden verstummen oder weichen aus. |
 | Transfer nur als Störung sehen | Englisch wird verboten oder übergangen, Ähnlichkeiten bleiben ungenutzt, *faux amis* überraschen die Klasse. |
-| Theorien als Rezept | "Nach Krashen darf man nicht korrigieren" oder "Nach Pienemann darf ich den *subjonctif* noch nicht einführen": Eine einzelne Hypothese wird absolut gesetzt. |
-| Begabung als Erklärung | "Manche sind eben nicht sprachbegabt": Unterschiede werden festgeschrieben, statt sie mit Gerüsten, Wiederholung und Zeit zu bearbeiten. |
+| Theorien als Rezept | "*Nach Krashen darf man nicht korrigieren*" oder "*Nach Pienemann darf ich den subjonctif noch nicht einführen*": Eine einzelne Hypothese wird absolut gesetzt. |
+| Begabung als Erklärung | "*Manche sind eben nicht sprachbegabt*": Unterschiede werden festgeschrieben, statt sie mit Gerüsten, Wiederholung und Zeit zu bearbeiten. |
 
 ## Beobachten und beraten
 
@@ -87,11 +87,11 @@ Erst weitere Äußerungen mit einem neuen Verb zeigen, ob die Form über die fes
 - Werden Deutsch, Englisch und Herkunftssprachen als Ressource sichtbar, und werden Grenzen des Transfers benannt?
 - Passen die Erwartungen an Korrektheit zum Niveau und zur Aufgabe, etwa Schreiben mit Überarbeitung im Unterschied zum spontanen Sprechen?
 - Tragfähige Begriffe für die Nachbesprechung: Lernersprache, Input, Output, Bedeutungsaushandlung, Noticing, Erwerbsstufe, Transfer, explizites und implizites Wissen (siehe H3).
-- Leitfrage: "Woran sehen Sie, dass Ihre Lernenden die Struktur nicht nur kennen, sondern verwenden können?"
+- Leitfrage: "*Woran sehen Sie, dass Ihre Lernenden die Struktur nicht nur kennen, sondern verwenden können?*"
 
 **Wann wird aus einer Wendung ein Muster?**
 
-Drei kurze Proben aus dem Anfangsunterricht. Im eingeübten Cafégespräch fällt [Je voudrais un jus de pomme.]{fr} Am Kiosk verlangt dieselbe Person ohne Modell [Je voudrais deux billets.]{fr} Beim gemeinsamen Bestellen für zwei folgt [Nous voudrais…]{fr} Das letzte Beispiel ist eine konstruierte Lernäußerung.
+Drei kurze Proben aus dem Anfangsunterricht. Im eingeübten Cafégespräch fällt [*Je voudrais un jus de pomme.*]{fr} Am Kiosk verlangt dieselbe Person ohne Modell [*Je voudrais deux billets.*]{fr} Beim gemeinsamen Bestellen für zwei folgt [*Nous voudrais…*]{fr} Das letzte Beispiel ist eine konstruierte Lernäußerung.
 
 Im Protokoll lassen sich drei Dinge auseinanderhalten. Die Wendung ist abrufbar. Die Stelle für das Gewünschte ist austauschbar. Der Wechsel der Person gelingt hier noch nicht. Die letzte Form kann gerade beim Versuch entstanden sein, über die feste Wendung hinauszugehen. Auch ein Versprecher bleibt möglich.
 
@@ -131,7 +131,7 @@ Zum Weiterlernen zwei Bestellungen für Einzelne und Gruppen anhören und den Be
 
 **Wendungen im Längsschnitt.** [Myles, Hooper und Mitchell (1998)](https://doi.org/10.1111/0023-8333.00045) verfolgten drei feste Sequenzen bei 16 Kindern im Französischunterricht. Viele Kinder zerlegten sie allmählich und verwendeten Teile produktiv. Das belegt einen möglichen Weg vom gespeicherten Ausdruck zur Analyse. Aus drei untersuchten Sequenzen lässt sich keine allgemeine Reihenfolge für die französische Morphologie gewinnen.
 
-**Die Gegenrichtung prüfen.** Bei [französischen Fragekonstruktionen](https://doi.org/10.1017/S0272263199001023) untersuchten Myles, Mitchell und Hooper auch, wie selbst gebildete Formen und gelernte Sequenzen einander beeinflussen. Eine scheinbar einfache Frage wie [Tu viens quand ?]{fr} kann flexibel gebildet sein. Die formal aufwendigere Frage [Comment est-ce que tu t’appelles ?]{fr} kann als Ganzes abgerufen werden. Für die Beobachtung deshalb einmal die erfragte Information und einmal die Person wechseln. Strukturelle Länge allein wäre ein irreführendes Fortschrittsmaß.
+**Die Gegenrichtung prüfen.** Bei [französischen Fragekonstruktionen](https://doi.org/10.1017/S0272263199001023) untersuchten Myles, Mitchell und Hooper auch, wie selbst gebildete Formen und gelernte Sequenzen einander beeinflussen. Eine scheinbar einfache Frage wie [*Tu viens quand ?*]{fr} kann flexibel gebildet sein. Die formal aufwendigere Frage [*Comment est-ce que tu t’appelles ?*]{fr} kann als Ganzes abgerufen werden. Für die Beobachtung deshalb einmal die erfragte Information und einmal die Person wechseln. Strukturelle Länge allein wäre ein irreführendes Fortschrittsmaß.
 
 
 ## Querverweise

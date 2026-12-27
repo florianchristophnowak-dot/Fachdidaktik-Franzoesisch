@@ -31,7 +31,7 @@ Kooperatives Lernen organisiert Partner- und Gruppenarbeit so, dass alle gebrauc
 ## Haltung
 
 1. Interaktion ist nicht nur Ziel, sondern Motor des Spracherwerbs. Beim Aushandeln von Bedeutung durch Rückfragen, Klärungsbitten und Umformulierungen wird Input verarbeitbar (Long 1996). Eigene Sprachproduktion zwingt dazu, Formen genauer zu planen, Lücken zu bemerken und Hypothesen zu testen (Swain 1985). Im soziokulturellen Verständnis (Vygotsky, Bruner) stützen sich Lernende in der Zusammenarbeit gegenseitig (*étayage*, scaffolding).
-2. Kooperation ist kein Selbstzweck. Ein bloßes "Setzt euch zusammen und diskutiert" führt in der zweiten Fremdsprache oft zu Arbeitsvermeidung, zur Dominanz der Starken oder zum Wechsel ins Deutsche. Gruppenarbeit lohnt sich, wenn alle gebraucht werden: mit einer echten Informations-, Meinungs- oder Begründungslücke, mit individueller Verantwortlichkeit und mit Redemitteln (*boîte à outils*), sodass Französisch das Mittel der Zusammenarbeit ist (Johnson & Johnson 2009; Buchs et al. 2017; zur Aufgabenorientierung siehe A2).
+2. Kooperation ist kein Selbstzweck. Ein bloßes "*Setzt euch zusammen und diskutiert*" führt in der zweiten Fremdsprache oft zu Arbeitsvermeidung, zur Dominanz der Starken oder zum Wechsel ins Deutsche. Gruppenarbeit lohnt sich, wenn alle gebraucht werden: mit einer echten Informations-, Meinungs- oder Begründungslücke, mit individueller Verantwortlichkeit und mit Redemitteln (*boîte à outils*), sodass Französisch das Mittel der Zusammenarbeit ist (Johnson & Johnson 2009; Buchs et al. 2017; zur Aufgabenorientierung siehe A2).
 3. Die Lehrkraft moderiert und ist Sprachvorbild, nicht das Nadelöhr der Kommunikation. Laufen alle Beiträge über sie zurück, entsteht Schulkommunikation ohne echten Adressaten. Gute Unterrichtsgespräche folgen den Lernenden: echte Fragen, Wartezeit, Anschluss an Beiträge statt Abhaken. Interaktionskompetenz im Klassenzimmer (classroom interactional competence; Walsh 2011; Sert 2015) und dialogisches Unterrichten (Alexander 2020) heißen, Gesprächsrechte schrittweise abzugeben und Beiträge miteinander zu verknüpfen.
 4. Schweigen ist Planungszeit, kein Unterrichtsfehler. In der zweiten Fremdsprache brauchen Lernende Zeit, um zu verstehen, Gedanken zu ordnen und Wörter und Formen zu finden. Schon eine Wartezeit von drei bis fünf Sekunden statt unter einer Sekunde führt zu längeren Antworten und beteiligt mehr Lernende (Rowe 1986). Sprechen in Kleingruppen bereitet das Plenum vor, und eine fehlertolerante Haltung senkt Sprechangst und stärkt die Sprechbereitschaft (willingness to communicate; MacIntyre et al. 1998; siehe B3).
 5. Klare Abläufe sind Voraussetzung für offene Interaktion, nicht ihr Gegenteil. Die Steuerung des Unterrichtsalltags ist eine der wenigen wirklich echten Sprechsituationen auf Französisch. Im Sinne der aufgeklärten Einsprachigkeit (Butzkamm 2012) ist Französisch selbstverständliche Sprache für Organisation, Rückmeldung und Beziehung. Ein bewusster, sparsamer Rückgriff auf Deutsch bleibt legitim, etwa bei komplexer Metareflexion, in Konflikt- oder Sicherheitssituationen oder für eine schnelle Bedeutungsklärung mit der Sandwich-Technik (siehe A4).
@@ -74,7 +74,7 @@ Kooperatives Lernen organisiert Partner- und Gruppenarbeit so, dass alle gebrauc
 
 **Gleich viele Beiträge, aber wessen Entscheidung?**
 
-Zwei Personen schreiben eine gemeinsame Antwort an die Partnerschule. Die eine schlägt [On refuse.]{fr} vor, die andere ändert den Satz in [Cette date ne nous convient pas.]{fr} Im Versionsverlauf ist nur der Austausch sichtbar. Die beobachtende Person protokolliert ergänzend, wer nach dem Grund fragt, wer eine Alternative einbringt und wie beide die Endfassung festlegen. Fehlt der Austausch, erhält das Tandem einen neuen Auftrag. Vor dem Abschicken erklärt jede Person eine Entscheidung der jeweils anderen und lässt sich gegebenenfalls korrigieren.
+Zwei Personen schreiben eine gemeinsame Antwort an die Partnerschule. Die eine schlägt [*On refuse.*]{fr} vor, die andere ändert den Satz in [*Cette date ne nous convient pas.*]{fr} Im Versionsverlauf ist nur der Austausch sichtbar. Die beobachtende Person protokolliert ergänzend, wer nach dem Grund fragt, wer eine Alternative einbringt und wie beide die Endfassung festlegen. Fehlt der Austausch, erhält das Tandem einen neuen Auftrag. Vor dem Abschicken erklärt jede Person eine Entscheidung der jeweils anderen und lässt sich gegebenenfalls korrigieren.
 
 ## Best Practice Französisch
 
@@ -98,7 +98,7 @@ Zwei Personen schreiben eine gemeinsame Antwort an die Partnerschule. Die eine s
 | Gruppenarbeit auf Deutsch | Mit Beginn der Gruppenphase wechselt die Klasse fast ganz ins Deutsche; erst wenn die Lehrkraft an den Tisch kommt, wird stockend Französisch gesprochen. Die Aufgabe ist lösbar, ohne Französisch zu sprechen. | Fehlende oder zu abstrakte Redemittel, kognitive Überforderung, keine eingeübte Arbeitssprache. |
 | Frage-Antwort-Pingpong und Lehrerecho | Jeder Beitrag geht an die Lehrkraft zurück. Sie wiederholt fast jede Antwort korrekt (*Oui, très bien, il va au cinéma.*) und stellt sofort die nächste Frage; Lernende antworten mit einem Wort. | Sorge vor Kontrollverlust und Gewohnheit. Folge: hohe Lehrersprechzeit, kaum Schüler-Schüler-Interaktion. |
 | Keine Wartezeit | Nach weniger als einer Sekunde formuliert die Lehrkraft um, vereinfacht, nimmt die Schnellsten dran oder antwortet selbst. | Schweigen wird als Scheitern erlebt, die Planungszeit in der zweiten Fremdsprache unterschätzt. |
-| Arbeitsauftrag als Monolog | Lange, verschachtelte Erklärungen auf Französisch, danach Rückfragen auf Deutsch ("Was sollen wir nochmal machen?"). Gruppen sitzen ratlos oder arbeiten an etwas anderem. | Die *consigne* ist weder zerlegt noch visualisiert, das Verstehen wird vor Arbeitsbeginn nicht geprüft. |
+| Arbeitsauftrag als Monolog | Lange, verschachtelte Erklärungen auf Französisch, danach Rückfragen auf Deutsch ("*Was sollen wir nochmal machen?*"). Gruppen sitzen ratlos oder arbeiten an etwas anderem. | Die *consigne* ist weder zerlegt noch visualisiert, das Verstehen wird vor Arbeitsbeginn nicht geprüft. |
 | Methodenfeuerwerk | Umräumen und Rollenwechsel kosten 15 Minuten für ein Übungsziel, das ein Partnerdialog von vier Minuten erreicht hätte. | Äußere Aktivität wie Bewegung oder ein Methodenname wird mit gedanklicher und sprachlicher Aktivierung verwechselt. |
 | Verpuffende Sicherung | Auf *Qui veut présenter ?* melden sich immer dieselben zwei, die anderen hören nicht zu; alle Gruppen lesen nacheinander fast dasselbe vor. | Kein Zuhörauftrag für das Plenum, keine individuelle Verantwortlichkeit. |
 
@@ -114,21 +114,21 @@ Zwei Personen schreiben eine gemeinsame Antwort an die Partnerschule. Die eine s
 - **Wartezeit messen:** Sekunden zwischen dem Ende der Frage und der nächsten Äußerung der Lehrkraft (Ziel: mindestens drei).
 - **Sprachwahl in Gruppen:** an zwei bis drei Tischen mithören. Wie viel wird auf Französisch gesagt? Werden die *boîtes à outils* genutzt? Wie reagiert die Lehrkraft, wenn Deutsch gesprochen wird?
 - **Plenum:** Wie lang waren Schülerbeiträge, und wer sprach? Wurden Beiträge aufgegriffen?
-- Leitfrage: "Was hätten die Lernenden in Einzelarbeit nicht erreicht?"
+- Leitfrage: "*Was hätten die Lernenden in Einzelarbeit nicht erreicht?*"
 
 **Beraten**
 
-- **Wahrnehmung:** "Wie schätzen Sie in der Gesprächsphase zu Beginn der Sicherung das Verhältnis Ihrer Sprechzeit zur Sprechzeit der Lernenden ein? Darf ich Ihnen meine Skizze der Interaktionswege zeigen?"
-- **Gelungenes:** "An welcher Stelle hatten Sie den Eindruck, dass die Lernenden wirklich miteinander und nicht nur für Sie Französisch gesprochen haben?"
-- **Ursachen:** "In der Gruppenphase wechselten zwei Tische rasch ins Deutsche. Welche Vermutung haben Sie: Lag es am Verständnis der Aufgabe, an fehlenden Redemitteln oder an der Rollenverteilung?"
-- **Wartezeit:** "Nach Ihrem Impuls zur Karikatur entstand kurz Stille, und nach zwei Sekunden kam eine Hilfsfrage. Was ging Ihnen in diesem Moment durch den Kopf?"
-- **Alternativen:** "Wie ließe sich dieselbe Aufgabe so umbauen, dass die Partner ein echtes Informationsgefälle haben und einander zuhören müssen?"
-- **Steuerungssätze:** "Welche zwei Sätze auf Französisch legen Sie sich für die nächste Stunde bereit, um Beiträge an andere Lernende weiterzugeben, statt sie selbst zu kommentieren?"
-- **Entlastung:** "Welcher kleine Eingriff im Classroom Management, etwa eine sichtbare *consigne* oder ein Think-Schritt, würde Sie in dieser Lerngruppe am meisten entlasten?"
+- **Wahrnehmung:** "*Wie schätzen Sie in der Gesprächsphase zu Beginn der Sicherung das Verhältnis Ihrer Sprechzeit zur Sprechzeit der Lernenden ein? Darf ich Ihnen meine Skizze der Interaktionswege zeigen?*"
+- **Gelungenes:** "*An welcher Stelle hatten Sie den Eindruck, dass die Lernenden wirklich miteinander und nicht nur für Sie Französisch gesprochen haben?*"
+- **Ursachen:** "*In der Gruppenphase wechselten zwei Tische rasch ins Deutsche. Welche Vermutung haben Sie: Lag es am Verständnis der Aufgabe, an fehlenden Redemitteln oder an der Rollenverteilung?*"
+- **Wartezeit:** "*Nach Ihrem Impuls zur Karikatur entstand kurz Stille, und nach zwei Sekunden kam eine Hilfsfrage. Was ging Ihnen in diesem Moment durch den Kopf?*"
+- **Alternativen:** "*Wie ließe sich dieselbe Aufgabe so umbauen, dass die Partner ein echtes Informationsgefälle haben und einander zuhören müssen?*"
+- **Steuerungssätze:** "*Welche zwei Sätze auf Französisch legen Sie sich für die nächste Stunde bereit, um Beiträge an andere Lernende weiterzugeben, statt sie selbst zu kommentieren?*"
+- **Entlastung:** "*Welcher kleine Eingriff im Classroom Management, etwa eine sichtbare consigne oder ein Think-Schritt, würde Sie in dieser Lerngruppe am meisten entlasten?*"
 
 **Zwei Personen reden viel. Arbeiten sie auch zusammen?**
 
-Ein Tandem entwirft eine Entschuldigung an die Partnerklasse. A schlägt [On a oublié.]{fr} vor. B sagt [Il y a eu un problème.]{fr} Beide schreiben ihren eigenen Satz weiter. In einem zweiten Tandem fragt B [Si on dit « un problème », est-ce qu’on explique vraiment ce qui s’est passé ?]{fr} A ergänzt [On a oublié de confirmer la date.]{fr}
+Ein Tandem entwirft eine Entschuldigung an die Partnerklasse. A schlägt [*On a oublié.*]{fr} vor. B sagt [*Il y a eu un problème.*]{fr} Beide schreiben ihren eigenen Satz weiter. In einem zweiten Tandem fragt B [*Si on dit « un problème », est-ce qu’on explique vraiment ce qui s’est passé ?*]{fr} A ergänzt [*On a oublié de confirmer la date.*]{fr}
 
 Bei der Hospitation eine für den Text wichtige Entscheidung verfolgen. Wer bringt sie ein? Wer prüft den Vorschlag? Auf wessen Einwand hin verändert er sich? Gleich lange Redebeiträge im ersten Tandem verdecken, dass die beiden Alternativen nie gegeneinander abgewogen werden.
 
