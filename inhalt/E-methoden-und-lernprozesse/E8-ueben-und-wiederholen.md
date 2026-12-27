@@ -38,19 +38,19 @@ Ohne Üben keine Sprachkompetenz: Wörter, Formen und Wendungen müssen so oft a
 - **Fehler nach Ursache unterscheiden:** War die Zeitform falsch gewählt oder nur falsch gebildet? Fehlte die Form beim Abruf, oder war die Bedeutung unklar? Unterschiedliche Ursachen brauchen unterschiedliche Übungen (siehe F2).
 - **Hausaufgaben mit Qualität:** klar, in überschaubarer Zeit machbar, mit Bezug zur Stunde und zum nächsten Schritt, nicht nur Abschreiben oder Lückentexte. Hausaufgaben in der nächsten Stunde aufgreifen und Wahlmöglichkeiten lassen. Nur Verfahren aufgeben, die im Unterricht erprobt wurden, etwa: sechs Wendungen ohne Vorlage abrufen, die unsicheren berichtigen und mit zwei davon eine echte Nachricht schreiben.
 - **Wiederholungsphasen vor Klassenarbeiten:** Lernende erstellen *fiches de révision*, testen sich gegenseitig und bearbeiten Aufgaben im Format der Klassenarbeit; eine Liste mit *Je peux …*-Sätzen zeigt, was noch fehlt. Ein möglicher Vorlauf über etwa zwei Wochen: unbenotete Kurzdiagnose, kurze Abrufschleifen mit gezielter Rückmeldung, gemischte Aufgaben mit weniger Hilfen und eine Transferaufgabe, zuletzt ein Probedurchlauf im bekannten Format. Nach der Arbeit Fehler nach Ursachen ordnen und ausgewählte Inhalte nach ein bis drei Wochen erneut abrufen.
-- **Lernstrategien vermitteln:** zeigen, wie man allein übt: abfragen statt lesen, laut sprechen, Beispielsätze bilden, verteilt lernen. Den Unterschied zwischen "Ich habe es gelesen" und "Ich kann es abrufen" bewusst machen.
+- **Lernstrategien vermitteln:** zeigen, wie man allein übt: abfragen statt lesen, laut sprechen, Beispielsätze bilden, verteilt lernen. Den Unterschied zwischen "*Ich habe es gelesen*" und "*Ich kann es abrufen*" bewusst machen.
 - **Digitale Werkzeuge:** Lernapps mit Wiederholungsplan und Selbsttests unterstützen das Üben, wenn die Inhalte zur Stunde passen und der Datenschutz geklärt ist (siehe G1). Nur schulisch freigegebene Dienste nutzen, keine privaten Konten voraussetzen und eine Papierkartei als gleichwertige Alternative zulassen. Prüfen, ob die App die Lösung erst nach der Antwort zeigt und ob Genus, Aussprache und Beispielsätze stimmen. Dass ein bestimmtes Wiederholungsprogramm wirkt, gilt nicht für jede App (Lindsey et al. 2014).
 - **Sek II: Redemittel nach Funktionen wiederholen:** Diskursmittel nach ihrer Funktion ordnen (*concéder, nuancer, reformuler*), in neuen Texten wiederfinden und in neuen Debatten oder Sprachmittlungen verwenden. Musteraufsätze nicht als Ersatz für eigenes Argumentieren auswendig lernen lassen.
 
 **Genauer oder flüssiger mit y?**
 
-Zunächst antwortet das Tandem zu mehreren bekannten Zielen in derselben Zeitform. [Tu vas à la piscine ? Oui, j’y vais.]{fr} Danach wechseln die Zeitangaben auf den Karten. [Hier ? J’y suis allé. Demain ? Je vais y aller.]{fr} In der folgenden Stunde dient ein anderer Stadtplan als Anlass. Für die Auswertung zwei Fragen stellen. Stand [y]{fr} jeweils vor dem passenden Verb? Wo geriet der Satz innerhalb einer Wortgruppe ins Stocken? Bei sicherer Stellung und häufigen Pausen lohnt eine kurze Wiederholungsrunde. Bei flüssigen Fehlplatzierungen hilft der direkte Vergleich zweier Formen.
+Zunächst antwortet das Tandem zu mehreren bekannten Zielen in derselben Zeitform. [*Tu vas à la piscine ? Oui, j’y vais.*]{fr} Danach wechseln die Zeitangaben auf den Karten. [*Hier ? J’y suis allé. Demain ? Je vais y aller.*]{fr} In der folgenden Stunde dient ein anderer Stadtplan als Anlass. Für die Auswertung zwei Fragen stellen. Stand [y]{fr} jeweils vor dem passenden Verb? Wo geriet der Satz innerhalb einer Wortgruppe ins Stocken? Bei sicherer Stellung und häufigen Pausen lohnt eine kurze Wiederholungsrunde. Bei flüssigen Fehlplatzierungen hilft der direkte Vergleich zweier Formen.
 
 **Eine Wendung über drei Wochen verfolgen**
 
-Lernziel ist ein spontaner Gegenvorschlag mit [Et si on… ?]{fr} Nach einer ersten Tagesplanung schließen alle das Buch und reagieren auf [Le musée est fermé.]{fr} Am nächsten Unterrichtstag folgt vor der Wiederholung [Il pleut.]{fr} In der folgenden Woche blockiert eine Fahrplanänderung die ursprüngliche Idee. In Woche drei geraten zwei Vorschläge im Gruppenchat in Konflikt.
+Lernziel ist ein spontaner Gegenvorschlag mit [*Et si on… ?*]{fr} Nach einer ersten Tagesplanung schließen alle das Buch und reagieren auf [*Le musée est fermé.*]{fr} Am nächsten Unterrichtstag folgt vor der Wiederholung [*Il pleut.*]{fr} In der folgenden Woche blockiert eine Fahrplanänderung die ursprüngliche Idee. In Woche drei geraten zwei Vorschläge im Gruppenchat in Konflikt.
 
-Für jede Probe getrennt notieren, ob die kommunikative Absicht gelingt und welche Hilfe die Zielform brauchte. [On peut aller au cinéma.]{fr} löst möglicherweise die Situation. Soll zusätzlich [Et si on allait… ?]{fr} verfügbar werden, nach der freien Antwort einen zweiten Ausdruck erbitten.
+Für jede Probe getrennt notieren, ob die kommunikative Absicht gelingt und welche Hilfe die Zielform brauchte. [*On peut aller au cinéma.*]{fr} löst möglicherweise die Situation. Soll zusätzlich [*Et si on allait… ?*]{fr} verfügbar werden, nach der freien Antwort einen zweiten Ausdruck erbitten.
 
 Bei einer langen Pause kurz anstoßen, das Modell bei Bedarf geben und später in derselben Stunde erneut ohne Vorgabe abrufen. Bei flüssigem Abruf den Abstand erweitern. Ein überraschender Einbruch erst im Gruppenchat kann an den parallelen Gesprächsfäden liegen. Dann noch einmal mündlich prüfen.
 
@@ -101,7 +101,7 @@ Bei einer langen Pause kurz anstoßen, das Modell bei Bedarf geben und später i
 - Waren gemischte Formen vorher verständlich eingeführt, und können die Lernenden ihre Wahl begründen?
 - Welche Information aus der Übung bestimmt die nächste Stunde?
 - Ein Besuch zeigt die Leistung in der Übung, nicht das Behalten; darüber geben spätere Produkte oder ein späterer Abruf Auskunft. In der Nachbesprechung etwa an vier weniger präsenten Lernenden prüfen, was sie ohne Vorlage konnten, und einen Schritt vereinbaren: fünf Minuten Abruf mit Rückmeldung und ein Satz ohne Hilfe pro Person, zwei Wochen später erneut prüfen.
-- Leitfrage: "Was werden Ihre Lernenden in drei Wochen von dieser Stunde noch können, und was haben Sie dafür eingeplant?"
+- Leitfrage: "*Was werden Ihre Lernenden in drei Wochen von dieser Stunde noch können, und was haben Sie dafür eingeplant?*"
 
 ## Reflexionsfragen
 

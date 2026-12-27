@@ -63,13 +63,13 @@ Diversitätsorientierte, queere und rassismuskritische Ansätze der Fremdsprache
 
 **Wen stellen wir uns bei einer Rollenbezeichnung vor?**
 
-Für den Aufruf zu einem Schulradio vergleichen zwei Gruppen [On cherche des rédacteurs.]{fr} und [Tu veux rejoindre l’équipe de rédaction ?]{fr} Sie beschreiben zunächst unabhängig voneinander, wen sie angesprochen sehen, und begründen dies am Text. Dann wechseln sie nur das Bild und prüfen ihre Deutung erneut. Für die Redaktion zählt, welche Fassung die beabsichtigte Einladung klar und verständlich vermittelt. Weil die beiden Texte sich auch in Anrede und Satzart unterscheiden, ist der Unterrichtsvergleich kein Experiment zur Wirkung einer einzelnen grammatischen Form.
+Für den Aufruf zu einem Schulradio vergleichen zwei Gruppen [*On cherche des rédacteurs.*]{fr} und [*Tu veux rejoindre l’équipe de rédaction ?*]{fr} Sie beschreiben zunächst unabhängig voneinander, wen sie angesprochen sehen, und begründen dies am Text. Dann wechseln sie nur das Bild und prüfen ihre Deutung erneut. Für die Redaktion zählt, welche Fassung die beabsichtigte Einladung klar und verständlich vermittelt. Weil die beiden Texte sich auch in Anrede und Satzart unterscheiden, ist der Unterrichtsvergleich kein Experiment zur Wirkung einer einzelnen grammatischen Form.
 
 **Gleiche Redezeit, ungleicher Einfluss**
 
 Eine Schülerredaktion plant die nächste Ausgabe. Vier Figuren sprechen je zweimal. Eine verteilt Aufträge und entscheidet über den Titel, eine andere bestätigt beide Male, eine dritte liefert einen Beleg, die vierte stellt eine kritische Frage, auf die niemand eingeht. Die Klasse zählt im ersten Durchlauf die Beiträge. Im zweiten verfolgt sie, welcher Vorschlag in die Ausgabe gelangt und wessen Begründung dafür verwendet wird.
 
-Dann nur zwei Repliken verändern. Aus [D’accord.]{fr} wird [Attends, quelle est ta source ?]{fr} Die Redaktion muss darauf reagieren. [Tu as raison, on va vérifier avant de publier.]{fr} Wie verändert sich die Rolle der Figur, obwohl ihre Beitragszahl gleich bleibt?
+Dann nur zwei Repliken verändern. Aus [*D’accord.*]{fr} wird [*Attends, quelle est ta source ?*]{fr} Die Redaktion muss darauf reagieren. [*Tu as raison, on va vérifier avant de publier.*]{fr} Wie verändert sich die Rolle der Figur, obwohl ihre Beitragszahl gleich bleibt?
 
 Für eine Lehrwerksanalyse mehrere vergleichbare Szenen heranziehen und unklare Zuordnungen offen lassen. Im eigenen Unterricht zusätzlich prüfen, ob beim Verteilen der Rollen dieselben Lernenden immer erklären, assistieren oder entscheiden.
 
@@ -112,7 +112,7 @@ Für eine Lehrwerksanalyse mehrere vergleichbare Szenen heranziehen und unklare 
 
 - In der Nachbesprechung eine Seite des verwendeten Materials mit den Prüffragen ansehen und eine konkrete Ergänzung für die nächste Stunde ableiten.
 - Heikle Momente im Unterrichtsbesuch nicht als Panne werten, sondern Reaktionen gemeinsam durchspielen: Was wurde gesagt, was hätte die betroffene Person gebraucht, welcher Satz auf Französisch oder Deutsch hätte geholfen?
-- **Leitfrage:** Wer konnte sich heute im Material wiederfinden, wer hat etwas Neues gesehen, und wer hätte sich verletzt fühlen können?
+- **Leitfrage:** *Wer konnte sich heute im Material wiederfinden, wer hat etwas Neues gesehen, und wer hätte sich verletzt fühlen können?*
 
 ## Reflexionsfragen
 

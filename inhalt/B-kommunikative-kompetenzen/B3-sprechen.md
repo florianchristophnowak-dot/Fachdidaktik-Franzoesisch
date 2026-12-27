@@ -71,15 +71,15 @@ Eine Sprachnachricht kann ein längerer Beitrag an Abwesende und zugleich der n�
 
 **Mit mehreren Personen und Kanälen sprechen**
 
-Wenn im Videogespräch nach einer Verzögerung zwei Personen gleichzeitig beginnen, gehört auch das Zurückgeben des Wortes zur Interaktion. [Pardon, vas-y, je t’écoute.]{fr} Bei einem Tonausfall die Stelle eingrenzen. [Ça a coupé après « samedi ». Tu peux reprendre ?]{fr} Wer moderiert, bezieht auch schriftliche Beiträge in das Mehrpersonengespräch ein. [Inès propose dimanche dans le chat. Inès, tu veux expliquer pourquoi ?]{fr} Anschließend abwarten, ob die angesprochene Person sprechen oder lieber tippen möchte. Zu Verzögerungen in Videotandems vgl. Rusk und Pörn (2019).
+Wenn im Videogespräch nach einer Verzögerung zwei Personen gleichzeitig beginnen, gehört auch das Zurückgeben des Wortes zur Interaktion. [*Pardon, vas-y, je t’écoute.*]{fr} Bei einem Tonausfall die Stelle eingrenzen. [*Ça a coupé après « samedi ». Tu peux reprendre ?*]{fr} Wer moderiert, bezieht auch schriftliche Beiträge in das Mehrpersonengespräch ein. [*Inès propose dimanche dans le chat. Inès, tu veux expliquer pourquoi ?*]{fr} Anschließend abwarten, ob die angesprochene Person sprechen oder lieber tippen möchte. Zu Verzögerungen in Videotandems vgl. Rusk und Pörn (2019).
 
 **Wer ermöglicht den nächsten Gesprächszug?**
 
-Im Videogespräch plant ein Tandem die Arbeit an einer Ausstellung. Auf [Moi, le mercredi, je…]{fr} folgt eine Pause. A wartet, B ergänzt [je garde mon frère]{fr}. In einer zweiten Runde wechselt das Gegenüber. Eine beobachtende Person protokolliert die unvollständige Äußerung, die Reaktion und den nächsten Beitrag. Ist die Pause technisch bedingt, hilft [Tu m’entends toujours ?]{fr} Fehlt ein Wort, kann [Tu veux dire que tu n’es pas libre ?]{fr} weiterhelfen. Erst der Folgebeitrag zeigt, ob die Hilfe Raum zum Weiterreden eröffnet oder das Anliegen übergangen hat.
+Im Videogespräch plant ein Tandem die Arbeit an einer Ausstellung. Auf [*Moi, le mercredi, je…*]{fr} folgt eine Pause. A wartet, B ergänzt [*je garde mon frère*]{fr}. In einer zweiten Runde wechselt das Gegenüber. Eine beobachtende Person protokolliert die unvollständige Äußerung, die Reaktion und den nächsten Beitrag. Ist die Pause technisch bedingt, hilft [*Tu m’entends toujours ?*]{fr} Fehlt ein Wort, kann [*Tu veux dire que tu n’es pas libre ?*]{fr} weiterhelfen. Erst der Folgebeitrag zeigt, ob die Hilfe Raum zum Weiterreden eröffnet oder das Anliegen übergangen hat.
 
 **Was ändert die Anwesenheit des Gegenübers?**
 
-Zunächst mit demselben Plan erklären, wie man vom Bahnhof zur Jugendherberge kommt. A darf zeigen. Beim nächsten Mal hört B eine Aufnahme ohne Bild und zeichnet die Route. Zeigt B auf einen anderen Startpunkt, im zweiten Versuch nur die Ortsreferenz präzisieren. Für die Dialogvariante meldet B anschließend spontan [Je suis devant la poste, moi.]{fr} Das neue Ansetzen am Standort der anderen Person getrennt von der Qualität der ersten Erklärung beobachten. In der Oberstufe zusätzlich die Einwendung einer dritten Person über den Chat aufnehmen lassen.
+Zunächst mit demselben Plan erklären, wie man vom Bahnhof zur Jugendherberge kommt. A darf zeigen. Beim nächsten Mal hört B eine Aufnahme ohne Bild und zeichnet die Route. Zeigt B auf einen anderen Startpunkt, im zweiten Versuch nur die Ortsreferenz präzisieren. Für die Dialogvariante meldet B anschließend spontan [*Je suis devant la poste, moi.*]{fr} Das neue Ansetzen am Standort der anderen Person getrennt von der Qualität der ersten Erklärung beobachten. In der Oberstufe zusätzlich die Einwendung einer dritten Person über den Chat aufnehmen lassen.
 
 
 ## Best Practice Französisch
@@ -119,11 +119,11 @@ Zunächst mit demselben Plan erklären, wie man vom Bahnhof zur Jugendherberge k
 
 **2./3. Lernjahr · Tu vois la porte bleue ?**
 
-Eine Person erklärt vor einem gemeinsamen Lageplan den Weg vom Bus zur Sporthalle. Sie darf zeigen. Eine zweite Person bekommt dieselbe Aufgabe für einen abwesenden Gast, der später an der Haltestelle steht. Sie nimmt die Erklärung auf. [Quand tu descends du bus, traverse la rue. L’entrée du gymnase est à gauche, juste après la pharmacie.]{fr} Der Gast zeichnet den Weg ein und stellt eine nicht abgesprochene Rückfrage. In der zweiten Aufnahme nur die missverständliche Stelle verbessern. Die Gruppe findet heraus, welches Wort eine Zeigegeste ersetzt hat.
+Eine Person erklärt vor einem gemeinsamen Lageplan den Weg vom Bus zur Sporthalle. Sie darf zeigen. Eine zweite Person bekommt dieselbe Aufgabe für einen abwesenden Gast, der später an der Haltestelle steht. Sie nimmt die Erklärung auf. [*Quand tu descends du bus, traverse la rue. L’entrée du gymnase est à gauche, juste après la pharmacie.*]{fr} Der Gast zeichnet den Weg ein und stellt eine nicht abgesprochene Rückfrage. In der zweiten Aufnahme nur die missverständliche Stelle verbessern. Die Gruppe findet heraus, welches Wort eine Zeigegeste ersetzt hat.
 
 **Sek II · Une voix dans le chat**
 
-Vier Personen beraten über die Handynutzung an der Partnerschule. Die vierte schreibt nach der ersten Runde [Et ceux qui ont besoin de leur téléphone pour rentrer ?]{fr} Eine Person moderiert. Beobachten, ob der Einwand aufgegriffen wird, wer ihn präzisiert und ob er die Empfehlung verändert. Nach dem Rollenwechsel einen anderen Einwand einspielen. Der Wortlaut des Beschlusses vor und nach der Rückfrage belegt, was die Gruppe daraus gemacht hat.
+Vier Personen beraten über die Handynutzung an der Partnerschule. Die vierte schreibt nach der ersten Runde [*Et ceux qui ont besoin de leur téléphone pour rentrer ?*]{fr} Eine Person moderiert. Beobachten, ob der Einwand aufgegriffen wird, wer ihn präzisiert und ob er die Empfehlung verändert. Nach dem Rollenwechsel einen anderen Einwand einspielen. Der Wortlaut des Beschlusses vor und nach der Rückfrage belegt, was die Gruppe daraus gemacht hat.
 
 ## Stolpersteine
 
@@ -161,18 +161,18 @@ Vier Personen beraten über die Handynutzung an der Partnerschule. Die vierte sc
 
 - Vom Symptom zur Planungsentscheidung: Bleiben Lernende stumm oder sprechen sie Deutsch, gemeinsam klären, ob die Ursache inhaltlich (Thema unklar), sprachlich (Redemittel fehlen), sozial (Angst vor dem Plenum) oder im Ablauf lag (Auftrag zu vage).
 - Mikrosequenz neu planen: eine zähe Plenumsphase der Stunde gemeinsam als Think-Pair-Share oder als Kugellager mit zwei Runden entwerfen.
-- Sprechzeit: "Wie viel Sprechzeit hatte eine einzelne Schülerin oder ein einzelner Schüler heute, und an welcher Stelle ließe sie sich verdoppeln?"
-- Zuhören: "Mussten die Lernenden einander wirklich zuhören, oder hätten sie ihre Beiträge auch isoliert vortragen können?"
-- Redemittel: "Woran haben Sie erkannt, wer die Redemittel wirklich nutzte und für wen sie eher hinderlich oder unzureichend waren?"
-- Korrektur: "Welches Ziel hatte Ihre Korrektur in Minute X, und was hat sie beim Redefluss ausgelöst?"
-- Feedback: "Woran haben die Zuhörenden während der Präsentation gearbeitet, und wie wurde ihr Feedback für das weitere Lernen wirksam?"
-- Leitfrage: "Was konnten Ihre Lernenden nach dieser Stunde mündlich, was sie vorher nur mit mehr Hilfe konnten?"
+- Sprechzeit: "*Wie viel Sprechzeit hatte eine einzelne Schülerin oder ein einzelner Schüler heute, und an welcher Stelle ließe sie sich verdoppeln?*"
+- Zuhören: "*Mussten die Lernenden einander wirklich zuhören, oder hätten sie ihre Beiträge auch isoliert vortragen können?*"
+- Redemittel: "*Woran haben Sie erkannt, wer die Redemittel wirklich nutzte und für wen sie eher hinderlich oder unzureichend waren?*"
+- Korrektur: "*Welches Ziel hatte Ihre Korrektur in Minute X, und was hat sie beim Redefluss ausgelöst?*"
+- Feedback: "*Woran haben die Zuhörenden während der Präsentation gearbeitet, und wie wurde ihr Feedback für das weitere Lernen wirksam?*"
+- Leitfrage: "*Was konnten Ihre Lernenden nach dieser Stunde mündlich, was sie vorher nur mit mehr Hilfe konnten?*"
 
 Zu Wegauskunft und Aushandlung siehe die Fälle 4 und 5 mit Auftrag, drei konstruierten Leistungen und kommentierten Fördervorschlägen (siehe F6).
 
 **Derselbe Redeanteil, eine andere Gesprächsleistung**
 
-Zwei kurze Ausschnitte aus einer Wegplanung. A sagt [On passe par le pont ?]{fr} B antwortet [Oui. Et après, on va au musée.]{fr} Im zweiten Gespräch sagt A [Le pont est fermé.]{fr} B fragt [Même à pied ?]{fr} A präzisiert [Non, seulement pour les voitures.]{fr} B schließt [Alors, on peut passer.]{fr}
+Zwei kurze Ausschnitte aus einer Wegplanung. A sagt [*On passe par le pont ?*]{fr} B antwortet [*Oui. Et après, on va au musée.*]{fr} Im zweiten Gespräch sagt A [*Le pont est fermé.*]{fr} B fragt [*Même à pied ?*]{fr} A präzisiert [*Non, seulement pour les voitures.*]{fr} B schließt [*Alors, on peut passer.*]{fr}
 
 Im zweiten Fall hat B durch eine knappe Frage den Geltungsbereich der Sperrung geklärt. A hat die erste Aussage eingegrenzt. Diese zwei Leistungen getrennt notieren. Im ersten Fall gab es keinen erkennbaren Anlass für eine Reparatur. Eine fehlende Nachfrage rechtfertigt dort keinen Abzug.
 

@@ -59,9 +59,9 @@ Für das Fachseminar Französisch zählt das Thema dreifach. Der Französischunt
 
 **Fachliches Verstehen und sprachlichen Ausdruck gegenprüfen**
 
-Im Geografieunterricht erklären Lernende anhand zweier Klimadiagramme, warum sich die Wachstumszeiten unterscheiden. Zuerst markieren sie die trockenen Monate und ordnen selbst gewählte Belege zu. Anschließend erklären sie den Zusammenhang auf Französisch. Eine Hilfe kann [Même si …, la croissance reste limitée parce que …]{fr} sein.
+Im Geografieunterricht erklären Lernende anhand zweier Klimadiagramme, warum sich die Wachstumszeiten unterscheiden. Zuerst markieren sie die trockenen Monate und ordnen selbst gewählte Belege zu. Anschließend erklären sie den Zusammenhang auf Französisch. Eine Hilfe kann [*Même si …, la croissance reste limitée parce que …*]{fr} sein.
 
-Wer die Daten richtig verknüpft, sprachlich aber bei [il fait chaud]{fr} stehen bleibt, erhält ein Gerüst für Kausalität und Einschränkung. Wer flüssig spricht und dabei die Niederschlagskurve verwechselt, braucht eine fachliche Rückfrage. Als Transfer dient ein drittes Diagramm ohne vorgegebene Verknüpfung. Bei der Auswertung begründet das Tandem aus Sachfach und Französisch, wo sich beide Beobachtungen stützen.
+Wer die Daten richtig verknüpft, sprachlich aber bei [*il fait chaud*]{fr} stehen bleibt, erhält ein Gerüst für Kausalität und Einschränkung. Wer flüssig spricht und dabei die Niederschlagskurve verwechselt, braucht eine fachliche Rückfrage. Als Transfer dient ein drittes Diagramm ohne vorgegebene Verknüpfung. Bei der Auswertung begründet das Tandem aus Sachfach und Französisch, wo sich beide Beobachtungen stützen.
 
 ## Best Practice Französisch
 
@@ -75,9 +75,9 @@ Wer die Daten richtig verknüpft, sprachlich aber bei [il fait chaud]{fr} stehen
 
 **Geographie · Kann die Klasse eine Karte kritisch auswerten?**
 
-Eine didaktische Modellkarte zeigt in zwei Gemeinden je 100 unbesetzte Wohnungen. Eine Tabelle nennt 1 000 bzw. 5 000 Wohnungen insgesamt. Die Redaktion schlägt vor [Les deux communes sont autant touchées par la vacance.]{fr} Als Erstes markieren alle, was auf der Karte tatsächlich gleich ist. Danach wählen sie für einen Vergleich zwischen absoluten Zahlen und Anteilen und beschriften die Legende neu.
+Eine didaktische Modellkarte zeigt in zwei Gemeinden je 100 unbesetzte Wohnungen. Eine Tabelle nennt 1 000 bzw. 5 000 Wohnungen insgesamt. Die Redaktion schlägt vor [*Les deux communes sont autant touchées par la vacance.*]{fr} Als Erstes markieren alle, was auf der Karte tatsächlich gleich ist. Danach wählen sie für einen Vergleich zwischen absoluten Zahlen und Anteilen und beschriften die Legende neu.
 
-Wer 10 % und 2 % korrekt einträgt, aber nur [cent et cent]{fr} sagt, erhält [En nombre …, alors qu’en proportion …]{fr} Wer flüssig von einem gleich großen Problem spricht, braucht eine fachliche Rückfrage. [Dix logements vides sur vingt, est-ce la même situation que dix sur mille ?]{fr}
+Wer 10 % und 2 % korrekt einträgt, aber nur [*cent et cent*]{fr} sagt, erhält [*En nombre …, alors qu’en proportion …*]{fr} Wer flüssig von einem gleich großen Problem spricht, braucht eine fachliche Rückfrage. [*Dix logements vides sur vingt, est-ce la même situation que dix sur mille ?*]{fr}
 
 Im Abschluss getrennt sichern, welche Bezugsgröße gewählt wurde und wie der Kontrast versprachlicht wurde. Auch die Quote allein erklärt die Ursachen des Leerstands nicht.
 
@@ -108,10 +108,10 @@ Im Abschluss getrennt sichern, welche Bezugsgröße gewählt wurde und wie der K
 | Werden Hilfen zurückgenommen? | In späteren Phasen gibt es weniger Satzanfänge, und die Lernenden formulieren freier. |
 | Wie wird korrigiert? | Fachbegriffe und verständnisstörende Fehler werden aufgegriffen, anderes wird eher umformuliert. |
 
-- In der Nachbesprechung zuerst über das Fach sprechen, dann über die Sprache. Die Frage "Was haben die Lernenden fachlich gelernt?" verhindert, dass eine sprachlich lebhafte Stunde ohne fachlichen Ertrag als gelungen gilt.
+- In der Nachbesprechung zuerst über das Fach sprechen, dann über die Sprache. Die Frage "*Was haben die Lernenden fachlich gelernt?*" verhindert, dass eine sprachlich lebhafte Stunde ohne fachlichen Ertrag als gelungen gilt.
 - Bei Referendarinnen und Referendaren mit bilingualem Sachfach die Rückmeldungen der Fachleitungen beider Fächer abstimmen, damit fachliche und sprachliche Hinweise nicht gegeneinander laufen.
-- Den Anteil von Deutsch nicht als Fehler zählen, sondern nach seiner Funktion fragen: Wann half er, und wann ersetzte er Französisch, das die Lernenden schon konnten?
-- **Leitfrage:** Was hätten die Lernenden in dieser Stunde fachlich gelernt, wenn sie auf Deutsch unterrichtet worden wären, und was haben sie sprachlich und interkulturell zusätzlich gelernt?
+- Den Anteil von Deutsch nicht als Fehler zählen, sondern nach seiner Funktion fragen: *Wann half er, und wann ersetzte er Französisch, das die Lernenden schon konnten?*
+- **Leitfrage:** *Was hätten die Lernenden in dieser Stunde fachlich gelernt, wenn sie auf Deutsch unterrichtet worden wären, und was haben sie sprachlich und interkulturell zusätzlich gelernt?*
 
 ## Reflexionsfragen
 

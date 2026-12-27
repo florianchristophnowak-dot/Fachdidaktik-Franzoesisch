@@ -101,9 +101,9 @@ In der Folgestunde einige Ausdrücke einzeln ohne Punkte abrufen lassen. Beteili
 - Welche Information war nur durch Partnerkommunikation zugänglich, und welche Denkoperation war für die Lösung unverzichtbar?
 - Redeprotokoll über fünf Minuten: Wie viele verschiedene Lernende sprechen, wie viele eigene französische Beiträge gibt es, und welche Sprachhandlungen (fragen, reagieren, begründen, reparieren)?
 - Zeitstruktur: Wie viele Minuten entfielen auf Regeln, Spiel, Rückmeldung, Sicherung und Transfer?
-- Kurzbefragung nicht nur nach dem Spaß: Was konnte ich selbstständig sagen oder verstehen? Wobei half mir das Spiel? Welche Hürden hätte jemand ohne eigenes Smartphone gehabt?
-- Beratungsimpuls: Was bliebe vom Lernen, wenn die Punkte wegfielen, die Informationslücke aber bliebe?
-- Leitfrage: "Was hätten Ihre Lernenden verpasst, wenn Sie dieselbe Übung ohne Spiel gemacht hätten?"
+- Kurzbefragung nicht nur nach dem Spaß: *Was konnte ich selbstständig sagen oder verstehen? Wobei half mir das Spiel? Welche Hürden hätte jemand ohne eigenes Smartphone gehabt?*
+- Beratungsimpuls: *Was bliebe vom Lernen, wenn die Punkte wegfielen, die Informationslücke aber bliebe?*
+- Leitfrage: "*Was hätten Ihre Lernenden verpasst, wenn Sie dieselbe Übung ohne Spiel gemacht hätten?*"
 
 ## Reflexionsfragen
 

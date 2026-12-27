@@ -86,7 +86,7 @@ Vor dem Einsatz eine Kollegin mit abgedecktem Fließtext lösen lassen. Danach d
 
 **1./2. Lernjahr: "Le dialogue devient une enquête".** Ein Lehrwerksdialog über Freizeit wird zur Umfrage: Lernende erhalten nur die Fragen, interviewen drei Mitschülerinnen und Mitschüler und vergleichen die Antworten mit den Figuren des Lehrwerks.
 
-**2. Lernjahr, A1+/A2: "Mon profil audio pour un échange scolaire".** Eine Doppelstunde (90 Minuten) ergänzt das didaktisierte Hörverstehen des Lehrwerks um natürlich gesprochenes Französisch, etwa im Anschluss an eine Freizeit-Unité von *Découvertes 2* oder *À plus ! 2*. Material: das Wortfeld Freizeit aus dem Lehrwerk, drei kurze Aufnahmen französischsprachiger Jugendlicher von Audio-Lingua (je 35 bis 55 Sekunden, A1/A2) und ein gestuftes Arbeitsblatt mit *coups de pouce* (Niveau A: Bilder zuordnen und Lückentabelle; Niveau B: offene Stichworttabelle mit Begründungen). Einstieg mit einer Blitzumfrage (*Tu fais quoi le week-end ?*, 10 Minuten). Dann dreimal hören (25 Minuten): global (*Qui aime le sport, la musique, le cinéma ?*), selektiv auf selbst gewähltem Niveau und zur Kontrolle mit einem Transkriptausschnitt, der Gesprächspartikeln wie *ben*, *en fait* und *du coup* zeigt. Kurze Sprachreflexion (10 Minuten): Was klingt im echten Französisch anders als im Lehrwerksdialog, etwa Sprechtempo, Elisionen und *mots de remplissage*? Lernaufgabe (35 Minuten): Jede Person nimmt eine Sprachnachricht von etwa 45 Sekunden für einen Schüleraustausch auf und baut mindestens zwei der gehörten Diskursmarker ein. Zum Schluss Partnerfeedback mit drei Kriterien: Verständlichkeit, Inhalt, Flüssigkeit (10 Minuten).
+**2. Lernjahr, A1+/A2: "Mon profil audio pour un échange scolaire".** Eine Doppelstunde (90 Minuten) ergänzt das didaktisierte Hörverstehen des Lehrwerks um natürlich gesprochenes Französisch, etwa im Anschluss an eine Freizeit-Unité von *Découvertes 2* oder *À plus ! 2*. Material: das Wortfeld Freizeit aus dem Lehrwerk, drei kurze Aufnahmen französischsprachiger Jugendlicher von Audio-Lingua (je 35 bis 55 Sekunden, A1/A2) und ein gestuftes Arbeitsblatt mit *coups de pouce* (Niveau A: Bilder zuordnen und Lückentabelle; Niveau B: offene Stichworttabelle mit Begründungen). Einstieg mit einer Blitzumfrage (*Tu fais quoi le week-end ?*, 10 Minuten). Dann dreimal hören (25 Minuten): global (*Qui aime le sport, la musique, le cinéma ?*), selektiv auf selbst gewähltem Niveau und zur Kontrolle mit einem Transkriptausschnitt, der Gesprächspartikeln wie *ben*, *en fait* und *du coup* zeigt. Kurze Sprachreflexion (10 Minuten): *Was klingt im echten Französisch anders als im Lehrwerksdialog, etwa Sprechtempo, Elisionen und mots de remplissage?* Lernaufgabe (35 Minuten): Jede Person nimmt eine Sprachnachricht von etwa 45 Sekunden für einen Schüleraustausch auf und baut mindestens zwei der gehörten Diskursmarker ein. Zum Schluss Partnerfeedback mit drei Kriterien: Verständlichkeit, Inhalt, Flüssigkeit (10 Minuten).
 
 **3. Lernjahr: "Unité allégée".** Eine Lektion wird analysiert: Von 18 Übungen bleiben acht, die zur Lernaufgabe führen, zwei werden durch authentische Kurzvideos ersetzt. Gewonnen sind zwei Stunden für die Lernaufgabe.
 
@@ -119,15 +119,15 @@ Vor dem Einsatz eine Kollegin mit abgedecktem Fließtext lösen lassen. Danach d
 - **Material im Einsatz:** Stößt das Material Interaktion auf Französisch an, oder bindet es den Blick aller ins Buch oder aufs Arbeitsblatt? In welcher Sozialform wurden Lehrwerksaufgaben bearbeitet?
 - **Differenzierung:** Werden gestufte Hilfen, Wahlmöglichkeiten und Strategien angesprochen und von den Lernenden selbstständig genutzt?
 - **Authentisches Material:** Sind die Hürden über gestufte Aufgaben und Strategien zu bewältigen, ohne Rückfall ins satzweise Übersetzen?
-- Leitfrage: "Warum dieses Material, und was haben Sie weggelassen?"
+- Leitfrage: "*Warum dieses Material, und was haben Sie weggelassen?*"
 
 **Beraten**
 
-- **Zielbeitrag:** "Welchen Beitrag hat Aufgabe X aus dem Lehrwerk zur heutigen Zielkompetenz geleistet, und was wäre passiert, wenn Sie sie gestrichen oder umgestellt hätten?"
-- **Passung:** "An welcher Stelle war das Material aus dem Buch für Ihre Lerngruppe zu eng, zu schwer oder zu leicht, und wie ließe sich die Aufgabe beim nächsten Mal mit wenig Aufwand anpassen?"
-- **Interaktion:** "Wann wurde das Buch heute zum Gesprächsanlass, und wann wirkte es eher wie eine Barriere zwischen den Lernenden?"
-- **Differenzierung:** "Wie konnten stärkere und schwächere Lernende mit demselben Material unterschiedlich anspruchsvoll arbeiten?"
-- **Authentizität:** "Wie haben Sie Authentizität des Materials und sprachliche Bewältigbarkeit abgewogen, und welche Verstehensstrategie war heute entscheidend?"
+- **Zielbeitrag:** "*Welchen Beitrag hat Aufgabe X aus dem Lehrwerk zur heutigen Zielkompetenz geleistet, und was wäre passiert, wenn Sie sie gestrichen oder umgestellt hätten?*"
+- **Passung:** "*An welcher Stelle war das Material aus dem Buch für Ihre Lerngruppe zu eng, zu schwer oder zu leicht, und wie ließe sich die Aufgabe beim nächsten Mal mit wenig Aufwand anpassen?*"
+- **Interaktion:** "*Wann wurde das Buch heute zum Gesprächsanlass, und wann wirkte es eher wie eine Barriere zwischen den Lernenden?*"
+- **Differenzierung:** "*Wie konnten stärkere und schwächere Lernende mit demselben Material unterschiedlich anspruchsvoll arbeiten?*"
+- **Authentizität:** "*Wie haben Sie Authentizität des Materials und sprachliche Bewältigbarkeit abgewogen, und welche Verstehensstrategie war heute entscheidend?*"
 
 ## Reflexionsfragen
 

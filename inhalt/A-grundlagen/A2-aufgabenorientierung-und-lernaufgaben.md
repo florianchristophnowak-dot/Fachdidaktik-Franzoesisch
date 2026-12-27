@@ -71,11 +71,11 @@ Eine Aufgabe (task, tâche) ist eine Sprachhandlung mit einem außersprachlichen
 
 **Die Aufgabe auf echte Abhängigkeit prüfen**
 
-Eine Person wählt aus drei Freizeitangeboten und schreibt eine Empfehlung. Im zweiten Durchgang bekommt nur das Gegenüber eine neue Bedingung, etwa [J’ai déjà vu le film.]{fr} Es entscheidet selbst, wie es reagiert. Welche nächste Äußerung muss sich jetzt ändern? So lässt sich schon beim Entwerfen prüfen, ob der Beitrag des Partners für die Lösung gebraucht wird. Eine Übung am Modell darf der offenen Fortsetzung vorausgehen. Die Unterscheidung ist für den Chat ebenso wichtig wie für das Rollenspiel (siehe B4 und B6).
+Eine Person wählt aus drei Freizeitangeboten und schreibt eine Empfehlung. Im zweiten Durchgang bekommt nur das Gegenüber eine neue Bedingung, etwa [*J’ai déjà vu le film.*]{fr} Es entscheidet selbst, wie es reagiert. Welche nächste Äußerung muss sich jetzt ändern? So lässt sich schon beim Entwerfen prüfen, ob der Beitrag des Partners für die Lösung gebraucht wird. Eine Übung am Modell darf der offenen Fortsetzung vorausgehen. Die Unterscheidung ist für den Chat ebenso wichtig wie für das Rollenspiel (siehe B4 und B6).
 
 **Eine Aufgabe dreimal spielen und den Transfer prüfen**
 
-Im vierten Lernjahr gibt A dem Partner telefonisch Auskunft über einen verlorenen Koffer. B hat vier ähnliche Abbildungen und muss den richtigen zuordnen. In Runde zwei erklärt A denselben Fall einer neuen Person. Vorher hört A eine Rückmeldung zu genau einer missverständlichen Stelle. [Il est noir avec une petite étiquette rouge sur le côté.]{fr} In der nächsten Stunde meldet A ein verlorenes Fahrrad, dessen unterscheidendes Merkmal der Gepäckträger ist.
+Im vierten Lernjahr gibt A dem Partner telefonisch Auskunft über einen verlorenen Koffer. B hat vier ähnliche Abbildungen und muss den richtigen zuordnen. In Runde zwei erklärt A denselben Fall einer neuen Person. Vorher hört A eine Rückmeldung zu genau einer missverständlichen Stelle. [*Il est noir avec une petite étiquette rouge sur le côté.*]{fr} In der nächsten Stunde meldet A ein verlorenes Fahrrad, dessen unterscheidendes Merkmal der Gepäckträger ist.
 
 Die Lehrkraft dokumentiert erstens, ob die Zuordnung gelang, zweitens, welche Rückfrage nötig war, und drittens, ob das entscheidende Merkmal spontan genannt wurde. Eine kürzere Beschreibung kann leistungsstärker sein, wenn sie den Gegenstand früher eindeutig identifiziert. Im Fachseminar vergleichen, was durch Vertrautheit mit der Aufgabe und was durch präzisere Sprache erklärbar ist.
 
@@ -93,9 +93,9 @@ Die Lehrkraft dokumentiert erstens, ob die Zuordnung gelang, zweitens, welche R�
 
 **Anfangsunterricht · Wer hat den richtigen Schlüssel?**
 
-Drei fast gleiche Grundrisse zeigen einen Schlüssel unter dem kleinen Tisch, auf dem kleinen Tisch oder unter dem großen Tisch. Nur die Lehrkraft kennt den gesuchten Plan. Sie spricht hinter einem Sichtschutz. [La clé est sous la petite table.]{fr} Alle legen einzeln einen Chip auf den passenden Plan. Die Wahl wird vor dem Vergleich festgehalten.
+Drei fast gleiche Grundrisse zeigen einen Schlüssel unter dem kleinen Tisch, auf dem kleinen Tisch oder unter dem großen Tisch. Nur die Lehrkraft kennt den gesuchten Plan. Sie spricht hinter einem Sichtschutz. [*La clé est sous la petite table.*]{fr} Alle legen einzeln einen Chip auf den passenden Plan. Die Wahl wird vor dem Vergleich festgehalten.
 
-Der erste Fehlgriff ist informativ. Wer „auf dem kleinen Tisch“ wählt, braucht einen neuen Kontrast für die Lage. Wer „unter dem großen Tisch“ wählt, hat die Präposition möglicherweise schon verarbeitet. Beim zweiten Versuch variiert nur das fragliche Merkmal. Die Lehrkraft mischt die Karten und lässt eine Rückfrage zu, etwa [La grande ou la petite ?]{fr}
+Der erste Fehlgriff ist informativ. Wer „auf dem kleinen Tisch“ wählt, braucht einen neuen Kontrast für die Lage. Wer „unter dem großen Tisch“ wählt, hat die Präposition möglicherweise schon verarbeitet. Beim zweiten Versuch variiert nur das fragliche Merkmal. Die Lehrkraft mischt die Karten und lässt eine Rückfrage zu, etwa [*La grande ou la petite ?*]{fr}
 
 Probe auf Abkürzungen vor der Stunde. Gibt es auf nur einem Plan überhaupt einen Tisch, genügt das Wort [table]{fr}. Dann muss das Material geändert werden. Ein längerer Arbeitsauftrag erhöht hier bloß die Hörlast.
 
@@ -104,21 +104,21 @@ Probe auf Abkürzungen vor der Stunde. Gibt es auf nur einem Plan überhaupt ein
 
 | Stolperstein | Woran man es erkennt |
 | --- | --- |
-| Aufgabe im Übungskostüm | Alle müssen nur die eingeführte Struktur reproduzieren, das Ergebnis ist inhaltlich egal: "Schreibt einen Dialog über euren Urlaub mit mindestens sechs Verben im *passé composé*." |
+| Aufgabe im Übungskostüm | Alle müssen nur die eingeführte Struktur reproduzieren, das Ergebnis ist inhaltlich egal: "*Schreibt einen Dialog über euren Urlaub mit mindestens sechs Verben im passé composé.*" |
 | Überentlastung | Wortschatz- und Grammatikübungen füllen 35 Minuten, für die Aufgabe bleiben fünf; alle Sätze sind vorher erarbeitet, die Schüleräußerungen sind fast identisch. |
-| Unterstützungsarmut | "Diskutiert zehn Minuten auf Französisch" ohne Wortschatz, Ideen oder Textgrundlage. Ergebnis: Schweigen oder Deutsch. |
+| Unterstützungsarmut | "*Diskutiert zehn Minuten auf Französisch*" ohne Wortschatz, Ideen oder Textgrundlage. Ergebnis: Schweigen oder Deutsch. |
 | Grammatik am falschen Ort | Lange Grammatikphase vorher oder Korrektur jeder Äußerung während der Aufgabe. |
 | Kein Bezug zum Ergebnis | Plakat, Rollenspiel oder App ohne erkennbares kommunikatives Problem. |
 | Produkt ohne Auswertung | Es entstehen ansprechende Plakate oder Videos, aber nach der Präsentation geht es ohne Sprachfokus weiter; die Lernenden kommunizieren mit dem, was sie schon können, und lernen sprachlich kaum dazu. |
 | Lern- und Leistungsaufgabe vermischt | In der Aufgabenphase greift die Lehrkraft in jede Äußerung ein, verteilt Punkte für erste Entwürfe oder verbietet Hilfsmittel; die Lernenden äußern sich knapp und vorsichtig. |
-| Ziel unklar, Zuhörende passiv | Die Lernenden fragen "Warum machen wir das?"; bei der Präsentation hat der Rest der Klasse keinen Beobachtungs- oder Weiterarbeitsauftrag. |
+| Ziel unklar, Zuhörende passiv | Die Lernenden fragen "*Warum machen wir das?*"; bei der Präsentation hat der Rest der Klasse keinen Beobachtungs- oder Weiterarbeitsauftrag. |
 | Eigenständigkeit überschätzt | Mehrteilige französische Arbeitsanweisungen überfordern die Lesekompetenz; viel Arbeitszeit geht für organisatorische Rückfragen auf Deutsch verloren. |
 
 ## Beobachten und beraten
 
 **Beobachten**
 
-- Nicht "War das echtes TBLT?" fragen, sondern den Grad der Aufgabenorientierung prüfen: Steht ein inhaltliches Ziel über dem Sprachmittel? Gibt es mehrere sprachliche Wege? Hat das Ergebnis Folgen für den weiteren Verlauf?
+- Nicht "*War das echtes TBLT?*" fragen, sondern den Grad der Aufgabenorientierung prüfen: Steht ein inhaltliches Ziel über dem Sprachmittel? Gibt es mehrere sprachliche Wege? Hat das Ergebnis Folgen für den weiteren Verlauf?
 - Aufgabenqualität und Transparenz: Gibt es eine echte Lücke und ein erkennbares Zielprodukt mit Adressaten? Kennen die Lernenden die Erfolgskriterien, und greifen Teilaufgaben und Hilfen ineinander?
 - Vorentlastung: Was wird entlastet, Inhalt, Strategie oder Sprache? Welche Hilfe nimmt den Lernenden die eigentliche Denkarbeit ab?
 - Sprachanteil: Wie viel Zeit sprechen oder schreiben die Lernenden selbst auf Französisch, und handeln sie Bedeutungen wirklich aus? Auch input-basierte Aufgaben mit wenig Output können hoch aktivierend sein.
@@ -127,12 +127,12 @@ Probe auf Abkürzungen vor der Stunde. Gibt es auf nur einem Plan überhaupt ein
 
 **Beraten**
 
-- **Echtheit:** Hätten die Lernenden das Zielprodukt auch erreichen können, ohne wirklich miteinander zu kommunizieren? Wo genau lag die Lücke?
-- **Form und Inhalt:** An welcher Stelle brauchten die Lernenden die eingeführte Struktur wirklich für ihr Produkt, und wo wirkte sie aufgesetzt?
-- **Vorentlastung und Zeit:** Welche Vorbereitung war unverzichtbar, und was hätte als freiwilliger *coup de pouce* ausgelagert werden können, um mehr Zeit für die Aufgabe zu gewinnen?
-- **Spracharbeit:** Welche Lücken sind Ihnen in der Gruppenarbeit aufgefallen, und wie lassen sie sich in der nächsten Stunde für einen kurzen Sprachfokus nutzen?
-- **Präsentation:** Was haben die Zuhörenden während der Präsentationen gedanklich und sprachlich getan, und wie könnten die Produkte weiterverarbeitet werden?
-- **Leitfrage:** "Was hätten Ihre Lernenden von der Aufgabe gehabt, wenn sie sie auf Deutsch gelöst hätten?"
+- **Echtheit:** *Hätten die Lernenden das Zielprodukt auch erreichen können, ohne wirklich miteinander zu kommunizieren? Wo genau lag die Lücke?*
+- **Form und Inhalt:** *An welcher Stelle brauchten die Lernenden die eingeführte Struktur wirklich für ihr Produkt, und wo wirkte sie aufgesetzt?*
+- **Vorentlastung und Zeit:** *Welche Vorbereitung war unverzichtbar, und was hätte als freiwilliger coup de pouce ausgelagert werden können, um mehr Zeit für die Aufgabe zu gewinnen?*
+- **Spracharbeit:** *Welche Lücken sind Ihnen in der Gruppenarbeit aufgefallen, und wie lassen sie sich in der nächsten Stunde für einen kurzen Sprachfokus nutzen?*
+- **Präsentation:** *Was haben die Zuhörenden während der Präsentationen gedanklich und sprachlich getan, und wie könnten die Produkte weiterverarbeitet werden?*
+- **Leitfrage:** "*Was hätten Ihre Lernenden von der Aufgabe gehabt, wenn sie sie auf Deutsch gelöst hätten?*"
 
 ## Reflexionsfragen
 

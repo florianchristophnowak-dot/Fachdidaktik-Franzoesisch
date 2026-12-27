@@ -43,7 +43,7 @@ Mehrsprachigkeitsdidaktik nutzt die Sprachen, die Lernende schon mitbringen, sys
 
 - Englisch von Anfang an als Brückensprache nutzen: *important, possible, information, changer – to change*. Schon im ersten Lernjahr in authentischen Kurztexten (Plakate, Speisekarten, Kurznachrichten) Internationalismen suchen lassen und Wortschatznetze mehrsprachig anlegen: *français, anglais, allemand* und eine Spalte *une autre langue que je connais*.
 - Latein für Wortfamilien und Wortbildung nutzen (*scribere → écrire, description*), aber nicht als Königsweg und ohne Nicht-Lateiner auszuschließen.
-- Herkunftssprachen über offene Fragen einbeziehen: "Gibt es in einer Sprache, die jemand kennt, etwas Ähnliches?" Die Lehrkraft muss die Sprache nicht können. Lernende liefern Hypothesen, Wörterbuch oder Online-Nachschlagewerk sichern sie ab.
+- Herkunftssprachen über offene Fragen einbeziehen: "*Gibt es in einer Sprache, die jemand kennt, etwas Ähnliches?*" Die Lehrkraft muss die Sprache nicht können. Lernende liefern Hypothesen, Wörterbuch oder Online-Nachschlagewerk sichern sie ab.
 - Grammatik-Mikrovergleiche nur so weit, wie sie eine konkrete französische Lernschwierigkeit lösen. Ergiebig sind etwa *passé composé* und *imparfait* im Vergleich mit *simple past* und *past progressive*, *aller* + Infinitiv und *going to*, dazu Negation, Adjektivstellung und Genus. Wer eine Sprache ohne bestimmten Artikel spricht, etwa Russisch, Polnisch oder Türkisch, braucht beim Artikel oft mehr Aufmerksamkeit; das ist ein Diagnosehinweis, kein Defizit.
 - Kurz, häufig, eingebettet: ein "Mehrsprachigkeitsfenster" von 5 bis 15 Minuten in der normalen Reihe wirkt mehr als ein Projekttag.
 - Mehrsprachig planen, französisch produzieren: In Partner- und Gruppenarbeit dürfen Ideen kurz auf Deutsch oder in einer anderen Sprache gesammelt und geordnet werden, das Produkt entsteht auf Französisch. Gestufte Hilfekarten machen die Brücken sichtbar.
@@ -63,7 +63,7 @@ Auf einer Seite steht [Location de vélos]{fr}. Ein englischsprachiger Kommentar
 
 **Eine Transferhypothese ausprobieren und begründet verwerfen**
 
-Die Lehrkraft gibt [J’attends le bus.]{fr} und [I attend a French class.]{en} vor. Die Lernenden notieren zuerst, was die ähnliche Form nahelegt. Anschließend lesen sie [Le bus a vingt minutes de retard.]{fr} und begründen, welche Deutung nun trägt. Schließlich formulieren sie [J’attends ma sœur.]{fr} oder [Je suis un cours de français.]{fr} für eine neue Situation.
+Die Lehrkraft gibt [*J’attends le bus.*]{fr} und [*I attend a French class.*]{en} vor. Die Lernenden notieren zuerst, was die ähnliche Form nahelegt. Anschließend lesen sie [Le bus a vingt minutes de retard.]{fr} und begründen, welche Deutung nun trägt. Schließlich formulieren sie [*J’attends ma sœur.*]{fr} oder [*Je suis un cours de français.*]{fr} für eine neue Situation.
 
 Im Protokoll stehen drei getrennte Leistungen. Die Person entdeckt eine Ähnlichkeit, überprüft ihre Vermutung an einem unabhängigen Hinweis und nutzt die revidierte Bedeutung später selbst. Wer Englisch nicht als Vergleichssprache nutzen möchte, beginnt mit einem Bild der Haltestelle oder mit einer anderen vertrauten Sprache.
 
@@ -71,14 +71,14 @@ Im Protokoll stehen drei getrennte Leistungen. Die Person entdeckt eine Ähnlich
 
 Ab dem dritten Lernjahr zunächst nur [Actuellement, elle travaille à Lille.]{fr} zeigen. Zwei Lesarten stehen zur Wahl. „Derzeit arbeitet sie in Lille“ und „Tatsächlich arbeitet sie in Lille“ klingen beide plausibel. Alle notieren Vermutung, Hinweis und Sicherheit. Wer Englisch kennt, kann *actually* als mögliche Spur angeben.
 
-Nun den Zusammenhang öffnen. [Avant, elle travaillait à Lens. Actuellement, elle travaille à Lille. En septembre, elle partira à Nice.]{fr} Die Zeitachse spricht für „derzeit“. Anschließend prüfen die Lernenden im Wörterbuch die Funktion von [en fait]{fr} in einer Richtigstellung. Sie bauen dafür einen anderen Kontext. [Tu crois qu’elle travaille à Lille ? En fait, elle y habite seulement.]{fr}
+Nun den Zusammenhang öffnen. [Avant, elle travaillait à Lens. Actuellement, elle travaille à Lille. En septembre, elle partira à Nice.]{fr} Die Zeitachse spricht für „derzeit“. Anschließend prüfen die Lernenden im Wörterbuch die Funktion von [en fait]{fr} in einer Richtigstellung. Sie bauen dafür einen anderen Kontext. [*Tu crois qu’elle travaille à Lille ? En fait, elle y habite seulement.*]{fr}
 
-Beim Transfer auf [la librairie]{fr} auch eine korrekte Vermutung gegen eine Alternative absichern lassen. „Weil es aussieht wie …“ liefert die Hypothese. Kaufen oder Ausleihen im Kontext kann sie prüfen. Wer keinen englischen Anker hat, arbeitet vom Kontext aus gleichberechtigt mit.
+Beim Transfer auf [la librairie]{fr} auch eine korrekte Vermutung gegen eine Alternative absichern lassen. „*Weil es aussieht wie …*“ liefert die Hypothese. Kaufen oder Ausleihen im Kontext kann sie prüfen. Wer keinen englischen Anker hat, arbeitet vom Kontext aus gleichberechtigt mit.
 
 
 ## Best Practice Französisch
 
-**1./2. Lernjahr: "Détectives de mots".** Zu einer authentischen Speisekarte, einem Marktplakat oder einem Flyer markieren Lernende ohne Wörterbuch alles Verstandene (*Qu'est-ce que vous comprenez déjà ?*). In Gruppen ordnen sie jedes Wort einer Transferquelle zu: Englisch, Deutsch, Latein, *une autre langue que je connais* (etwa türkisch *domates* zu *tomate* oder arabisch *sukkar* zu *sucre*) oder *Attention !* für faux amis und Aussprachefallen. Ein kurzer Ausspracheabgleich folgt, etwa *chocolat* und *chocolate* oder stumme Endkonsonanten. Danach Prüfung am Kontext, zwei Transferregeln und ein Warnhinweis zu faux amis. Zum Schluss ein kurzes Einkaufsgespräch *au marché* oder der Transfer auf einen zweiten unbekannten Text und ein Blitzlicht auf Deutsch: Welche Sprache hat heute geholfen, wo musste man aufpassen? Vorbild ist das Franzimo-Aufgabenkonzept.
+**1./2. Lernjahr: "Détectives de mots".** Zu einer authentischen Speisekarte, einem Marktplakat oder einem Flyer markieren Lernende ohne Wörterbuch alles Verstandene (*Qu'est-ce que vous comprenez déjà ?*). In Gruppen ordnen sie jedes Wort einer Transferquelle zu: Englisch, Deutsch, Latein, *une autre langue que je connais* (etwa türkisch *domates* zu *tomate* oder arabisch *sukkar* zu *sucre*) oder *Attention !* für faux amis und Aussprachefallen. Ein kurzer Ausspracheabgleich folgt, etwa *chocolat* und *chocolate* oder stumme Endkonsonanten. Danach Prüfung am Kontext, zwei Transferregeln und ein Warnhinweis zu faux amis. Zum Schluss ein kurzes Einkaufsgespräch *au marché* oder der Transfer auf einen zweiten unbekannten Text und ein Blitzlicht auf Deutsch: *Welche Sprache hat heute geholfen, wo musste man aufpassen?* Vorbild ist das Franzimo-Aufgabenkonzept.
 
 **3. Lernjahr: "Je regardais une série quand mon téléphone a sonné".** Ein Bild zeigt eine unterbrochene Handlung. Die Lernenden vergleichen drei Fassungen desselben Satzes: *Je regardais une série quand mon téléphone a sonné*, *I was watching a series when my phone rang* und *Ich schaute eine Serie, als mein Handy klingelte*. Sie leiten selbst ab, warum das Deutsche hier wenig hilft, das Englische aber eine Brücke bildet: Verlauf und Hintergrund (*was watching*) entsprechen dem *imparfait*, das eintretende Ereignis (*rang*) dem *passé composé*. Wer möchte, ergänzt, ob die eigene Familiensprache zwei Formen unterscheidet. Dann werden die Grenzen der Brücke benannt: Gewohnheiten (*used to*, *would*, aber auch das einfache *simple past*) und Zustände (*I knew*, *je savais*) stehen meist im *imparfait*. Zum Transfer schreiben die Lernenden eine kurze Anekdote und markieren Hintergrund und Handlung farbig (siehe C2).
 
@@ -96,9 +96,9 @@ Beim Transfer auf [la librairie]{fr} auch eine korrekte Vermutung gegen eine Alt
 | Mehrsprachigkeit als Folklore | "Hallo in allen Sprachen" zum Einstieg, danach spielen die Sprachen keine Rolle mehr. |
 | Sprachvergleich statt Französischunterricht | Zehn Minuten Etymologie ohne Gewinn für französisches Verstehen oder Handeln. |
 | Zu viele Sprachen auf einmal | Tafelbild mit Einzelwörtern aus fünf Sprachen; schwächere Lernende steigen aus, die Übungsphase fällt weg. |
-| Nur Deutsch und Englisch zählen | Arbeitsblatt mit festen Spalten D – E – F, reflexhaft "Wie heißt das auf Englisch?". Abhilfe: Spalte *une autre langue que je connais*. |
-| Herkunftssprachige werden vorgeführt | "Ali, wie heißt das auf Türkisch?" ohne Einladung und ohne Lernrelevanz. |
-| Angst vor Sprachen, die man nicht kann | Spontane Vergleiche werden abgewürgt: "Das kann ich nicht prüfen, bleiben wir beim Französischen." Dabei genügt es, Vergleichsfragen zu stellen und Hypothesen prüfen zu lassen. |
+| Nur Deutsch und Englisch zählen | Arbeitsblatt mit festen Spalten D – E – F, reflexhaft "*Wie heißt das auf Englisch?*". Abhilfe: Spalte *une autre langue que je connais*. |
+| Herkunftssprachige werden vorgeführt | "*Ali, wie heißt das auf Türkisch?*" ohne Einladung und ohne Lernrelevanz. |
+| Angst vor Sprachen, die man nicht kann | Spontane Vergleiche werden abgewürgt: "*Das kann ich nicht prüfen, bleiben wir beim Französischen.*" Dabei genügt es, Vergleichsfragen zu stellen und Hypothesen prüfen zu lassen. |
 | Ähnlich = gleich | Unkritische Kognatenlisten ohne Bedeutungs- und Ausspracheprobe; englische Schreibungen wandern ins Französische (*addresse* nach *address*, *responsible* statt *responsable*). |
 | Kein Ergebnis | Viele Sprachen genannt, aber keine Regel, Strategie oder französisches Produkt. |
 
@@ -119,12 +119,12 @@ Beim Transfer auf [la librairie]{fr} auch eine korrekte Vermutung gegen eine Alt
 
 **Beraten**
 
-- **Funktion:** An welcher Stelle hat der Rückgriff auf Englisch, Deutsch oder eine Herkunftssprache das Französischlernen entlastet, und wo wäre Französisch allein effizienter gewesen?
-- **Balance:** Wie verhielten sich mehrsprachige Reflexion und französische Sprachproduktion zueinander? War für die Lerngruppe klar, wann welche Sprache erwünscht war?
-- **Entdecken:** Haben die Lernenden Parallelen und Unterschiede selbst gefunden, oder wurden sie vorgegeben?
-- **Herkunftssprachen:** Welche Sprachen wurden heute sichtbar, und wie lässt sich vermeiden, dass sich einzelne Lernende vorgeführt oder ausgeschlossen fühlen?
-- **Interferenz:** In der Erarbeitung trat eine englische Interferenz auf. Wie lässt sich genau diese Stelle im nächsten Schritt für Sprachbewusstheit nutzen?
-- **Nachhaltigkeit:** Welche Transferstrategie können Ihre Lernenden nächste Woche an einem neuen Text wieder anwenden, und wann greifen Sie sie wieder auf?
+- **Funktion:** *An welcher Stelle hat der Rückgriff auf Englisch, Deutsch oder eine Herkunftssprache das Französischlernen entlastet, und wo wäre Französisch allein effizienter gewesen?*
+- **Balance:** *Wie verhielten sich mehrsprachige Reflexion und französische Sprachproduktion zueinander? War für die Lerngruppe klar, wann welche Sprache erwünscht war?*
+- **Entdecken:** *Haben die Lernenden Parallelen und Unterschiede selbst gefunden, oder wurden sie vorgegeben?*
+- **Herkunftssprachen:** *Welche Sprachen wurden heute sichtbar, und wie lässt sich vermeiden, dass sich einzelne Lernende vorgeführt oder ausgeschlossen fühlen?*
+- **Interferenz:** *In der Erarbeitung trat eine englische Interferenz auf. Wie lässt sich genau diese Stelle im nächsten Schritt für Sprachbewusstheit nutzen?*
+- **Nachhaltigkeit:** *Welche Transferstrategie können Ihre Lernenden nächste Woche an einem neuen Text wieder anwenden, und wann greifen Sie sie wieder auf?*
 
 ## Reflexionsfragen
 

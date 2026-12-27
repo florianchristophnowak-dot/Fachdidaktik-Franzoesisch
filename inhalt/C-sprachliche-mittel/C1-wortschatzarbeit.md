@@ -67,11 +67,11 @@ Im mentalen Lexikon sind Wörter nicht alphabetisch wie im Wörterbuch gespeiche
 
 **Wendungen nach ihrer Funktion im Gespräch abrufen**
 
-Drei Karten geben dieselbe Absicht mit wachsendem Abstand zum Ausgangsbeitrag vor. Unmittelbar nachfragen mit [Quel vendredi ?]{fr}, einen älteren Plan im Gruppenchat wieder aufnehmen mit [Pour vendredi prochain, on en est où ?]{fr} oder das Schulbüro um Bestätigung bitten mit [Pourriez-vous nous confirmer la date de la sortie ?]{fr} Die Lernenden wählen selbst eine Wendung und begründen, wie viel Vorgeschichte das Gegenüber braucht. Eine Woche später in einem anderen Medium erproben, welche Formulierungen frei verfügbar sind (siehe B6).
+Drei Karten geben dieselbe Absicht mit wachsendem Abstand zum Ausgangsbeitrag vor. Unmittelbar nachfragen mit [*Quel vendredi ?*]{fr}, einen älteren Plan im Gruppenchat wieder aufnehmen mit [*Pour vendredi prochain, on en est où ?*]{fr} oder das Schulbüro um Bestätigung bitten mit [*Pourriez-vous nous confirmer la date de la sortie ?*]{fr} Die Lernenden wählen selbst eine Wendung und begründen, wie viel Vorgeschichte das Gegenüber braucht. Eine Woche später in einem anderen Medium erproben, welche Formulierungen frei verfügbar sind (siehe B6).
 
 **Welcher Abruf fehlt?**
 
-Im zweiten Lernjahr ordnen Lernende [J’ai raté le bus.]{fr} einem von drei Bildern zu. Später sehen sie eine neue Szene, in der der Zug gerade abfährt. Sie schicken dem Tandem eine Nachricht mit Grund und neuer Ankunftszeit. Bei einer Umschreibung wie [Le train est déjà parti.]{fr} ist die Erklärung gelungen. Ob [rater le train]{fr} abrufbar ist, bleibt offen. Eine kurze Zusatzprobe mit dem Satzanfang [J’ai raté…]{fr} klärt, ob die Verbindung mit dem Nomen gelingt. Um das Verb selbst zu prüfen, folgt später ein Bild ohne Satzanfang. Den nächsten Übungsschritt bestimmt die schwächste Stelle beim Verstehen, Abrufen oder Kombinieren.
+Im zweiten Lernjahr ordnen Lernende [*J’ai raté le bus.*]{fr} einem von drei Bildern zu. Später sehen sie eine neue Szene, in der der Zug gerade abfährt. Sie schicken dem Tandem eine Nachricht mit Grund und neuer Ankunftszeit. Bei einer Umschreibung wie [*Le train est déjà parti.*]{fr} ist die Erklärung gelungen. Ob [rater le train]{fr} abrufbar ist, bleibt offen. Eine kurze Zusatzprobe mit dem Satzanfang [*J’ai raté…*]{fr} klärt, ob die Verbindung mit dem Nomen gelingt. Um das Verb selbst zu prüfen, folgt später ein Bild ohne Satzanfang. Den nächsten Übungsschritt bestimmt die schwächste Stelle beim Verstehen, Abrufen oder Kombinieren.
 
 **Sprechabsichten über mehrere Lernjahre wieder aufnehmen**
 
@@ -79,20 +79,20 @@ Die Tabelle bündelt Wortschatz, Grammatik, Lautung, Schrift und pragmatische An
 
 | Absicht und Anlass | Sprachliches Angebot | Was in einer neuen Situation gelingen soll |
 | --- | --- | --- |
-| 1. Lernjahr · nachfragen | [À quelle heure ? À deux heures ou à douze heures ?]{fr} | Aus einer pauschalen Bitte um Wiederholung eine gezielte Alternative machen. Die gehörte Zeit mit einer Uhr prüfen. |
-| 1.–2. Lernjahr · ablehnen und vorschlagen | [Je ne peux pas mardi. On se voit plutôt jeudi ?]{fr} | Den Ersatztermin so anbieten, dass die andere Person ablehnen kann. |
-| 2.–3. Lernjahr · Verantwortung klären | [Qui s’occupe des billets ? Je m’en occupe.]{fr} | Nach einem Themenwechsel das Bezugswort für [en]{fr} wieder einsetzen, wenn sonst eine Verwechslung droht. |
-| 3.–4. Lernjahr · höflich ändern | [Ça te va si on décale la visite ?]{fr} und [Serait-il possible de décaler la visite ?]{fr} | Beim Wechsel von Freundeskreis zu Museum Anrede, Form und Begründung anpassen. |
-| 4.–5. Lernjahr · eine Bedingung sichern | [Si le car a du retard, on vous prévient.]{fr} | Einen möglichen Fall von einer eingetretenen Verspätung unterscheiden. |
-| Sek II · Vorbehalt präzisieren | [Si je vous ai bien compris, vous seriez d’accord à condition que le trajet soit pris en charge.]{fr} | Eine bedingte Zustimmung rückversichern, bevor sie im Protokoll als Beschluss erscheint. |
+| 1. Lernjahr · nachfragen | [*À quelle heure ? À deux heures ou à douze heures ?*]{fr} | Aus einer pauschalen Bitte um Wiederholung eine gezielte Alternative machen. Die gehörte Zeit mit einer Uhr prüfen. |
+| 1.–2. Lernjahr · ablehnen und vorschlagen | [*Je ne peux pas mardi. On se voit plutôt jeudi ?*]{fr} | Den Ersatztermin so anbieten, dass die andere Person ablehnen kann. |
+| 2.–3. Lernjahr · Verantwortung klären | [*Qui s’occupe des billets ? Je m’en occupe.*]{fr} | Nach einem Themenwechsel das Bezugswort für [en]{fr} wieder einsetzen, wenn sonst eine Verwechslung droht. |
+| 3.–4. Lernjahr · höflich ändern | [*Ça te va si on décale la visite ?*]{fr} und [*Serait-il possible de décaler la visite ?*]{fr} | Beim Wechsel von Freundeskreis zu Museum Anrede, Form und Begründung anpassen. |
+| 4.–5. Lernjahr · eine Bedingung sichern | [*Si le car a du retard, on vous prévient.*]{fr} | Einen möglichen Fall von einer eingetretenen Verspätung unterscheiden. |
+| Sek II · Vorbehalt präzisieren | [*Si je vous ai bien compris, vous seriez d’accord à condition que le trajet soit pris en charge.*]{fr} | Eine bedingte Zustimmung rückversichern, bevor sie im Protokoll als Beschluss erscheint. |
 
 Für jede Zeile eine Hörprobe, einen spontanen Anschluss und eine kurze schriftliche Sicherung einplanen. Bei der Wiederaufnahme die Absicht beibehalten, den Wortlaut wechseln. Zum Zusammenspiel siehe C2, C3, C4 und C5.
 
 **Drei Karten für denselben Ausdruck**
 
-Für [rendre un livre à quelqu’un]{fr} zunächst eine Rückgabeszene und eine Ausleihszene zeigen. Wer zur gehörten Nachricht [Je dois rendre ce livre à Léa.]{fr} das richtige Bild wählt, kennt möglicherweise erst die Richtung der Handlung.
+Für [rendre un livre à quelqu’un]{fr} zunächst eine Rückgabeszene und eine Ausleihszene zeigen. Wer zur gehörten Nachricht [*Je dois rendre ce livre à Léa.*]{fr} das richtige Bild wählt, kennt möglicherweise erst die Richtung der Handlung.
 
-Am Folgetag ohne Schrift eine Szene vorspielen. Ein geliehenes Buch geht an die Besitzerin zurück. Die Lernenden sagen, was gerade geschieht. Bei [Il donne le livre à Léa.]{fr} die kommunikativ brauchbare Lösung akzeptieren und nachfragen, wie man das frühere Ausleihen sprachlich mit ausdrücken könnte. Erst dann bei Bedarf [ren…]{fr} anbieten.
+Am Folgetag ohne Schrift eine Szene vorspielen. Ein geliehenes Buch geht an die Besitzerin zurück. Die Lernenden sagen, was gerade geschieht. Bei [*Il donne le livre à Léa.*]{fr} die kommunikativ brauchbare Lösung akzeptieren und nachfragen, wie man das frühere Ausleihen sprachlich mit ausdrücken könnte. Erst dann bei Bedarf [*ren…*]{fr} anbieten.
 
 Für einen verzögerten Abruf eine Jacke und eine andere Zielperson verwenden. Im Lernprotokoll „erkannt“, „mit Anlaut abgerufen“, „mit neuer Ergänzung selbstständig gebraucht“ getrennt datieren. Fehlt nur der Anschluss [à]{fr}, ist die nächste Karte ein Satz mit wechselndem Empfänger. Eine weitere Bildzuordnung würde die Lücke umgehen.
 
@@ -140,7 +140,7 @@ Für einen verzögerten Abruf eine Jacke und eine andere Zielperson verwenden. I
 | Überfrachtete Vorentlastung | 15 bis 25 neue Wörter werden vor einem Text am Stück eingeführt, die Lehrkraft redet eine Viertelstunde, die Lernenden schreiben fehlerhaft ab. Im Text erkennen sie die Wörter trotzdem nicht wieder. | Kognitive Überlastung; Wörter ohne Bedarf und ohne Kontext. |
 | Einzelwörter ohne Artikel, Konstruktion und Klang | *décider = entscheiden* an der Tafel; später *\*le décision* oder *\*décider à*; stumme Endungen werden mitgesprochen (*\*ils parl-ent*). | Das Wort wurde zuerst gelesen statt gehört; Genus und Valenz wurden nicht mitgelernt. |
 | Einmal eingeführt, nie wiederholt | Der Wortschatz aus Lektion 2 ist in Lektion 6 vergessen; in der Anwendung greifen Lernende nur auf alten Basiswortschatz zurück (*c'est bien, c'est nul*). | Kein geplantes Umwälzen über die Reihe; die Aufgabe verlangt die neuen Wörter gar nicht. |
-| Einsprachigkeit um jeden Preis | Lange einsprachige Umschreibungen für Abstrakta (*cependant, la solidarité*); Lernende raten ("Heißt das *deshalb*?"), falsche Bedeutungen verfestigen sich unbemerkt. | Kein kurzer Verständnischeck, keine knappe deutsche Absicherung; das eigentliche Stundenziel kommt zu kurz. |
+| Einsprachigkeit um jeden Preis | Lange einsprachige Umschreibungen für Abstrakta (*cependant, la solidarité*); Lernende raten ("*Heißt das deshalb?*"), falsche Bedeutungen verfestigen sich unbemerkt. | Kein kurzer Verständnischeck, keine knappe deutsche Absicherung; das eigentliche Stundenziel kommt zu kurz. |
 | Ähnliches gleichzeitig eingeführt | *gauche/droite, avant/après, prêter/emprunter* werden noch in derselben Stunde und in späteren Arbeiten verwechselt. | Gegenseitige Störung eng verwandter Wörter (*cross-association*). |
 | Nur Wiedererkennen | Lernende ordnen zu und kreuzen an, verwenden die Wörter aber nie selbst. | Kein aktives Abrufen, keine produktive Verwendung. |
 | Test prüft Wortgleichungen | Wöchentlich 20 isolierte Wortpaare, kurzfristiges Pauken und rasches Vergessen; gute Testnoten bei gleichzeitigem Scheitern im freien Sprechen und Schreiben; unklare Teilpunkte für Akzente und Genus. | Der Test dient der Disziplinierung und wirkt negativ auf das Lernverhalten zurück; er widerspricht der Thüringer Vorgabe, sprachliche Mittel im Kontext zu bewerten (siehe Bezüge). |
@@ -158,12 +158,12 @@ Für einen verzögerten Abruf eine Jacke und eine andere Zielperson verwenden. I
 
 **Beraten**
 
-- Auswahl: "Welche fünf bis acht Einheiten dieser Stunde sollten Ihre Lernenden am Ende selbst verwenden können, und woran haben Sie gesehen, ob das gelungen ist?"
-- Semantisierung: "An Stelle X haben Sie drei Minuten einsprachig erklärt. Was hat das gebracht, und wo wäre ein knapper Vergleich mit dem Deutschen oder Englischen schneller gewesen?"
-- Verarbeitungstiefe: "Wo mussten die Lernenden die neuen Chunks selbst abrufen und in eigene Aussagen einbauen, statt sie vom Arbeitsblatt abzulesen?"
-- Nachhaltigkeit: "Wie sorgen Sie dafür, dass die heutigen Kollokationen in zwei bis drei Wochen noch verfügbar sind?"
-- Überprüfung: "Welches Lernverhalten löst Ihr geplanter Vokabeltest aus, und wie könnte er vernetztes Lernen im Kontext belohnen?"
-- Leitfrage: "Welche Wörter dieser Stunde werden Ihre Lernenden in vier Wochen noch können, und warum?"
+- Auswahl: "*Welche fünf bis acht Einheiten dieser Stunde sollten Ihre Lernenden am Ende selbst verwenden können, und woran haben Sie gesehen, ob das gelungen ist?*"
+- Semantisierung: "*An Stelle X haben Sie drei Minuten einsprachig erklärt. Was hat das gebracht, und wo wäre ein knapper Vergleich mit dem Deutschen oder Englischen schneller gewesen?*"
+- Verarbeitungstiefe: "*Wo mussten die Lernenden die neuen Chunks selbst abrufen und in eigene Aussagen einbauen, statt sie vom Arbeitsblatt abzulesen?*"
+- Nachhaltigkeit: "*Wie sorgen Sie dafür, dass die heutigen Kollokationen in zwei bis drei Wochen noch verfügbar sind?*"
+- Überprüfung: "*Welches Lernverhalten löst Ihr geplanter Vokabeltest aus, und wie könnte er vernetztes Lernen im Kontext belohnen?*"
+- Leitfrage: "*Welche Wörter dieser Stunde werden Ihre Lernenden in vier Wochen noch können, und warum?*"
 
 ## Reflexionsfragen
 

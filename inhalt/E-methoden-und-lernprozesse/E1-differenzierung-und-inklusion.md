@@ -71,7 +71,7 @@ Differenzierung heißt, Lernangebote begründet so zu variieren, dass Lernende m
 **Lese-Rechtschreib-Schwierigkeiten und Förderbedarf**
 
 - **Lese-Rechtschreib-Schwierigkeiten:** Leseverstehen, Vorlesen und Rechtschreiben getrennt beobachten; stockendes Vorlesen beweist kein fehlendes Verständnis. Laut und Schrift verknüpfen (*eau, au, o*), Morphologie sichtbar machen (die Endung in *ils parlent* gehört zu *ils*), stumme Endungen farbig markieren, Texte vor dem Lesen anhören lassen. Unnötiges Abschreiben vermeiden, Schreibprozesse gliedern (Ideen ordnen, formulieren, einen Aspekt überarbeiten) und Lesestrategien ausdrücklich lehren (siehe B2, B4; zur Rechtschreibung siehe C4).
-- **Material lesbar gestalten:** gut lesbare serifenlose Schrift in 12 bis 14 Punkt, Zeilenabstand 1,5, linksbündiger Flattersatz, klare Gliederung, ruhige Arbeitsblätter. Keine Aufgaben vom Typ "Finde den Fehler" mit falschen Schreibweisen, die falsche Wortbilder festigen; besser Mustererkennung, Lückentexte mit Wortbank, Zuordnungen und mündliche Vorklärung.
+- **Material lesbar gestalten:** gut lesbare serifenlose Schrift in 12 bis 14 Punkt, Zeilenabstand 1,5, linksbündiger Flattersatz, klare Gliederung, ruhige Arbeitsblätter. Keine Aufgaben vom Typ "*Finde den Fehler*" mit falschen Schreibweisen, die falsche Wortbilder festigen; besser Mustererkennung, Lückentexte mit Wortbank, Zuordnungen und mündliche Vorklärung.
 - **Leistungen bei LRS fair erheben:** mündliche Leistungen stärken; bei schriftlichen Vokabeltests auch andere Formen nutzen (Hören und Zuordnen, Lückentexte, mündliches Abfragen) und den gewährten Nachteilsausgleich konsequent umsetzen.
 - **Unterstützung und Überprüfung trennen:** Ein Hörtext ermöglicht die Teilhabe an einer Lektüre. Soll aber eigenständiges Lesen überprüft werden, verändert eine vollständige Vertonung die erhobene Leistung. Dasselbe gilt für Spracherkennung, wenn Rechtschreibung geprüft wird. Nachteilsausgleich nach Landesrecht klären (siehe Bezüge und F1).
 - **Förderschwerpunkt Lernen:** Im zieldifferenten Unterricht auf häufige *chunks* und alltagsnahe Routinen setzen (*Je m'appelle ...*, *J'aime ... / Je n'aime pas ...*, *Je voudrais ...*), stark visualisieren, kleinschrittig üben, sofort rückmelden und echte Teilhabe am gemeinsamen Thema sichern, etwa mit kurzen, gut geübten Sprechbeiträgen in einem Videoguide der Klasse.
@@ -130,13 +130,13 @@ Im Gespräch mit der Lerngruppe herausfinden, welche Unterstützung nur die Bedi
 
 | Stolperstein | Woran man es erkennt |
 | --- | --- |
-| Differenzierung nur nach Menge | Schnelle bekommen mehr Aufgaben ("Wenn du fertig bist, mach Aufgabe 4"), Langsame weniger, oder Gruppe A schreibt fünf Sätze, Gruppe B zehn. Ziel und Hilfen bleiben gleich. |
+| Differenzierung nur nach Menge | Schnelle bekommen mehr Aufgaben ("*Wenn du fertig bist, mach Aufgabe 4*"), Langsame weniger, oder Gruppe A schreibt fünf Sätze, Gruppe B zehn. Ziel und Hilfen bleiben gleich. |
 | Pseudo-Differenzierung | Drei Arbeitsblätter mit Sternchen unterscheiden sich kaum, etwa nur durch zwei Vokabelhilfen mehr, und werden ohne Diagnose verteilt; viel Aufwand, kaum Wirkung. |
 | Feste Etiketten | Dieselben Lernenden bekommen immer die leichte Fassung; die Zuordnung beruht auf Vermutung statt Beobachtung. |
 | Reduktion statt Unterstützung | Schwächere Lernende malen oder schneiden aus, während andere Französisch sprechen. |
 | Hilfe ersetzt das Lernziel | Ergebnisse entstehen durch Abschreiben vollständiger Vorgaben; Blätter sind so kleinschrittig vorstrukturiert, etwa mit vorgegebenen Satzhälften, dass niemand mehr selbst formuliert. Audio ersetzt das Lesen, Textbausteine ersetzen das Schreiben. |
 | Hilfe ohne Abbau | Dieselben Wortlisten über Monate, niemand kommt ohne sie aus. |
-| Offenheit ohne Orientierung | Lange Anlaufzeit, viele Rückfragen zur Organisation; bei freier Niveauwahl nehmen manche aus Bequemlichkeit dauerhaft die leichteste Stufe, andere überfordern sich immer wieder, weil Selbsteinschätzung und klare Beschreibungen ("Wähle B, wenn du ...") fehlen. |
+| Offenheit ohne Orientierung | Lange Anlaufzeit, viele Rückfragen zur Organisation; bei freier Niveauwahl nehmen manche aus Bequemlichkeit dauerhaft die leichteste Stufe, andere überfordern sich immer wieder, weil Selbsteinschätzung und klare Beschreibungen ("*Wähle B, wenn du ...*") fehlen. |
 | Kooperation ohne Eigenanteile | Eine Person spricht oder schreibt für die ganze Gruppe. |
 | Barrieren im Material | Eng bedruckte Blätter in kleiner Schrift, unklare französische Arbeitsaufträge mit doppelter Verneinung, Diktat- und Lückendrill ohne mündliche Vorentlastung. |
 | LRS gleich geringe Kompetenz | Rechtschreibfehler bestimmen das ganze Leistungsbild, gute Ideen und Sprechleistungen gehen unter. |
@@ -160,13 +160,13 @@ Im Gespräch mit der Lerngruppe herausfinden, welche Unterstützung nur die Bedi
 
 **Beraten**
 
-- **Von der Lerngruppe zum Ziel:** Welche Lernausgangslagen haben Ihre Differenzierungsentscheidung geleitet, und woran haben Sie im Verlauf erkannt, ob die Passung gegriffen hat?
-- **Qualität der Hilfen:** An welcher Stelle haben die Hilfekarten eigene sprachliche Leistung ermöglicht, und wo haben sie das Denken oder Formulieren abgenommen?
-- **Perspektive einzelner Lernender:** Wie hat eine bestimmte Schülerin, etwa mit LRS, geringem Sprachstand oder großer Leistungsstärke, die Stunde erlebt? Welche Hürde hat sie überwunden, wo blieb eine Barriere?
-- **Aufwand und Nutzen:** Wie hoch war der Vorbereitungsaufwand für die verschiedenen Materialien, und wie ließe sich derselbe Effekt schlanker über eine offenere Aufgabe oder gestufte Hilfen erreichen?
-- **Blick nach vorn:** Wie bauen Sie die heutigen Gerüste in den nächsten drei Stunden schrittweise ab, damit die Lerngruppe auf die nächste Klassenarbeit oder Klausur vorbereitet ist?
+- **Von der Lerngruppe zum Ziel:** *Welche Lernausgangslagen haben Ihre Differenzierungsentscheidung geleitet, und woran haben Sie im Verlauf erkannt, ob die Passung gegriffen hat?*
+- **Qualität der Hilfen:** *An welcher Stelle haben die Hilfekarten eigene sprachliche Leistung ermöglicht, und wo haben sie das Denken oder Formulieren abgenommen?*
+- **Perspektive einzelner Lernender:** *Wie hat eine bestimmte Schülerin, etwa mit LRS, geringem Sprachstand oder großer Leistungsstärke, die Stunde erlebt? Welche Hürde hat sie überwunden, wo blieb eine Barriere?*
+- **Aufwand und Nutzen:** *Wie hoch war der Vorbereitungsaufwand für die verschiedenen Materialien, und wie ließe sich derselbe Effekt schlanker über eine offenere Aufgabe oder gestufte Hilfen erreichen?*
+- **Blick nach vorn:** *Wie bauen Sie die heutigen Gerüste in den nächsten drei Stunden schrittweise ab, damit die Lerngruppe auf die nächste Klassenarbeit oder Klausur vorbereitet ist?*
 - **Entwicklungsziel:** Als Entwicklungsziel eignet sich ein überprüfbarer nächster Versuch, etwa bei drei Lernenden zu beobachten, welche Hilfe sie nutzen und welchen eigenen Beitrag sie danach formulieren.
-- **Leitfrage:** "Woran haben Sie gesehen, dass die schwächsten und die stärksten Lernenden heute etwas dazugelernt haben?"
+- **Leitfrage:** "*Woran haben Sie gesehen, dass die schwächsten und die stärksten Lernenden heute etwas dazugelernt haben?*"
 
 ## Reflexionsfragen
 

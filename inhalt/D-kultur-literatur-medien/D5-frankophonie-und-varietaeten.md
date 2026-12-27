@@ -39,15 +39,15 @@ Französisch ist eine Weltsprache mit mehreren Zentren. Nach dem Bericht *La lan
 - **Sek II: Sprachideologien und Macht:** Leitfragen sind etwa: Wer legt fest, welches Französisch als korrekt oder prestigeträchtig gilt? Warum gelten manche Merkmale als regionaler Reichtum, andere als Bildungsdefizit? Wie stehen Französisch, Arabisch, Amazigh-Sprachen, Wolof oder Kreolsprachen in einer konkreten mehrsprachigen Situation zueinander? Wie unterscheidet sich die Darstellung der Frankophonie durch ihre Institutionen von dem, was Sprecherinnen und Sprecher selbst über ihre Sprachen sagen? Geeignet sind Interviews, Sprachbiografien, literarische Auszüge, Reportagen und Texte zur Sprachpolitik. Postkoloniale Perspektiven gehören dazu, ohne frankophone Gesellschaften auf ihre Kolonialgeschichte zu reduzieren: Kreativität, Gegenwartskultur, Mehrsprachigkeit und Handlungsmacht werden ebenso sichtbar wie Ungleichheit und Konflikt.
 - **Lehrwerk prüfen:** Wer kommt zu Wort, und in welcher Funktion: nur als Auskunftsperson für Reisende oder als Menschen mit eigenen Anliegen? Klingt die Sprache glaubwürdig und an einen Kontext gebunden, oder werden Besonderheiten karikiert? Nutzt die Aufgabe das Gehörte kommunikativ? Ist Paris beim Vergleich stillschweigend der Maßstab? Erklären Sprecherinnen und Sprecher ihre Varianten selbst, oder spricht eine Außensicht über sie? Wie unterschiedlich Lehrwerke Varietäten darstellen, zeigt ein Vergleich von Lehrwerken aus Frankreich und Québec (Duchemin 2017); auf die in Thüringen genutzten Lehrwerke lassen sich solche Befunde nicht ohne eigene Prüfung übertragen.
 - **Anlässe nutzen:** den Internationalen Tag der Frankophonie am 20. März, Lieder und Filme aus der Frankophonie (siehe D3 und D4) und Kontakte zu Partnerklassen außerhalb Frankreichs (siehe D6).
-- **Stimme, Aufnahme und Situation auseinanderhalten.** Zwei kurze Beiträge aus verschiedenen frankophonen Kontexten über dasselbe Thema hören. Eine Person spricht frei in einer Sprachnachricht, die andere liest einen Nachrichtentext. Welche Unterschiede könnten am Anlass oder an der Aufnahme liegen? Nun möglichst einen zweiten Beitrag derselben Person in anderer Situation hinzunehmen. Die Klasse revidiert ihre erste Einordnung und sammelt Formulierungen für wertschätzendes Nachfragen, etwa [Comment tu dirais ça dans un message à un ami ?]{fr} Eine Stimme repräsentiert keine ganze Region (siehe B6).
+- **Stimme, Aufnahme und Situation auseinanderhalten.** Zwei kurze Beiträge aus verschiedenen frankophonen Kontexten über dasselbe Thema hören. Eine Person spricht frei in einer Sprachnachricht, die andere liest einen Nachrichtentext. Welche Unterschiede könnten am Anlass oder an der Aufnahme liegen? Nun möglichst einen zweiten Beitrag derselben Person in anderer Situation hinzunehmen. Die Klasse revidiert ihre erste Einordnung und sammelt Formulierungen für wertschätzendes Nachfragen, etwa [*Comment tu dirais ça dans un message à un ami ?*]{fr} Eine Stimme repräsentiert keine ganze Region (siehe B6).
 
 **Wie viel Variation steckt in einer einzigen Stimme?**
 
-Aus einem zugänglichen [Teilkorpus von PFC](https://www.projet-pfc.net/) wählt die Lehrkraft zwei Ausschnitte derselben Person aus unterschiedlichen Gesprächssituationen. Die Klasse sucht verneinte Aussagen, notiert auch die Fälle mit hörbarem [ne]{fr} und kennzeichnet unklare Stellen. Wenn genug vergleichbare Belege vorliegen, folgt ein weiterer Sprecher in ähnlicher Situation. [Dans cet extrait, j’entends…]{fr} ist ein tragfähiger Einstieg in den Befund. Für eine Behauptung über eine Region wären deutlich mehr Personen und vergleichbare Äußerungen nötig. Bei fehlendem Audiozugang lässt sich an Transkripten die Formwahl, jedoch keine tatsächliche Lautrealisierung untersuchen.
+Aus einem zugänglichen [Teilkorpus von PFC](https://www.projet-pfc.net/) wählt die Lehrkraft zwei Ausschnitte derselben Person aus unterschiedlichen Gesprächssituationen. Die Klasse sucht verneinte Aussagen, notiert auch die Fälle mit hörbarem [*ne*]{fr} und kennzeichnet unklare Stellen. Wenn genug vergleichbare Belege vorliegen, folgt ein weiterer Sprecher in ähnlicher Situation. [*Dans cet extrait, j’entends…*]{fr} ist ein tragfähiger Einstieg in den Befund. Für eine Behauptung über eine Region wären deutlich mehr Personen und vergleichbare Äußerungen nötig. Bei fehlendem Audiozugang lässt sich an Transkripten die Formwahl, jedoch keine tatsächliche Lautrealisierung untersuchen.
 
 **Wessen Standard steht im Wörterbuch?**
 
-Eine Partnerschule aus Québec schreibt [Bonne fin de semaine !]{fr} Die Redaktion des Austauschblogs setzt dafür [Bon week-end !]{fr} ein. Bevor die Klasse „korrigiert“ oder zurückändert, hält sie fest, ob sie eine Originalnachricht zitiert, eine eigene Einladung schreibt oder einen Ausdruck erläutert.
+Eine Partnerschule aus Québec schreibt [*Bonne fin de semaine !*]{fr} Die Redaktion des Austauschblogs setzt dafür [*Bon week-end !*]{fr} ein. Bevor die Klasse „korrigiert“ oder zurückändert, hält sie fest, ob sie eine Originalnachricht zitiert, eine eigene Einladung schreibt oder einen Ausdruck erläutert.
 
 Im Québecer Wörterbuch Usito den Artikel [weekend]{fr} öffnen. Die Klasse trennt Bedeutungsangabe, beobachteten Gebrauch und sprachkritischen Hinweis. Dass ein Ausdruck kommentiert wird, setzt voraus, dass er vorkommt. Die Kennzeichnung sagt nichts darüber, welche Form die einzelne Partnerin wählen wird.
 
@@ -73,14 +73,14 @@ Für den Blog die Originalform beibehalten und bei Bedarf eine kurze Glosse anbi
 | Stolperstein | Woran man es erkennt |
 | --- | --- |
 | Frankophonie als Exotik | Afrika erscheint nur mit Markt, Trommel und Armut, Québec nur mit Schnee und Ahornsirup. |
-| Paris als einziger Maßstab | Regionale Formen werden als falsch, lustig oder "kein richtiges Französisch" markiert. |
+| Paris als einziger Maßstab | Regionale Formen werden als falsch, lustig oder "*kein richtiges Französisch*" markiert. |
 | Varietäten als Vokabelliste | *Septante* und *courriel* werden auswendig gelernt, aber nie gehört. |
 | Veraltete Jugendsprache | Lehrwerkslisten enthalten Wörter, die Jugendliche in Frankreich nicht mehr verwenden. |
 | Alles geht | Register werden nicht unterschieden; der formelle Brief klingt wie ein Chat. |
 | Akzent als Defizit | Lernende mit frankophonem Familienhintergrund werden in ihrer Aussprache "korrigiert". |
 | Zu viel zu früh | Im Anfangsunterricht fehlt vor lauter Varietäten ein klares Modell für das eigene Sprechen. |
 | Akzent-Ratespiel | Lernende sollen nach wenigen Sekunden das Herkunftsland einer Stimme erraten. |
-| Übergeneralisierung | Sätze wie "In Afrika spricht man so" oder "Die Québécois sagen immer …" bleiben unwidersprochen. |
+| Übergeneralisierung | Sätze wie "*In Afrika spricht man so*" oder "*Die Québécois sagen immer …*" bleiben unwidersprochen. |
 | Überforderung durch Authentizität | Zu lange oder zu schnelle Hörtexte ohne Vorbereitung; selbst der globale Inhalt bleibt unverstanden. |
 | Jede Besonderheit sofort erklärt | Die Lehrkraft kommentiert jedes auffällige Wort, die Gesprächsabsicht geht verloren. |
 | Ungeklärte Kriterien | Authentische Umgangssprache wird verlangt, bewertet wird dann nur nach formaler Schriftsprache. |
@@ -96,7 +96,7 @@ Für den Blog die Originalform beibehalten und bei Bedarf eine kurze Glosse anbi
 - Worauf bezog sich eine Korrektur, und war sie für das Ziel der Aufgabe nötig? Sagt eine Schülerin bei einer Reiseplanung in Belgien *On est septante personnes*, ist die Korrektur zu *soixante-dix* fachlich nicht angemessen; ging es um die eingeführte Zahlenform, genügt ein Hinweis, ohne *septante* für falsch zu erklären.
 - Beispiel für einen Entwicklungsschritt: Unterbrechen Lernende ein Interview aus Québec immer wieder wegen einzelner Wörter, wurde die Aufmerksamkeit zu früh auf die sprachliche Oberfläche gelenkt. Beim nächsten Mal mit einer globalen Leitfrage und einem kürzeren Ausschnitt beginnen und festhalten, wie viele Lernende die Kernaussage nach dem ersten Hören erschließen.
 - Maßstab ist nicht die Zahl der vertretenen Regionen, sondern fachliche Genauigkeit, Passung zum Lernstand, kommunikative Funktion und beobachtbarer Kompetenzzuwachs.
-- Leitfrage: "Wessen Französisch lernen Ihre Schülerinnen und Schüler, und wessen Französisch verstehen sie nach dieser Reihe?"
+- Leitfrage: "*Wessen Französisch lernen Ihre Schülerinnen und Schüler, und wessen Französisch verstehen sie nach dieser Reihe?*"
 
 ## Reflexionsfragen
 
@@ -135,7 +135,7 @@ Für den Blog die Originalform beibehalten und bei Bedarf eine kurze Glosse anbi
 
 **Aufnahmesituation als Vergleichsgröße.** Das [Erhebungsverfahren des Projekts PFC](https://www.projet-pfc.net/wp-content/uploads/2017/11/2016_PFC_Navarro.pdf#page=15) umfasst unter anderem die Lektüre eines Textes, ein gelenktes und ein freies Gespräch. Dadurch kann man zunächst innerhalb eines Sprecherprofils vergleichen. Wer ausschließlich eine vorgelesene französische Nachricht und ein spontanes Gespräch aus Québec gegenüberstellt, verändert Region, Sprechsituation und Vorbereitung zugleich. Ein einzelner Unterschied lässt sich dann keiner dieser Größen eindeutig zuordnen.
 
-**Lexikografische Evidenz.** [Usito, Eintrag „weekend“](https://usito.usherbrooke.ca/lexies/mots/weekend), dokumentiert den Gebrauch und die Kritik an der Entlehnung im Québecer Kontext. Eine Gebrauchsbeschreibung, ein normativer Kommentar und eine Häufigkeitsmessung haben unterschiedlichen Aussagewert. Wer „In Québec sagt man immer …“ prüfen möchte, braucht zusätzlich vergleichbare Sprachdaten aus unterschiedlichen Situationen.
+**Lexikografische Evidenz.** [Usito, Eintrag „weekend“](https://usito.usherbrooke.ca/lexies/mots/weekend), dokumentiert den Gebrauch und die Kritik an der Entlehnung im Québecer Kontext. Eine Gebrauchsbeschreibung, ein normativer Kommentar und eine Häufigkeitsmessung haben unterschiedlichen Aussagewert. Wer „*In Québec sagt man immer …*“ prüfen möchte, braucht zusätzlich vergleichbare Sprachdaten aus unterschiedlichen Situationen.
 
 
 ## Querverweise

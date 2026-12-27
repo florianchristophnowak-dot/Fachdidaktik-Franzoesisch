@@ -42,7 +42,7 @@ Die *bande dessinée* gilt in der frankophonen Welt als eigene Kunstform, als *n
 
 **Wann scheitert die Pointe schon am Leseweg?**
 
-Eine selbst gezeichnete Seite zeigt links zwei kleine Bilder übereinander und rechts ein hohes Bild. Zunächst werden nur die Rahmen gezeigt. Die Lernenden zeichnen ihren Leseweg ein. Danach öffnen sie die Seite mit Sprechblasen und begründen die Reihenfolge anhand einer Frage und der dazugehörigen Antwort. Zuletzt erscheint dieselbe Folge als senkrecht zu scrollende Bilderreihe. [À quel moment comprend-on la réponse ?]{fr} Wenn die Pointe erst in der zweiten Fassung gelingt, überprüft die Lehrkraft den Leseweg, bevor sie zusätzliche Vokabelhilfen anbietet.
+Eine selbst gezeichnete Seite zeigt links zwei kleine Bilder übereinander und rechts ein hohes Bild. Zunächst werden nur die Rahmen gezeigt. Die Lernenden zeichnen ihren Leseweg ein. Danach öffnen sie die Seite mit Sprechblasen und begründen die Reihenfolge anhand einer Frage und der dazugehörigen Antwort. Zuletzt erscheint dieselbe Folge als senkrecht zu scrollende Bilderreihe. [*À quel moment comprend-on la réponse ?*]{fr} Wenn die Pointe erst in der zweiten Fassung gelingt, überprüft die Lehrkraft den Leseweg, bevor sie zusätzliche Vokabelhilfen anbietet.
 
 ## Best Practice Französisch
 
@@ -64,7 +64,7 @@ Eine selbst gezeichnete Seite zeigt links zwei kleine Bilder übereinander und r
 
 Eine eigene Seite enthält links zwei kleine Bilder übereinander. Oben öffnet Lou das Fenster, unten blickt Lou erschrocken auf die Straße. Rechts füllt ein Bild die ganze Höhe. Auf dem Gehweg liegt ein zerrissener Brief. Zunächst ohne Text arbeiten. Jede Person nummeriert die Bilder in der spontan gewählten Lesefolge.
 
-Wer zuerst rechts weiterliest, kennt den Brief bereits, wenn Lous Gesicht erscheint. Wer links nach unten liest, sucht zuerst eine Erklärung für den Blick. Beide Wege vergleichen. [Quand est-ce que le lecteur découvre la lettre ? Et Lou ?]{fr} Aus dem Bild des Briefes geht noch nicht hervor, wer ihn zerrissen hat.
+Wer zuerst rechts weiterliest, kennt den Brief bereits, wenn Lous Gesicht erscheint. Wer links nach unten liest, sucht zuerst eine Erklärung für den Blick. Beide Wege vergleichen. [*Quand est-ce que le lecteur découvre la lettre ? Et Lou ?*]{fr} Aus dem Bild des Briefes geht noch nicht hervor, wer ihn zerrissen hat.
 
 Die Gruppe verändert nur die Anordnung der Bilder und lässt eine andere Gruppe erneut nummerieren. Erst danach eine Zeitangabe wie [Dix minutes plus tôt…]{fr} einsetzen. Der Zusatz verändert die erzählte Zeit, auch wenn die Augen den gleichen Weg nehmen. Im Lernprodukt beides getrennt erläutern lassen.
 
@@ -98,7 +98,7 @@ Die Gruppe verändert nur die Anordnung der Bilder und lässt eine andere Gruppe
 - Unverzichtbarkeitsprobe: Was wäre nicht gelernt worden, wenn statt der BD ein reiner Dialogtext vorgelegen hätte?
 - Wer formulierte die Deutungen, die Lehrkraft oder die Lernenden? Waren die Schwierigkeiten sprachlicher, kultureller oder bildnarrativer Art?
 - Für die Nachbesprechung zwei anonymisierte Schülerprodukte oder kurze Gesprächsausschnitte gemeinsam auswerten: Welche belegen den Lernzuwachs am besten, und warum? Dass die Klasse den Comic lustig fand, ist noch kein Befund.
-- Leitfrage: "Was haben Ihre Lernenden über das Erzählen mit Bild und Text gelernt, und wie zeigen sie das auf Französisch?"
+- Leitfrage: "*Was haben Ihre Lernenden über das Erzählen mit Bild und Text gelernt, und wie zeigen sie das auf Französisch?*"
 
 ## Reflexionsfragen
 

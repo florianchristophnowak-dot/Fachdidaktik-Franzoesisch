@@ -18,7 +18,7 @@ Das DELF (Diplôme d'études en langue française) ist das offizielle Sprachdipl
 
 ## Haltung
 
-1. Ein Zertifikat ist ein Angebot, kein Ersatz für guten Unterricht. Wer kompetenzorientiert unterrichtet, bereitet ohnehin auf das DELF vor. Bei jeder Prüfungsübung sollte klar sein, welche übertragbare kommunikative Fähigkeit sie fördert: nicht "Heute machen wir DELF B1, Aufgabe 3", sondern "Wir einigen uns auf ein Austauschprojekt und begründen die Entscheidung".
+1. Ein Zertifikat ist ein Angebot, kein Ersatz für guten Unterricht. Wer kompetenzorientiert unterrichtet, bereitet ohnehin auf das DELF vor. Bei jeder Prüfungsübung sollte klar sein, welche übertragbare kommunikative Fähigkeit sie fördert: nicht "*Heute machen wir DELF B1, Aufgabe 3*", sondern "*Wir einigen uns auf ein Austauschprojekt und begründen die Entscheidung*".
 2. Das DELF bescheinigt ein Niveau, die Note bewertet Leistungen im Unterricht. Beides kann auseinanderfallen, und das muss Lernenden und Eltern erklärt werden. Das DELF prüft an einem Termin mit standardisierten Aufgaben, die Note beruht auf vielen Leistungen über das Schuljahr. Ein Diplom ist deshalb weder eine Note noch automatisch einer Klassenarbeit gleichwertig.
 3. Ein Nachweis, der außerhalb der Schule gilt, kann motivieren: Er zählt bei Bewerbungen, Austauschen und Studium und verfällt nicht. Nach der Selbstbestimmungstheorie stärkt ein frei gewähltes, erreichbares Ziel das Erleben von Kompetenz und Autonomie (Ryan & Deci 2020); Pflicht, Kosten und ständiger Vergleich können dagegen Druck und Prüfungsangst erzeugen.
 4. Zugang für alle: Nach der KMK-Strategie von 2022 sollen alle Lernenden die Möglichkeit haben, ihre Kompetenzen über das DELF scolaire zertifizieren zu lassen. Kosten, Termine und fehlende Information dürfen nicht dazu führen, dass nur einige teilnehmen. Wer nicht teilnimmt, bekommt im Unterricht nicht weniger Förderung.
@@ -40,13 +40,13 @@ Das DELF (Diplôme d'études en langue française) ist das offizielle Sprachdipl
 
 **Vom vorbereiteten Standpunkt zur unerwarteten Wendung**
 
-In einer B1-Übung ist für den Fotokurs der falsche Termin gebucht. Die erste Bitte um Umbuchung scheitert an [Le groupe du mercredi est complet.]{fr} Das Gegenüber lässt mehrere Wege offen. Wer fragt nach einer Warteliste, schlägt einen anderen Kurs vor oder klärt die Bedingungen einer Erstattung? Anschließend melden die Lernenden der Projektgruppe schriftlich, was vereinbart wurde und was offen ist. Die mündliche Lösung wird anhand der Prüfungsanforderungen besprochen. Die Nachricht ist eine zusätzliche Lernaufgabe und erhält keine erfundenen DELF-Punkte.
+In einer B1-Übung ist für den Fotokurs der falsche Termin gebucht. Die erste Bitte um Umbuchung scheitert an [*Le groupe du mercredi est complet.*]{fr} Das Gegenüber lässt mehrere Wege offen. Wer fragt nach einer Warteliste, schlägt einen anderen Kurs vor oder klärt die Bedingungen einer Erstattung? Anschließend melden die Lernenden der Projektgruppe schriftlich, was vereinbart wurde und was offen ist. Die mündliche Lösung wird anhand der Prüfungsanforderungen besprochen. Die Nachricht ist eine zusätzliche Lernaufgabe und erhält keine erfundenen DELF-Punkte.
 
 **A2 mündlich · Was darf vorbereitet werden?**
 
 Im [veröffentlichten Beispiel für Prüfende](https://www.france-education-international.fr/document/delf-sj-a2-indiv-examinateur#page=1) beginnt die Prüfung mit einem gelenkten Gespräch ohne Vorbereitung. Für den kurzen zusammenhängenden Beitrag und die Interaktion gibt es jeweils zwei Themen zur Auswahl. Die Vorbereitungszeit teilen die Prüflinge selbst auf. Das [Handbuch für Kandidatinnen und Kandidaten](https://www.france-education-international.fr/en/document/manuel-candidat-delf-a2#page=15) erlaubt einen Vergleich mit deren Perspektive.
 
-Für eine eigene Probe ein vertrautes Thema wie Schulsport durch alle drei Handlungen führen. Erst spontan eine Gewohnheit erläutern. Dann mit wenigen Stichpunkten einen Sportnachmittag zusammenhängend beschreiben. Schließlich am Empfang eines Vereins eine Schnupperstunde vereinbaren. Als neue Information kommt [Le mercredi, le groupe est complet.]{fr} hinzu.
+Für eine eigene Probe ein vertrautes Thema wie Schulsport durch alle drei Handlungen führen. Erst spontan eine Gewohnheit erläutern. Dann mit wenigen Stichpunkten einen Sportnachmittag zusammenhängend beschreiben. Schließlich am Empfang eines Vereins eine Schnupperstunde vereinbaren. Als neue Information kommt [*Le mercredi, le groupe est complet.*]{fr} hinzu.
 
 Nach der Probe drei unterschiedliche Beobachtungen rückmelden. Wie wurde eine unerwartete Frage verarbeitet? Wodurch blieb der Bericht verständlich? Welcher Vorschlag brachte die Buchung voran? Beim zweiten Versuch nur die unsichere Handlung an einem anderen Thema üben.
 
@@ -59,9 +59,9 @@ Nach der Probe drei unterschiedliche Beobachtungen rückmelden. Wie wurde eine u
 
 **4. Lernjahr (B1): "Examen blanc".** Die schriftlichen Teile werden einmal unter Zeitbedingungen geprobt. Danach zählt jede Person ihre Punkte je Teil und sieht, wo die Mindestpunktzahl wackelt. Daraus entsteht ein Trainingsplan für sechs Wochen mit Aufgaben aus den Beispielprüfungen und Partnertraining für die mündliche Prüfung.
 
-**4./5. Lernjahr (B1): "Un échange scolaire qui tourne mal".** Kurze Sprachnachrichten der Austauschpartner schildern ein Problem: Treffpunkt verpasst, Gastfamilie unzufrieden oder Aktivität überbucht. Nach dem Hören handeln Zweier- oder Dreiergruppen mit Rollenprofilen einen Kompromiss aus (*Si j'ai bien compris … Je te propose de … On pourrait trouver un compromis …*); nach einer Rückmeldung zu einem Merkmal folgt ein zweiter Durchgang mit neuer Konfliktkarte. In der zweiten Stunde schreiben alle eine E-Mail an die Partnerschule mit Problem, Vorschlag und Begründung und überarbeiten sie mit einem Raster. Zum Schluss vergleicht die Klasse das Gespräch mit der mündlichen Prüfung des DELF B1: Was ist gleich, was verlangt ein echter Austausch zusätzlich?
+**4./5. Lernjahr (B1): "Un échange scolaire qui tourne mal".** Kurze Sprachnachrichten der Austauschpartner schildern ein Problem: Treffpunkt verpasst, Gastfamilie unzufrieden oder Aktivität überbucht. Nach dem Hören handeln Zweier- oder Dreiergruppen mit Rollenprofilen einen Kompromiss aus (*Si j'ai bien compris … Je te propose de … On pourrait trouver un compromis …*); nach einer Rückmeldung zu einem Merkmal folgt ein zweiter Durchgang mit neuer Konfliktkarte. In der zweiten Stunde schreiben alle eine E-Mail an die Partnerschule mit Problem, Vorschlag und Begründung und überarbeiten sie mit einem Raster. Zum Schluss vergleicht die Klasse das Gespräch mit der mündlichen Prüfung des DELF B1: *Was ist gleich, was verlangt ein echter Austausch zusätzlich?*
 
-**Sek II (B2): "Du DELF B2 à l'Abitur".** Die Lernenden vergleichen eine DELF-B2-Schreibaufgabe mit einer Abituraufgabe: Was ist gleich, was anders? Sie schreiben einen argumentierenden Text zu einem Kursthema und erhalten Rückmeldung mit beiden Rastern. So wird das Niveau B2 sichtbar, ohne den Kurs auf Prüfungstraining zu verengen. Zum Thema *Faut-il limiter les réseaux sociaux chez les jeunes ?* werten sie zwei gegensätzliche Kommentare aus, bereiten ein *exposé* von 90 Sekunden mit Gegenargument vor und diskutieren in einem *débat mouvant*. Eine Sprachmittlung aus einer deutschen Elterninformation zeigt, was das Abitur zusätzlich verlangt.
+**Sek II (B2): "Du DELF B2 à l'Abitur".** Die Lernenden vergleichen eine DELF-B2-Schreibaufgabe mit einer Abituraufgabe: *Was ist gleich, was anders?* Sie schreiben einen argumentierenden Text zu einem Kursthema und erhalten Rückmeldung mit beiden Rastern. So wird das Niveau B2 sichtbar, ohne den Kurs auf Prüfungstraining zu verengen. Zum Thema *Faut-il limiter les réseaux sociaux chez les jeunes ?* werten sie zwei gegensätzliche Kommentare aus, bereiten ein *exposé* von 90 Sekunden mit Gegenargument vor und diskutieren in einem *débat mouvant*. Eine Sprachmittlung aus einer deutschen Elterninformation zeigt, was das Abitur zusätzlich verlangt.
 
 **Fachschaft: "Le jour du DELF".** Die Fachschaft legt einen festen Jahresablauf fest: Information der Eltern im Herbst, Anmeldung bis zur Frist, zwei geschulte Prüfende, eine Probeprüfung im Unterricht und die Übergabe der Diplome in einer kleinen Feier. Teilnehmerzahl und Bestehensquote werden jährlich festgehalten und beim Elternabend zur Sprachenwahl genannt.
 
@@ -76,12 +76,12 @@ Nach der Probe drei unterschiedliche Beobachtungen rückmelden. Wie wurde eine u
 | Note und Niveau verwechselt | Eltern verstehen nicht, wie eine Drei im Zeugnis und ein bestandenes B1 zusammenpassen. |
 | Mündliche Prüfung unterschätzt | Der Ablauf wurde nie geübt, die Vorbereitungszeit wird nicht genutzt. |
 | Alleingang | Eine einzelne Lehrkraft trägt Anmeldung, Aufsicht und Prüfung allein. |
-| Niveau nach Jahrgang | "Klasse 9 ist B1" oder "Note 2 heißt B2", ohne Sprachproben. |
+| Niveau nach Jahrgang | "*Klasse 9 ist B1*" oder "*Note 2 heißt B2*", ohne Sprachproben. |
 | Auswendig gelernte Monologe | Vorträge laufen glatt, bei der ersten Rückfrage bricht das Gespräch ab. |
 | Lehrkraft dominiert die Probe | Die Lehrkraft spricht mehr als die Lernenden und unterbricht ständig zur Korrektur. |
 | Testtechnik statt Verstehen | Es werden nur Schlüsselwörter markiert; für Verstehenslücken gibt es keine Strategie. |
 | Nur Korrektheit zählt | Das Raster schrumpft auf Grammatik und Wortschatz, Aufgabenerfüllung und Interaktion fehlen. |
-| Punkte als Note | "DELF bestanden heißt Note 1", oder Punktwerte werden ohne Grundlage in Noten umgerechnet. |
+| Punkte als Note | "*DELF bestanden heißt Note 1*", oder Punktwerte werden ohne Grundlage in Noten umgerechnet. |
 | Frist verpasst | Anmeldeschluss, Erlaubnis der Eltern oder Antrag auf Nachteilsausgleich gehen unter. |
 | Fremde Regeln übernommen | Das DELF intégré aus NRW wird als Thüringer Regel ausgegeben. |
 
@@ -96,7 +96,7 @@ Nach der Probe drei unterschiedliche Beobachtungen rückmelden. Wie wurde eine u
 - Kommt beim Hören und Lesen das globale Verstehen vor den Detailaufgaben?
 - Profitieren auch Lernende, die nicht am DELF teilnehmen?
 - Beobachtungsauftrag: in einer Partnerphase von fünf Minuten jede spontane Rückfrage notieren und im zweiten Durchgang prüfen, welche Rückmeldung umgesetzt wird.
-- Leitfrage: "Wäre diese Stunde auch ohne die Prüfung sinnvoll gewesen?"
+- Leitfrage: "*Wäre diese Stunde auch ohne die Prüfung sinnvoll gewesen?*"
 
 ## Reflexionsfragen
 

@@ -56,7 +56,7 @@ Aufgeklärte Einsprachigkeit (Butzkamm 1973), in manchen Lehrplänen funktionale
 
 Für fünf Minuten im Unterrichtsgespräch je eine Zeile pro Sprecherwechsel führen. Festhalten, welche Sprache verwendet wurde, welche Funktion der Wechsel hatte und wer danach in welcher Sprache weitersprach. Bei paralleler Partnerarbeit nur ein Tandem beobachten und die Stichprobe benennen.
 
-Eine Schülerin fragt im Planungsgespräch „Wie sagt man absagen?“ Die Lehrkraft gibt [annuler]{fr} und wartet. Die Schülerin präzisiert [On peut annuler la réservation jusqu’à vendredi.]{fr} In einer zweiten Szene löst die Lehrkraft die gesamte Äußerung selbst. Beide Hilfen dauern nur wenige Sekunden. Im Nachgespräch vergleichen, wer das sprachliche Problem abschließend gelöst hat und ob der Ausdruck später erneut verfügbar war.
+Eine Schülerin fragt im Planungsgespräch „*Wie sagt man absagen?*“ Die Lehrkraft gibt [*annuler*]{fr} und wartet. Die Schülerin präzisiert [*On peut annuler la réservation jusqu’à vendredi.*]{fr} In einer zweiten Szene löst die Lehrkraft die gesamte Äußerung selbst. Beide Hilfen dauern nur wenige Sekunden. Im Nachgespräch vergleichen, wer das sprachliche Problem abschließend gelöst hat und ob der Ausdruck später erneut verfügbar war.
 
 ## Best Practice Französisch
 
@@ -94,17 +94,17 @@ Eine Schülerin fragt im Planungsgespräch „Wie sagt man absagen?“ Die Lehrk
 
 **Beraten**
 
-- **Einstieg:** An welchen Stellen hat das Französische mühelos getragen, und wo entstand der Impuls, ins Deutsche zu wechseln?
-- **Entlastung vom Dogma:** Die Klärung eines Wortes dauerte vier Minuten, und einige Lernende blieben unsicher. Was hätte eine kurze Sandwich-Hilfe gekostet, und wofür hätten Sie die gewonnene Zeit genutzt?
-- **Echo-Effekt:** Bei drei Anweisungen folgte sofort die deutsche Fassung. Wie reagierten die Lernenden auf den ersten französischen Durchgang, und welche visuelle Hilfe hätte die Übersetzung überflüssig gemacht?
-- **Schülersprache:** Ihr eigenes Französisch war gut verständlich, in der Gruppenarbeit wechselten die Lernenden aber schnell ins Deutsche. Welche Redemittel oder verbindlichen Anlässe hätten ihnen geholfen, im Französischen zu bleiben?
-- **Krisenmomente:** Bei Unruhe sind Sie ins Deutsche gewechselt und dort geblieben. Welche zwei, drei französischen Routinen helfen Ihnen künftig, und wie setzen Sie nach einer bewusst deutschen Klärung einen klaren Neustart?
+- **Einstieg:** *An welchen Stellen hat das Französische mühelos getragen, und wo entstand der Impuls, ins Deutsche zu wechseln?*
+- **Entlastung vom Dogma:** *Die Klärung eines Wortes dauerte vier Minuten, und einige Lernende blieben unsicher. Was hätte eine kurze Sandwich-Hilfe gekostet, und wofür hätten Sie die gewonnene Zeit genutzt?*
+- **Echo-Effekt:** *Bei drei Anweisungen folgte sofort die deutsche Fassung. Wie reagierten die Lernenden auf den ersten französischen Durchgang, und welche visuelle Hilfe hätte die Übersetzung überflüssig gemacht?*
+- **Schülersprache:** *Ihr eigenes Französisch war gut verständlich, in der Gruppenarbeit wechselten die Lernenden aber schnell ins Deutsche. Welche Redemittel oder verbindlichen Anlässe hätten ihnen geholfen, im Französischen zu bleiben?*
+- **Krisenmomente:** *Bei Unruhe sind Sie ins Deutsche gewechselt und dort geblieben. Welche zwei, drei französischen Routinen helfen Ihnen künftig, und wie setzen Sie nach einer bewusst deutschen Klärung einen klaren Neustart?*
 
 **Eine Minute vor und nach dem Sprachwechsel protokollieren**
 
-Eine Gruppe soll einen Treffpunkt wählen. Auf [Il reste deux places.]{fr} schlägt sie einen Bus für vier Personen vor. Bevor die Lehrkraft übersetzt, prüft sie mit vier Figuren und zwei freien Sitzen, woran die Entscheidung hängt. [Montrez-moi qui peut monter. Et les autres ?]{fr} Wer zwei Figuren zurücklässt, hat die Begrenzung wahrscheinlich erfasst. Jetzt fehlt eher ein sprachliches Mittel zum Widerspruch.
+Eine Gruppe soll einen Treffpunkt wählen. Auf [*Il reste deux places.*]{fr} schlägt sie einen Bus für vier Personen vor. Bevor die Lehrkraft übersetzt, prüft sie mit vier Figuren und zwei freien Sitzen, woran die Entscheidung hängt. [*Montrez-moi qui peut monter. Et les autres ?*]{fr} Wer zwei Figuren zurücklässt, hat die Begrenzung wahrscheinlich erfasst. Jetzt fehlt eher ein sprachliches Mittel zum Widerspruch.
 
-Steigen wieder alle ein, kann eine knappe Brücke helfen. „Es sind noch zwei Plätze frei.“ Die Figuren verschwinden. Die Vierergruppe braucht weiterhin vier Plätze. [Dans le prochain bus, il reste cinq places. Lequel on prend ?]{fr} Jetzt muss die Gruppe selbst entscheiden und erklären.
+Steigen wieder alle ein, kann eine knappe Brücke helfen. „*Es sind noch zwei Plätze frei.*“ Die Figuren verschwinden. Die Vierergruppe braucht weiterhin vier Plätze. [*Dans le prochain bus, il reste cinq places. Lequel on prend ?*]{fr} Jetzt muss die Gruppe selbst entscheiden und erklären.
 
 Für die Nachbesprechung drei Äußerungen wörtlich festhalten. Was löste den Wechsel aus? Wer lieferte die Lösung? Welchen neuen Fall haben die Lernenden anschließend auf Französisch bewältigt? Eine Übersetzung, nach der die Lehrkraft auch die Entscheidung trifft, lässt die Wirkung der Hilfe offen.
 

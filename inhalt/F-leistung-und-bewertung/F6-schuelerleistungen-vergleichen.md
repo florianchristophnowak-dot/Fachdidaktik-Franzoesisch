@@ -53,9 +53,9 @@ Nun unabhängig die zurückgehaltene dritte Antwort beurteilen. Die Gruppe darf 
 
 **1 · Hören im 2. Lernjahr**
 
-Nur für die vorlesende Person. Zweimal in natürlichem Tempo mit kurzer Pause nach dem ersten Satz sprechen. [Le car part à huit heures et demie. Pardon, ça, c’était l’ancien horaire. Il part à neuf heures et quart. Soyez devant le collège à neuf heures.]{fr}
+Nur für die vorlesende Person. Zweimal in natürlichem Tempo mit kurzer Pause nach dem ersten Satz sprechen. [*Le car part à huit heures et demie. Pardon, ça, c’était l’ancien horaire. Il part à neuf heures et quart. Soyez devant le collège à neuf heures.*]{fr}
 
-Auftrag vor dem Hören. Trage für „am Treffpunkt sein“ und „Abfahrt“ je eine Uhrzeit ein. Hilfestellung bei Bedarf durch drei Ziffernkarten. Ziel ist, die Korrektur und die Funktion beider gültigen Zeiten zu verstehen.
+Auftrag vor dem Hören. *Trage für „am Treffpunkt sein“ und „Abfahrt“ je eine Uhrzeit ein.* Hilfestellung bei Bedarf durch drei Ziffernkarten. Ziel ist, die Korrektur und die Funktion beider gültigen Zeiten zu verstehen.
 
 | Antwort | Am Treffpunkt | Abfahrt |
 | --- | --- | --- |
@@ -65,13 +65,13 @@ Auftrag vor dem Hören. Trage für „am Treffpunkt sein“ und „Abfahrt“ je
 
 **2 · Hör-Sehverstehen im 3. Lernjahr**
 
-Ein Kurzvideo lässt sich in der Klasse live spielen. Zwei Türen tragen gut lesbar die Ziffern 1 und 2. Von Sekunde 0 bis 4 hält jemand eine ältere Einblendung [Entrée 1]{fr} hoch. Von Sekunde 4 bis 9 zeigt die Sprecherin auf Tür 2 und sagt [Les groupes, c’est par ici aujourd’hui.]{fr} Von Sekunde 9 bis 13 ergänzt sie [Les autres passent toujours par la première porte.]{fr} Die alte Einblendung bleibt stehen.
+Ein Kurzvideo lässt sich in der Klasse live spielen. Zwei Türen tragen gut lesbar die Ziffern 1 und 2. Von Sekunde 0 bis 4 hält jemand eine ältere Einblendung [Entrée 1]{fr} hoch. Von Sekunde 4 bis 9 zeigt die Sprecherin auf Tür 2 und sagt [*Les groupes, c’est par ici aujourd’hui.*]{fr} Von Sekunde 9 bis 13 ergänzt sie [*Les autres passent toujours par la première porte.*]{fr} Die alte Einblendung bleibt stehen.
 
-Auftrag. [Tu accompagnes une classe. Quelle porte choisis-tu ? Montre ce qui t’aide dans l’image et dis quels mots tu as entendus.]{fr} Zeigen und Stichwörter genügen. Ziel ist die Verbindung zwischen dem sprachlich bezeichneten Personenkreis und der Geste.
+Auftrag. [*Tu accompagnes une classe. Quelle porte choisis-tu ? Montre ce qui t’aide dans l’image et dis quels mots tu as entendus.*]{fr} Zeigen und Stichwörter genügen. Ziel ist die Verbindung zwischen dem sprachlich bezeichneten Personenkreis und der Geste.
 
-- A wählt 2, zeigt auf die Hand der Sprecherin und nennt [les groupes, par ici]{fr}.
+- A wählt 2, zeigt auf die Hand der Sprecherin und nennt [*les groupes, par ici*]{fr}.
 - B wählt 1 und zeigt auf die eingeblendete Nummer.
-- C wählt 2 und sagt [parce que c’est une classe]{fr}, kann aber auf Nachfrage keinen Bildhinweis zeigen.
+- C wählt 2 und sagt [*parce que c’est une classe*]{fr}, kann aber auf Nachfrage keinen Bildhinweis zeigen.
 
 **3 · Lesen im 3. Lernjahr**
 
@@ -79,12 +79,12 @@ Vier Nachrichtenausschnitte. Oben steht jeweils der Zeitpunkt der Anzeige. Die K
 
 | Zeit | Beitrag |
 | --- | --- |
-| 8.00 | [Lina, déléguée — Répétition en salle 12.]{fr} |
-| 8.20 | [Secrétariat — Fuite d’eau en salle 12. Répétition déplacée en salle 8.]{fr} |
-| 8.35 | [Noé transfère le message de Lina de 8 h — Répétition en salle 12.]{fr} |
-| 8.40 | [Lina — Merci de suivre les instructions du secrétariat.]{fr} |
+| 8.00 | [Lina, déléguée — *Répétition en salle 12.*]{fr} |
+| 8.20 | [Secrétariat — *Fuite d’eau en salle 12. Répétition déplacée en salle 8.*]{fr} |
+| 8.35 | [Noé transfère le message de Lina de 8 h — *Répétition en salle 12.*]{fr} |
+| 8.40 | [Lina — *Merci de suivre les instructions du secrétariat.*]{fr} |
 
-Auftrag. [Dans quelle salle va la classe ? Pourquoi le message de 8 h 35 ne change-t-il pas la réponse ?]{fr} Die beiden Belege dürfen markiert und auf Deutsch erklärt werden. Ziel sind gültige Information und Herkunft der Weiterleitung.
+Auftrag. [*Dans quelle salle va la classe ? Pourquoi le message de 8 h 35 ne change-t-il pas la réponse ?*]{fr} Die beiden Belege dürfen markiert und auf Deutsch erklärt werden. Ziel sind gültige Information und Herkunft der Weiterleitung.
 
 - A nennt Raum 8 und markiert ausschließlich die Meldung von 8.20 Uhr.
 - B nennt Raum 12, weil Noé nach dem Sekretariat schreibt.
@@ -92,25 +92,25 @@ Auftrag. [Dans quelle salle va la classe ? Pourquoi le message de 8 h 35 ne ch
 
 **4 · Zusammenhängendes Sprechen im 2.–3. Lernjahr**
 
-Eine Person steht vor dem Bahnhof mit Blick auf den Platz. Gegenüber ist eine Bäckerei. Rechts von der Bäckerei ist eine Bank mit zwei Eingängen. Die Gruppe wartet am Eingang neben der Bäckerei. Die ankommende Person hat keinen Stadtplan. [Laisse-lui un message vocal. Explique le chemin depuis la gare et précise devant quelle porte on t’attend.]{fr}
+Eine Person steht vor dem Bahnhof mit Blick auf den Platz. Gegenüber ist eine Bäckerei. Rechts von der Bäckerei ist eine Bank mit zwei Eingängen. Die Gruppe wartet am Eingang neben der Bäckerei. Die ankommende Person hat keinen Stadtplan. [*Laisse-lui un message vocal. Explique le chemin depuis la gare et précise devant quelle porte on t’attend.*]{fr}
 
-- A zeigt auf einen Plan und sagt [Tu vas là, et nous, on est juste ici.]{fr}
-- B sagt [Devant la gare, traverse la place. Tu vois la boulangerie ? La banque est à droite. On t’attend à la porte de la banque juste à côté de la boulangerie.]{fr}
-- C sagt [Traverse la place jusqu’à la boulangerie. La banque est à droite de la boulangerie. On t’attend devant la banque.]{fr}
+- A zeigt auf einen Plan und sagt [*Tu vas là, et nous, on est juste ici.*]{fr}
+- B sagt [*Devant la gare, traverse la place. Tu vois la boulangerie ? La banque est à droite. On t’attend à la porte de la banque juste à côté de la boulangerie.*]{fr}
+- C sagt [*Traverse la place jusqu’à la boulangerie. La banque est à droite de la boulangerie. On t’attend devant la banque.*]{fr}
 
 **5 · Mündliche Interaktion im 4. Lernjahr**
 
-Zwei Personen wählen eine Vorstellung um 16 oder 18 Uhr. Die andere Person sagt unerwartet [Je travaille jusqu’à cinq heures et mon dernier bus part à vingt heures.]{fr} Der Film dauert 90 Minuten. Der Weg zum Bus dauert 10 Minuten. [Trouvez ensemble une séance qui convient et vérifiez que vous êtes d’accord.]{fr} Das Gegenüber antwortet frei.
+Zwei Personen wählen eine Vorstellung um 16 oder 18 Uhr. Die andere Person sagt unerwartet [*Je travaille jusqu’à cinq heures et mon dernier bus part à vingt heures.*]{fr} Der Film dauert 90 Minuten. Der Weg zum Bus dauert 10 Minuten. [*Trouvez ensemble une séance qui convient et vérifiez que vous êtes d’accord.*]{fr} Das Gegenüber antwortet frei.
 
-- A sagt [Alors, celle de dix-huit heures ? Ça finit à dix-neuf heures trente. Dix minutes pour aller au bus, ça te va ?]{fr} Die Antwort lautet [Oui, j’ai même le temps d’acheter un sandwich.]{fr}
-- B sagt [J’aime bien les comédies. On prend celle de seize heures ?]{fr} Die Antwort lautet [Mais je travaille…]{fr} B fährt fort [C’est mon film préféré.]{fr}
-- C sagt [À dix-huit heures alors.]{fr} Die andere Person sagt [Et mon bus ?]{fr} C erwidert [On verra.]{fr}
+- A sagt [*Alors, celle de dix-huit heures ? Ça finit à dix-neuf heures trente. Dix minutes pour aller au bus, ça te va ?*]{fr} Die Antwort lautet [*Oui, j’ai même le temps d’acheter un sandwich.*]{fr}
+- B sagt [*J’aime bien les comédies. On prend celle de seize heures ?*]{fr} Die Antwort lautet [*Mais je travaille…*]{fr} B fährt fort [*C’est mon film préféré.*]{fr}
+- C sagt [*À dix-huit heures alors.*]{fr} Die andere Person sagt [*Et mon bus ?*]{fr} C erwidert [*On verra.*]{fr}
 
 **6 · Schriftliche Produktion im 4. Lernjahr**
 
 Aus einer privaten Organisationsnotiz wird eine Meldung für die Schulwebsite. [Vendredi 14 mai, atelier photo déplacé de la salle 5 à la bibliothèque, de 14 h à 16 h. Sam a un rendez-vous médical, merci de garder ça pour vous. Les élèves déjà inscrits n’ont rien à faire.]{fr}
 
-[Prévenez les participants sur le site du collège. Précisez ce qui change et ce qu’ils doivent faire. Respectez la vie privée.]{fr} Ziel sind eigenständige Verständlichkeit und angemessene Informationsauswahl.
+[*Prévenez les participants sur le site du collège. Précisez ce qui change et ce qu’ils doivent faire. Respectez la vie privée.*]{fr} Ziel sind eigenständige Verständlichkeit und angemessene Informationsauswahl.
 
 - A schreibt [L’atelier photo du vendredi 14 mai aura lieu à la bibliothèque de 14 h à 16 h parce que Sam a un rendez-vous médical. Les inscriptions restent valables.]{fr}
 - B schreibt [Changement de salle vendredi. Tout reste comme prévu pour les autres.]{fr}
@@ -118,23 +118,23 @@ Aus einer privaten Organisationsnotiz wird eine Meldung für die Schulwebsite. [
 
 **7 · Schriftliche Interaktion im 3.–4. Lernjahr**
 
-Fortsetzung der Museumsaufgabe (siehe B6). Für diesen Vergleich sind die geklärten Angaben für alle sichtbar, damit niemand noch rechnen muss. Treffen um 15.15 Uhr am Hofeingang in der Gartenstraße, Beginn um 15.30 Uhr. Gleichzeitig fragt Tom [Qui a les billets ?]{fr} und Jade schreibt [Super, je vous attends à 15 h devant l’entrée principale !]{fr}
+Fortsetzung der Museumsaufgabe (siehe B6). Für diesen Vergleich sind die geklärten Angaben für alle sichtbar, damit niemand noch rechnen muss. Treffen um 15.15 Uhr am Hofeingang in der Gartenstraße, Beginn um 15.30 Uhr. Gleichzeitig fragt Tom [*Qui a les billets ?*]{fr} und Jade schreibt [*Super, je vous attends à 15 h devant l’entrée principale !*]{fr}
 
-Auftrag. [Réponds à Jade. Aide-la à trouver le groupe et vérifie que vous vous êtes bien compris.]{fr}
+Auftrag. [*Réponds à Jade. Aide-la à trouver le groupe et vérifie que vous vous êtes bien compris.*]{fr}
 
-- A schreibt [15 h 15 !]{fr} Tom antwortet [Pour les billets ?]{fr} Danach endet der Ausschnitt.
-- B schreibt [Jade, à 15 h 15 à l’entrée côté cour, Gartenstraße. Tu vois où c’est ?]{fr} Jade schreibt [Oui, côté cour à 15 h 15. J’y serai.]{fr}
-- C schreibt [Oui, super !]{fr} Jade antwortet [Parfait, je reste devant l’entrée principale.]{fr}
+- A schreibt [*15 h 15 !*]{fr} Tom antwortet [*Pour les billets ?*]{fr} Danach endet der Ausschnitt.
+- B schreibt [*Jade, à 15 h 15 à l’entrée côté cour, Gartenstraße. Tu vois où c’est ?*]{fr} Jade schreibt [*Oui, côté cour à 15 h 15. J’y serai.*]{fr}
+- C schreibt [*Oui, super !*]{fr} Jade antwortet [*Parfait, je reste devant l’entrée principale.*]{fr}
 
 **8 · Sprachmittlung und Mediation ab dem 5. Lernjahr**
 
-Deutscher Aushang. „Die Werkstatt kostet 8 Euro. Wer einen Schülerausweis vorlegt, zahlt 3 Euro. Bis Mittwoch kann man über das Sekretariat vertraulich einen Zuschuss beantragen. Eine Zusage erfolgt erst nach Prüfung.“ Ein Gast schreibt [Je n’ai que trois euros. Est-ce que je peux participer ? Garde ça pour toi.]{fr}
+Deutscher Aushang. „Die Werkstatt kostet 8 Euro. Wer einen Schülerausweis vorlegt, zahlt 3 Euro. Bis Mittwoch kann man über das Sekretariat vertraulich einen Zuschuss beantragen. Eine Zusage erfolgt erst nach Prüfung.“ Ein Gast schreibt [*Je n’ai que trois euros. Est-ce que je peux participer ? Garde ça pour toi.*]{fr}
 
-[Réponds en privé. Explique les possibilités sans rien promettre. Puis propose au groupe une façon discrète de s’informer.]{fr} Ziel sind die korrekte Bedingung, die Grenze der Zusage und der Schutz der Person.
+[*Réponds en privé. Explique les possibilités sans rien promettre. Puis propose au groupe une façon discrète de s’informer.*]{fr} Ziel sind die korrekte Bedingung, die Grenze der Zusage und der Schutz der Person.
 
-- A privat [Tu paies trois euros si tu présentes ta carte d’élève. Sinon, tu peux demander une aide au secrétariat jusqu’à mercredi. Ce n’est pas garanti.]{fr} An die Gruppe [Pour toute question sur le tarif, contactez directement le secrétariat.]{fr}
-- B privat [C’est trois euros pour tout le monde.]{fr} An die Gruppe [Lina n’a que trois euros, vous pouvez l’aider ?]{fr}
-- C privat [Avec ta carte d’élève, c’est trois euros. Sinon, demande une aide avant jeudi, tu l’auras.]{fr} An die Gruppe [Pour le prix, renseignez-vous en privé.]{fr}
+- A privat [*Tu paies trois euros si tu présentes ta carte d’élève. Sinon, tu peux demander une aide au secrétariat jusqu’à mercredi. Ce n’est pas garanti.*]{fr} An die Gruppe [*Pour toute question sur le tarif, contactez directement le secrétariat.*]{fr}
+- B privat [*C’est trois euros pour tout le monde.*]{fr} An die Gruppe [*Lina n’a que trois euros, vous pouvez l’aider ?*]{fr}
+- C privat [*Avec ta carte d’élève, c’est trois euros. Sinon, demande une aide avant jeudi, tu l’auras.*]{fr} An die Gruppe [*Pour le prix, renseignez-vous en privé.*]{fr}
 
 
 ## Stolpersteine
@@ -180,7 +180,7 @@ Deutscher Aushang. „Die Werkstatt kostet 8 Euro. Wer einen Schülerausweis vor
 | --- | --- |
 | A · noch nicht belegt. Die Zeigewörter sind ohne Plan nicht auflösbar. | Jedes [là]{fr} durch einen wahrnehmbaren Orientierungspunkt ersetzen. Erneut ohne Sichtkontakt erklären. |
 | B · belegt. Ausgangspunkt, Weg und eindeutige Tür sind sprachlich verfügbar. | Eine außenstehende Person die Route zeichnen lassen. Die Frage im Monolog allein belegt noch keine Interaktion. |
-| C · teilweise. Das Zielgebäude ist erkennbar, zwei Eingänge bleiben möglich. | [Celui qui est à côté de…]{fr} anbieten und später den richtigen Eingang einer Sporthalle erklären lassen. |
+| C · teilweise. Das Zielgebäude ist erkennbar, zwei Eingänge bleiben möglich. | [*Celui qui est à côté de…*]{fr} anbieten und später den richtigen Eingang einer Sporthalle erklären lassen. |
 
 **5 · Mündliche Interaktion**
 

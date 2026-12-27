@@ -65,7 +65,7 @@ Feedback ist lernbezogene Information über eine Leistung oder einen Lernprozess
 
 **Eine Rückmeldung annehmen, verändern oder begründet verwerfen**
 
-Unter einer Nachricht an eine Austauschpartnerin steht der Kommentar „Schreib lieber [Je vous prie de…]{fr}, das klingt höflicher.“ Die Verfasserin prüft erst Adressatin und Anliegen, dann zwei mögliche Fassungen. Sie kann den Vorschlag begründet verwerfen und [Tu pourrais me dire… ?]{fr} wählen. Im Dokument bleiben Ausgangsform, Entscheidung und Lesereaktion sichtbar. Beim nächsten Anlass, einer Anfrage an das Sekretariat, wird der Registerwechsel erneut geprüft. Für die Beratung ist wichtig, wer die letzte sprachliche Entscheidung getroffen hat und welche Wirkung sie beim Gegenüber hatte.
+Unter einer Nachricht an eine Austauschpartnerin steht der Kommentar „*Schreib lieber [Je vous prie de…]{fr}, das klingt höflicher.*“ Die Verfasserin prüft erst Adressatin und Anliegen, dann zwei mögliche Fassungen. Sie kann den Vorschlag begründet verwerfen und [*Tu pourrais me dire… ?*]{fr} wählen. Im Dokument bleiben Ausgangsform, Entscheidung und Lesereaktion sichtbar. Beim nächsten Anlass, einer Anfrage an das Sekretariat, wird der Registerwechsel erneut geprüft. Für die Beratung ist wichtig, wer die letzte sprachliche Entscheidung getroffen hat und welche Wirkung sie beim Gegenüber hatte.
 
 ## Best Practice Französisch
 
@@ -73,7 +73,7 @@ Unter einer Nachricht an eine Austauschpartnerin steht der Kommentar „Schreib 
 
 **2. Lernjahr: "Carnet de bord".** Lernende führen ein Lerntagebuch mit Wochenzielen (*Cette semaine, je veux ...*), neuen Wörtern und einer kurzen Rückschau. Alle zwei Wochen sprechen Tandems über ihre Einträge. Die Lehrkraft kommentiert schriftlich vor allem die Lernstrategien.
 
-**2. Lernjahr, A1+: "Qu'est-ce qu'on fait samedi ?".** Ein Sprachnachrichten-Tandem verbindet Sprechen, Peer- und Selbstfeedback (45 bis 60 Minuten). Die Klasse hört zuerst eine kurze, leicht fehlerhafte Mustersprachnachricht der Lehrkraft und prüft sie gemeinsam mit einer Checkliste aus vier Punkten (*Ma fiche d'écoute*): Sind alle drei Inhaltspunkte genannt? Sind Endkonsonanten und Nasalvokale verständlich? Gibt es eine höfliche Begrüßung und am Ende eine Frage? Gibt es mindestens einen Vorschlag mit *On pourrait ...* oder *Tu veux ...*? Dann nimmt jede Person mit Rollenkarte eine Verabredung fürs Wochenende als Sprachnachricht von 30 bis 45 Sekunden auf, hört sie einmal an und markiert einen Punkt der Checkliste. Im Tandem tauschen die Lernenden die Aufnahmen und geben Rückmeldung nach *deux étoiles et un souhait*, gestützt durch eine Redemittelkarte (*C'était super clair quand tu as dit ... · Un conseil : fais attention à la prononciation de ...*), mündlich oder als Antwortnachricht. Eine zweite Aufnahme setzt genau einen Tipp um; zum Schluss kurz im Plenum: Was hat beim zweiten Mal besser geklappt?
+**2. Lernjahr, A1+: "Qu'est-ce qu'on fait samedi ?".** Ein Sprachnachrichten-Tandem verbindet Sprechen, Peer- und Selbstfeedback (45 bis 60 Minuten). Die Klasse hört zuerst eine kurze, leicht fehlerhafte Mustersprachnachricht der Lehrkraft und prüft sie gemeinsam mit einer Checkliste aus vier Punkten (*Ma fiche d'écoute*): Sind alle drei Inhaltspunkte genannt? Sind Endkonsonanten und Nasalvokale verständlich? Gibt es eine höfliche Begrüßung und am Ende eine Frage? Gibt es mindestens einen Vorschlag mit *On pourrait ...* oder *Tu veux ...*? Dann nimmt jede Person mit Rollenkarte eine Verabredung fürs Wochenende als Sprachnachricht von 30 bis 45 Sekunden auf, hört sie einmal an und markiert einen Punkt der Checkliste. Im Tandem tauschen die Lernenden die Aufnahmen und geben Rückmeldung nach *deux étoiles et un souhait*, gestützt durch eine Redemittelkarte (*C'était super clair quand tu as dit ... · Un conseil : fais attention à la prononciation de ...*), mündlich oder als Antwortnachricht. Eine zweite Aufnahme setzt genau einen Tipp um; zum Schluss kurz im Plenum: *Was hat beim zweiten Mal besser geklappt?*
 
 **3./4. Lernjahr: "Deux étoiles et un vœu".** Nach einem Schreibauftrag geben sich Paare mit einem Kriterienbogen Feedback: zwei Stärken, ein Wunsch. Die Überarbeitung wird farbig markiert, die Lehrkraft gibt nur auf die Überarbeitung Rückmeldung.
 
@@ -83,9 +83,9 @@ Unter einer Nachricht an eine Austauschpartnerin steht der Kommentar „Schreib 
 
 **Zwei Rückmeldungen widersprechen sich**
 
-Ausgangstext einer Einladung. [Viens samedi à 15 h devant le collège. On part à vélo.]{fr} Eine Mitschülerin empfiehlt einen spannenderen Einstieg. Ein Mitschüler fragt, ob er ein eigenes Rad braucht. Die Empfängerin hat nur Platz für einen weiteren kurzen Satz.
+Ausgangstext einer Einladung. [*Viens samedi à 15 h devant le collège. On part à vélo.*]{fr} Eine Mitschülerin empfiehlt einen spannenderen Einstieg. Ein Mitschüler fragt, ob er ein eigenes Rad braucht. Die Empfängerin hat nur Platz für einen weiteren kurzen Satz.
 
-Vor der Überarbeitung legt die Autorin fest, wer die Nachricht liest und was diese Person danach tun können muss. Die Lehrkraft reicht die fehlende Sachinformation nach. Es gibt Leihräder auf Anmeldung. Eine mögliche Revision lautet [Si tu as besoin d’un vélo, dis-le-moi avant jeudi.]{fr} Den ersten Rat kann die Autorin mit Blick auf den Zweck zurückstellen.
+Vor der Überarbeitung legt die Autorin fest, wer die Nachricht liest und was diese Person danach tun können muss. Die Lehrkraft reicht die fehlende Sachinformation nach. Es gibt Leihräder auf Anmeldung. Eine mögliche Revision lautet [*Si tu as besoin d’un vélo, dis-le-moi avant jeudi.*]{fr} Den ersten Rat kann die Autorin mit Blick auf den Zweck zurückstellen.
 
 Die neue Fassung geht ohne mündliche Erläuterung an eine Person ohne eigenes Rad. Sie schreibt auf, was sie jetzt bis wann tun würde. Bleibt die Reaktion unklar, folgt eine zweite Revision. In der Nachbesprechung zählt die begründete Auswahl der Hinweise ebenso wie die sichtbare Textänderung.
 
@@ -94,16 +94,16 @@ Die neue Fassung geht ohne mündliche Erläuterung an eine Person ohne eigenes R
 
 | Stolperstein | Woran man es erkennt | Hintergrund |
 | --- | --- | --- |
-| Feedback ohne Ziel | "Gut gemacht" oder "Da geht noch was" ohne Bezug zu Kriterien. | Ohne geklärtes Ziel fehlt der Maßstab für den nächsten Schritt. |
-| Lob-Reflex | *Super ! Très bien ! C'est génial !* nach fast jedem Beitrag, auch nach bruchstückhaften oder unpassenden Antworten; "Du bist so begabt" statt Rückmeldung zu Aufgabe oder Strategie. | Feedback auf der Personebene lenkt von der Aufgabe ab und enthält keine Lerninformation. |
-| Feedback ohne Folgen | Nach einer Präsentation drei Minuten Peer-Feedback ("Ich fand gut, dass ..."), dann klingelt es oder das Thema wechselt. | Ohne feed forward und Umsetzung bleibt Feedback ein Ritual. |
+| Feedback ohne Ziel | "*Gut gemacht*" oder "*Da geht noch was*" ohne Bezug zu Kriterien. | Ohne geklärtes Ziel fehlt der Maßstab für den nächsten Schritt. |
+| Lob-Reflex | *Super ! Très bien ! C'est génial !* nach fast jedem Beitrag, auch nach bruchstückhaften oder unpassenden Antworten; "*Du bist so begabt*" statt Rückmeldung zu Aufgabe oder Strategie. | Feedback auf der Personebene lenkt von der Aufgabe ab und enthält keine Lerninformation. |
+| Feedback ohne Folgen | Nach einer Präsentation drei Minuten Peer-Feedback ("*Ich fand gut, dass ...*"), dann klingelt es oder das Thema wechselt. | Ohne feed forward und Umsetzung bleibt Feedback ein Ritual. |
 | Feedback erst mit der Note | Rückmeldung kommt erst mit der Note, Überarbeiten ist nicht mehr möglich. | Die Note überdeckt den Kommentar, der nächste Schritt entfällt. |
 | Diagnose wird benotet | Eine Übung heißt "Lernstandsdiagnose", wird aber "für eine kleine Note" eingesammelt, oder Punkte stehen neben formativen Kommentaren. | Lernende verbergen Lücken, wenn sie Bewertung fürchten. |
 | Feedback nur von der Lehrkraft | Selbst- und Peer-Feedback kommen nicht vor, alle warten auf das Urteil der Lehrkraft. | Selbstregulation und Urteilsfähigkeit entwickeln sich nicht. |
-| Peer-Feedback ohne Training | Der Auftrag lautet nur "Gebt euch Feedback!"; heraus kommen Gefälligkeiten ("War alles gut") oder verletzende, ungenaue Kritik ("Deine Aussprache war schlecht"). | Peer-Feedback wirkt erst mit Übung, geklärten Kriterien und Redemitteln. |
+| Peer-Feedback ohne Training | Der Auftrag lautet nur "*Gebt euch Feedback!*"; heraus kommen Gefälligkeiten ("*War alles gut*") oder verletzende, ungenaue Kritik ("*Deine Aussprache war schlecht*"). | Peer-Feedback wirkt erst mit Übung, geklärten Kriterien und Redemitteln. |
 | Zu viel auf einmal | Zehn Hinweise am Rand, keiner wird umgesetzt; schon in Klasse 7 ein Raster mit zwölf Kriterien in kleiner Schrift, Beobachtende kreuzen wahllos an. | Überlastung; Kriterien werden abgehakt statt genutzt. |
 | Korrektur unterbricht den Redefluss | In einem freien Rollenspiel wird jede kleine Abweichung (*le/la*, Verbendung) sofort laut korrigiert. | Sprechbereitschaft sinkt, Sprechangst steigt, das kommunikative Ziel wird untergraben (siehe E2). |
-| Nur Defizite im Text | Durchkorrigierte Texte mit knapper Schlussbemerkung ("Zu viele Grammatikfehler! Wiederhole die Zeiten!") ohne Strategie. | Demotivation und Ratlosigkeit; der Weg zur Prozess- und Selbstregulationsebene fehlt. |
+| Nur Defizite im Text | Durchkorrigierte Texte mit knapper Schlussbemerkung ("*Zu viele Grammatikfehler! Wiederhole die Zeiten!*") ohne Strategie. | Demotivation und Ratlosigkeit; der Weg zur Prozess- und Selbstregulationsebene fehlt. |
 
 ## Beobachten und beraten
 
@@ -115,22 +115,22 @@ Die neue Fassung geht ohne mündliche Erläuterung an eine Person ohne eigenes R
 - **Aktivierung:** Machen Checklisten, Prompts, Peer-Formate oder Selbstkorrekturphasen die Lernenden zu Beteiligten am Feedback?
 - **Umsetzung:** Gab es in der Stunde, oder erkennbar in der Reihenplanung, Gelegenheit, Feedback umzusetzen?
 - **Diagnose und Handeln:** Wie hat die Lehrkraft Informationen über den Lernstand gewonnen, und hat sie auf erkennbare Lücken reagiert oder den Verlaufsplan unverändert abgespult?
-- Leitfrage: "Woher wussten Sie am Ende der Stunde, wer das Ziel erreicht hat?"
+- Leitfrage: "*Woher wussten Sie am Ende der Stunde, wer das Ziel erreicht hat?*"
 
 **Beraten**
 
-- **Zielabgleich:** "Woran konnten die Lernenden vor der Sprech- oder Schreibphase erkennen, was eine gelungene Leistung ausmacht?"
-- **Ebene der Rückmeldung:** "An dieser Stelle haben Sie *Très bien* gesagt oder die richtige Form vorgesagt. Was hat das bewirkt, und welche Rückmeldung auf Prozess- oder Selbstregulationsebene wäre möglich gewesen?"
-- **Peer-Feedback:** "Wie schätzen Sie die Rückmeldungen in den Tandems ein? Welche sprachliche oder kriterienbezogene Stütze hätte genaueres Beobachten ermöglicht?"
-- **Schleife schließen:** "Was machen die Lernenden in der nächsten Stunde mit den Rückmeldungen von heute?"
-- **Diagnose:** "Was wissen Sie nach dieser Stunde über den Lernstand der Klasse, und wie verändert das Ihre Planung der Folgestunde?"
-- **Lernen und Leisten:** "Wie haben die Lernenden diese Phase erlebt, als geschützten Übungsraum oder als Bewertungssituation?"
+- **Zielabgleich:** "*Woran konnten die Lernenden vor der Sprech- oder Schreibphase erkennen, was eine gelungene Leistung ausmacht?*"
+- **Ebene der Rückmeldung:** "*An dieser Stelle haben Sie Très bien gesagt oder die richtige Form vorgesagt. Was hat das bewirkt, und welche Rückmeldung auf Prozess- oder Selbstregulationsebene wäre möglich gewesen?*"
+- **Peer-Feedback:** "*Wie schätzen Sie die Rückmeldungen in den Tandems ein? Welche sprachliche oder kriterienbezogene Stütze hätte genaueres Beobachten ermöglicht?*"
+- **Schleife schließen:** "*Was machen die Lernenden in der nächsten Stunde mit den Rückmeldungen von heute?*"
+- **Diagnose:** "*Was wissen Sie nach dieser Stunde über den Lernstand der Klasse, und wie verändert das Ihre Planung der Folgestunde?*"
+- **Lernen und Leisten:** "*Wie haben die Lernenden diese Phase erlebt, als geschützten Übungsraum oder als Bewertungssituation?*"
 
 ## Reflexionsfragen
 
 - Welche zwei bis drei Kriterien sollen die Lernenden am Ende der Stunde oder Reihe selbst überprüfen können, und wie mache ich sie vorher sichtbar?
 - Was tun meine Lernenden mit meinem Feedback?
-- Wie hoch ist mein Anteil pauschaler Kommentare ("Super", "Nicht ganz") gegenüber konkreten Hinweisen zum Vorgehen?
+- Wie hoch ist mein Anteil pauschaler Kommentare ("*Super*", "*Nicht ganz*") gegenüber konkreten Hinweisen zum Vorgehen?
 - Unterscheide ich in meinem Handeln spürbar zwischen freien Sprechphasen und Übungsphasen zur Sprachrichtigkeit?
 - Wie viel Zeit stecke ich in Korrekturen am Rand, und wie viel Zeit arbeiten meine Lernenden danach mit diesen Korrekturen?
 - Habe ich meiner Klasse beigebracht, wie man Peer-Feedback gibt und annimmt, oder setze ich das voraus?

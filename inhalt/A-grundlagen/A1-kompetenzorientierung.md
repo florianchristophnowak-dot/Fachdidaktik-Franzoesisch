@@ -17,7 +17,7 @@ Kompetenzorientierter Unterricht plant vom Ende her: Was können die Lernenden n
 
 | Bereich | Wenn Stoffabdeckung das einzige Kriterium ist | Bei Planung vom Können her |
 | --- | --- | --- |
-| Planung | "Unité 4 ist dran." Lektion folgt auf Lektion. | Welche Handlung sollen die Lernenden am Ende bewältigen? Texte, Übungen und Mittel werden danach ausgewählt. |
+| Planung | "*Unité 4 ist dran.*" Lektion folgt auf Lektion. | Welche Handlung sollen die Lernenden am Ende bewältigen? Texte, Übungen und Mittel werden danach ausgewählt. |
 | Grammatik | Eine eingeführte Form gilt als verfügbar. | Gezielte Formenarbeit wird mit einer Aufgabe verbunden, in der die Form einen Bedeutungsunterschied trägt. |
 | Lehrwerk | Verbindlicher Fahrplan, Seite für Seite. | Ressourcenpool: auswählen, anpassen, ergänzen, streichen. |
 | Aufgaben | Das Format gilt als Qualitätsmerkmal. | Auch eine Auswahlaufgabe kann genaues Verstehen verlangen. Ein offener Vortrag kann vollständig auswendig gelernt sein. Entscheidend ist, welche Leistung zum Erfolg führt. |
@@ -70,8 +70,8 @@ Im dritten Lernjahr beraten zwei Jugendliche einen Gast zu einem Ausflug. Das Zi
 
 | Was war möglich? | Was wurde tatsächlich gesagt? | Was lässt sich daraus schließen? |
 | --- | --- | --- |
-| Ein Vorschlag mit Satzanfang | [On pourrait faire du vélo.]{fr} | Einen Vorschlag mithilfe des Gerüsts formuliert. Die Anpassung steht noch aus. |
-| Der Gast wendet ein [Je ne sais pas faire de vélo.]{fr} | [Alors, on peut aller au lac à pied.]{fr} | Den Einwand aufgegriffen und den Plan selbstständig geändert. Eine Begründung fehlt noch. |
+| Ein Vorschlag mit Satzanfang | [*On pourrait faire du vélo.*]{fr} | Einen Vorschlag mithilfe des Gerüsts formuliert. Die Anpassung steht noch aus. |
+| Der Gast wendet ein [*Je ne sais pas faire de vélo.*]{fr} | [*Alors, on peut aller au lac à pied.*]{fr} | Den Einwand aufgegriffen und den Plan selbstständig geändert. Eine Begründung fehlt noch. |
 | Einige Tage später plant ein anderer Gast bei Regen. | Die beobachtende Person protokolliert die erste selbst gewählte Begründung. | Erst jetzt lässt sich einschätzen, ob die Strategie bei verändertem Inhalt erneut verfügbar ist. |
 
 Im Seminar zwei Protokolle unabhängig auswerten. Zu jedem Urteil die genaue Textstelle, die verfügbare Hilfe und eine plausible alternative Erklärung nennen. Das schützt auch vor einem vorschnellen Urteil über die gesamte GeR-Stufe.
@@ -92,14 +92,14 @@ Im Seminar zwei Protokolle unabhängig auswerten. Zu jedem Urteil die genaue Tex
 | --- | --- |
 | Kompetenz steht nur im Entwurf | Im Entwurf steht "adressatengerecht argumentieren", in der Stunde laufen 35 Minuten Lückentexte zum *subjonctif* oder Lehrerfragen. |
 | Ziel als Tätigkeit | "Die SuS lesen einen Text" statt eines Könnens. |
-| Grammatik als heimliches Hauptziel | Die Rahmengeschichte ist aufgesetzt: "Ihr seid in Paris und bildet zehn Sätze im *plus-que-parfait*." |
+| Grammatik als heimliches Hauptziel | Die Rahmengeschichte ist aufgesetzt: "*Ihr seid in Paris und bildet zehn Sätze im plus-que-parfait.*" |
 | Dekorative *tâche finale* | Die Lernschritte davor bereiten die nötigen Mittel kaum vor. |
 | Offenheit ohne Gerüst | Die Aufgabe ist anspruchsvoll, aber es fehlen Redemittel, Modelltexte oder Hilfekarten; nach zwei Minuten wird Deutsch gesprochen oder Wort für Wort übertragen. |
 | Authentizität mit Schwierigkeit verwechselt | Unbearbeitetes Nachrichtenvideo ohne Hörabsicht und Strategien. |
 | Lern- und Prüfungsraum vermischt | Schon bei der ersten Erprobung einer Textsorte geht die Lehrkraft mit dem Notenheft herum; die Lernenden sprechen weniger und vorsichtiger. |
 | Korrektheit dominiert | Ziel ist überzeugen, Feedback und Note zählen nur Fehler; in freien Phasen wird jeder Formfehler unterbrochen. |
 | Unklare Kriterien | Nach Präsentationen gibt es nur ein pauschales *Très bien !* oder eine ungeordnete Fehlerliste an der Tafel. |
-| Lehrwerk ersetzt Analyse | Begründung: "Das steht jetzt im Buch." |
+| Lehrwerk ersetzt Analyse | Begründung: "*Das steht jetzt im Buch.*" |
 | Training für den Test | Oberstufenstunden bestehen aus Ankreuzbögen zum Hörverstehen und Operatorenlisten; die Lernenden "üben Kompetenzen", wissen aber wenig über den Gegenstand. |
 | Literatur instrumentalisiert | Der Text dient nur Wortschatz und Charakterisierung nach Schema. |
 
@@ -120,20 +120,20 @@ Im Seminar zwei Protokolle unabhängig auswerten. Zu jedem Urteil die genaue Tex
 
 **Beraten**
 
-- **Ergebnis:** Woran hätte man am Ende erkannt, dass die Lernenden etwas besser können als zu Beginn, und an welcher Stelle konnten sie die Zielhandlung tatsächlich erproben?
-- **Form und Funktion:** Welchen kommunikativen Mehrwert hatte die heute erarbeitete Struktur für das Zielprodukt, und wie ließe er sich für die Lernenden noch deutlicher erfahren?
-- **Lehrwerk:** Welche Teile der Lektion haben die Zielkompetenz gestützt, und welche hätten Sie zugunsten von mehr Schüleraktivität weglassen oder verändern können?
-- **Stocken:** Wo gerieten die Lernenden ins Stocken, und lag es an fehlenden Ideen, fehlenden Redemitteln oder an einer unklaren Aufgabe?
-- **Bewertungskohärenz:** Wurde genau das zurückgemeldet, was als Ziel angekündigt war?
-- **Bildungsgehalt:** Worin lag über die geübte Teilkompetenz hinaus der inhaltliche, kulturelle oder ästhetische Gewinn der Stunde?
+- **Ergebnis:** *Woran hätte man am Ende erkannt, dass die Lernenden etwas besser können als zu Beginn, und an welcher Stelle konnten sie die Zielhandlung tatsächlich erproben?*
+- **Form und Funktion:** *Welchen kommunikativen Mehrwert hatte die heute erarbeitete Struktur für das Zielprodukt, und wie ließe er sich für die Lernenden noch deutlicher erfahren?*
+- **Lehrwerk:** *Welche Teile der Lektion haben die Zielkompetenz gestützt, und welche hätten Sie zugunsten von mehr Schüleraktivität weglassen oder verändern können?*
+- **Stocken:** *Wo gerieten die Lernenden ins Stocken, und lag es an fehlenden Ideen, fehlenden Redemitteln oder an einer unklaren Aufgabe?*
+- **Bewertungskohärenz:** *Wurde genau das zurückgemeldet, was als Ziel angekündigt war?*
+- **Bildungsgehalt:** *Worin lag über die geübte Teilkompetenz hinaus der inhaltliche, kulturelle oder ästhetische Gewinn der Stunde?*
 
 **Wie weit trägt der Satz „Sie kann Termine aushandeln“?**
 
-Im Chat der Austauschgruppe schlägt Lina [On se retrouve à cinq heures ?]{fr} vor. Die andere Person antwortet [D’accord.]{fr} Belegt sind ein verständlicher Vorschlag und dessen Annahme. Der Verlauf bot Lina keine Gelegenheit, einen Einwand zu verarbeiten. „Geht auf Einwände ein“ bleibt im Beobachtungsbogen offen.
+Im Chat der Austauschgruppe schlägt Lina [*On se retrouve à cinq heures ?*]{fr} vor. Die andere Person antwortet [*D’accord.*]{fr} Belegt sind ein verständlicher Vorschlag und dessen Annahme. Der Verlauf bot Lina keine Gelegenheit, einen Einwand zu verarbeiten. „Geht auf Einwände ein“ bleibt im Beobachtungsbogen offen.
 
-Bei vergleichbarem Wortschatz und derselben Hilfe erhält Lina nun [À cinq heures, j’ai encore cours. Après six heures, ça va.]{fr} Ein neues [À quatre heures ?]{fr} zeigt sprachliche Variation, verfehlt aber die Bedingung. [Alors, à six heures et quart ?]{fr} greift sie auf. Erst im dritten Durchgang die Satzanfänge entfernen. Wer gleichzeitig auf ein Telefonat wechselt, verändert auch Höranforderung und Planungszeit.
+Bei vergleichbarem Wortschatz und derselben Hilfe erhält Lina nun [*À cinq heures, j’ai encore cours. Après six heures, ça va.*]{fr} Ein neues [*À quatre heures ?*]{fr} zeigt sprachliche Variation, verfehlt aber die Bedingung. [*Alors, à six heures et quart ?*]{fr} greift sie auf. Erst im dritten Durchgang die Satzanfänge entfernen. Wer gleichzeitig auf ein Telefonat wechselt, verändert auch Höranforderung und Planungszeit.
 
-Im Beratungsgespräch den ursprünglichen Satz umschreiben. „Lina passt im schriftlichen Austausch mit Satzanfängen ihren Vorschlag an eine Zeitgrenze an.“ Die nächste Beobachtung gilt der selbstständigen Anpassung.
+Im Beratungsgespräch den ursprünglichen Satz umschreiben. „*Lina passt im schriftlichen Austausch mit Satzanfängen ihren Vorschlag an eine Zeitgrenze an.*“ Die nächste Beobachtung gilt der selbstständigen Anpassung.
 
 
 ## Reflexionsfragen

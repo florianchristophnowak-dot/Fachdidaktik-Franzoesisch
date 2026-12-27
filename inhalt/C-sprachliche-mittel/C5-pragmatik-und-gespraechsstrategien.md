@@ -22,7 +22,7 @@ Pragmatik fragt, wie man mit Sprache handelt und wie Äußerungen in einer Situa
 
 ## Haltung
 
-1. **Eine Äußerung im Gesprächsverlauf beurteilen.** [Je veux une baguette.]{fr} kann als unvermittelter Gesprächsbeginn fordernd wirken. Als Antwort eines Kindes auf eine familiäre Frage nach seinem Wunsch hat der Satz eine andere Funktion. Fehlende pragmatische Mittel werden leicht als persönliche Unhöflichkeit gedeutet (Thomas 1983). Deshalb von Anfang an Situation und mögliche Wirkung besprechen.
+1. **Eine Äußerung im Gesprächsverlauf beurteilen.** [*Je veux une baguette.*]{fr} kann als unvermittelter Gesprächsbeginn fordernd wirken. Als Antwort eines Kindes auf eine familiäre Frage nach seinem Wunsch hat der Satz eine andere Funktion. Fehlende pragmatische Mittel werden leicht als persönliche Unhöflichkeit gedeutet (Thomas 1983). Deshalb von Anfang an Situation und mögliche Wirkung besprechen.
 2. Pragmatik ist lehrbar, und Bewusstmachung hilft. Meta-Analysen und Überblicksarbeiten finden deutliche Effekte von Unterricht; explizite Vermittlung schneidet meist besser ab als implizite (Jeon & Kaya 2006; Taguchi 2015). Lernende sollen nicht nur Formeln kennen, sondern verstehen, wann welche Form wie wirkt.
 3. Im Klassenzimmer bleibt Pragmatik leicht unsichtbar. Lernende einer Fremdsprache im eigenen Land hielten grammatische Fehler für schwerwiegender als pragmatische, Lernende im Zielsprachenland urteilten umgekehrt (Bardovi-Harlig & Dörnyei 1998). Deutsche Englischlernende an einer Hochschule in Deutschland bemerkten pragmatische Unangemessenheit seltener als deutsche Studierende in Großbritannien (Schauer 2006). Was der Unterricht nicht eigens beachtet, fällt den Lernenden kaum auf.
 4. Höflichkeit ist kulturell geprägt, aber kein Volkscharakter. Höflichkeit mildert nach Brown und Levinson (1987) Handlungen ab, die das "Gesicht" des Gegenübers bedrohen; Kerbrat-Orecchioni (2005) ergänzt Handlungen, die es aufwerten, etwa Gruß, Dank und Kompliment. Der Vergleich schärft den Blick: Im Deutschen wird im Vergleich mit dem Englischen eher direkt formuliert (House 2005); französische Höflichkeit verbindet nach Kerbrat-Orecchioni Zurückhaltung mit Zuwendung, etwa in den Ritualen beim Bäcker. Solche Tendenzen sind Anlass für Beobachtung und Gespräch, keine Regeln über "die Franzosen" (siehe D1).
@@ -39,12 +39,12 @@ Pragmatik fragt, wie man mit Sprache handelt und wie Äußerungen in einer Situa
 - **Kompensationsstrategien trainieren:** Strategien benennen, vormachen und gezielt üben: umschreiben (*C'est un objet qui sert à…*, *C'est le contraire de…*), ein ähnliches Wort mit Hinweis verwenden, nachfragen (*Comment on dit… ?*), Zeit gewinnen (*euh*, *attends*, *comment dire*), sich korrigieren (*Pardon, je veux dire…*). Erklärspiele ohne Schlüsselwort eignen sich gut (siehe E6). Den Wechsel ins Deutsche als letzte, nicht als erste Strategie behandeln (siehe A4).
 - **Schriftliche Konventionen vergleichen:** E-Mails an die Gastfamilie, an eine Lehrkraft der Partnerschule und an eine Einrichtung nebeneinanderlegen: Anrede, Grußformel, Ton. Für Klassenstufe 10 verlangt der Lehrplan Gruß- und Schlussformeln und die Unterscheidung von formellem und informellem Register (Abschnitt 3.5.2; siehe B4).
 - **Vergleichen statt belehren:** Wie bittet, dankt oder lehnt man auf Deutsch, Englisch oder in der Familiensprache ab? Was wäre in dieser Situation unhöflich? Die Lernenden in Filmszenen, in Videos oder beim Austausch selbst beobachten lassen (siehe D3 und D6).
-- **Wirkung zurückmelden und bewerten:** in Rollenspielen und mündlichen Prüfungen Situationsangemessenheit, Gesprächsinitiative und Strategien eigens beachten, wie es der Lehrplan vorsieht (Abschnitt 7.2; siehe F1). Rückmeldung zur Wirkung geben, nicht nur zur Korrektheit: "Das klang sehr direkt. Wie könntest du es freundlicher sagen?"
-- **Den Adressatenkreis wechseln, ohne den Anschluss zu verlieren.** Eine Bitte wird öffentlich gestellt, die Absage kommt privat. [Je préfère te répondre ici.]{fr} Wer muss nun erfahren, dass eine Aufgabe noch offen ist? Im Kurschat reicht mitunter [On cherche encore quelqu’un pour samedi.]{fr} Die Lernenden überlegen, welche Information sie weglassen und wie sie privat prüfen, ob die andere Person mit dem Vorgehen einverstanden ist. Im zweiten Durchgang erhalten zwei Personen verschiedene Rückfragen. Sie klären, wen [tu]{fr} oder [vous]{fr} an der jeweiligen Stelle bezeichnet (siehe B6).
+- **Wirkung zurückmelden und bewerten:** in Rollenspielen und mündlichen Prüfungen Situationsangemessenheit, Gesprächsinitiative und Strategien eigens beachten, wie es der Lehrplan vorsieht (Abschnitt 7.2; siehe F1). Rückmeldung zur Wirkung geben, nicht nur zur Korrektheit: "*Das klang sehr direkt. Wie könntest du es freundlicher sagen?*"
+- **Den Adressatenkreis wechseln, ohne den Anschluss zu verlieren.** Eine Bitte wird öffentlich gestellt, die Absage kommt privat. [*Je préfère te répondre ici.*]{fr} Wer muss nun erfahren, dass eine Aufgabe noch offen ist? Im Kurschat reicht mitunter [*On cherche encore quelqu’un pour samedi.*]{fr} Die Lernenden überlegen, welche Information sie weglassen und wie sie privat prüfen, ob die andere Person mit dem Vorgehen einverstanden ist. Im zweiten Durchgang erhalten zwei Personen verschiedene Rückfragen. Sie klären, wen [tu]{fr} oder [vous]{fr} an der jeweiligen Stelle bezeichnet (siehe B6).
 
 **Eine Bitte nach einer Absage neu formulieren**
 
-Zunächst bittet die Klasse per Nachricht um ein Interview mit einer französischen Partnerschule. Dann kommt die Antwort [Cette semaine, ça va être compliqué.]{fr} Zwei Tandems erproben unterschiedliche Fortsetzungen. [Est-ce que la semaine prochaine vous conviendrait mieux ?]{fr} prüft, ob der Termin das Problem ist. [On peut aussi vous envoyer nos questions par écrit, si vous préférez.]{fr} bietet einen anderen Kanal. Die Partnerkarte lässt auch eine endgültige Absage zu. Im Rückblick zeigen die Lernenden am Wortlaut, was sie wussten, was sie vermuteten und wie sie dem Gegenüber einen Ausstieg ermöglichten.
+Zunächst bittet die Klasse per Nachricht um ein Interview mit einer französischen Partnerschule. Dann kommt die Antwort [*Cette semaine, ça va être compliqué.*]{fr} Zwei Tandems erproben unterschiedliche Fortsetzungen. [*Est-ce que la semaine prochaine vous conviendrait mieux ?*]{fr} prüft, ob der Termin das Problem ist. [*On peut aussi vous envoyer nos questions par écrit, si vous préférez.*]{fr} bietet einen anderen Kanal. Die Partnerkarte lässt auch eine endgültige Absage zu. Im Rückblick zeigen die Lernenden am Wortlaut, was sie wussten, was sie vermuteten und wie sie dem Gegenüber einen Ausstieg ermöglichten.
 
 **Dasselbe Anliegen, andere Beziehung**
 
@@ -63,11 +63,11 @@ Die Gruppe bittet eine Freundin und den Empfang des Museums um dieselbe Änderun
 
 **Das kleine Wort am Ende verändert die Anrede**
 
-Vor einer Probe ist der Schlüssel zum Musikraum verschwunden. Im ersten Durchlauf bittet eine Schülerin eine Freundin, im zweiten eine bislang unbekannte Mitarbeiterin um Hilfe. Beide dürfen mit [On cherche la clé de la salle de musique.]{fr} beginnen. Erst eine direkte Frage an das Gegenüber macht die Anrede hier sichtbar, etwa [Tu sais où elle est ?]{fr} oder [Est-ce que vous savez où elle est ?]{fr}
+Vor einer Probe ist der Schlüssel zum Musikraum verschwunden. Im ersten Durchlauf bittet eine Schülerin eine Freundin, im zweiten eine bislang unbekannte Mitarbeiterin um Hilfe. Beide dürfen mit [*On cherche la clé de la salle de musique.*]{fr} beginnen. Erst eine direkte Frage an das Gegenüber macht die Anrede hier sichtbar, etwa [*Tu sais où elle est ?*]{fr} oder [*Est-ce que vous savez où elle est ?*]{fr}
 
-Eine Aufzeichnung endet mit [Vous pouvez ouvrir, s’il te plaît ?]{fr} Vor der Korrektur klären, ob sich die Sprecherin nacheinander an zwei Personen wendet. Bleibt die Zielperson gleich, das ganze Satzende variieren lassen und nachfragen, welche Anrede bereits in der Höflichkeitsformel steckt.
+Eine Aufzeichnung endet mit [*Vous pouvez ouvrir, s’il te plaît ?*]{fr} Vor der Korrektur klären, ob sich die Sprecherin nacheinander an zwei Personen wendet. Bleibt die Zielperson gleich, das ganze Satzende variieren lassen und nachfragen, welche Anrede bereits in der Höflichkeitsformel steckt.
 
-In der nächsten Runde bietet das Gegenüber [On peut se tutoyer.]{fr} an. Die Klasse sammelt passende Reaktionen. Beurteilt wird, ob ein Wechsel im Verlauf nachvollziehbar wird und die Bitte Raum für eine Antwort lässt.
+In der nächsten Runde bietet das Gegenüber [*On peut se tutoyer.*]{fr} an. Die Klasse sammelt passende Reaktionen. Beurteilt wird, ob ein Wechsel im Verlauf nachvollziehbar wird und die Bitte Raum für eine Antwort lässt.
 
 
 ## Stolpersteine
@@ -79,7 +79,7 @@ In der nächsten Runde bietet das Gegenüber [On peut se tutoyer.]{fr} an. Die K
 | Nur eine Form | Für Bitten gibt es nur *Je voudrais*; ob die Freundin oder die Schulleiterin gefragt wird, alles klingt gleich. |
 | Lehrbuchdialoge als einziges Modell | Die Dialoge sind vollständig, höflich und ohne Diskursmarker; die Lernenden sprechen "wie gedruckt" und verstehen Jugendliche beim Austausch kaum. |
 | Strategien nicht lehren | Fehlt ein Wort, bricht das Gespräch ab oder wechselt ins Deutsche; niemand umschreibt oder fragt nach. |
-| Stereotype statt Beobachtung | "Die Franzosen sind eben…": Unterschiede werden als Volkscharakter behandelt statt als Konventionen in bestimmten Situationen. |
+| Stereotype statt Beobachtung | "*Die Franzosen sind eben…*": Unterschiede werden als Volkscharakter behandelt statt als Konventionen in bestimmten Situationen. |
 | Diskursmarker übertreiben | Nach der Einführung steht *du coup* in jedem Satz; Häufigkeit und Register werden nicht besprochen. |
 | Angemessenheit nicht bewerten | Bewertungsbögen für das Sprechen enthalten keine Kriterien zu Situationsangemessenheit und Strategien, obwohl der Lehrplan sie nennt. |
 
@@ -91,7 +91,7 @@ In der nächsten Runde bietet das Gegenüber [On peut se tutoyer.]{fr} an. Die K
 - Was tun die Lernenden, wenn ihnen ein Wort fehlt, und werden gelungene Strategien ausdrücklich gewürdigt?
 - Stammen die Modelle aus dem Lehrwerk oder aus authentischer Sprache, und wird ihr Register benannt?
 - Bekommen die Lernenden Rückmeldung zur Wirkung ihrer Äußerungen, nicht nur zur Korrektheit?
-- Leitfrage: "Wie hätte eine französische Gesprächspartnerin diese Äußerung wohl aufgenommen?"
+- Leitfrage: "*Wie hätte eine französische Gesprächspartnerin diese Äußerung wohl aufgenommen?*"
 
 ## Reflexionsfragen
 

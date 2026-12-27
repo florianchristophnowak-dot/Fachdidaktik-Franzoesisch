@@ -25,7 +25,7 @@ In der zweiten Fremdsprache sind auch basale Prozesse wie Worterkennung und Laut
 
 ## Haltung
 
-1. Gelesen wird mit einem Zweck, nicht auf die Aufforderung "Lest den Text". Gute Leser passen Tempo, Aufmerksamkeit und Strategie an Zweck und Text an. Teilverstehen ist dabei normal und produktiv: Nicht jeder Text muss vollständig verstanden werden, und Zahlen, Namen, Layout, Bilder und Internationalismen tragen schon im ersten Lernjahr.
+1. Gelesen wird mit einem Zweck, nicht auf die Aufforderung "*Lest den Text*". Gute Leser passen Tempo, Aufmerksamkeit und Strategie an Zweck und Text an. Teilverstehen ist dabei normal und produktiv: Nicht jeder Text muss vollständig verstanden werden, und Zahlen, Namen, Layout, Bilder und Internationalismen tragen schon im ersten Lernjahr.
 2. Leseverstehen wird gelehrt, nicht nur geprüft, und getrennt von der Sprachproduktion gesichert. Wer offene Fragen in ganzen französischen Sätzen beantworten muss, zeigt oft eher Schreib- als Leseprobleme. Rezeptiv valide Aufgaben und der Leseprozess selbst (Hypothesen bilden, Verstehen überwachen, Hürden klären) gehören deshalb in den Unterricht. Strategien werden modelliert, erprobt und reflektiert und dann schrittweise in selbstständiges Lesen überführt; ein Strategiekatalog um seiner selbst willen hilft nicht.
 3. Die Aufgabe wird didaktisiert, nicht reflexhaft der Text (*didactiser la tâche, pas systématiquement le texte*). Moirand (1979) und Cicurel (1991) zeigen, dass Lernende authentische Texte weit über ihrem Produktionsniveau erschließen können, wenn Paratext, Weltwissen, *mots transparents* und gestufte Leseaufträge genutzt werden. Authentizität ist aber ein Mittel, kein Gütesiegel: Ohne ausreichendes Sprachwissen führt Überforderung zu Frustration, deshalb gehen Zugänglichkeit und kommunikative Funktion vor.
 4. Basale Prozesse und Strategien gehören zusammen. Die französische Orthografie ist wenig transparent (stumme Endkonsonanten, *eau*, *ain*, *eu*, Nasalvokale). Die britische FLEUR-Studie mit Französisch-Anfängern in der Sekundarstufe spricht dafür, explizites Laut-Schrift-Training, Strategieunterricht und motivierende Texte zu verbinden (Woore et al. 2018; Graham et al. 2020). Leseförderung nimmt außerdem unterschiedliche Lernvoraussetzungen ernst, etwa Lese-Rechtschreib-Schwierigkeiten (Engelen 2023).
@@ -79,7 +79,7 @@ Eine Seite behauptet [Entrée gratuite pour tous dimanche.]{fr} Die Klasse prüf
 
 **Wer hat wann was widerrufen?**
 
-Zunächst die beiden Nachrichten [Lundi, 18 h — Piscine fermée demain.]{fr} und [Mardi, 8 h — Finalement, ouverture à midi.]{fr} ordnen. In der zweiten Runde erscheint am Dienstag um 9 Uhr eine Weiterleitung der Montagsmeldung. [Peut-on nager mardi à 14 h ? Quelle ligne t’aide ?]{fr} Das neueste Sendedatum kann zur ältesten Auskunft gehören. In der Oberstufe die 8-Uhr-Mitteilung als unbestätigten Beitrag einer Besucherin kennzeichnen. Die angemessene Antwort lässt die Öffnung dann bis zur Auskunft des Bades offen.
+Zunächst die beiden Nachrichten [Lundi, 18 h — *Piscine fermée demain.*]{fr} und [Mardi, 8 h — *Finalement, ouverture à midi.*]{fr} ordnen. In der zweiten Runde erscheint am Dienstag um 9 Uhr eine Weiterleitung der Montagsmeldung. [*Peut-on nager mardi à 14 h ? Quelle ligne t’aide ?*]{fr} Das neueste Sendedatum kann zur ältesten Auskunft gehören. In der Oberstufe die 8-Uhr-Mitteilung als unbestätigten Beitrag einer Besucherin kennzeichnen. Die angemessene Antwort lässt die Öffnung dann bis zur Auskunft des Bades offen.
 
 
 ## Best Practice Französisch
@@ -91,7 +91,7 @@ Zunächst die beiden Nachrichten [Lundi, 18 h — Piscine fermée demain.]{fr} u
 | 7 Min. | *Avant la lecture:* stummer Impuls über das Plakat. Die Lernenden vermuten anhand von Bildern, Zahlen, Logos und bekannten Wörtern: *C'est quoi ? C'est où ? Pour qui ?* |
 | 10 Min. | Selektives Lesen mit Rolle: *Tu organises une sortie avec ta classe à Paris. Trouve les infos pour ton groupe !* In Einzelarbeit füllen die Lernenden ein Raster aus (Datum, Uhrzeit, Preis für Jugendliche, Metrostation, eine Aktivität nach Wahl); Hilfekarten liegen bereit. |
 | 10 Min. | Partnervergleich. Die Tandems markieren fünf unbekannte Wörter, die sie trotzdem verstanden haben, und ordnen sie zu (*ressemble à l'allemand / à l'anglais / deviné grâce à l'image*). Danach ein Laut-Schrift-Spot von etwa fünf Minuten: Vier Schlüsselwörter wie *gratuit*, *château*, *spectacle* und *enfants* werden nach Mustern wie *au/eau*, *an/en* und stummem *-t/-s* entschlüsselt und gemeinsam gesprochen. |
-| 18 Min. | *Après la lecture:* Mini-Austausch (*Moi, je veux aller à ... parce que c'est ...*) und Reflexion im Plenum: Welche Strategie hat geholfen, ohne Wörterbuch auszukommen? |
+| 18 Min. | *Après la lecture:* Mini-Austausch (*Moi, je veux aller à ... parce que c'est ...*) und Reflexion im Plenum: *Welche Strategie hat geholfen, ohne Wörterbuch auszukommen?* |
 
 **3./4. Lernjahr, A2+/B1: "Speed dating littéraire".** Material ist ein Klassensatz unterschiedlicher *lectures graduées* von A1+ bis B1, sechs bis acht Titel aus verschiedenen Genres wie Krimi, Jugendroman, Biografie und BD, gegebenenfalls ergänzt um digitale Titel aus der *Culturethèque*, dazu ein *carnet de lecture* mit Wahlaufgaben. Schwerpunkt ist extensives Lesen, Leseflüssigkeit und Lesemotivation. Ablauf über vier Wochen mit 15 bis 20 Minuten pro Woche und einer Abschlussstunde von 45 Minuten:
 
@@ -117,13 +117,13 @@ Zunächst die beiden Nachrichten [Lundi, 18 h — Piscine fermée demain.]{fr} u
 
 **3./4. Lernjahr · On peut encore y aller demain ?**
 
-Am Montag möchte eine Austauschgruppe für Dienstag ein Museum besuchen. Vier Karten ungeordnet verteilen. [Léo a 16 ans. Qu’est-ce qui est gratuit ? Faut-il réserver ? Quand peut-on encore y aller ? Montrez vos indices.]{fr}
+Am Montag möchte eine Austauschgruppe für Dienstag ein Museum besuchen. Vier Karten ungeordnet verteilen. [*Léo a 16 ans. Qu’est-ce qui est gratuit ? Faut-il réserver ? Quand peut-on encore y aller ? Montrez vos indices.*]{fr}
 
 | Quelle | Wortlaut |
 | --- | --- |
-| Reiseblog aus dem Vorjahr | [On est entrés sans réserver.]{fr} |
+| Reiseblog aus dem Vorjahr | [*On est entrés sans réserver.*]{fr} |
 | Aktuelle Museumsseite | [Entrée gratuite pour les moins de 18 ans. Réservation obligatoire pour tous.]{fr} |
-| Gruppenchat am Montag, 9.05 Uhr | [Il reste six places pour demain !]{fr} |
+| Gruppenchat am Montag, 9.05 Uhr | [*Il reste six places pour demain !*]{fr} |
 | Buchungsseite am Montag, 9.30 Uhr | [Complet demain. Prochain créneau disponible jeudi à 14 h.]{fr} |
 
 Für jede Entscheidung einen Beleg markieren. Für Léo ist der Eintritt frei. Auch er muss reservieren. Sie kann Donnerstag um 14 Uhr vorschlagen. Nun leitet jemand um 9.45 Uhr ein Bildschirmfoto von 9.05 Uhr weiter. Verändert das die Entscheidung? Die Lernenden begründen, welche Zeit für die Verfügbarkeit zählt. Auch ein ursprünglich wahrer Hinweis kann inzwischen überholt sein.
@@ -142,14 +142,14 @@ Zur Fehlerklärung alle drei Texte auf einem Blatt anbieten. Wer jetzt sicher en
 | Stolperstein | Woran man es erkennt | Was dahintersteckt |
 | --- | --- | --- |
 | Leseverstehen wird Übersetzen | Fast jeder Satz wird ins Deutsche übertragen. Verstehen gilt erst als gesichert, wenn jedes Wort geklärt ist. | Lesezweck und Lesestil fehlen; Teilverstehen gilt als Versagen statt als Normalfall. |
-| Nur "Lest den Text" | Lernende wissen nicht, ob sie überfliegen, suchen oder genau lesen sollen. Ein langer Text soll in fünf Minuten "gelesen und verstanden" werden; Lernende bleiben im ersten Absatz hängen und schlagen jedes Wort nach. Oder auf einen Auftrag zum Überfliegen folgen Detailfragen. | Lesestil, Text und Zeitvorgabe passen nicht zusammen. |
+| Nur "*Lest den Text*" | Lernende wissen nicht, ob sie überfliegen, suchen oder genau lesen sollen. Ein langer Text soll in fünf Minuten "gelesen und verstanden" werden; Lernende bleiben im ersten Absatz hängen und schlagen jedes Wort nach. Oder auf einen Auftrag zum Überfliegen folgen Detailfragen. | Lesestil, Text und Zeitvorgabe passen nicht zusammen. |
 | Zu viel Vorentlastung | 15 bis 30 Vokabeln an der Tafel oder eine lange Liste vor dem Text. Inhalt und Textsorte werden vorweggenommen, das Interesse am Text sinkt. | Die Lernenden bekommen keine Gelegenheit, Erschließungsstrategien anzuwenden. |
 | Vorlesen als Verstehensnachweis | Ein neuer Text wird sofort reihum vorgelesen. Lernende zählen ab, wann sie dran sind, stocken bei jedem zweiten Wort, die Lehrkraft korrigiert die Aussprache. Danach hat kaum jemand den Inhalt verstanden. | Lautes Lesen eines unbekannten Texts bindet das Arbeitsgedächtnis an die Aussprache; Aussprachetraining und Sinnentnahme werden vermischt. |
 | Die Aufgabe misst Schreiben statt Lesen | Nach dem Lesen fünf offene W-Fragen in ganzen französischen Sätzen. Lernende haben verstanden, scheitern aber an der Formulierung, oder sie schreiben Passagen unverstanden ab. | Eine versteckte Schreibaufgabe; der Thüringer Lehrplan verlangt den Bewertungsschwerpunkt auf der Rezeptionsleistung (siehe Bezüge). |
 | Aufgaben ohne Verstehen lösbar | Die Fragen folgen Satz für Satz dem Text und übernehmen seine Formulierungen, die Antwort lässt sich abschreiben. Bei *Vrai / Faux* reicht Weltwissen, Distraktoren im Multiple Choice sind absurd oder sprachlich schwerer als der Text, beim Zuordnen ergibt sich das letzte Paar durch Ausschluss. | Schlecht konstruierte Aufgaben prüfen Abschreiben, Raten oder Weltwissen statt Lesen. |
-| Testen statt fördern | Es werden nur Ergebnisse verglichen (*Nummer 3 ist faux, weiter zu Nummer 4*), nie der Weg: Woran im Text habt ihr das erkannt? Wie seid ihr mit dem unbekannten Wort umgegangen? | Strategiearbeit fehlt; Fehler werden nicht diagnostisch genutzt. |
+| Testen statt fördern | Es werden nur Ergebnisse verglichen (*Nummer 3 ist faux, weiter zu Nummer 4*), nie der Weg: *Woran im Text habt ihr das erkannt? Wie seid ihr mit dem unbekannten Wort umgegangen?* | Strategiearbeit fehlt; Fehler werden nicht diagnostisch genutzt. |
 | Authentisch gleich gut | Der Text ist echt, aber weit außerhalb der Reichweite. Die Lehrkraft muss alles erklären. | Zugänglichkeit und Aufgabe wurden nicht geprüft; Authentizität gilt als Gütesiegel. |
-| Unbegleitetes digitales Lesen | "Lest mal auf der Webseite nach": Lernende verlieren sich in Menüs, Werbung und Links, kopieren ganze Absätze in Übersetzungs- oder KI-Werkzeuge und antworten oberflächlich. | Navigationsauftrag, Leseziel und Regeln für Hilfsmittel fehlen. |
+| Unbegleitetes digitales Lesen | "*Lest mal auf der Webseite nach*": Lernende verlieren sich in Menüs, Werbung und Links, kopieren ganze Absätze in Übersetzungs- oder KI-Werkzeuge und antworten oberflächlich. | Navigationsauftrag, Leseziel und Regeln für Hilfsmittel fehlen. |
 | Extensives Lesen mit Arbeitsblättern | Zehn Detailfragen pro Kapitel, das Lesetempo sinkt, die Wahl verliert ihren Sinn. | Extensives Lesen wird wie intensives behandelt; Kontrolle verdrängt Lesefluss und Lesefreude. |
 | Basale Schwierigkeiten als Unlust gedeutet | Zeilenverlust, sehr langsames Lesen und schnelle Ermüdung werden übersehen. | Dekodierprobleme und Lese-Rechtschreib-Schwierigkeiten werden nicht erkannt (siehe E1). |
 | Der letzte Beitrag gewinnt | Ein gerade weitergeleitetes Foto gilt als aktuellste Auskunft. | Die Reihenfolge im Chat ersetzt die Prüfung von Herkunft und Geltungszeitraum. |
@@ -170,13 +170,13 @@ Zur Fehlerklärung alle drei Texte auf einem Blatt anbieten. Wer jetzt sicher en
 
 **Beraten**
 
-- Lesestil: "Welcher Lesestil sollte in dieser Phase geübt werden, und erzwang Ihre Aufgabe genau diesen Stil, oder erlaubte sie Abschreiben und Raten?"
-- Hilfen: "Wo konnten die Lernenden selbst Strategien erproben, und wo haben Ihre Hilfen das Erschließen eher vorweggenommen?"
-- Diagnose: "Woher wissen Sie nach der Sicherung, wer den Text wirklich verstanden hat und woran Verständnisprobleme lagen?"
-- Vorlesen: "Welche Funktion hatte das laute Lesen an dieser Stelle, Aussprachetraining oder Sinnentnahme? Wie ließen sich beide Ziele trennen?"
-- Bildschirm: "Wie haben die Lernenden tatsächlich am Bildschirm gelesen? Was verhindert, dass ganze Absätze ungeprüft übersetzt werden?"
-- Lesekultur: "Welche Rolle spielte das persönliche Leseerlebnis neben der inhaltlichen Kontrolle?"
-- Leitfrage: "Wie viele französische Wörter haben Ihre Lernenden in dieser Woche gelesen?"
+- Lesestil: "*Welcher Lesestil sollte in dieser Phase geübt werden, und erzwang Ihre Aufgabe genau diesen Stil, oder erlaubte sie Abschreiben und Raten?*"
+- Hilfen: "*Wo konnten die Lernenden selbst Strategien erproben, und wo haben Ihre Hilfen das Erschließen eher vorweggenommen?*"
+- Diagnose: "*Woher wissen Sie nach der Sicherung, wer den Text wirklich verstanden hat und woran Verständnisprobleme lagen?*"
+- Vorlesen: "*Welche Funktion hatte das laute Lesen an dieser Stelle, Aussprachetraining oder Sinnentnahme? Wie ließen sich beide Ziele trennen?*"
+- Bildschirm: "*Wie haben die Lernenden tatsächlich am Bildschirm gelesen? Was verhindert, dass ganze Absätze ungeprüft übersetzt werden?*"
+- Lesekultur: "*Welche Rolle spielte das persönliche Leseerlebnis neben der inhaltlichen Kontrolle?*"
+- Leitfrage: "*Wie viele französische Wörter haben Ihre Lernenden in dieser Woche gelesen?*"
 
 Zu Quelle und Weiterleitung siehe Fall 3 mit Auftrag, drei konstruierten Leistungen und kommentierten Fördervorschlägen (siehe F6).
 

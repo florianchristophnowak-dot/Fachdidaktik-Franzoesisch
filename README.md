@@ -60,6 +60,7 @@ A2 Aufgabenorientierung und Lernaufgaben, B5 Sprachmittlung, E4 Kooperatives Ler
 - Eine Zeile, die nur aus `**Fett**` besteht, ist eine Unterüberschrift, zum Beispiel **Sek I** und **Sek II** in den Handlungshinweisen. Hat eine Rubrik mindestens zwei, erscheinen sie im Inhaltsverzeichnis und haben eigene Adressen wie `#b3-handlung-2`.
 - Formatierung: `**fett**`, `*kursiv*`, Listen mit `- `, nummerierte Listen mit `1. `, Tabellen mit `|`, Links als `[Text](https://…)`. Nackte Adressen wie `https://doi.org/…` werden von selbst klickbar.
 - Französische Wendungen im Fließtext lassen sich mit `[la classe inversée]{fr}` auszeichnen (ebenso `{en}`, `{es}`, `{it}`, `{la}`). Die Website zeigt nur den Text, Screenreader lesen ihn in der richtigen Sprache.
+- Wörtliche Rede, Dialogbeiträge im Chat und ausformulierte Gesprächsimpulse stehen kursiv, etwa `Lehrkraft „*Wie hast du das erkannt?*“` oder `Lou fragt [*Tu viens aussi ?*]{fr}`. Sprechernamen und begleitende Erklärungen bleiben aufrecht. Anführungszeichen bei Titeln, Fachbegriffen und Quellenzitaten lösen keine Kursivschrift aus.
 
 ## Neuer Eintrag
 

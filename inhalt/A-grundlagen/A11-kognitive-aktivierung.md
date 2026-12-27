@@ -31,9 +31,9 @@ Kognitive Aktivierung bezeichnet hier das Potenzial einer Lerngelegenheit, eine 
 
 **Ein Auftrag in drei Varianten**
 
-- [Recopiez les deux horaires.]{fr} Die Übernahme prüft, ob die Informationen gefunden werden. Für diese Phase kann das ausreichen.
-- [Quel train peut-on encore prendre après le concert ? Montrez les deux indices.]{fr} Die Auswahl verlangt den Abgleich von Konzertende und Abfahrt.
-- [Une amie vous écrit que le concert finit vingt minutes plus tard. Que changez-vous dans votre message au groupe ?]{fr} Der frühere Vorschlag muss erneut geprüft und gegebenenfalls revidiert werden.
+- [*Recopiez les deux horaires.*]{fr} Die Übernahme prüft, ob die Informationen gefunden werden. Für diese Phase kann das ausreichen.
+- [*Quel train peut-on encore prendre après le concert ? Montrez les deux indices.*]{fr} Die Auswahl verlangt den Abgleich von Konzertende und Abfahrt.
+- [*Une amie vous écrit que le concert finit vingt minutes plus tard. Que changez-vous dans votre message au groupe ?*]{fr} Der frühere Vorschlag muss erneut geprüft und gegebenenfalls revidiert werden.
 
 Für Lernende mit wenig Französisch Symbole, Zeitkarten und einen Satzanfang bereitstellen. In der Oberstufe eine zusätzliche Quelle mit unsicherem Status einführen. Beim Vergleich zweier Durchgänge nur eine Bedingung verändern.
 
@@ -42,11 +42,11 @@ Für Lernende mit wenig Französisch Symbole, Zeitkarten und einen Satzanfang be
 
 **Klasse 6 · [Tous]{fr} oder [pas tous]{fr}?**
 
-Vier Karten tragen je einen Namen und ein Freizeitsymbol. Jede Karte zeigt genau eine Aktivität in diesem Moment. Drei Kinder spielen Fußball, das vierte fährt Rad. Der Satz [Tous les enfants jouent au foot.]{fr} liegt daneben. [Quelle carte pose problème ? Comment changer la phrase ?]{fr} Wer auf die Radfahrerin zeigt, hat schon einen Gegenbeleg gefunden. Gemeinsam [Les enfants ne jouent pas tous au foot.]{fr} und [Aucun enfant ne joue au foot.]{fr} verschiedenen Bildern zuordnen. Anschließend eine Karte so verändern, dass der zweite Satz wahr wird, sofern das mit einer Karte möglich ist. Bei drei Fußballkarten ist das unmöglich. Die Begründung kann zunächst durch das Zeigen auf die übrigen Karten erfolgen.
+Vier Karten tragen je einen Namen und ein Freizeitsymbol. Jede Karte zeigt genau eine Aktivität in diesem Moment. Drei Kinder spielen Fußball, das vierte fährt Rad. Der Satz [Tous les enfants jouent au foot.]{fr} liegt daneben. [*Quelle carte pose problème ? Comment changer la phrase ?*]{fr} Wer auf die Radfahrerin zeigt, hat schon einen Gegenbeleg gefunden. Gemeinsam [Les enfants ne jouent pas tous au foot.]{fr} und [Aucun enfant ne joue au foot.]{fr} verschiedenen Bildern zuordnen. Anschließend eine Karte so verändern, dass der zweite Satz wahr wird, sofern das mit einer Karte möglich ist. Bei drei Fußballkarten ist das unmöglich. Die Begründung kann zunächst durch das Zeigen auf die übrigen Karten erfolgen.
 
 **Klasse 9 · Ein Chat mit zwei plausiblen Antworten**
 
-[Camille — Tu peux prendre les billets ?]{fr} Direkt danach [Léo — On part à huit heures ?]{fr} Dann [Sam — Oui, pas de problème.]{fr} Alle markieren einzeln, was sicher ist. Zwei Gruppen ergänzen je einen Folgebeitrag, der eine andere Lesart belegt. Zum Schluss die geringste Änderung am Beitrag von Sam suchen, mit der der Kartenkauf eindeutig übernommen wird. [Oui, je m’occupe des billets.]{fr} macht die Abfahrt noch nicht verbindlich. Der entscheidende Lernschritt kann in der Einsicht bestehen, was weiterhin offen ist.
+[Camille — *Tu peux prendre les billets ?*]{fr} Direkt danach [Léo — *On part à huit heures ?*]{fr} Dann [Sam — *Oui, pas de problème.*]{fr} Alle markieren einzeln, was sicher ist. Zwei Gruppen ergänzen je einen Folgebeitrag, der eine andere Lesart belegt. Zum Schluss die geringste Änderung am Beitrag von Sam suchen, mit der der Kartenkauf eindeutig übernommen wird. [*Oui, je m’occupe des billets.*]{fr} macht die Abfahrt noch nicht verbindlich. Der entscheidende Lernschritt kann in der Einsicht bestehen, was weiterhin offen ist.
 
 **Sek II · Wem gehört das Urteil?**
 
@@ -70,13 +70,13 @@ Eine fiktive Nachricht lautet [La mairie annonce la fermeture de deux rues le di
 
 Im Protokoll zunächst fünf Felder ausfüllen. Den Auftrag festhalten, die erste Lösung notieren, den neuen Impuls wörtlich erfassen, die Folgehandlung beschreiben und eine alternative Erklärung ergänzen. Beispiel für die letzte Spalte. Die Gruppe verbessert [demain]{fr} nach dem Zeigen auf das Datum. Möglicherweise hat sie den Hinweis lediglich kopiert.
 
-Im Beratungsgespräch fragen „Welche Aufgabe könnten dieselben Lernenden morgen lösen, wenn sie den Zusammenhang selbst hergestellt haben?“ Eine neue Nachricht ohne den bisherigen Zeigehinweis anbieten. Wenn eine Person in der beobachteten Phase keinen Beitrag leisten konnte, bleibt ihre Verarbeitung offen.
+Im Beratungsgespräch fragen „*Welche Aufgabe könnten dieselben Lernenden morgen lösen, wenn sie den Zusammenhang selbst hergestellt haben?*“ Eine neue Nachricht ohne den bisherigen Zeigehinweis anbieten. Wenn eine Person in der beobachteten Phase keinen Beitrag leisten konnte, bleibt ihre Verarbeitung offen.
 
 **Der Unterschied zwischen einer Begründung und einem zweiten Zitat**
 
-An der Tafel stehen [Nora a pris son parapluie. En rentrant, elle était trempée.]{fr} Eine erste Antwort lautet [Il pleuvait.]{fr} Die Klasse sammelt, was zusätzlich gelten müsste, damit beide Sätze zusammenpassen. [Le parapluie était cassé.]{fr} ist eine mögliche Brücke. Sie ist im Text nicht belegt.
+An der Tafel stehen [Nora a pris son parapluie. En rentrant, elle était trempée.]{fr} Eine erste Antwort lautet [*Il pleuvait.*]{fr} Die Klasse sammelt, was zusätzlich gelten müsste, damit beide Sätze zusammenpassen. [*Le parapluie était cassé.*]{fr} ist eine mögliche Brücke. Sie ist im Text nicht belegt.
 
-Nun kommt eine dritte Spur hinzu. [Elle l’avait prêté à Samir devant le collège.]{fr} Wer eine Erklärung wiederholt, erhält die Frage [Qui avait le parapluie sur le chemin du retour ?]{fr} Wer eine neue anbietet, zeigt, welche Spur den Wechsel ausgelöst hat. Auch die Möglichkeit eines defekten Schirms ist logisch noch offen.
+Nun kommt eine dritte Spur hinzu. [Elle l’avait prêté à Samir devant le collège.]{fr} Wer eine Erklärung wiederholt, erhält die Frage [*Qui avait le parapluie sur le chemin du retour ?*]{fr} Wer eine neue anbietet, zeigt, welche Spur den Wechsel ausgelöst hat. Auch die Möglichkeit eines defekten Schirms ist logisch noch offen.
 
 Für die Hospitation den Schülerbeitrag vor und nach der Nachfrage festhalten. Fügt die Lehrkraft selbst die entscheidende Beziehung ein, kann eine korrekte Wiederholung das Denken der Lernenden verdecken. Eine knappe Skizze mit zwei Personen und einem Schirm kann die eigenständige Schlussfolgerung zeigen.
 

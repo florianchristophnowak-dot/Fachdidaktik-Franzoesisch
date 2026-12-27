@@ -127,17 +127,17 @@ Ein Planungsbeispiel für das dritte Lernjahr lautet „Die Lernenden können in
 
 **Vorbereiten, was planbar ist**
 
-Im Entwurf zu [On organise une fête !]{fr} stehen zwei Minuten Vorbereitung. Die Lehrkraft legt fest, was am Ende dieser Zeit vorliegen soll. Jede Person notiert ein eigenes Zeitfenster, einen Wunsch und eine Begründung. Erst im Gespräch erscheint die Nachricht [La salle n’est libre qu’à partir de dix-huit heures.]{fr} Als Lernzeichen hält die Lehrkraft fest, wer einen früheren Vorschlag unter dieser Bedingung ändert. Für die Reserve genügt eine weitere Einschränkung. Wird die Zeit knapp, bleibt die gemeinsame Entscheidung erhalten und die zweite Runde entfällt.
+Im Entwurf zu [On organise une fête !]{fr} stehen zwei Minuten Vorbereitung. Die Lehrkraft legt fest, was am Ende dieser Zeit vorliegen soll. Jede Person notiert ein eigenes Zeitfenster, einen Wunsch und eine Begründung. Erst im Gespräch erscheint die Nachricht [*La salle n’est libre qu’à partir de dix-huit heures.*]{fr} Als Lernzeichen hält die Lehrkraft fest, wer einen früheren Vorschlag unter dieser Bedingung ändert. Für die Reserve genügt eine weitere Einschränkung. Wird die Zeit knapp, bleibt die gemeinsame Entscheidung erhalten und die zweite Runde entfällt.
 
 **Planungsfall Klassenfahrt · Wo muss die Stunde abzweigen?**
 
-Eine neunte Klasse erhält die Meldung [Le car partira à huit heures au lieu de huit heures et demie. Rendez-vous vingt minutes avant le départ.]{fr} Für die Klasse gilt eine verbindliche Treffzeit. Eine Mitschülerin fragt, bis wann sie da sein muss. Wer nur 8 Uhr schreibt, nennt die richtige Abfahrt, lässt die entscheidende Treffzeit aber offen. Vorab drei mögliche Verläufe in den Plan aufnehmen.
+Eine neunte Klasse erhält die Meldung [*Le car partira à huit heures au lieu de huit heures et demie. Rendez-vous vingt minutes avant le départ.*]{fr} Für die Klasse gilt eine verbindliche Treffzeit. Eine Mitschülerin fragt, bis wann sie da sein muss. Wer nur 8 Uhr schreibt, nennt die richtige Abfahrt, lässt die entscheidende Treffzeit aber offen. Vorab drei mögliche Verläufe in den Plan aufnehmen.
 
 | Erste Spur | Kurze Klärung | Konsequenz für die nächsten Minuten |
 | --- | --- | --- |
 | 8.30 Uhr | Alte und neue Zeit auf zwei Pfeile legen lassen. | Bei vertauschter Richtung [au lieu de]{fr} an zwei Planänderungen kontrastieren. |
-| 8 Uhr | [C’est l’heure du départ ou du rendez-vous ?]{fr} | Bei richtiger Zuordnung mit einer Uhr zurückrechnen. Sonst erst beide Ereignisse trennen. |
-| 7.40 Uhr | [Pourquoi si tôt ?]{fr} | Bei tragfähigem Beleg eine verspätete Antwort einspielen. [Je ne peux pas arriver avant huit heures.]{fr} |
+| 8 Uhr | [*C’est l’heure du départ ou du rendez-vous ?*]{fr} | Bei richtiger Zuordnung mit einer Uhr zurückrechnen. Sonst erst beide Ereignisse trennen. |
+| 7.40 Uhr | [*Pourquoi si tôt ?*]{fr} | Bei tragfähigem Beleg eine verspätete Antwort einspielen. [*Je ne peux pas arriver avant huit heures.*]{fr} |
 
 Im Plan den Moment markieren, an dem die Lehrkraft die Karten tatsächlich sichtet. Für diese Entscheidung Zeit gewinnen, indem eine vorbereitete zweite Musterlösung entfällt. H2 zeigt, woran sich die Nutzung der Hilfe beobachten lässt.
 
@@ -191,7 +191,7 @@ Nach jedem Abschnitt eine Probe aufheben. Im Juni eine zuvor unbekannte Einladun
 **Eine Folge von sechs Stunden · [On se retrouve où ?]{fr}**
 
 1. Zwei überkreuzte Nachrichten ohne Hilfekarte beurteilen. Jede Person schreibt eine Antwort. Diagnosefrage ist, ob der Bezug zur gemeinten Nachricht sichtbar wird.
-2. In einem kurzen Chat Bezug, Zeitpunkt und Urheber mit Pfeilen verbinden. Zwei Fassungen derselben Antwort vergleichen. Bei Bedarf [Tu parles de… ?]{fr} modellieren.
+2. In einem kurzen Chat Bezug, Zeitpunkt und Urheber mit Pfeilen verbinden. Zwei Fassungen derselben Antwort vergleichen. Bei Bedarf [*Tu parles de… ?*]{fr} modellieren.
 3. Eine Sprachnachricht mit Selbstkorrektur hören. Die Klasse prüft das Ergebnis vom Vortag und trennt Treffpunkt und Beginn. Eine Zeitachse ist für die erste Runde verfügbar.
 4. Eine neue Information im Paar verarbeiten. Eine Person kennt die Änderung, die andere einen zusätzlichen Hinderungsgrund. Die Klasse probiert aus, wie eine tatsächliche Bestätigung klingt.
 5. In der Museumsaufgabe mit einer verspäteten Nachricht arbeiten (siehe B6). Für die Beobachtung nur einen Ausschnitt aus drei Beiträgen sichern (siehe H2). Die Schlussnachricht für Abwesende einzeln formulieren.
@@ -223,7 +223,7 @@ Die Tabelle beschreibt typische Muster, keine empirisch gesicherte Rangfolge.
 | Lückenhafter Erwartungshorizont | Nur Stichworte auf Deutsch oder ein Französisch weit über dem Niveau der Klasse; unpräzise Aufträge wie *Parlez du texte* führen zu Ratlosigkeit. | Aufträge aus Sicht schwächerer Lernender durchspielen und die erwartete Lösung einmal vollständig auf Französisch formulieren. |
 | Gruppenprodukt als Beleg für alle | Ein gelungenes Plakat gilt als Lernfortschritt der ganzen Gruppe. | Kurze individuelle Beiträge oder Transferaufgaben ergänzen. |
 | Sicherung bleibt folgenlos | Ergebnisse werden gesammelt. Unabhängig vom Ergebnis folgt dieselbe Erklärung. | Zwei denkbare Schülerantworten vorwegnehmen und festlegen, welche davon eine andere nächste Aufgabe auslöst. |
-| Planerfüllung als Erfolgsmaßstab | Die Stunde folgt dem Plan, obwohl Verständnisschwierigkeiten bestehen bleiben; Einwände werden mit "Dazu kommen wir später" übergangen. | Entscheidungspunkte und passende Reaktionen vorbereiten. |
+| Planerfüllung als Erfolgsmaßstab | Die Stunde folgt dem Plan, obwohl Verständnisschwierigkeiten bestehen bleiben; Einwände werden mit "*Dazu kommen wir später*" übergangen. | Entscheidungspunkte und passende Reaktionen vorbereiten. |
 | Lehrwerk ganz übernommen oder ganz ersetzt | Auswahlentscheidungen fehlen, oder es entsteht unverhältnismäßiger Aufwand für Eigenmaterial. | Aufgaben gezielt auswählen, verändern und ergänzen (siehe E5). |
 
 ## Beobachten und beraten
@@ -245,20 +245,20 @@ Die Tabelle beschreibt typische Muster, keine empirisch gesicherte Rangfolge.
 | Adaptive Entscheidung | Welche Abweichung vom Plan war fachlich sinnvoll? | Die Lehrkraft reagiert auf beobachtete Lernprozesse. |
 
 - **Belege statt Eindrücke:** Die Nachbesprechung prüft die Passung zwischen geplantem Lernen und beobachteten Leistungen. Konkrete Schüleräußerungen, Texte, Überarbeitungen und Bearbeitungswege sind ergiebiger als globale Eindrücke.
-- **Erst beschreiben, dann deuten:** Beobachtungen beschreibend schildern, etwa "In der Gruppenarbeit wechselten drei von vier Tischen nach zwei Minuten ins Deutsche", und erst dann gemeinsam nach Ursachen in der Planung suchen: fehlende Redemittel, Überforderung oder ein unklarer Auftrag?
+- **Erst beschreiben, dann deuten:** Beobachtungen beschreibend schildern, etwa "*In der Gruppenarbeit wechselten drei von vier Tischen nach zwei Minuten ins Deutsche*", und erst dann gemeinsam nach Ursachen in der Planung suchen: fehlende Redemittel, Überforderung oder ein unklarer Auftrag?
 
 **Beraten**
 
 - **Ablauf einer Beratung (45 bis 60 Minuten):** Selbsteinschätzung zu angestrebtem Lernen und wahrgenommenen Ergebnissen; zwei bis drei aussagekräftige Situationen oder Produkte auswählen; Aufgabe, Unterstützung, Lernhandlung und Ergebnis aufeinander beziehen; eine Planungsentscheidung verändern und ihre erwartete Wirkung begründen; vereinbaren, was in einer folgenden Stunde beobachtet wird (siehe H3).
 - **Ein bis zwei Entwicklungsthemen** statt einer Mängelliste; leitend ist die Verbindung von Planungsentscheidung und beobachteter Wirkung bei den Lernenden.
-- **Fragen zu Ziel und Reduktion:** "An welchem Schülerprodukt haben Sie heute festgemacht, ob Ihr Ziel erreicht wurde?" "Welche Phase hätten wir streichen können, ohne das Kernziel zu gefährden?" "Was wäre der kleinste Kern gewesen, der die Stunde getragen hätte?"
-- **Fragen zu Hilfen und Sprechzeit:** "Welche sprachliche Stütze hat schwächeren Lernenden gefehlt, und welche hat sie eher gebremst?" "Durch welche kleine Umstellung in der Planung könnten mehr Lernende gleichzeitig sprechen?"
-- **Fragen zur Anpassung:** "In Minute 28 war zu sehen, dass die Aufgabe noch nicht verstanden war. Welche Alternative zum Verlaufsplan hätten Sie in diesem Moment gehabt?"
-- **Planungsaufwand ansprechen:** Bei Perfektionismus und Erschöpfung fragen: "Wo haben Sie in der Vorbereitung viel Zeit investiert, und wo hatte dieser Aufwand die größte oder die geringste Wirkung auf das Lernen der Klasse?"
-- **Alternativen durchspielen:** eine kritische Phase gemeinsam umplanen, etwa: "Wie formulieren wir diesen Arbeitsauftrag in zwei klaren französischen Sätzen?"
-- **Beratungsauftrag, Beispiel:** "Planen Sie für die nächste Stunde mit Sprechschwerpunkt eine zweite Gesprächsrunde nach gezieltem Feedback. Beobachten Sie, ob die Lernenden den ausgewählten Gesprächszug danach selbstständiger verwenden."
+- **Fragen zu Ziel und Reduktion:** "*An welchem Schülerprodukt haben Sie heute festgemacht, ob Ihr Ziel erreicht wurde?*" "*Welche Phase hätten wir streichen können, ohne das Kernziel zu gefährden?*" "*Was wäre der kleinste Kern gewesen, der die Stunde getragen hätte?*"
+- **Fragen zu Hilfen und Sprechzeit:** "*Welche sprachliche Stütze hat schwächeren Lernenden gefehlt, und welche hat sie eher gebremst?*" "*Durch welche kleine Umstellung in der Planung könnten mehr Lernende gleichzeitig sprechen?*"
+- **Fragen zur Anpassung:** "*In Minute 28 war zu sehen, dass die Aufgabe noch nicht verstanden war. Welche Alternative zum Verlaufsplan hätten Sie in diesem Moment gehabt?*"
+- **Planungsaufwand ansprechen:** Bei Perfektionismus und Erschöpfung fragen: "*Wo haben Sie in der Vorbereitung viel Zeit investiert, und wo hatte dieser Aufwand die größte oder die geringste Wirkung auf das Lernen der Klasse?*"
+- **Alternativen durchspielen:** eine kritische Phase gemeinsam umplanen, etwa: "*Wie formulieren wir diesen Arbeitsauftrag in zwei klaren französischen Sätzen?*"
+- **Beratungsauftrag, Beispiel:** "*Planen Sie für die nächste Stunde mit Sprechschwerpunkt eine zweite Gesprächsrunde nach gezieltem Feedback. Beobachten Sie, ob die Lernenden den ausgewählten Gesprächszug danach selbstständiger verwenden.*"
 - **Entwürfe besprechen:** prüfen, ob Entscheidungen nur benannt, auch begründet oder mit Lernvoraussetzungen, Ziel und Aufgabe verknüpft sind (siehe Handlungshinweise, Der schriftliche Entwurf). Das EPOSA eignet sich für eine gemeinsame Standortbestimmung, nicht als Benotungscheckliste.
-- **Leitfrage:** "Was sollten die Lernenden am Ende der Stunde können, was sie am Anfang noch nicht konnten, und woran haben wir es gesehen?"
+- **Leitfrage:** "*Was sollten die Lernenden am Ende der Stunde können, was sie am Anfang noch nicht konnten, und woran haben wir es gesehen?*"
 
 ## Reflexionsfragen
 

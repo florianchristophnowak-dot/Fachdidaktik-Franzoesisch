@@ -23,7 +23,7 @@ Drei Bezugsrahmen helfen bei der Planung. Byrams Konzept der interkulturellen B�
 1. **Sprache ist das Werkzeug der Demokratie.** Demokratisch handeln heißt zuhören, begründen, widersprechen und Kompromisse suchen, und all das geschieht in Sprache. Der Europarat zählt sprachliche, kommunikative und plurilinguale Fähigkeiten und das kritische Verständnis von Sprache und Kommunikation zu den Kompetenzen für eine demokratische Kultur; ihr Erwerb hängt nach dem Referenzrahmen von sprachlichen Kompetenzen ab (Europarat 2018). Der Französischunterricht leistet seinen Beitrag deshalb zuerst als Sprachunterricht: Er gibt den Lernenden die Mittel, sich auf Französisch respektvoll zu streiten.
 2. **Strittiges bleibt strittig, Grundrechte bleiben Grundrechte.** Nach dem Beutelsbacher Konsens werden Lernende nicht überwältigt, und was in Gesellschaft und Wissenschaft kontrovers ist, muss auch im Unterricht als kontrovers erkennbar sein (Wehling 1977; SWK 2024, S. 17). Das ist kein Neutralitätsgebot. Positionen, die Menschenrechte oder die Verfassung infrage stellen, bleiben nicht "unkommentiert oder unreflektiert", und wissenschaftlich Gesichertes wird nicht zur Meinungsfrage (SWK 2024, S. 18 f.). Die SWK beobachtet, dass Lehrkräfte das Überwältigungsverbot teils als Neutralitätsgebot missverstehen und strittige Themen deshalb "häufig beschwiegen" werden (S. 25).
 3. **Perspektiven aus der Frankophonie nutzen.** Klimawandel, Migration oder *laïcité* sehen von Dakar, Montréal, Brüssel oder Marseille aus anders aus als von Erfurt. Frankophone Texte und Stimmen zeigen, wie andere Gesellschaften dieselben Fragen verhandeln, und machen die eigene Sicht als eine unter mehreren erkennbar (siehe D1, D5). Hier liegt eine Lücke: Französischlehrwerke der Oberstufe behandeln Nachhaltigkeit nach einer explorativen Analyse in einem einzigen, auf Frankreich konzentrierten Modul (Fäcke 2025).
-4. **Urteile bilden lassen, nicht moralisieren.** Lernende sollen eigene, begründete Urteile entwickeln, nicht eine erwartete Gesinnung wiedergeben. Lehrwerke stellen Natur- und Umweltschutz meist als fraglos erwünscht dar und öffnen nur einzelne Fragen wie die Atomenergie zur Debatte (Fäcke 2025). Ergiebiger sind echte Entscheidungsfragen, auf die es mehrere begründbare Antworten gibt: nicht "Ist Umweltschutz wichtig?", sondern "Soll unser Austausch künftig ohne Flugreise stattfinden, auch wenn er dann kürzer wird?".
+4. **Urteile bilden lassen, nicht moralisieren.** Lernende sollen eigene, begründete Urteile entwickeln, nicht eine erwartete Gesinnung wiedergeben. Lehrwerke stellen Natur- und Umweltschutz meist als fraglos erwünscht dar und öffnen nur einzelne Fragen wie die Atomenergie zur Debatte (Fäcke 2025). Ergiebiger sind echte Entscheidungsfragen, auf die es mehrere begründbare Antworten gibt: nicht "*Ist Umweltschutz wichtig?*", sondern "*Soll unser Austausch künftig ohne Flugreise stattfinden, auch wenn er dann kürzer wird?*".
 5. **Handeln braucht echte Adressaten.** Interkulturelle Bürgerschaftsbildung zielt auf gemeinsames Handeln, nicht nur auf Verstehen (Byram 2008). In einem Projekt gestalteten Studierende in Argentinien und Großbritannien per Videokonferenz gemeinsam ein Faltblatt zu einem Menschenrechtsthema; die Analyse ihrer Gespräche zeigte zahlreiche Kompetenzen für eine demokratische Kultur (Yulita 2018). Wo Lernende für echte Adressaten sprechen und schreiben, etwa für die Partnerschule, die Schülervertretung oder die Gemeinde, wird Mitbestimmung erfahrbar.
 
 ## Handlungshinweise
@@ -53,7 +53,7 @@ Drei Bezugsrahmen helfen bei der Planung. Byrams Konzept der interkulturellen B�
 
 Im Kurs wird eine fiktive kommunale Entscheidung über eine autofreie Straße vor der Schule beraten. Die Gruppen erhalten eine Verkehrszählung und zwei unterschiedliche Interessenbekundungen. Sie sortieren zuerst überprüfbare Angaben, Prognosen und Werturteile. Jede Person darf eine Position als Beobachterin oder Beobachter einbringen. Eine private Betroffenheit muss niemand offenlegen.
 
-Im zweiten Durchgang beginnt jede Erwiderung mit einer fairen Wiedergabe. [Si je comprends bien, tu crains que …]{fr} Das Gegenüber darf korrigieren. Erst dann folgt die eigene Gewichtung. Für die Rückmeldung zählen die Genauigkeit der Wiedergabe, die Verbindung von Argument und Beleg und der Umgang mit Einwänden. Die abschließende politische Entscheidung bleibt offen.
+Im zweiten Durchgang beginnt jede Erwiderung mit einer fairen Wiedergabe. [*Si je comprends bien, tu crains que …*]{fr} Das Gegenüber darf korrigieren. Erst dann folgt die eigene Gewichtung. Für die Rückmeldung zählen die Genauigkeit der Wiedergabe, die Verbindung von Argument und Beleg und der Umgang mit Einwänden. Die abschließende politische Entscheidung bleibt offen.
 
 ## Best Practice Französisch
 
@@ -67,9 +67,9 @@ Im zweiten Durchgang beginnt jede Erwiderung mit einer fairen Wiedergabe. [Si je
 
 **Wer fehlt bei der Abstimmung über die Austauschfahrt?**
 
-Die Lerngruppe berät über zwei fiktive Verbindungen. Der direkte Bus kostet 68 Euro. Der Zug kostet 94 Euro und erfordert zweimaliges Umsteigen. Ein Post behauptet [Le train est toujours le meilleur choix.]{fr} In Tandems die Behauptung in prüfbare Aussagen und Wertungen zerlegen. Für den Klimavergleich fehlen etwa Strecken und Auslastung. Ob ein höherer Preis vertretbar ist, hängt auch von Interessen und Finanzierung ab.
+Die Lerngruppe berät über zwei fiktive Verbindungen. Der direkte Bus kostet 68 Euro. Der Zug kostet 94 Euro und erfordert zweimaliges Umsteigen. Ein Post behauptet [*Le train est toujours le meilleur choix.*]{fr} In Tandems die Behauptung in prüfbare Aussagen und Wertungen zerlegen. Für den Klimavergleich fehlen etwa Strecken und Auslastung. Ob ein höherer Preis vertretbar ist, hängt auch von Interessen und Finanzierung ab.
 
-Jede Gruppe erhält einen anonymen Einwand, etwa [Avec le dernier bus, je ne peux plus rentrer chez moi.]{fr} Niemand legt private Finanzen offen. Die Gruppe überarbeitet ihren Vorschlag und nennt eine Stelle, die etwas ändern kann. [Nous demandons au comité de vérifier … avant de …]{fr}
+Jede Gruppe erhält einen anonymen Einwand, etwa [*Avec le dernier bus, je ne peux plus rentrer chez moi.*]{fr} Niemand legt private Finanzen offen. Die Gruppe überarbeitet ihren Vorschlag und nennt eine Stelle, die etwas ändern kann. [*Nous demandons au comité de vérifier … avant de …*]{fr}
 
 Zum Schluss die Minderheitenposition in das Protokoll aufnehmen und festlegen, welche Auskunft eine erneute Beratung auslösen würde. Bewertbar sind Beleg, Abwägung und adressatengerechter Antrag. Auch ein begründetes Vertagen kann überzeugen.
 
@@ -79,7 +79,7 @@ Zum Schluss die Minderheitenposition in das Protokoll aufnehmen und festlegen, w
 | Stolperstein | Woran man es erkennt | Was hilft |
 | --- | --- | --- |
 | Moralpredigt | Die Lehrkraft gibt die richtige Haltung vor; die Wortmeldungen klingen gleich und erwartbar. | echte Entscheidungsfragen, zugeloste Positionen, Bewertung der Begründung statt der Meinung |
-| Scheinkontroverse | Gefragt wird, worauf nur eine Antwort akzeptiert wird ("Ist Rassismus schlecht?"). | offene Fragen wählen; Grundrechte nicht zur Abstimmung stellen, menschenfeindliche Äußerungen aber auch nicht übergehen |
+| Scheinkontroverse | Gefragt wird, worauf nur eine Antwort akzeptiert wird ("*Ist Rassismus schlecht?*"). | offene Fragen wählen; Grundrechte nicht zur Abstimmung stellen, menschenfeindliche Äußerungen aber auch nicht übergehen |
 | Beschweigen | Strittige Themen werden aus Sorge vor Parteinahme gemieden. | Das Überwältigungsverbot ist kein Neutralitätsgebot (SWK 2024); Regeln und Grenzen offenlegen |
 | Thema verdrängt Sprache | Die Stunde ist inhaltlich gehaltvoll, aber die Lehrkraft referiert, und die Lernenden sprechen kaum Französisch. | Sprachhandeln planen: Redemittel, Rollen, Sprechzeiten; Sicherung der Sprache am Ende |
 | Sprachlich überfordert | Ein abstraktes Thema im zweiten Lernjahr; die Diskussion kippt ins Deutsche. | das Thema auf den Lernstand zuschneiden (abstimmen, vergleichen, Gründe nennen); Deutsch gezielt für die Reflexion (siehe A4) |
@@ -98,10 +98,10 @@ Zum Schluss die Minderheitenposition in das Protokoll aufnehmen und festlegen, w
 | Ist das sprachliche Ziel erkennbar? | Redemittel liegen bereit, werden genutzt und am Ende gesichert. |
 | Sind die Grenzen klar? | Abwertende Äußerungen werden angesprochen, ohne dass das Gespräch abbricht. |
 
-- In der internationalen Schulleistungsstudie ICCS 2022 gaben in Deutschland 30 bis knapp 40 Prozent der Schülerinnen und Schüler an, selten oder nie aufgefordert zu werden, verschiedene Sichtweisen zu bedenken (nach SWK 2024, S. 18). In der Nachbesprechung fragen: Wo wurden in dieser Stunde Sichtweisen verglichen?
+- In der internationalen Schulleistungsstudie ICCS 2022 gaben in Deutschland 30 bis knapp 40 Prozent der Schülerinnen und Schüler an, selten oder nie aufgefordert zu werden, verschiedene Sichtweisen zu bedenken (nach SWK 2024, S. 18). In der Nachbesprechung fragen: *Wo wurden in dieser Stunde Sichtweisen verglichen?*
 - Fragen, welche Meinungen die Lernenden in dieser Stunde hätten äußern können, ohne Nachteile zu befürchten.
 - Auf die Balance achten: Wie viel Zeit ging in Inhalte auf Deutsch, wie viel in Sprachhandeln auf Französisch?
-- **Leitfrage:** Haben die Lernenden auf Französisch eigene, begründete Urteile entwickelt und sich mit anderen Positionen auseinandergesetzt, oder haben sie eine erwartete Haltung wiedergegeben?
+- **Leitfrage:** *Haben die Lernenden auf Französisch eigene, begründete Urteile entwickelt und sich mit anderen Positionen auseinandergesetzt, oder haben sie eine erwartete Haltung wiedergegeben?*
 
 ## Reflexionsfragen
 

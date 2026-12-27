@@ -28,7 +28,7 @@ Ob Französisch an einer Schule stark bleibt, entscheidet sich an wenigen Stelle
 
 - **Daten kennen:** Lernendenzahlen der eigenen Schule über mehrere Jahre, Wahlquoten, Abwahl vor der Oberstufe und Kursgrößen. Zum Vergleich dienen die Zahlen des Landesamts für Statistik, die Schulstatistik und Antworten auf Landtagsanfragen. Bestandszahlen sind keine Wahlquoten: Dafür braucht es je Jahrgang die Zahl der Wahlberechtigten, die tatsächlich angebotenen Sprachen, Erstwünsche und Zuteilung, für die Abwahl Längsschnittdaten derselben Jahrgänge. Anonymisierte Zahlen von Wunsch über Zuteilung bis Fortführung genügen.
 - **Ablauf planen:** Acht bis zwölf Wochen vor der Wahl stimmen Schulleitung und Sprachfachschaften Angebot, Beginn und Zuteilungsverfahren ab. Es folgen der gemeinsame Informationsabend, Schnupperstunden in allen Sprachen und die Beratung, nach der Wahl eine Auswertung und nach einem Halbjahr eine kurze Befragung: Passten Erwartungen und Unterricht zusammen?
-- **Elternabend zur Sprachenwahl:** kurz, konkret und ehrlich. Was können Kinder nach einem Jahr? Wie sieht eine Stunde aus? Welche Angebote gibt es? Wie viel Übungszeit ist zu Hause nötig? Ältere Lernende berichten selbst; die Sprachen stellen sich gemeinsam vor. Ein möglicher Rahmen von etwa 60 Minuten: Organisatorisches durch die Schulleitung, für jede Sprache gleich viel Zeit mit Schülerstimmen und echten Aufgaben, dann Fragen und Beratung. Beratungsfragen statt Druck: Wann hat Ihr Kind Freude an Sprache? Was möchte es mit einer weiteren Sprache machen? Empfehlungen nicht an Geschlecht, Herkunft oder die Englischnote binden.
+- **Elternabend zur Sprachenwahl:** kurz, konkret und ehrlich. Was können Kinder nach einem Jahr? Wie sieht eine Stunde aus? Welche Angebote gibt es? Wie viel Übungszeit ist zu Hause nötig? Ältere Lernende berichten selbst; die Sprachen stellen sich gemeinsam vor. Ein möglicher Rahmen von etwa 60 Minuten: Organisatorisches durch die Schulleitung, für jede Sprache gleich viel Zeit mit Schülerstimmen und echten Aufgaben, dann Fragen und Beratung. Beratungsfragen statt Druck: *Wann hat Ihr Kind Freude an Sprache? Was möchte es mit einer weiteren Sprache machen?* Empfehlungen nicht an Geschlecht, Herkunft oder die Englischnote binden.
 - **Schnupperstunde:** Kinder der Klasse 5 erleben eine kurze Französischstunde, nach der sie etwas sagen können. Ziel ist ein Erfolgserlebnis, keine Grammatikregel: vertraute Wörter erkennen, einen kurzen Dialog hören, zwei Wendungen übernehmen, mit wechselnden Partnern nachfragen und festhalten, was man jetzt sagen kann. Die Sprachen stimmen Dauer und Anspruch ihrer Schnupperangebote ab. Eine von Lernenden gestaltete Schnupperstation beschreibt H4.
 - **Mit Grundschulen kooperieren:** Übergangsbesuche und Sprachentage als mehrsprachige Projekte mit eigenem Bildungsziel planen, die an Englisch und an Familiensprachen anknüpfen, nicht als Werbeveranstaltung. Die Sprachfachschaften planen gemeinsam (siehe A3).
 - **FranceMobil einladen:** Französische Lektorinnen und Lektoren besuchen Schulen kostenlos, oft vor der Wahl der ersten oder zweiten Fremdsprache, auch zum Tag der offenen Tür oder zu Elternabenden.
@@ -82,8 +82,8 @@ Ein mögliches Ergebnis ist die Sorge, jedes Wort müsse schon beim ersten Höre
 | Schnuppern als Vortrag | Die Lehrkraft spricht mehr als die Hälfte der Zeit, nur wenige Kinder kommen zu Wort. |
 | Ungleiche Schnupperangebote | In Französisch wird gespielt, in einer anderen Sprache gibt es eine schriftliche Probe. |
 | Frankophonie als Klischee | Französisch erscheint nur als Paris und Baguette, andere frankophone Räume als Folklore. |
-| Schwierigkeit pauschal behauptet | "Französisch ist viel schwerer" oder "viel leichter", ohne zu sagen, welche Anforderungen und Hilfen es gibt. |
-| Korrelation als Ursache | "Wegen Spanisch sinken die Französischzahlen", ohne Wahl- und Längsschnittdaten. |
+| Schwierigkeit pauschal behauptet | "*Französisch ist viel schwerer*" oder "*viel leichter*", ohne zu sagen, welche Anforderungen und Hilfen es gibt. |
+| Korrelation als Ursache | "*Wegen Spanisch sinken die Französischzahlen*", ohne Wahl- und Längsschnittdaten. |
 | Oberstufenwahl moralisiert | Lernende sollen aus Loyalität bleiben, oder die Wahl wird mit Noten verknüpft. |
 | Grundschulbesuch als Werbung | Es gibt Werbematerial, aber keine Aufgabe, bei der die Kinder selbst handeln. |
 | Ungesicherte Angaben | Eine vermutete Regel oder Lehrplanfassung wird als verbindlich zitiert. |
@@ -98,7 +98,7 @@ Ein mögliches Ergebnis ist die Sorge, jedes Wort müsse schon beim ersten Höre
 - Sind Angaben zu Kursen, Programmen und Zahlen belegt, oder werden Hoffnungen als Angebot dargestellt?
 - Beratungsimpuls: erst beschreiben, dann zwei oder drei Schülerprodukte gemeinsam ansehen, einen Schwerpunkt vereinbaren und ein Beobachtungskriterium für die nächste Stunde festlegen (siehe H3).
 - Für das Fachseminar: zwei Informationsflyer auf Fairness vergleichen oder anonymisierte Schulzahlen auf zulässige Schlüsse prüfen.
-- Leitfrage: "Würden Ihre Lernenden Französisch nach dieser Stunde weiterempfehlen?"
+- Leitfrage: "*Würden Ihre Lernenden Französisch nach dieser Stunde weiterempfehlen?*"
 
 ## Reflexionsfragen
 

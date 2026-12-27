@@ -44,12 +44,12 @@ Generative KI und maschinelle Übersetzung verändern das Fremdsprachenlernen gr
 - **Prozess statt Produkt:** Entwürfe, Überarbeitungsstufen, Protokolle der KI-Aufträge und kurze Reflexionsnotizen begleiten und bewerten, nicht nur Endprodukte, die zu Hause entstanden sind (SWK 2024; Barrot 2024).
 - **KI als Gesprächspartner:** Rollenspiele mit einem Chatbot (*Tu es serveur dans un café à Lyon ...*) zur Vorbereitung echter Gespräche, mit eng begrenztem Rollenauftrag (kurze Sätze, eine Frage nach der anderen). Üben ohne Publikum kann Hemmungen senken (siehe Forschungslage). Bei getippter Interaktion ist das Lernziel schriftliche Interaktion; für Sprechkompetenz muss gesprochen werden, am Ende mit Menschen.
 - **Aufträge vorher testen:** Rollen- und Feedbackaufträge selbst ausprobieren: Antwortet das System auf dem passenden Niveau, kurz genug, auf Französisch und ohne überfordernde Korrekturen? Für wiederkehrende Aufgaben lohnt ein ausführlicher, getesteter Auftrag, ein sogenannter Megaprompt, der Rolle, Niveau, Satzlänge, Gesprächsziel und Feedbackverhalten festlegt (siehe Best Practice).
-- **KI-Feedback begrenzen und prüfen lassen:** erst eine eigene Fassung, dann ein bis zwei Schwerpunkte statt "Lass deinen Text verbessern", etwa: "Prüfe zwei Vorschläge zu den Vergangenheitszeiten und begründe deine Entscheidung." Lernende lassen sich Fehler erklären statt korrigieren und halten fest, was sie übernehmen. Ohne Vorgaben fällt KI-Feedback oft sehr umfangreich oder allgemein aus; Kriterien, die die Lehrkraft vorgibt, machen es gestuft und niveaugerecht (Guo & Wang 2023; SWK 2024). KI-Feedback ergänzt das Feedback der Lehrkraft, ersetzt es aber nicht (Escalante, Pack & Barrett 2023; siehe B4, E3).
+- **KI-Feedback begrenzen und prüfen lassen:** erst eine eigene Fassung, dann ein bis zwei Schwerpunkte statt "*Lass deinen Text verbessern*", etwa: "*Prüfe zwei Vorschläge zu den Vergangenheitszeiten und begründe deine Entscheidung.*" Lernende lassen sich Fehler erklären statt korrigieren und halten fest, was sie übernehmen. Ohne Vorgaben fällt KI-Feedback oft sehr umfangreich oder allgemein aus; Kriterien, die die Lehrkraft vorgibt, machen es gestuft und niveaugerecht (Guo & Wang 2023; SWK 2024). KI-Feedback ergänzt das Feedback der Lehrkraft, ersetzt es aber nicht (Escalante, Pack & Barrett 2023; siehe B4, E3).
 - **Hinweise statt Lösungen:** KI so einrichten und anleiten, dass sie nachfragt und Tipps gibt, statt fertige Texte zu liefern. Danach eine Phase ohne KI einplanen, in der Lernende das Geübte selbst anwenden; unbegrenzter Zugriff auf fertige Lösungen kann das Lernen schwächen (Bastani et al. 2025).
 - **Werkzeugfunktionen unterscheiden:** Wörterbuch für Bedeutung, Genus, Konstruktion und Beispiele; Übersetzungswerkzeug für Sätze im Kontext; Chatbot für Erklärungen, die selbst geprüft werden müssen. Viele nutzen Übersetzungsprogramme wie ein Wörterbuch für einzelne Wörter (Cotelli Kureth et al. 2023). Was ein Wörterbuch schnell klärt, braucht keinen Chatbot, auch wegen des Energieverbrauchs.
 - **Maschinelle Übersetzung reflektieren:** Varianten vergleichen, rückübersetzen, Register, Mehrdeutigkeit oder *tu* und *vous* untersuchen. Sprachmittlung früh von Vollübersetzung abgrenzen: Wer braucht welche Information, was kann entfallen, was muss erklärt werden (siehe B5)? Sprachmittlungsaufgaben so stellen, dass sie Auswahl, Adressatenbezug und kulturelle Erklärungen verlangen; daran scheitert eine unbearbeitet übernommene Übersetzung.
 - **Material mit KI vorbereiten, aber prüfen:** Texte anpassen, Übungen und Differenzierungsvarianten erzeugen, fachlich, sprachlich und auf kulturelle Stereotype kontrollieren. "Schreibe auf Niveau A2" ist keine validierte Niveaueinstufung, und automatische Spracherkennung ist keine verlässliche Aussprachebewertung (siehe E1, E5).
-- **Differenzierung über Hilfen:** Alle arbeiten am selben Kommunikationsziel, mit Redemittelkarten, zusätzlichen Nachfragen oder einer schwierigeren Nebenbedingung. "Finde die Fehler" überfordert Lernende, denen das nötige Wissen fehlt; auch "zutreffend und passend" ist ein begründetes Urteil.
+- **Differenzierung über Hilfen:** Alle arbeiten am selben Kommunikationsziel, mit Redemittelkarten, zusätzlichen Nachfragen oder einer schwierigeren Nebenbedingung. "*Finde die Fehler*" überfordert Lernende, denen das nötige Wissen fehlt; auch "zutreffend und passend" ist ein begründetes Urteil.
 - **Zugang und Datenschutz:** nur freigegebene Zugänge, keine personenbezogenen Daten, Sprachaufnahmen oder geschützten Materialien in offene Werkzeuge; die Teilnahme muss ohne privaten Bezahlzugang möglich sein. Eine Alternative sind von der Lehrkraft vorbereitete, geprüfte KI-Ausgaben auf Papier. In Thüringen steht seit April 2026 telli zur Verfügung, seit Mai 2026 unter dem Namen AIS.chat (siehe Bezüge).
 - **KI-Kompetenz zum Thema machen:** Wie entstehen die Antworten? Wo liegen Grenzen und Verzerrungen? Von KI genannte Studien, Zahlen oder Zitate werden erst nach Prüfung in einer auffindbaren Originalquelle verwendet.
 
@@ -79,15 +79,15 @@ KI-Detektoren taugen nicht als alleiniger Täuschungsnachweis: Sie stuften Texte
 
 **Eine KI-Antwort verändert die Zusage**
 
-Die Lernenden prüfen eine für die Übung erfundene Überarbeitung. Aus [Je vais essayer de venir.]{fr} wird [Je viendrai.]{fr} Zwei Adressaten erhalten getrennt je eine Fassung und entscheiden, ob sie für die Person verbindlich einen Platz buchen würden. Erst danach vergleichen die Schreibenden beide Fassungen mit ihrer Absicht. Welche Änderung sollten sie annehmen, abwandeln oder verwerfen? Als eigenständigen Transfer eine neue Anfrage mit unsicherer Teilnahme beantworten. Die begründete Überarbeitung und die selbst formulierte Antwort liefern unterschiedliche Belege (siehe B4 und B6).
+Die Lernenden prüfen eine für die Übung erfundene Überarbeitung. Aus [*Je vais essayer de venir.*]{fr} wird [*Je viendrai.*]{fr} Zwei Adressaten erhalten getrennt je eine Fassung und entscheiden, ob sie für die Person verbindlich einen Platz buchen würden. Erst danach vergleichen die Schreibenden beide Fassungen mit ihrer Absicht. Welche Änderung sollten sie annehmen, abwandeln oder verwerfen? Als eigenständigen Transfer eine neue Anfrage mit unsicherer Teilnahme beantworten. Die begründete Überarbeitung und die selbst formulierte Antwort liefern unterschiedliche Belege (siehe B4 und B6).
 
 **Mit einem automatisierten Gegenüber verhandeln**
 
-Ein simulierter Buchungsassistent bietet auf eine Bitte um Stornierung nur einen Link zum Umbuchen an. Die Lernenden grenzen das Anliegen ein. [Je souhaite annuler ma réservation. Comment demander un remboursement ?]{fr} Wer anschließend an einen Menschen verwiesen wird, entscheidet, welche Angaben dieser bereits kennt und was neu erklärt werden muss. Die Antwortkarte kann eine Mitschülerin vorlesen. Für die Übung genügen erfundene Buchungsdaten.
+Ein simulierter Buchungsassistent bietet auf eine Bitte um Stornierung nur einen Link zum Umbuchen an. Die Lernenden grenzen das Anliegen ein. [*Je souhaite annuler ma réservation. Comment demander un remboursement ?*]{fr} Wer anschließend an einen Menschen verwiesen wird, entscheidet, welche Angaben dieser bereits kennt und was neu erklärt werden muss. Die Antwortkarte kann eine Mitschülerin vorlesen. Für die Übung genügen erfundene Buchungsdaten.
 
 **Was bleibt nach dem Schließen des Chatfensters?**
 
-Die Lernenden entwerfen eine Beschwerde über einen falsch gelieferten Artikel. Ein gespeicherter KI-Vorschlag enthält die unbelegte Behauptung [Vous m’avez promis un remboursement immédiat.]{fr} Die Redaktion prüft sie an der Bestellbestätigung, streicht sie oder kennzeichnet sie als eigene Bitte und begründet die Entscheidung. Am Folgetag geht es ohne Vorlage um einen ausgefallenen Kurs. Die Lehrkraft vergleicht, ob die Lernenden auch dort zwischen belegbarem Vorgang, eigener Forderung und höflicher Formulierung unterscheiden. Ein besserer Endtext und ein selbstständig gelungener Transfer werden getrennt dokumentiert.
+Die Lernenden entwerfen eine Beschwerde über einen falsch gelieferten Artikel. Ein gespeicherter KI-Vorschlag enthält die unbelegte Behauptung [*Vous m’avez promis un remboursement immédiat.*]{fr} Die Redaktion prüft sie an der Bestellbestätigung, streicht sie oder kennzeichnet sie als eigene Bitte und begründet die Entscheidung. Am Folgetag geht es ohne Vorlage um einen ausgefallenen Kurs. Die Lehrkraft vergleicht, ob die Lernenden auch dort zwischen belegbarem Vorgang, eigener Forderung und höflicher Formulierung unterscheiden. Ein besserer Endtext und ein selbstständig gelungener Transfer werden getrennt dokumentiert.
 
 ## Best Practice Französisch
 
@@ -105,10 +105,10 @@ Die Lernenden entwerfen eine Beschwerde über einen falsch gelieferten Artikel. 
 
 **Sek I und Sek II · Wem gehört die Entscheidung?**
 
-Drei Karten genügen, ein Konto ist entbehrlich. Als Quelle steht [Le gymnase est ouvert aux groupes sur réservation. Les accompagnateurs entrent gratuitement.]{fr} Ein simulierter KI-Entwurf lautet [Le gymnase est gratuit pour tous les groupes. Vous pouvez venir quand vous voulez.]{fr} Eine Austauschpartnerin fragt [On peut donc venir demain sans payer ?]{fr}
+Drei Karten genügen, ein Konto ist entbehrlich. Als Quelle steht [Le gymnase est ouvert aux groupes sur réservation. Les accompagnateurs entrent gratuitement.]{fr} Ein simulierter KI-Entwurf lautet [*Le gymnase est gratuit pour tous les groupes. Vous pouvez venir quand vous voulez.*]{fr} Eine Austauschpartnerin fragt [*On peut donc venir demain sans payer ?*]{fr}
 
 1. Zunächst ohne den Entwurf die beiden Bedingungen in der Quelle markieren und eine Antwort skizzieren. Das ist die Eingangsprobe.
-2. Jetzt den Entwurf öffnen. Die Person kennzeichnet eine falsche Aussage, belegt die Entscheidung und überarbeitet die Nachricht. Eine mögliche Fassung ist [Il faut réserver. C’est gratuit pour les accompagnateurs. Pour les élèves, il faut demander le tarif.]{fr}
+2. Jetzt den Entwurf öffnen. Die Person kennzeichnet eine falsche Aussage, belegt die Entscheidung und überarbeitet die Nachricht. Eine mögliche Fassung ist [*Il faut réserver. C’est gratuit pour les accompagnateurs. Pour les élèves, il faut demander le tarif.*]{fr}
 3. Die zweite Gruppe verlangt eine Begründung. Ein knapper Verweis auf [sur réservation]{fr} oder [accompagnateurs]{fr} genügt. Die französische Ausdrucksfähigkeit gesondert beurteilen, wenn eine mündliche Erklärung selbst Ziel ist.
 4. Eine Woche später ohne Entwurf eine neue Quelle bearbeiten. [Visite sur inscription. Entrée libre pour les moins de douze ans.]{fr} Eine 13-Jährige fragt nach einem kostenlosen spontanen Besuch. Anmeldung ist nötig. Eine Kostenfreiheit für die 13-Jährige ist aus dem Text nicht ableitbar.
 
@@ -116,7 +116,7 @@ Im Anfangsbereich zwei Signalwörter zur Auswahl stellen, in der Oberstufe eine 
 
 **Ein flüssigerer Satz verspricht plötzlich zu viel**
 
-Die Partnerklasse fragt nach einem Ausflug. Im Protokoll steht „Der Besuch ist möglich, wenn bis Donnerstag zwölf Anmeldungen eingehen.“ Entwurf einer Lerngruppe. [On pourra visiter le musée si douze personnes s’inscrivent d’ici jeudi.]{fr} Die Klasse erhält einen konstruierten Änderungsvorschlag. [Bonne nouvelle, notre visite au musée est confirmée pour jeudi !]{fr}
+Die Partnerklasse fragt nach einem Ausflug. Im Protokoll steht „Der Besuch ist möglich, wenn bis Donnerstag zwölf Anmeldungen eingehen.“ Entwurf einer Lerngruppe. [*On pourra visiter le musée si douze personnes s’inscrivent d’ici jeudi.*]{fr} Die Klasse erhält einen konstruierten Änderungsvorschlag. [*Bonne nouvelle, notre visite au musée est confirmée pour jeudi !*]{fr}
 
 Vor jeder Stilentscheidung zwei Fragen schriftlich beantworten. Was ist bereits zugesagt? Worauf bezieht sich Donnerstag? Im Vorschlag werden Möglichkeit und Bestätigung vertauscht und die Anmeldefrist wird zum Besuchstag. Die freundliche Eröffnung kann trotzdem übernommen werden.
 
@@ -132,8 +132,8 @@ Für die Beratung reichen Ausgangssatz, verworfene Änderung, Grund und eigenst�
 | Werkzeug statt Ziel | Das Lernziel lautet faktisch "ChatGPT kennenlernen", die Sprachhandlung bleibt unklar. KI ersetzt einfachere Mittel wie Wörterbuch oder Partnergespräch, die Zeit in der Zielsprache geht an Bedienung und deutsche Erklärungen verloren. | Zuerst Zielhandlung und Erfolgskriterium, dann das Werkzeug; den Mehrwert in der Planung begründen. |
 | Pauschales Verbot | KI wird heimlich genutzt, ein reflektierter Umgang wird nie geübt. | Regeln je Aufgabe statt Generalverbot. |
 | Delegieren statt Lernen | Texte sind sprachlich perfekt und auffällig gleichförmig, etwa mit C1-Wortschatz in Klasse 9; die Lernenden können Änderungen weder erklären noch erneut anwenden. | Erstfassung, Überarbeitung und spätere Transferleistung vergleichen. |
-| Zu offene KI-Aufträge | Ungetestete Aufträge wie "Chattet 15 Minuten mit der KI über Paris": Das System antwortet zu lang, auf zu hohem Niveau oder auf Deutsch, die Bearbeitung besteht vor allem aus Kopieren oder Abschweifen. | Auftrag vorher testen; Umfang, Funktion und sprachlichen Schwerpunkt begrenzen. |
-| Unkritische Übernahme | "Die KI sagt, dass es falsch ist"; Fehler und erfundene Fakten landen ungeprüft im Text. | Wörterbuch, Regel, Ausgangstext oder Quelle als Prüfgrundlage nutzen. |
+| Zu offene KI-Aufträge | Ungetestete Aufträge wie "*Chattet 15 Minuten mit der KI über Paris*": Das System antwortet zu lang, auf zu hohem Niveau oder auf Deutsch, die Bearbeitung besteht vor allem aus Kopieren oder Abschweifen. | Auftrag vorher testen; Umfang, Funktion und sprachlichen Schwerpunkt begrenzen. |
+| Unkritische Übernahme | "*Die KI sagt, dass es falsch ist*"; Fehler und erfundene Fakten landen ungeprüft im Text. | Wörterbuch, Regel, Ausgangstext oder Quelle als Prüfgrundlage nutzen. |
 | Ungeprüftes KI-Material | Arbeitsblätter der Lehrkraft enthalten falsche Grammatikerklärungen, etwa zum *subjonctif*, unauthentische Dialoge oder stereotype Frankreichbilder ohne Gegenperspektive. | Jedes KI-Material vor dem Einsatz fachlich, sprachlich und kulturell prüfen. |
 | Überfordernde Fehlerjagd | Lernende sollen Fehler finden, die sie nicht erkennen können, oder vermuten in jeder Ausgabe Fehler. | Mit überprüfbaren Kriterien arbeiten; "zutreffend" ist auch ein Urteil. |
 | Sprachmittlung als Vollübersetzung | Unwichtige Angaben bleiben, kulturelle Begriffe werden nicht erklärt. | Den Bedarf der Adressaten vor dem Formulieren klären. |
@@ -143,7 +143,7 @@ Für die Beratung reichen Ausgangssatz, verworfene Änderung, Grund und eigenst�
 | Verdacht nach Stil | Ein unerwartet guter Text gilt sofort als Täuschung, oder ein KI-Detektor dient als Beweis. | Nach Entstehung und Verständnis fragen, mehrere Belege heranziehen; Detektoren sind keine Beweisgrundlage. |
 | Datenschutzverstoß | Namen, Noten oder persönliche Schülertexte landen in öffentlichen Werkzeugen. | Nur freigegebene Zugänge, keine personenbezogenen Daten. |
 | Ungleicher Zugang | Hausaufgaben setzen private Konten bei kommerziellen Anbietern oder Bezahlversionen voraus. | Nur Aufgaben stellen, die mit freigegebenen Zugängen oder ohne KI lösbar sind. |
-| Aufgaben, die KI komplett löst | Hausaufgaben wie "Écris un texte sur ..." ohne Prozess oder persönlichen Bezug; perfekte Hausaufgaben stehen schwachen Klausuren gegenüber, ohne dass sich die Aufgabenstellung ändert. | Prozess, persönliche Bezüge und mündliche Anteile einbauen. |
+| Aufgaben, die KI komplett löst | Hausaufgaben wie "*Écris un texte sur ...*" ohne Prozess oder persönlichen Bezug; perfekte Hausaufgaben stehen schwachen Klausuren gegenüber, ohne dass sich die Aufgabenstellung ändert. | Prozess, persönliche Bezüge und mündliche Anteile einbauen. |
 
 ## Beobachten und beraten
 
@@ -163,17 +163,17 @@ Für die Beratung reichen Ausgangssatz, verworfene Änderung, Grund und eigenst�
 | Transfer | Was gelang danach ohne dieselbe Unterstützung? | Neue Aufgabe, neuer Partner oder neue Bedingung wird bewältigt. |
 | Fairness und Regeln | Waren Regeln, Zugang und Datenschutz für alle klar und vergleichbar? | Gemeinsamer Zugang, geklärte Regeln, keine personenbezogenen Daten, gleichwertige Alternativen. |
 
-- **Globalurteile:** "Die Klasse war motiviert" und "Die Texte waren gut" sind Ausgangsbeobachtungen, noch keine Aussagen über Kompetenzentwicklung.
+- **Globalurteile:** "*Die Klasse war motiviert*" und "*Die Texte waren gut*" sind Ausgangsbeobachtungen, noch keine Aussagen über Kompetenzentwicklung.
 
 **Beraten**
 
-- **Gesprächsfolge:** Beobachtung sichern ("Bei welchen zwei Überarbeitungen konnten wir die Entscheidung der Lernenden nachvollziehen?"), Deutung prüfen (sprachliche, inhaltliche oder durch den Auftrag verursachte Schwierigkeit?), eine Veränderung vereinbaren, etwa nur zwei Feedbackkriterien statt einer vollständigen Korrektur, und den Erfolg in der nächsten Stunde mit einer kurzen neuen Aufgabe zum selben Schwerpunkt prüfen.
-- **Mehrwert und Anstrengung:** "An welcher Stelle hat die KI fremdsprachliches Lernen vertieft, und wo hat sie den Lernenden womöglich produktive Anstrengung abgenommen?" Für die Planung: "Welche Arbeit soll die KI erleichtern, und welche Arbeit müssen die Lernenden für dieses Lernziel selbst leisten?"
-- **Aufgabe umbauen:** "Wie ließe sich der Auftrag so ändern, dass die Lernenden über KI-Vorschläge begründet entscheiden müssen, statt sie zu übernehmen?"
-- **Diagnose:** "Woran konnten Sie in der Sicherung erkennen, welche sprachlichen Mittel die Lernenden selbst beherrschen und welche von der KI stammten?"
-- **Auftrag anpassen:** "Was müsste sich am Auftrag ändern, etwa Niveau, Länge oder Korrekturmodus, damit auch Schwächere auf Französisch handlungsfähig bleiben?"
-- **Zurück zu Menschen:** "Wie führen Sie das Üben mit dem Chatbot im nächsten Schritt in echte Kommunikation im Klassenraum über?"
-- **Leitfrage:** "Was haben die Lernenden selbst gedacht und formuliert, und was die KI?"
+- **Gesprächsfolge:** Beobachtung sichern ("*Bei welchen zwei Überarbeitungen konnten wir die Entscheidung der Lernenden nachvollziehen?*"), Deutung prüfen (sprachliche, inhaltliche oder durch den Auftrag verursachte Schwierigkeit?), eine Veränderung vereinbaren, etwa nur zwei Feedbackkriterien statt einer vollständigen Korrektur, und den Erfolg in der nächsten Stunde mit einer kurzen neuen Aufgabe zum selben Schwerpunkt prüfen.
+- **Mehrwert und Anstrengung:** "*An welcher Stelle hat die KI fremdsprachliches Lernen vertieft, und wo hat sie den Lernenden womöglich produktive Anstrengung abgenommen?*" Für die Planung: "*Welche Arbeit soll die KI erleichtern, und welche Arbeit müssen die Lernenden für dieses Lernziel selbst leisten?*"
+- **Aufgabe umbauen:** "*Wie ließe sich der Auftrag so ändern, dass die Lernenden über KI-Vorschläge begründet entscheiden müssen, statt sie zu übernehmen?*"
+- **Diagnose:** "*Woran konnten Sie in der Sicherung erkennen, welche sprachlichen Mittel die Lernenden selbst beherrschen und welche von der KI stammten?*"
+- **Auftrag anpassen:** "*Was müsste sich am Auftrag ändern, etwa Niveau, Länge oder Korrekturmodus, damit auch Schwächere auf Französisch handlungsfähig bleiben?*"
+- **Zurück zu Menschen:** "*Wie führen Sie das Üben mit dem Chatbot im nächsten Schritt in echte Kommunikation im Klassenraum über?*"
+- **Leitfrage:** "*Was haben die Lernenden selbst gedacht und formuliert, und was die KI?*"
 
 ## Reflexionsfragen
 

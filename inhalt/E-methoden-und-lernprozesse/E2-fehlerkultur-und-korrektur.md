@@ -7,7 +7,7 @@ Fehler sind Lernspuren: Sie zeigen, welche Hypothesen Lernende über die neue Sp
 | Korrekturform (nach Lyster & Ranta) | Gruppe | Beispiel |
 | --- | --- | --- |
 | Explizite Korrektur (*correction explicite*) | Reformulierung | *Non, on dit « je suis allé ».* |
-| Recast (*reformulation*) | Die Lehrkraft bietet eine korrigierte Form im Gespräch an. Sie kann auch als bloße Bestätigung gehört werden. | S: *J’ai allé au cinéma.* L: [Ah, tu es allé au cinéma ?]{fr} Hier ändern sich zugleich Person und Hilfsverb. |
+| Recast (*reformulation*) | Die Lehrkraft bietet eine korrigierte Form im Gespräch an. Sie kann auch als bloße Bestätigung gehört werden. | S: *J’ai allé au cinéma.* L: [*Ah, tu es allé au cinéma ?*]{fr} Hier ändern sich zugleich Person und Hilfsverb. |
 | Elizitierung (*élicitation*) | Aufforderung (prompt) | *Hier, je ... ?* |
 | Metasprachlicher Hinweis (*indice métalinguistique*) | Aufforderung (prompt) | *Attention : aller se conjugue avec être.* |
 | Klärungsfrage (*demande de clarification*) | Aufforderung (prompt) | *Pardon ?* |
@@ -66,7 +66,7 @@ Fehler sind Lernspuren: Sie zeigen, welche Hypothesen Lernende über die neue Sp
 
 **Rückfrage, Korrektur oder beides?**
 
-Im Gespräch fragt jemand [On se retrouve devant le gare ?]{fr} Das Gegenüber versteht den Treffpunkt. Soll zuerst die Verabredung gelingen, reicht [Oui, devant la gare, à cinq heures.]{fr} In der anschließenden Übungsphase lenkt die Lehrkraft den Blick auf den Artikel und lässt die Ortsangabe neu formulieren. Bei einer tatsächlich unklaren Ortsangabe wie [devant la gare ou la mairie ?]{fr} braucht die Gruppe zuerst eine inhaltliche Klärung. In der Mitschrift die jeweilige Absicht und die Reaktion nebeneinanderstellen. Eine ausbleibende Wiederholung beweist noch kein Überhören.
+Im Gespräch fragt jemand [*On se retrouve devant le gare ?*]{fr} Das Gegenüber versteht den Treffpunkt. Soll zuerst die Verabredung gelingen, reicht [*Oui, devant la gare, à cinq heures.*]{fr} In der anschließenden Übungsphase lenkt die Lehrkraft den Blick auf den Artikel und lässt die Ortsangabe neu formulieren. Bei einer tatsächlich unklaren Ortsangabe wie [*devant la gare ou la mairie ?*]{fr} braucht die Gruppe zuerst eine inhaltliche Klärung. In der Mitschrift die jeweilige Absicht und die Reaktion nebeneinanderstellen. Eine ausbleibende Wiederholung beweist noch kein Überhören.
 
 ## Best Practice Französisch
 
@@ -110,18 +110,18 @@ Im Gespräch fragt jemand [On se retrouve devant le gare ?]{fr} Das Gegenüber v
 
 **Beraten**
 
-- **Entscheidung und Wirkung:** In Phase X haben Sie Genus- und Tempusfehler nicht sofort korrigiert, oder Sie haben sofort eingegriffen. Welche Überlegung stand dahinter, und welche Wirkung haben Sie bei den Lernenden beobachtet?
-- **Eine Szene genau ansehen:** Sie haben einen Satz mit einem Recast wiederholt. Woran ließe sich erkennen, ob die Schülerin das als sprachlichen Hinweis oder als inhaltliche Zustimmung verstanden hat? Welche Aufforderung hätte hier gepasst?
-- **Priorisieren:** In einer Wortmeldung traten ein Aussprache-, ein Artikel- und ein Verbformfehler zugleich auf. Nach welchem Kriterium wählen Sie aus?
-- **Routinen aufbauen:** Mit welchen Routinen, etwa nonverbalen Zeichen oder Rückmeldungen durch Mitlernende, kommen Ihre Lernenden in der nächsten Reihe häufiger zur Selbstkorrektur?
-- **Schriftliche Rückmeldung:** Welchen nächsten Entwicklungsschritt kann die Schülerin aus Ihrem Schlusskommentar oder Ihrer Randkorrektur direkt ableiten?
-- **Leitfrage:** "Welche Fehler wollten Sie heute korrigieren, und welche bewusst nicht?"
+- **Entscheidung und Wirkung:** *In Phase X haben Sie Genus- und Tempusfehler nicht sofort korrigiert, oder Sie haben sofort eingegriffen. Welche Überlegung stand dahinter, und welche Wirkung haben Sie bei den Lernenden beobachtet?*
+- **Eine Szene genau ansehen:** *Sie haben einen Satz mit einem Recast wiederholt. Woran ließe sich erkennen, ob die Schülerin das als sprachlichen Hinweis oder als inhaltliche Zustimmung verstanden hat? Welche Aufforderung hätte hier gepasst?*
+- **Priorisieren:** *In einer Wortmeldung traten ein Aussprache-, ein Artikel- und ein Verbformfehler zugleich auf. Nach welchem Kriterium wählen Sie aus?*
+- **Routinen aufbauen:** *Mit welchen Routinen, etwa nonverbalen Zeichen oder Rückmeldungen durch Mitlernende, kommen Ihre Lernenden in der nächsten Reihe häufiger zur Selbstkorrektur?*
+- **Schriftliche Rückmeldung:** *Welchen nächsten Entwicklungsschritt kann die Schülerin aus Ihrem Schlusskommentar oder Ihrer Randkorrektur direkt ableiten?*
+- **Leitfrage:** "*Welche Fehler wollten Sie heute korrigieren, und welche bewusst nicht?*"
 
 **Was wurde an der Korrektur überhaupt bemerkt?**
 
-Eine Schülerin sagt [Hier, j’ai allé au cinéma.]{fr} Die Lehrkraft reagiert [Ah, tu es allée au cinéma ?]{fr} Die Antwort [Oui, avec Zoé.]{fr} bestätigt den Kinobesuch. Über die Wahl des Hilfsverbs sagt sie wenig aus.
+Eine Schülerin sagt [*Hier, j’ai allé au cinéma.*]{fr} Die Lehrkraft reagiert [*Ah, tu es allée au cinéma ?*]{fr} Die Antwort [*Oui, avec Zoé.*]{fr} bestätigt den Kinobesuch. Über die Wahl des Hilfsverbs sagt sie wenig aus.
 
-Ist die Verfügbarkeit von [être]{fr} in dieser Phase zentral, kann die Lehrkraft später zwei Anfänge in derselben Person anbieten. [Hier, j’ai… ou hier, je suis… ?]{fr} Bei unsicherer Formenkenntnis das vollständige Modell geben und die Geschichte weitererzählen lassen. Die Auswahl aus zwei Formen im Protokoll von selbstständiger Korrektur unterscheiden.
+Ist die Verfügbarkeit von [être]{fr} in dieser Phase zentral, kann die Lehrkraft später zwei Anfänge in derselben Person anbieten. [*Hier, j’ai… ou hier, je suis… ?*]{fr} Bei unsicherer Formenkenntnis das vollständige Modell geben und die Geschichte weitererzählen lassen. Die Auswahl aus zwei Formen im Protokoll von selbstständiger Korrektur unterscheiden.
 
 Zu Beginn der nächsten Stunde berichtet die Schülerin von einem anderen Ziel. Festhalten, ob das Hilfsverb vor einem Hinweis erscheint. Bei einer rein mündlichen Probe ist die schriftliche Angleichung in [allée]{fr} nicht hörbar. Ein fehlendes *e* lässt sich aus dieser Aufnahme weder behaupten noch korrigieren.
 

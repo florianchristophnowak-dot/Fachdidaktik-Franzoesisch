@@ -12,7 +12,7 @@ Szenische Verfahren lassen Lernende Französisch mit Stimme, Körper und Raum er
 | Lesetheater | Ein Text wird mit verteilten Rollen geprobt und mit dem Skript in der Hand vorgetragen. | Aussprache, Intonation, Lesefluss |
 | Simulation globale | Die Klasse erfindet über Wochen einen gemeinsamen Ort mit Figuren und Ereignissen. | zusammenhängendes Sprechen und Schreiben in einer fiktiven Welt |
 | Theater-AG | Ein Stück wird über Monate erarbeitet und aufgeführt. | Sprechen vor Publikum, Motivation, Schulprofil |
-| Forumtheater | Eine Konfliktszene wird gespielt; Zuschauende rufen "Stop !", übernehmen eine Rolle und probieren eine andere Lösung aus. | Argumentieren, Aushandeln, Perspektivwechsel, vor allem in der Sek II |
+| Forumtheater | Eine Konfliktszene wird gespielt; Zuschauende rufen "*Stop !*", übernehmen eine Rolle und probieren eine andere Lösung aus. | Argumentieren, Aushandeln, Perspektivwechsel, vor allem in der Sek II |
 | Prozessdrama | Lehrkraft und Klasse erkunden ein fiktives Problem in mehreren Episoden; die Lehrkraft spielt mit (teacher in role), eine Aufführung ist nicht nötig. | Sprechen aus wechselnden Perspektiven, Entscheidungen in längeren Sequenzen |
 | Szenen schreiben | Lernende schreiben eine kurze Szene, etwa zu einer Leerstelle eines Textes, überarbeiten sie sprachlich und spielen sie. | Schreiben, Sprechen und Textdeutung verbinden |
 
@@ -48,7 +48,7 @@ Szenische Verfahren lassen Lernende Französisch mit Stimme, Körper und Raum er
 
 **Was bleibt, wenn das Skript wegfällt?**
 
-Eine Gruppe spielt die vorbereitete Szene am Fahrkartenschalter. Dann wechselt die Partnerin und meldet überraschend [Le dernier train vient de partir.]{fr} Es gibt kein Skript mehr, die Figuren behalten ihr Ziel. Eine Person protokolliert, wer die neue Information aufgreift, nach einer anderen Verbindung fragt oder die Situation für die Reisegruppe zusammenfasst. Die Auswertung trennt Ausdruck und Zusammenspiel in der einstudierten Szene von spontaner Verständigung in der Variante. Ein Audiotelefonat ohne Bühne bietet einen zweiten Zugang zur selben kommunikativen Anforderung.
+Eine Gruppe spielt die vorbereitete Szene am Fahrkartenschalter. Dann wechselt die Partnerin und meldet überraschend [*Le dernier train vient de partir.*]{fr} Es gibt kein Skript mehr, die Figuren behalten ihr Ziel. Eine Person protokolliert, wer die neue Information aufgreift, nach einer anderen Verbindung fragt oder die Situation für die Reisegruppe zusammenfasst. Die Auswertung trennt Ausdruck und Zusammenspiel in der einstudierten Szene von spontaner Verständigung in der Variante. Ein Audiotelefonat ohne Bühne bietet einen zweiten Zugang zur selben kommunikativen Anforderung.
 
 ## Best Practice Französisch
 
@@ -60,7 +60,7 @@ Eine Gruppe spielt die vorbereitete Szene am Fahrkartenschalter. Dann wechselt d
 
 **Lektüre: Standbild zum Wendepunkt.** Nach dem Lesen einer Kurzgeschichte baut jede Gruppe ein Standbild zum Wendepunkt. Die anderen beschreiben das Bild und stellen Vermutungen an; angetippte Figuren sprechen einen Satz aus ihrer Sicht. Anschließend schreibt jede Person den *monologue intérieur* einer Figur (siehe D2).
 
-**3./4. Lernjahr: "Le message mystérieux".** Grundlage ist eine kurze, selbst geschriebene Erzählung von etwa 200 Wörtern: Nach der Klassenfahrt findet Camille die Nachricht *Je sais pourquoi tu n'es pas venue.* Ihr Freund Sami glaubt, sie habe ihn im Stich gelassen; der Text löst den Konflikt nicht auf. Die Gruppen markieren Textbelege zu Wünschen und Missverständnissen, bauen zwei Standbilder (vor dem Missverständnis, nach der Nachricht) und beschreiben genau (*Camille regarde le sol …*) statt nur "sie ist traurig". Dann schreiben sie die fehlende Begegnung als Dialog von acht bis zwölf Zeilen mit zwei Regieanweisungen, in dem sich eine Figur rechtfertigt, ein Gefühl äußert und eine Lösung vorschlägt. Der Dialog wird zweimal als Lesetheater gelesen, beim zweiten Mal mit bewusst veränderten Pausen und Betonungen. Zum Schluss klärt die Klasse, welche Lesart der Text stützt und was frei erfunden ist. Die Sequenz braucht zwei Unterrichtsstunden.
+**3./4. Lernjahr: "Le message mystérieux".** Grundlage ist eine kurze, selbst geschriebene Erzählung von etwa 200 Wörtern: Nach der Klassenfahrt findet Camille die Nachricht *Je sais pourquoi tu n'es pas venue.* Ihr Freund Sami glaubt, sie habe ihn im Stich gelassen; der Text löst den Konflikt nicht auf. Die Gruppen markieren Textbelege zu Wünschen und Missverständnissen, bauen zwei Standbilder (vor dem Missverständnis, nach der Nachricht) und beschreiben genau (*Camille regarde le sol …*) statt nur "*sie ist traurig*". Dann schreiben sie die fehlende Begegnung als Dialog von acht bis zwölf Zeilen mit zwei Regieanweisungen, in dem sich eine Figur rechtfertigt, ein Gefühl äußert und eine Lösung vorschlägt. Der Dialog wird zweimal als Lesetheater gelesen, beim zweiten Mal mit bewusst veränderten Pausen und Betonungen. Zum Schluss klärt die Klasse, welche Lesart der Text stützt und was frei erfunden ist. Die Sequenz braucht zwei Unterrichtsstunden.
 
 **3./4. Lernjahr: Simulation globale "L'immeuble".** Jede Person erfindet eine Bewohnerin oder einen Bewohner eines Pariser Wohnhauses mit Steckbrief und Wohnung. Jede Woche bringt ein Ereignis: einen Wasserschaden, neue Nachbarn, die *fête des voisins*. Die Figuren schreiben Nachrichten an die Hausverwaltung, streiten im Treppenhaus und planen das Fest.
 
@@ -72,9 +72,9 @@ Eine Gruppe spielt die vorbereitete Szene am Fahrkartenschalter. Dann wechselt d
 
 **Dieselbe Szene zweimal, mit einer unbekannten Wendung**
 
-Zwei Jugendliche wollen einen verlorenen Schal am Fundbüro abholen. Eine Rolle kennt Farbe und Fundort, die andere den Inhalt der Kiste. Beim ersten Durchgang hilft ein Gesprächsanfang. [Je cherche une écharpe bleue.]{fr} Dann friert die Spielleitung die Szene ein. Eine beobachtende Person benennt, welche Auskunft bisher genügte.
+Zwei Jugendliche wollen einen verlorenen Schal am Fundbüro abholen. Eine Rolle kennt Farbe und Fundort, die andere den Inhalt der Kiste. Beim ersten Durchgang hilft ein Gesprächsanfang. [*Je cherche une écharpe bleue.*]{fr} Dann friert die Spielleitung die Szene ein. Eine beobachtende Person benennt, welche Auskunft bisher genügte.
 
-Im zweiten Durchgang liegen plötzlich zwei blaue Schals in der Kiste. Die neue Information kennt zunächst nur das Fundbüro. Die suchende Person muss ein weiteres Merkmal anbieten oder nach einer Unterscheidung fragen. [Il y en a une avec des étoiles ?]{fr} Ein Zeigen oder Umschreiben kann den ersten Versuch tragen.
+Im zweiten Durchgang liegen plötzlich zwei blaue Schals in der Kiste. Die neue Information kennt zunächst nur das Fundbüro. Die suchende Person muss ein weiteres Merkmal anbieten oder nach einer Unterscheidung fragen. [*Il y en a une avec des étoiles ?*]{fr} Ein Zeigen oder Umschreiben kann den ersten Versuch tragen.
 
 Zur Auswertung dieselbe Stelle aus beiden Durchgängen nachspielen. War die zweite Antwort nur schneller oder auch auf das neue Problem zugeschnitten? Eine zurückhaltende Person kann die Szene zunächst mit einer Figur am Tisch spielen. Die Größe des Publikums ist kein Merkmal der Gesprächsleistung.
 
@@ -90,7 +90,7 @@ Zur Auswertung dieselbe Stelle aus beiden Durchgängen nachspielen. War die zwei
 | Immer dieselben | Es spielen nur die drei Mutigsten, der Rest schaut zu. |
 | Keine Auswertung | Nach dem Applaus folgt keine Rückmeldung zu Sprache und Wirkung. |
 | Aufführungsdruck | Die Probenzeit geht für Kulissen und Kostüme statt für Sprache drauf. |
-| Methode vor Ziel | "Heute spielen wir Theater", aber niemand weiß, was danach sprachlich besser gehen soll. |
+| Methode vor Ziel | "*Heute spielen wir Theater*", aber niemand weiß, was danach sprachlich besser gehen soll. |
 | Kein Informationsgefälle | Alle wissen alles; der Dialog wird abgespult, jede Pause gilt als Fehler. |
 | Überkorrektur im Spiel | Die Lehrkraft unterbricht ständig, Szenen brechen ab, alle achten nur noch auf Fehler. |
 | Passives Publikum | Die Zuschauenden warten, lachen oder beurteilen nur das Spieltalent. |
@@ -112,7 +112,7 @@ Zur Auswertung dieselbe Stelle aus beiden Durchgängen nachspielen. War die zwei
 - Wurde eine szenische Deutung an einer Textstelle überprüft?
 - Ereignisse notieren statt Gesamturteile, etwa: Gruppe B, 10.27 Uhr, auf *Je n'ai pas compris* folgt *Tu peux répéter ?*, das Gegenüber wiederholt langsamer. Daraus entsteht eine Anschlussfrage für die Nachbesprechung.
 - Beratungsauftrag zum Ausprobieren: Beim nächsten Rollenspiel enthält jede Rollenkarte eine Information, die nur sie hat; gezählt wird, wie oft tatsächlich nachgefragt wird.
-- Leitfrage: "Was hat die Szene sprachlich möglich gemacht, was ohne sie nicht gelungen wäre?"
+- Leitfrage: "*Was hat die Szene sprachlich möglich gemacht, was ohne sie nicht gelungen wäre?*"
 
 ## Reflexionsfragen
 

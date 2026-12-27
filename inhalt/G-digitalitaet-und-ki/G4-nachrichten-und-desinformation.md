@@ -25,7 +25,7 @@ Beim lateralen Lesen verlassen Lesende zunächst die unbekannte Seite und prüfe
 2. **Die Seite verlassen, wie es Profis tun.** Faktenprüferinnen und Faktenprüfer beurteilen eine unbekannte Website nicht nach Aufmachung, Logo oder Domainendung, sondern suchen schnell in anderen Quellen, wer dahintersteht. So urteilten sie in einer Vergleichsstudie begründeter und schneller als Historikerinnen, Historiker und Studierende (Wineburg & McGrew 2019). Das lässt sich in der Schule anbahnen, braucht aber wiederholte Übung (Wineburg et al. 2022).
 3. **Die Fremdsprache erschwert das Prüfen und bereichert es.** Wer eine Sprache noch lernt, bemerkt Ironie, Übertreibung und reißerische Wortwahl weniger sicher, also gerade die Signale, an denen erfahrene Leserinnen und Leser unseriöse Texte erkennen. Deshalb sprachlich zugängliche Quellen wählen und Prüfschritte auch auf Deutsch oder in anderen Sprachen zulassen. Umgekehrt ist die Fremdsprache ein Gewinn: Wer eine Meldung in deutschen und französischsprachigen Medien verfolgt, prüft quer und übt dabei Lesen, Hören und Sprachmitteln (siehe B5).
 4. **Nachrichten zeigen Perspektiven.** Was in Frankreich, Belgien, Québec oder im Senegal Schlagzeile wird, unterscheidet sich von deutschen Nachrichten, und auch innerhalb eines Landes wählen und rahmen Medien verschieden. Der Vergleich macht Nachrichtenwerte und Medienlandschaften sichtbar und verbindet Nachrichtenkompetenz mit interkultureller Kompetenz (siehe D1). Boiron schlägt vor, den Umgang mit derselben Nachricht in verschiedenen Ländern zu vergleichen und das eigene Verständnis aus dem eigenen kulturellen Blickwinkel zu erklären (Boiron 2026). Der Lehrplan verlangt im Themenfeld Medien "Diskussionen über Einfluss, Verantwortung und Meinungsvielfalt" (Abschnitt 3.5.1).
-5. **Herkunft prüfen statt Bildfehler suchen.** Deepfakes sind mit bloßem Auge kaum zu erkennen, und wer es versucht, überschätzt sich leicht (Köbis, Doležalová & Soraperra 2021). Lernende sollen deshalb nicht Pixel absuchen, sondern fragen: Wer hat das zuerst veröffentlicht, und wer berichtet sonst darüber? Dasselbe gilt für Antworten von KI-Chatbots zum Zeitgeschehen (siehe G2).
+5. **Herkunft prüfen statt Bildfehler suchen.** Deepfakes sind mit bloßem Auge kaum zu erkennen, und wer es versucht, überschätzt sich leicht (Köbis, Doležalová & Soraperra 2021). Lernende sollen deshalb nicht Pixel absuchen, sondern fragen: *Wer hat das zuerst veröffentlicht, und wer berichtet sonst darüber?* Dasselbe gilt für Antworten von KI-Chatbots zum Zeitgeschehen (siehe G2).
 
 ## Handlungshinweise
 
@@ -51,7 +51,7 @@ Beim lateralen Lesen verlassen Lesende zunächst die unbekannte Seite und prüfe
 
 **Eine Richtigstellung, die den Zusammenhang wiederherstellt**
 
-In einer fiktiven Meldung heißt es, das Schwimmbad werde wegen der Wasserqualität geschlossen. Die datierte Mitteilung der Stadt nennt Arbeiten am Dach und beschränkt die Schließung auf die Halle. Die Klasse veröffentlicht im simulierten Gruppenchat eine Korrektur mit Quelle. [La mairie annonce des travaux sur le toit. Seul le bassin couvert sera fermé.]{fr} Einen Tag später fragt eine neue Person nach dem Grund und nach einer Alternative. An der Antwort lässt sich prüfen, welche Erklärung fortwirkt und ob die Gruppe aus der Mitteilung vorschnell auf die Öffnungszeiten des Freibads schließt.
+In einer fiktiven Meldung heißt es, das Schwimmbad werde wegen der Wasserqualität geschlossen. Die datierte Mitteilung der Stadt nennt Arbeiten am Dach und beschränkt die Schließung auf die Halle. Die Klasse veröffentlicht im simulierten Gruppenchat eine Korrektur mit Quelle. [*La mairie annonce des travaux sur le toit. Seul le bassin couvert sera fermé.*]{fr} Einen Tag später fragt eine neue Person nach dem Grund und nach einer Alternative. An der Antwort lässt sich prüfen, welche Erklärung fortwirkt und ob die Gruppe aus der Mitteilung vorschnell auf die Öffnungszeiten des Freibads schließt.
 
 ## Best Practice Französisch
 
@@ -69,7 +69,7 @@ Für den Unterricht erfundene Meldungen. Im Schulfeed steht [Tous les bus seront
 
 Die Lernenden zeichnen für jeden Beitrag eine Verbindung zur angegebenen Quelle. Anschließend markieren sie, was sich bei Verkehrsmittel, Zeitpunkt und Dauer verändert hat. Wer nur nach [gratuit]{fr} sucht, findet scheinbar überall Bestätigung. Entscheidend sind [une navette]{fr}, [le lundi matin]{fr} und [pendant quatre semaines]{fr}.
 
-Als Antwort im Klassenchat eine Korrektur mit Reichweite des Belegs schreiben. [La ville annonce un essai sur une navette le lundi matin. Pour les autres lignes, je n’ai pas trouvé de confirmation.]{fr} Die Klasse prüft, ob die Antwort aus einer fehlenden Bestätigung vorschnell das Gegenteil macht.
+Als Antwort im Klassenchat eine Korrektur mit Reichweite des Belegs schreiben. [*La ville annonce un essai sur une navette le lundi matin. Pour les autres lignes, je n’ai pas trouvé de confirmation.*]{fr} Die Klasse prüft, ob die Antwort aus einer fehlenden Bestätigung vorschnell das Gegenteil macht.
 
 Als Transfer bei einer realen Meldung die früheste erreichbare Quelle, einen unabhängigen Beleg und eine verbleibende Unsicherheit dokumentieren. Unklare Absicht als solche stehen lassen.
 
@@ -78,7 +78,7 @@ Als Transfer bei einer realen Meldung die früheste erreichbare Quelle, einen un
 
 | Stolperstein | Woran man es erkennt | Was hilft |
 | --- | --- | --- |
-| Alles ist fake | Die Lernenden halten jede Meldung für falsch, auch seriöse ("Man kann niemandem trauen"). | echte und falsche Beispiele mischen, auch das Urteil "vrai" begründen lassen, Arbeitsweisen von Redaktionen zeigen |
+| Alles ist fake | Die Lernenden halten jede Meldung für falsch, auch seriöse ("*Man kann niemandem trauen*"). | echte und falsche Beispiele mischen, auch das Urteil "vrai" begründen lassen, Arbeitsweisen von Redaktionen zeigen |
 | Checkliste statt Prüfen | Die Lernenden haken Impressum, Logo und Domainendung ab und bleiben auf der Seite. | lateral lesen mit Zeitlimit; zeigen, dass gut gemachte Seiten täuschen können |
 | Sprachlich überfordert | Ein authentischer Leitartikel im dritten Lernjahr; verstanden wird nur die Schlagzeile. | Kindernachrichten, Videos mit aussagekräftigen Bildern, Nachrichten in einfacherem Französisch; die Aufgabe auf Erkennen begrenzen |
 | Medienkunde auf Deutsch | Die Stunde wird zur deutschsprachigen Diskussion über Fake News; Französisch kommt kaum vor. | sprachliche Ziele festlegen (Redemittel für Urteil und Begründung, *conditionnel journalistique*, Redeeinleitungen); Deutsch gezielt für die Reflexion |
@@ -101,7 +101,7 @@ Als Transfer bei einer realen Meldung die früheste erreichbare Quelle, einen un
 - In der Nachbesprechung fragen, was die Lernenden morgen anders machen, wenn sie eine Meldung auf dem Handy sehen.
 - Darauf achten, wer prüft: die Lernenden mit eigenen Handgriffen oder die Lehrkraft, während die Klasse zusieht.
 - Im Stundenentwurf sollten ein sprachliches und ein medienbezogenes Ziel stehen; im Gespräch klären, wie beide zusammenhängen.
-- **Leitfrage:** Haben die Lernenden selbst geprüft und ihr Urteil auf Französisch begründet, oder hat die Lehrkraft geprüft und das Ergebnis verkündet?
+- **Leitfrage:** *Haben die Lernenden selbst geprüft und ihr Urteil auf Französisch begründet, oder hat die Lehrkraft geprüft und das Ergebnis verkündet?*
 
 ## Reflexionsfragen
 

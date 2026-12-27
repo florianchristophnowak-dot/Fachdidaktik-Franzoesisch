@@ -75,13 +75,13 @@ Filme, Kurzfilme, Serien, Videoclips, Dokumentationen, Bilder, Karikaturen und B
 
 **Wer spricht, wer schneidet, wer teilt?**
 
-Eine selbst gedrehte Kantinenszene oder drei Bildkarten reichen. Eine Schülerin sagt vor einem fast leeren Teller [Franchement, c’est pas mal.]{fr} Der Schnitt zeigt eine Warteschlange. Die Einblendung lautet [Quarante minutes pour ça ?]{fr} Eine andere Person teilt den Ausschnitt mit [Personne n’aime la cantine.]{fr}
+Eine selbst gedrehte Kantinenszene oder drei Bildkarten reichen. Eine Schülerin sagt vor einem fast leeren Teller [*Franchement, c’est pas mal.*]{fr} Der Schnitt zeigt eine Warteschlange. Die Einblendung lautet [*Quarante minutes pour ça ?*]{fr} Eine andere Person teilt den Ausschnitt mit [*Personne n’aime la cantine.*]{fr}
 
-Den Ton, die montierte Szene und den geteilten Beitrag nacheinander erschließen. [Qui critique quoi ? D’où vient le chiffre ? Quelle légende proposeriez-vous ?]{fr} Die Einstellung allein belegt weder die Wartezeit noch die Meinung der Schulgemeinschaft. Die Lernenden begründen eine eigene Bildunterschrift anhand zweier konkreter Stellen. Im Unterrichtsbesuch prüfen, welche Deutung ohne das Bild anders ausgefallen wäre (siehe B1 und B6).
+Den Ton, die montierte Szene und den geteilten Beitrag nacheinander erschließen. [*Qui critique quoi ? D’où vient le chiffre ? Quelle légende proposeriez-vous ?*]{fr} Die Einstellung allein belegt weder die Wartezeit noch die Meinung der Schulgemeinschaft. Die Lernenden begründen eine eigene Bildunterschrift anhand zweier konkreter Stellen. Im Unterrichtsbesuch prüfen, welche Deutung ohne das Bild anders ausgefallen wäre (siehe B1 und B6).
 
 **Welche Information trägt das Bild?**
 
-In einem selbst gedrehten Clip sagt eine Schülerin [C’est là qu’on se retrouve demain.]{fr} und zeigt auf einer Karte auf einen Platz. Der Finger liegt neben zwei Eingängen. Eine zweite Stimme ergänzt [du côté de la rivière]{fr}. Drei Gruppen erhalten Ton, Standbild oder die vollständige Szene und markieren den Treffpunkt. Jede nennt auch, was sie anhand ihres Materials nicht entscheiden konnte. Wenn bereits das Standbild die einzige plausible Lösung verrät, wird die Frage für den nächsten Durchgang so verändert, dass die sprachliche Präzisierung gebraucht wird.
+In einem selbst gedrehten Clip sagt eine Schülerin [*C’est là qu’on se retrouve demain.*]{fr} und zeigt auf einer Karte auf einen Platz. Der Finger liegt neben zwei Eingängen. Eine zweite Stimme ergänzt [*du côté de la rivière*]{fr}. Drei Gruppen erhalten Ton, Standbild oder die vollständige Szene und markieren den Treffpunkt. Jede nennt auch, was sie anhand ihres Materials nicht entscheiden konnte. Wenn bereits das Standbild die einzige plausible Lösung verrät, wird die Frage für den nächsten Durchgang so verändert, dass die sprachliche Präzisierung gebraucht wird.
 
 ## Best Practice Französisch
 
@@ -103,9 +103,9 @@ In einem selbst gedrehten Clip sagt eine Schülerin [C’est là qu’on se retr
 
 Material sind drei selbst aufgenommene Einstellungen. Eine Person blickt kurz aus dem Bild. Zu sehen sind außerdem ein leerer Stuhl im Klassenzimmer und ein Pokal auf einem Tisch. Zwei Gruppen sehen dieselbe stumme Gesichtseinstellung vor und nach jeweils einem anderen Zwischenbild. Dauer und Ausschnitt bleiben identisch.
 
-Jede Gruppe beendet zunächst [Je vois…]{fr} und erst danach [J’ai l’impression que… parce que…]{fr} Die Lehrkraft sammelt auch abweichende Lesarten. Beim anschließenden Vergleich stoppen beide Fassungen auf demselben Einzelbild des Gesichts. An welcher Schnittstelle wurde aus einem Blick für einzelne Zuschauende etwa Vermissen oder Stolz?
+Jede Gruppe beendet zunächst [*Je vois…*]{fr} und erst danach [*J’ai l’impression que… parce que…*]{fr} Die Lehrkraft sammelt auch abweichende Lesarten. Beim anschließenden Vergleich stoppen beide Fassungen auf demselben Einzelbild des Gesichts. An welcher Schnittstelle wurde aus einem Blick für einzelne Zuschauende etwa Vermissen oder Stolz?
 
-Eine dritte Gruppe prüft die Behauptung [Elle regarde la coupe.]{fr} Für eine sichere räumliche Zuordnung fehlt eine gemeinsame Einstellung. Als Regieauftrag ein Bild planen, das die vermutete Blickbeziehung bestätigt oder widerlegt. So wird die Deutung an einer Gestaltungsentscheidung überprüfbar.
+Eine dritte Gruppe prüft die Behauptung [*Elle regarde la coupe.*]{fr} Für eine sichere räumliche Zuordnung fehlt eine gemeinsame Einstellung. Als Regieauftrag ein Bild planen, das die vermutete Blickbeziehung bestätigt oder widerlegt. So wird die Deutung an einer Gestaltungsentscheidung überprüfbar.
 
 
 ## Stolpersteine
@@ -114,12 +114,12 @@ Eine dritte Gruppe prüft die Behauptung [Elle regarde la coupe.]{fr} Für eine 
 | --- | --- |
 | Film als Pausenfüller | Ganzer Film oder eine lange Spielfilmstrecke ohne Beobachtungsauftrag, danach keine Arbeit; die Lernenden fallen in den Konsummodus. |
 | Film in Stücken | Ein Kurzfilm von drei Minuten wird alle 20 Sekunden angehalten; Atmosphäre und Spannungsbogen gehen verloren. |
-| Bebilderter Hörtext | Alle Aufgaben beziehen sich auf die Dialoge ("Was sagt Paul?"); Kamera, Licht, Musik, Schnitt, Gestik und Raum bleiben unbesprochen, die Stunde hätte mit einer Audiodatei genauso funktioniert. |
+| Bebilderter Hörtext | Alle Aufgaben beziehen sich auf die Dialoge ("*Was sagt Paul?*"); Kamera, Licht, Musik, Schnitt, Gestik und Raum bleiben unbesprochen, die Stunde hätte mit einer Audiodatei genauso funktioniert. |
 | Zu schwerer Ton | Schnelles, umgangssprachliches Französisch ohne Hilfen, etwa eine Banlieue-Szene in Klasse 9 ohne Vorentlastung und Untertitel; die Lernenden schalten ab. |
 | Zu viele Sehaufträge | Ein zweiseitiges Arbeitsblatt mit zehn offenen Detailfragen während eines Clips von fünf Minuten; die Köpfe hängen über dem Blatt statt am Bildschirm. |
 | Fachbegriffe ohne Wirkung | Einstellungsgrößen werden abgehakt (*À 0:42, il y a un gros plan*), aber nicht gedeutet. |
 | Untertitel ohne Plan | Bei einer Übung zum Hör-Sehverstehen laufen deutsche Untertitel mit; die Lernenden lesen Deutsch, statt Französisch zu verarbeiten. |
-| Bildimpuls ohne Fokus | "Décrivez l'image !" zu einem beliebigen Foto oder einer überladenen Karikatur; es folgen Stocken, Aufzählungen wie *Il y a un arbre à gauche* oder Raten ohne Beleg, weil Redemittel und Leitfrage fehlen. |
+| Bildimpuls ohne Fokus | "*Décrivez l'image !*" zu einem beliebigen Foto oder einer überladenen Karikatur; es folgen Stocken, Aufzählungen wie *Il y a un arbre à gauche* oder Raten ohne Beleg, weil Redemittel und Leitfrage fehlen. |
 | Kein Anschluss | Nach dem Film folgt keine Sprachhandlung. |
 | Technik und Rechte ungeklärt | Der Clip startet erst nach Minuten der Technik-Suche, der Ton ist zu leise, das zweite Sehen fällt aus Zeitnot weg, oder ein Mitschnitt aus einem privaten Streaming-Konto läuft ohne geklärte Schullizenz (§ 60a UrhG). |
 
@@ -135,12 +135,12 @@ Eine dritte Gruppe prüft die Behauptung [Elle regarde la coupe.]{fr} Für eine 
 
 **Beraten**
 
-- **Mehrwert:** Was leistet genau dieser Film- oder Bildausschnitt für Ihr Stundenziel, was ein gedruckter Text oder ein Hörtext nicht leisten könnte?
-- **Erleben:** An welcher Stelle konnten die Lernenden den Film zunächst als ästhetisches Erlebnis wahrnehmen, bevor sie analytisch gearbeitet haben?
-- **Blickrichtung:** Wohin blickte die Klasse während des Clips, und was hat verhindert oder ermöglicht, dass die Lernenden wirklich sehen konnten?
-- **Wirkungsfrage:** Wie ließe sich die Frage nach der Einstellungsgröße oder dem Bildelement so stellen, dass die Lernenden zwangsläufig zur Deutung der Wirkung kommen?
-- **Aktivierung:** Mit welchem kooperativen oder kanalreduzierenden Verfahren hätten die Lernenden die Bedeutung der Szene selbstständiger aushandeln können?
-- **Leitfrage:** "Was haben Ihre Lernenden heute über Filmsprache gelernt, und konnten sie es auf Französisch ausdrücken?"
+- **Mehrwert:** *Was leistet genau dieser Film- oder Bildausschnitt für Ihr Stundenziel, was ein gedruckter Text oder ein Hörtext nicht leisten könnte?*
+- **Erleben:** *An welcher Stelle konnten die Lernenden den Film zunächst als ästhetisches Erlebnis wahrnehmen, bevor sie analytisch gearbeitet haben?*
+- **Blickrichtung:** *Wohin blickte die Klasse während des Clips, und was hat verhindert oder ermöglicht, dass die Lernenden wirklich sehen konnten?*
+- **Wirkungsfrage:** *Wie ließe sich die Frage nach der Einstellungsgröße oder dem Bildelement so stellen, dass die Lernenden zwangsläufig zur Deutung der Wirkung kommen?*
+- **Aktivierung:** *Mit welchem kooperativen oder kanalreduzierenden Verfahren hätten die Lernenden die Bedeutung der Szene selbstständiger aushandeln können?*
+- **Leitfrage:** "*Was haben Ihre Lernenden heute über Filmsprache gelernt, und konnten sie es auf Französisch ausdrücken?*"
 
 ## Reflexionsfragen
 
