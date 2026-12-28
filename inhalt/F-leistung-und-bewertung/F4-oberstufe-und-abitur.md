@@ -42,7 +42,7 @@ In der gymnasialen Oberstufe wird Französisch vom Lehrwerksfach zum Fach der Th
 
 **Dieselben Quellen, zwei verschiedene Denkhandlungen**
 
-Der [IQB-Grundstock Französisch ab Prüfungsjahr 2027](https://www.iqb.hu-berlin.de/media/documents/F_Grundstock_von_Operatoren_-_neu.pdf#page=1) erlaubt es, die geforderte Denkhandlung an zwei Aufträgen zu verdeutlichen. Zu zwei Stellungnahmen über Handyregeln schreiben die Lernenden zunächst zu [*Comparez les positions des deux auteurs.*]{fr} Sie ordnen Gemeinsamkeiten und Unterschiede nach denselben Gesichtspunkten. Danach bearbeiten sie [*Discutez la proposition d’interdire les portables pendant les récréations.*]{fr} Jetzt wägen sie Vor- und Nachteile ab und ziehen einen begründeten Schluss. Eine Partnergruppe markiert den Satz, an dem aus der Gegenüberstellung eine Abwägung wird. Die Beispiele sind eigens formulierte Übungsaufträge.
+Der [IQB-Grundstock Französisch ab Prüfungsjahr 2027](https://www.iqb.hu-berlin.de/media/documents/F_Grundstock_von_Operatoren_-_neu.pdf#page=1) erlaubt es, die geforderte Denkhandlung an zwei Aufträgen zu verdeutlichen. Zu zwei Stellungnahmen über Handyregeln schreiben die Lernenden zunächst zu [*Comparez les positions des deux auteurs.*]{fr} Sie ordnen Gemeinsamkeiten und Unterschiede nach denselben Gesichtspunkten. Danach bearbeiten sie [*Discutez la proposition d’interdire les portables pendant les récréations.*]{fr} Jetzt wägen sie Vor- und Nachteile ab und ziehen einen begründeten Schluss. Eine Partnergruppe markiert den Satz, an dem aus der Gegenüberstellung eine Abwägung wird. Die Beispiele sind eigens formulierte Übungsaufträge. Ein [Erwartungshorizont mit begründeter Gegenposition](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f7-praxis-7) zeigt, wie die Abwägung später beurteilt werden kann (siehe F7).
 
 **Eine veröffentlichte Poolaufgabe rückwärts lesen**
 
@@ -147,7 +147,7 @@ Der Pool gibt den Rahmen für diese Schreibaufgaben vor. Welche Schwerpunkte der
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A6 Bilingualer Sachfachunterricht, A8 Demokratiebildung und Nachhaltigkeit, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C4 Orthografie, D2 Literatur, D3 Film und Bildmedien, D7 Bande dessinée, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E7 Anfangsunterricht, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, H1 Unterrichtsplanung, H5 Sprachenwahl und Fachprofil, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen
+A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A6 Bilingualer Sachfachunterricht, A8 Demokratiebildung und Nachhaltigkeit, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C4 Orthografie, D2 Literatur, D3 Film und Bildmedien, D7 Bande dessinée, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E7 Anfangsunterricht, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, H1 Unterrichtsplanung, H5 Sprachenwahl und Fachprofil, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten
 
 ## Bibliografie
 

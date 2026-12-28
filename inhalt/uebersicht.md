@@ -15,6 +15,7 @@ Diese Enzyklopädie bündelt für die Französisch-Fachleitung zentrale Themen d
 - **Eine Stunde beginnen.** Was tun, wenn die Klasse die Lösung sofort vermutet? Drei Anfänge für denselben Chat, [eine Auswahl nach Funktion](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e13-handlung-1) und ein [Beobachtungsprotokoll](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e13-beobachten-1) zeigen den Übergang zur Lernaufgabe (siehe E13).
 - **Ergebnisse sichern.** Wie arbeiten die Zuhörenden nach einer Präsentation an ihrer eigenen Lösung weiter? Sechs Unterrichtsfälle, drei Tafelbilder und ein Beobachtungsprotokoll ergänzen die [Auswahl nach Kompetenz](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e12-handlung-2) und die [Vorschläge bei Zeitknappheit](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e12-handlung-6) (siehe E12).
 - **Leistungen vergleichen.** Acht Aufträge mit 24 konstruierten Beispielen und kommentierten Förderentscheidungen stehen in der Vergleichssammlung (siehe F6), drei längere Texte in der Schreibwerkstatt (siehe F1). Den Ablauf für eine Seminarsitzung und Hilfen für die einzelnen Fälle bieten die Beiträge zur Fachseminardidaktik und Differenzierung (siehe H6 und E1).
+- **Prüfungsaufgaben entwickeln.** Welche richtige Antwort lässt sich schon ohne Hörtext finden? Mit [Planungsblatt](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f7-handlung-1), [Gegenprobe](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f7-praxis-3) und [Revisionsprotokoll](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f7-beobachten-3) die eigene Aufgabe prüfen. Zu Hören, Lesen und Schreiben gibt es jeweils zwei Fassungen und Entscheidungen zu Grenzfällen (siehe F7).
 - **Thüringen.** Die Lehrplanverweise im Bestand folgen der Erprobungsfassung Französisch für das Gymnasium 2026, meist Kapitel 3 für die zweite Fremdsprache. Ihre Geltung für einzelne Jahrgänge und die Staffelung konnten hier nicht unabhängig bestätigt werden. Für Planung, Leistungsnachweise, BLF und Abitur die Übersicht mit den jeweils geprüften Fundstellen nutzen (siehe F5).
 - **Bibliografie:** Quellen aus den Deep-Research-Berichten werden vor der Übernahme per Websuche geprüft. Was sich nicht bestätigen ließ, steht mit dem Vermerk "nicht verifiziert" da. Bei Entwürfen ist die Quellenprüfung im jeweiligen Eintrag ausgewiesen, sofern sie bereits erfolgt ist. Einträge mit dem Stand „Entwurf Claude mit eigener Recherche“ hat Claude ohne Deep-Research-Bericht selbst recherchiert; am Ende jedes dieser Einträge steht, welche Quellen einzeln geprüft wurden.
 - **Reichweite der Prüfung.** Die Beiträge unterscheiden Studienbefunde, Empfehlungen und selbst entwickelte Aufgaben. Für die Übertragung einer Studie auf eine Lerngruppe zählen besonders Sprache, Lernzeit, Alter und Untersuchungsform. Frühere Recherchevermerke in der Bibliografie dokumentieren den damaligen Stand. Bei Lehrplan und Prüfungsverfahren die datierten Fundstellen in der Übersicht heranziehen (siehe F5).
@@ -43,7 +44,7 @@ Jeder Eintrag hat dieselben elf Rubriken. Leere Rubriken bleiben stehen, damit L
 
 ## Systematik
 
-64 Einträge in acht Bereichen. Das Kürzel dient als Querverweis, der Status kennzeichnet die bisherige Einarbeitung von Rechercheberichten. Der Stand im jeweiligen Artikel gibt Auskunft über spätere Ergänzungen.
+65 Einträge in acht Bereichen. Das Kürzel dient als Querverweis, der Status kennzeichnet die bisherige Einarbeitung von Rechercheberichten. Der Stand im jeweiligen Artikel gibt Auskunft über spätere Ergänzungen.
 
 | Kürzel | Eintrag | Bereich | Status |
 | --- | --- | --- | --- |
@@ -101,6 +102,7 @@ Jeder Eintrag hat dieselben elf Rubriken. Leere Rubriken bleiben stehen, damit L
 | F4 | Oberstufe und Abitur | Leistung | Entwurf Claude mit eigener Recherche |
 | F5 | Thüringen · Lehrplan, Leistungsnachweise und Prüfungen | Leistung | Entwurf mit Quellenprüfung (Dezember 2026) |
 | F6 | Schülerleistungen vergleichen und fördern | Leistung | Entwurf mit Quellenprüfung (Dezember 2026) |
+| F7 | Prüfungsaufgaben entwickeln, erproben und überarbeiten | Leistung | Entwurf mit Quellenprüfung (Dezember 2026) |
 | G1 | Digitale Medien | Digitalität | Deep Research eingearbeitet |
 | G2 | Künstliche Intelligenz | Digitalität | Deep Research eingearbeitet |
 | G3 | Erklärvideos und Flipped Classroom | Digitalität | Entwurf Claude mit eigener Recherche |
@@ -172,6 +174,7 @@ Für einen Unterrichtsbesuch vorab zwei mögliche Deutungen eines Schülerbeitra
 | F4 · Oberstufe und Abitur | [Eine veröffentlichte Poolaufgabe rückwärts lesen](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f4-handlung-2) | [Forschung F4](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f4-forschung) |
 | F5 · Thüringen · Lehrplan, Leistungsnachweise und Prüfungen | [Drei Fälle für die Fachkonferenz in der Sekundarstufe I](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f5-praxis-3) | [Forschung F5](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f5-forschung) |
 | F6 · Schülerleistungen vergleichen und fördern | [Eine kleine Moderationsrunde mit verdeckter Zweitprobe](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f6-handlung-3) | [Forschung F6](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f6-forschung) |
+| F7 · Prüfungsaufgaben entwickeln, erproben und überarbeiten | [Zwei Durchsagen, dieselben Uhrzeiten und andere Lösungen](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f7-praxis-1) | [Forschung F7](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f7-forschung) |
 | G1 · Digitale Medien | [Wenn die Meldung zur Aufgabe gehört](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#g1-praxis-1) | [Forschung G1](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#g1-forschung) |
 | G2 · Künstliche Intelligenz | [Ein flüssigerer Satz verspricht plötzlich zu viel](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#g2-praxis-2) | [Forschung G2](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#g2-forschung) |
 | G3 · Erklärvideos und Flipped Classroom | [Was folgt am nächsten Morgen aus dem Videostopp?](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#g3-handlung-10) | [Forschung G3](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#g3-forschung) |
@@ -258,6 +261,13 @@ Die Suche auf der Website findet neben dem eingegebenen Wort auch die gleichbede
 | Notengebung | Noten, Benotung, Leistungsbewertung |
 | Klassenarbeit | Klausur |
 | Erwartungshorizont | Bewertungsraster, Kriterienraster, grille d'évaluation |
+| Prüfungsaufgaben | Prüfungsaufgabe, Testaufgabe, Testaufgaben, Klassenarbeitsaufgabe |
+| Aufgabenentwicklung | Aufgabenkonstruktion, Testkonstruktion, Testentwicklung, item writing |
+| Aufgabenspezifikation | Testspezifikation, test specifications |
+| Distraktor | Distraktoren, Falschantwort, distracteur |
+| Lösungsschlüssel | Korrekturschlüssel, corrigé, answer key |
+| Aufgabenerprobung | Vorerprobung, Pilotierung, Pretest, piloting |
+| Itemanalyse | Aufgabenanalyse im Test, item analysis |
 | Stundenentwurf | Unterrichtsentwurf, Unterrichtsplanung |
 | Unterrichtseinstieg | Unterrichtseinstiege, Stundeneinstieg, Stundeneinstiege, Stundenanfang, Stundenbeginn, mise en route, lesson opening |
 | Sprachliches Aufwärmen | Warm-up, warmup, échauffement linguistique |

@@ -57,7 +57,7 @@ Gute Schreibdidaktik entlastet deshalb gezielt: durch situierte Aufträge mit Ad
 **Sek II**
 
 - Zielbereich in fortgeführtem Französisch etwa B1+ bis B2.
-- **Textsorten und Diskurs systematisch aufbauen:** abiturrelevante Formate wie *résumé* oder *compte rendu*, *analyse*, *commentaire*, *lettre formelle* und *courrier des lecteurs*, *discours*, *article de blog* oder *de presse*, *récit d'invention* und *monologue intérieur* an *textes modèles* erarbeiten. Dazu kreative Umgestaltung literarischer Texte, etwa eine Szene aus Sicht einer Nebenfigur (siehe D2). Klausurformate transparent machen.
+- **Textsorten und Diskurs systematisch aufbauen:** abiturrelevante Formate wie *résumé* oder *compte rendu*, *analyse*, *commentaire*, *lettre formelle* und *courrier des lecteurs*, *discours*, *article de blog* oder *de presse*, *récit d'invention* und *monologue intérieur* an *textes modèles* erarbeiten. Dazu kreative Umgestaltung literarischer Texte, etwa eine Szene aus Sicht einer Nebenfigur (siehe D2). Klausurformate transparent machen. Was ein offener Auftrag tatsächlich verlangt, lässt sich an [zwei Fassungen eines Kommentars zum Pausenraum](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f7-praxis-6) prüfen (siehe F7).
 - **Operatoren und Anforderungsbereiche:** Operatoren wie *résumer*, *analyser*, *caractériser*, *discuter*, *commenter* und *imaginer* verbindlich mit französischen Redemitteln verknüpfen (*tournures analytiques*, *articulateurs logiques*, *nuances modales* einschließlich *subjonctif*) (siehe F4).
 - **Anspruchsvoll überarbeiten:** nicht nur Oberflächengrammatik, sondern Kohärenz, Argumentationslogik, Perspektive, Register (*soutenu*, *courant*, *familier*) und stilistische Vielfalt; *révision de fond* vor *révision de forme*.
 - **Peer-Feedback im Tandem oder in Kleingruppen** an den Bewertungskriterien der Oberstufe ausrichten (Inhalt, kommunikative Textgestaltung, Ausdrucksvermögen, Sprachrichtigkeit), mit Feedbackprotokoll und Reflexion darüber, welche Vorschläge angenommen oder abgelehnt wurden.
@@ -242,7 +242,7 @@ Zur öffentlichen Mitteilung und zur Chatantwort siehe die Fälle 6 und 7 mit Au
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, C4 Orthografie, D2 Literatur, D6 Austausch und Begegnung, D7 Bande dessinée, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, F6 Schülerleistungen vergleichen und fördern
+A3 Mehrsprachigkeitsdidaktik, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, C4 Orthografie, D2 Literatur, D6 Austausch und Begegnung, D7 Bande dessinée, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, F6 Schülerleistungen vergleichen und fördern, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten
 
 ## Bibliografie
 
