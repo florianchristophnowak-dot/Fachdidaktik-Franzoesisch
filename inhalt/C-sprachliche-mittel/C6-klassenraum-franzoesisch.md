@@ -44,7 +44,7 @@ Die Beispiele sind zur Auswahl gedacht. Innerhalb einer Zeile stehen gelegentlic
 
 **01 · Ankommen und Material klären**
 
-Wer zu spät kommt, braucht einen Einstieg. Wer kein Blatt hat, muss das melden können. Für die ersten Stunden genügen die Gegenstände selbst und eine feste Stelle für Ersatzmaterial.
+Wer zu spät kommt, braucht einen Einstieg. Wer kein Blatt hat, muss das melden können. Für den fachlichen Einstieg und die anschließenden Arbeitsaufträge siehe E13. Für die ersten Stunden genügen die Gegenstände selbst und eine feste Stelle für Ersatzmaterial.
 
 | Anlass | Was die Lehrkraft sagen kann | Woran die Wirkung sichtbar wird |
 | --- | --- | --- |
@@ -393,7 +393,7 @@ Schädlich (2022) arbeitet anhand ethnografischer Protokolle aus dem Französisc
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, A10 Sprachbewusstheit, A11 Kognitive Aktivierung im Französischunterricht, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B8 Kommunikationsanlässe und sprachliche Mittel nach GeR-Niveaustufen, B9 Französisch als Arbeitssprache der Lernenden, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C5 Pragmatik und Gesprächsstrategien, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E7 Anfangsunterricht, E11 Klassenführung im Französischunterricht, E12 Ergebnissicherung und Weiterarbeit mit Schülerprodukten, F2 Diagnose, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, G1 Digitale Medien, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, H6 Fachseminardidaktik
+A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, A10 Sprachbewusstheit, A11 Kognitive Aktivierung im Französischunterricht, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B8 Kommunikationsanlässe und sprachliche Mittel nach GeR-Niveaustufen, B9 Französisch als Arbeitssprache der Lernenden, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C5 Pragmatik und Gesprächsstrategien, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E7 Anfangsunterricht, E11 Klassenführung im Französischunterricht, E12 Ergebnissicherung und Weiterarbeit mit Schülerprodukten, E13 Unterrichtseinstiege und Übergänge zur Lernaufgabe, F2 Diagnose, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, G1 Digitale Medien, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, H6 Fachseminardidaktik
 
 ## Bibliografie
 

@@ -93,7 +93,7 @@ Drei Tischgruppen mit sechs, sechs und fünf Plätzen bilden ein offenes U. Die 
 | Erster inhaltlicher Anschluss | Person B greift eine Angabe von A auf | Hat sich die Information von A auf die Antwort ausgewirkt? |
 | Rückkehr ins Plenum | Offene Frage, Ergebnis oder Abbruch | Konnte die Gruppe ihren Gesprächsstand sichern? |
 
-Zwei Gruppen vergleichen, eine davon abseits der Lehrkraft. Eine längere Startzeit kann durch konzentrierte Vorbereitung entstehen. In der Beratung einen einzigen Eingriff für den nächsten Durchgang vereinbaren und den ersten inhaltlichen Anschluss erneut beobachten.
+Zwei Gruppen vergleichen, eine davon abseits der Lehrkraft. Eine längere Startzeit kann durch konzentrierte Vorbereitung entstehen. Zur Frage, wie der erste Schülerbeitrag in der anschließenden Aufgabe genutzt wird, siehe E13. In der Beratung einen einzigen Eingriff für den nächsten Durchgang vereinbaren und den ersten inhaltlichen Anschluss erneut beobachten.
 
 
 ## Reflexionsfragen
@@ -119,7 +119,7 @@ Smith und King (2017) untersuchten Wartezeit im Zweitsprachenunterricht einer br
 
 ## Querverweise
 
-A4 Einsprachigkeit und Sprachwahl, A11 Kognitive Aktivierung im Französischunterricht, B3 Sprechen, B6 Kommunikationskonstellationen im Wandel, B9 Französisch als Arbeitssprache der Lernenden, C6 Klassenraum-Französisch, E1 Differenzierung und Inklusion, E4 Kooperatives Lernen und Unterrichtsgespräch, G1 Digitale Medien, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung
+A4 Einsprachigkeit und Sprachwahl, A11 Kognitive Aktivierung im Französischunterricht, B3 Sprechen, B6 Kommunikationskonstellationen im Wandel, B9 Französisch als Arbeitssprache der Lernenden, C6 Klassenraum-Französisch, E1 Differenzierung und Inklusion, E4 Kooperatives Lernen und Unterrichtsgespräch, E13 Unterrichtseinstiege und Übergänge zur Lernaufgabe, G1 Digitale Medien, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung
 
 
 ## Bibliografie

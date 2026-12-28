@@ -223,7 +223,7 @@ Zu Quelle und Weiterleitung siehe Fall 3 mit Auftrag, drei konstruierten Leistun
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, B1 Hör- und Hör-Sehverstehen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C3 Aussprache und Intonation, D2 Literatur, E1 Differenzierung und Inklusion, E7 Anfangsunterricht, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, F6 Schülerleistungen vergleichen und fördern
+A3 Mehrsprachigkeitsdidaktik, B1 Hör- und Hör-Sehverstehen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C3 Aussprache und Intonation, D2 Literatur, E1 Differenzierung und Inklusion, E7 Anfangsunterricht, E13 Unterrichtseinstiege und Übergänge zur Lernaufgabe, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, F6 Schülerleistungen vergleichen und fördern
 
 ## Bibliografie
 
