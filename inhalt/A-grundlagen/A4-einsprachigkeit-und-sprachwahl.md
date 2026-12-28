@@ -12,6 +12,8 @@ Aufgeklärte Einsprachigkeit (Butzkamm 1973), in manchen Lehrplänen funktionale
 | Translanguaging | Nutzung des gesamten Sprachenrepertoires; *pedagogical translanguaging* (Cenoz & Gorter) ist die geplante, didaktische Variante |
 | Klassensprache | Sprache für Organisation, Rückfragen, Arbeitsanweisungen, Feedback und Interaktion im Klassenzimmer |
 
+Für die sprachliche Gestaltung von Aufträgen und Rückfragen siehe C6. Wie Lernende von sich aus auf Französisch einen Wechsel anstoßen oder um Hilfe bitten, zeigt der Beitrag zur Arbeitssprache (siehe B9).
+
 - **Begriffe:** emploi de la langue cible, recours à la langue première, langue maternelle, alternance codique, translangage, langue de la classe, discours de l'enseignant, phrases utiles (frz.); target-language use, L1 use, principled use of the L1, code-switching, (pedagogical) translanguaging, teacher talk, classroom language (engl.)
 - **Abgrenzung:** Wie alle Sprachen der Lernenden systematisch für das Französischlernen genutzt werden, siehe A3; geplanter Sprachwechsel im bilingualen Sachfachunterricht siehe A6.
 - **Tags:** #Unterrichtsbesuch #Beratung #Anfangsunterricht #SekII #kontrovers
@@ -148,7 +150,7 @@ Für die Nachbesprechung drei Äußerungen wörtlich festhalten. Was löste den 
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, A6 Bilingualer Sachfachunterricht, A7 Spracherwerb und Lernersprache, B3 Sprechen, B5 Sprachmittlung, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C5 Pragmatik und Gesprächsstrategien, D9 Diversität und Repräsentation, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, E7 Anfangsunterricht, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, E11 Klassenführung im Französischunterricht
+A3 Mehrsprachigkeitsdidaktik, A6 Bilingualer Sachfachunterricht, A7 Spracherwerb und Lernersprache, B3 Sprechen, B5 Sprachmittlung, B9 Französisch als Arbeitssprache der Lernenden, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C5 Pragmatik und Gesprächsstrategien, C6 Klassenraum-Französisch, D9 Diversität und Repräsentation, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, E7 Anfangsunterricht, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, E11 Klassenführung im Französischunterricht
 
 ## Bibliografie
 

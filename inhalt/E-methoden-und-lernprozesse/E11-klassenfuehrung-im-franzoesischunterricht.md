@@ -6,6 +6,8 @@ Sobald die Karten verteilt sind, fangen zwei Paare sofort an. Drei weitere drehe
 
 Klassenführung umfasst die vorausschauende Gestaltung von Zeit, Raum, Beziehungen und Regeln sowie den Umgang mit Unterbrechungen. Im Französischunterricht hat die Lehrkraft eine doppelte Aufgabe. Französisch dient der Verständigung über den Lerngegenstand und zugleich der Organisation des Lernens. Die Routinen müssen auch dann tragen, wenn noch wenig Sprache verfügbar ist.
 
+Für Arbeitsaufträge, Übergänge und Störungen stehen konkrete französische Formulierungen bereit (siehe C6). Wie die Gruppe eine Absprache später selbst übernimmt, zeigen die zugehörigen Dialoge ab A1.1 (siehe B9).
+
 - **Begriffe:** gestion de classe, consigne, mise au travail, régulation des échanges (frz.); classroom management, transitions, teacher talk (engl.)
 - **Tags:** #Anfangsunterricht #SekI #SekII #Planung #Unterrichtsbesuch #Beratung #Praxiswissen
 - **Stand:** Entwurf mit Quellenprüfung (Dezember 2026) · Fachrevision 26. Dezember 2026
@@ -117,7 +119,7 @@ Smith und King (2017) untersuchten Wartezeit im Zweitsprachenunterricht einer br
 
 ## Querverweise
 
-A4 Einsprachigkeit und Sprachwahl, A11 Kognitive Aktivierung im Französischunterricht, B3 Sprechen, B6 Kommunikationskonstellationen im Wandel, E1 Differenzierung und Inklusion, E4 Kooperatives Lernen und Unterrichtsgespräch, G1 Digitale Medien, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung
+A4 Einsprachigkeit und Sprachwahl, A11 Kognitive Aktivierung im Französischunterricht, B3 Sprechen, B6 Kommunikationskonstellationen im Wandel, B9 Französisch als Arbeitssprache der Lernenden, C6 Klassenraum-Französisch, E1 Differenzierung und Inklusion, E4 Kooperatives Lernen und Unterrichtsgespräch, G1 Digitale Medien, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung
 
 
 ## Bibliografie
