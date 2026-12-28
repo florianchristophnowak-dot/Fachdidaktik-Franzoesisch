@@ -33,6 +33,8 @@ Die Nummer eines Anlasses bleibt auf allen Stufen gleich. Für eine Absage auf A
 
 **Für die Planung.** [Einstieg vor A1](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b8-handlung-1) · [Von der Sprechabsicht zur Grammatik](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b8-handlung-32) · [Aussprache und Schrift](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b8-handlung-33) · [Schreiben für verschiedene Adressaten](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b8-handlung-34) · [Vier Unterrichtsfälle](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b8-praxis-1).
 
+Für die Unterrichtssituation Nr. 11 gibt es zwei Vertiefungen. Die Beiträge zum Klassenraum-Französisch und zur Arbeitssprache zeigen für zwölf Situationen, was die Lehrkraft sagen kann und welche Absprachen die Lernenden selbst treffen können (siehe C6 und B9).
+
 **Die Tabellen lesen**
 
 Der **Anlass** erklärt, warum jemand jetzt etwas sagen oder schreiben möchte. Die **Sprechabsicht** bezeichnet, was die Person erreichen will. Die **sprachlichen Mittel** geben ihr dafür Wörter, feste Wendungen, veränderbare Satzmuster, Aussprache und Schreibweisen an die Hand.
@@ -691,7 +693,7 @@ Für Französisch zeigt Tiffany (2021) an Begegnungen im Café, wie sich Gesprä
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A10 Sprachbewusstheit, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, B7 Kommunikationsformen gestern, heute und morgen, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, C5 Pragmatik und Gesprächsstrategien, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, E1 Differenzierung und Inklusion, E7 Anfangsunterricht, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F3 DELF scolaire und Zertifikate, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H6 Fachseminardidaktik
+A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A10 Sprachbewusstheit, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, B7 Kommunikationsformen gestern, heute und morgen, B9 Französisch als Arbeitssprache der Lernenden, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, C5 Pragmatik und Gesprächsstrategien, C6 Klassenraum-Französisch, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, E1 Differenzierung und Inklusion, E7 Anfangsunterricht, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F3 DELF scolaire und Zertifikate, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H6 Fachseminardidaktik
 
 ## Bibliografie
 

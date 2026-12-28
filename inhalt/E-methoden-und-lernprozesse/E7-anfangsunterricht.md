@@ -141,7 +141,7 @@ Am Ende der ersten und der dritten Woche dieselbe kurze Frage stellen. „*Was k
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, C1 Wortschatzarbeit, C3 Aussprache und Intonation, C4 Orthografie, D4 Chansons, Musik und Slam, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E5 Lehrwerk und Materialauswahl, E6 Gamification und Lernspiele, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, H1 Unterrichtsplanung, H5 Sprachenwahl und Fachprofil, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, B6 Kommunikationskonstellationen im Wandel
+A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B9 Französisch als Arbeitssprache der Lernenden, C1 Wortschatzarbeit, C3 Aussprache und Intonation, C4 Orthografie, C6 Klassenraum-Französisch, D4 Chansons, Musik und Slam, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E5 Lehrwerk und Materialauswahl, E6 Gamification und Lernspiele, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, H1 Unterrichtsplanung, H5 Sprachenwahl und Fachprofil, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, B6 Kommunikationskonstellationen im Wandel
 
 ## Bibliografie
 

@@ -11,6 +11,7 @@ Diese Enzyklopädie bündelt für die Französisch-Fachleitung zentrale Themen d
 - **Kommunikation über die Lernjahre.** Vom ersten Austausch bis zur Moderation einer Gruppe zeigen acht Entwicklungsverläufe, welche sprachliche Handlung hinzukommt (siehe B6). Dazu passen die Sprechabsichten nach Lernjahren (siehe C1) und die Analyse von sechs veröffentlichten Aufgaben (siehe E5).
 - **Kommunikationsformen vergleichen.** Eine Sprechabsicht durch verschiedene Zeiten und Situationen verfolgen (siehe B7). Die Auswahl umfasst 120 Situationen von der Geste am Tisch bis zum Aushandeln einer Entscheidung mit einem KI-Assistenten.
 - **Redemittel nach Niveaustufen auswählen.** Für 18 Anlässe vom Kennenlernen bis zur Korrektur einer KI-Antwort stehen jeweils zehn kurze Dialoge mit passenden Wortverbindungen und Satzmustern bereit. Die Entwicklung lässt sich von A1.1 bis C2 verfolgen (siehe B8).
+- **Im Klassenraum Französisch sprechen.** Wie erklärt die Lehrkraft den Rollenwechsel, wie regelt ihn ein Paar selbst? Für zwölf Situationen lassen sich die Formulierungen der Lehrkraft und die Dialoge der Lernenden ab A1.1 vergleichen (siehe C6 und B9).
 - **Leistungen vergleichen.** Acht Aufträge mit 24 konstruierten Beispielen und kommentierten Förderentscheidungen stehen in der Vergleichssammlung (siehe F6), drei längere Texte in der Schreibwerkstatt (siehe F1). Den Ablauf für eine Seminarsitzung und Hilfen für die einzelnen Fälle bieten die Beiträge zur Fachseminardidaktik und Differenzierung (siehe H6 und E1).
 - **Thüringen.** Die Lehrplanverweise im Bestand folgen der Erprobungsfassung Französisch für das Gymnasium 2026, meist Kapitel 3 für die zweite Fremdsprache. Ihre Geltung für einzelne Jahrgänge und die Staffelung konnten hier nicht unabhängig bestätigt werden. Für Planung, Leistungsnachweise, BLF und Abitur die Übersicht mit den jeweils geprüften Fundstellen nutzen (siehe F5).
 - **Bibliografie:** Quellen aus den Deep-Research-Berichten werden vor der Übernahme per Websuche geprüft. Was sich nicht bestätigen ließ, steht mit dem Vermerk "nicht verifiziert" da. Bei Entwürfen ist die Quellenprüfung im jeweiligen Eintrag ausgewiesen, sofern sie bereits erfolgt ist. Einträge mit dem Stand „Entwurf Claude mit eigener Recherche“ hat Claude ohne Deep-Research-Bericht selbst recherchiert; am Ende jedes dieser Einträge steht, welche Quellen einzeln geprüft wurden.
@@ -40,7 +41,7 @@ Jeder Eintrag hat dieselben elf Rubriken. Leere Rubriken bleiben stehen, damit L
 
 ## Systematik
 
-60 Einträge in acht Bereichen. Das Kürzel dient als Querverweis, der Status kennzeichnet die bisherige Einarbeitung von Rechercheberichten. Der Stand im jeweiligen Artikel gibt Auskunft über spätere Ergänzungen.
+62 Einträge in acht Bereichen. Das Kürzel dient als Querverweis, der Status kennzeichnet die bisherige Einarbeitung von Rechercheberichten. Der Stand im jeweiligen Artikel gibt Auskunft über spätere Ergänzungen.
 
 | Kürzel | Eintrag | Bereich | Status |
 | --- | --- | --- | --- |
@@ -63,11 +64,13 @@ Jeder Eintrag hat dieselben elf Rubriken. Leere Rubriken bleiben stehen, damit L
 | B6 | Kommunikationskonstellationen im Wandel | Kommunikative Kompetenzen | Entwurf mit Quellenprüfung (Dezember 2026) |
 | B7 | Kommunikationsformen gestern, heute und morgen | Kommunikative Kompetenzen | Entwurf mit Quellenprüfung (Dezember 2026) |
 | B8 | Kommunikationsanlässe und sprachliche Mittel nach GeR-Niveaustufen | Kommunikative Kompetenzen | Entwurf mit Quellenprüfung (Dezember 2026) |
+| B9 | Französisch als Arbeitssprache der Lernenden | Kommunikative Kompetenzen | Entwurf mit Quellenprüfung (Dezember 2026) |
 | C1 | Wortschatzarbeit | Sprachliche Mittel | Deep Research eingearbeitet |
 | C2 | Grammatikvermittlung | Sprachliche Mittel | Deep Research eingearbeitet |
 | C3 | Aussprache und Intonation | Sprachliche Mittel | Deep Research eingearbeitet |
 | C4 | Orthografie | Sprachliche Mittel | Entwurf Claude mit eigener Recherche |
 | C5 | Pragmatik und Gesprächsstrategien | Sprachliche Mittel | Entwurf Claude mit eigener Recherche |
+| C6 | Klassenraum-Französisch | Sprachliche Mittel | Entwurf mit Quellenprüfung (Dezember 2026) |
 | D1 | Inter- und transkulturelle Kompetenz | Kultur, Literatur, Medien | Deep Research eingearbeitet |
 | D2 | Literatur | Kultur, Literatur, Medien | Deep Research eingearbeitet |
 | D3 | Film und Bildmedien | Kultur, Literatur, Medien | Deep Research eingearbeitet |
@@ -130,11 +133,13 @@ Für einen Unterrichtsbesuch vorab zwei mögliche Deutungen eines Schülerbeitra
 | B6 · Kommunikationskonstellationen im Wandel | [Wer schuldet wem nach dem Medienwechsel noch eine Antwort?](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b6-handlung-9) | [Forschung B6](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b6-forschung) |
 | B7 · Kommunikationsformen | [Ein KI-Chatbot empfiehlt den falschen Workshop](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b7-praxis-3) | [Forschung B7](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b7-forschung) |
 | B8 · Kommunikationsanlässe und sprachliche Mittel | [Wem gehört der Beutel? A1.1 und A1.2](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b8-praxis-1) | [Forschung B8](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b8-forschung) |
+| B9 · Französisch als Arbeitssprache der Lernenden | [Am Kiosk fehlt ein Preis. Wer entscheidet?](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b9-praxis-1) | [Forschung B9](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b9-forschung) |
 | C1 · Wortschatzarbeit | [Drei Karten für denselben Ausdruck](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#c1-handlung-7) | [Forschung C1](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#c1-forschung) |
 | C2 · Grammatikvermittlung | [Wer erledigt die Arbeit? Eine Struktur, drei verschiedene Nachweise](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#c2-praxis-2) | [Forschung C2](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#c2-forschung) |
 | C3 · Aussprache und Intonation | [Roue oder rue – wo beginnt die Verwechslung?](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#c3-handlung-7) | [Forschung C3](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#c3-forschung) |
 | C4 · Orthografie | [Fehlt die Regel oder geht das Subjekt unterwegs verloren?](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#c4-beobachten-1) | [Forschung C4](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#c4-forschung) |
 | C5 · Pragmatik und Gesprächsstrategien | [Das kleine Wort am Ende verändert die Anrede](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#c5-praxis-1) | [Forschung C5](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#c5-forschung) |
+| C6 · Klassenraum-Französisch | [Wer verkauft in der zweiten Runde?](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#c6-praxis-1) | [Forschung C6](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#c6-forschung) |
 | D1 · Inter- und transkulturelle Kompetenz | [Wenn die vermeintlich einfühlsame Deutung zur Zuschreibung wird](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#d1-beobachten-3) | [Forschung D1](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#d1-forschung) |
 | D2 · Literatur | [Eine leere Stelle, zwei Lesarten – ab dem vierten Lernjahr](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#d2-praxis-1) | [Forschung D2](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#d2-forschung) |
 | D3 · Film und Bildmedien | [Ein Blick, zwei Gegenschüsse](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#d3-praxis-1) | [Forschung D3](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#d3-forschung) |
@@ -222,6 +227,10 @@ Die Suche auf der Website findet neben dem eingegebenen Wort auch die gleichbede
 | Sprechabsicht | Sprechabsichten, Redeabsicht, Redeabsichten, acte de parole, actes de parole |
 | Redemittel | Redewendungen, Satzmuster, Formulierungshilfen |
 | Niveaustufen | Niveaustufe, GeR-Niveau, GeR-Niveaustufen, Teilstufen, Sprachniveaus |
+| Klassenraum-Französisch | Klassenraumfranzösisch, Klassenzimmerfranzösisch, Klassenzimmer-Französisch, Unterrichtsfranzösisch, français de la classe, langue de classe, classroom French |
+| Lehrersprache | Sprache der Lehrkraft, Lehrkräftesprache, teacher talk, discours de l’enseignant |
+| Französisch als Arbeitssprache | Arbeitssprache der Lernenden, Schülersprache, langue de travail |
+| Hilfekarte | Hilfekarten, Sprachhilfekarten, Redemittelkarten |
 | KI-Chat | KI-Chats, Chatbot, Chatbots, KI-Chatbot, agent conversationnel |
 | Phatische Kommunikation | Beziehungspflege, Kontaktpflege |
 | Dialogisches Schreiben | schriftliche Interaktion, interaction écrite, interaktionsorientiertes Schreiben |
