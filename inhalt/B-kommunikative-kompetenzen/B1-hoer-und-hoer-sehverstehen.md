@@ -65,7 +65,7 @@ Hör-Sehverstehen (audiovisuelles Verstehen) verarbeitet zusätzlich Bild, Mimik
 
 - Zielbereich in fortgeführtem Französisch etwa B1+ bis B2.
 - Längere authentische Formate systematisch aufbauen: Nachrichten, Radiofeatures, Podcasts (France Inter, RFI), Interviews, Debatten, Dokumentationen, Spielfilmszenen, Kurzfilme und *vidéos de vulgarisation*. Zur Arbeit mit Nachrichten und ihrer Prüfung siehe G4.
-- Hörabsicht variieren: global, selektiv, detailliert, Sprecherhaltung, implizite Bedeutung, Argumentationsstruktur. Derselbe Text erzeugt mit anderer Aufgabe andere Anforderungen.
+- Hörabsicht variieren: global, selektiv, detailliert, Sprecherhaltung, implizite Bedeutung, Argumentationsstruktur. Derselbe Text erzeugt mit anderer Aufgabe andere Anforderungen. Drei Aufträge zur [selben Busdurchsage](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f7-praxis-1) und eine zweite Durchsage mit unveränderter Zahlenfolge machen den Unterschied überprüfbar (siehe F7).
 - Implizites und Ästhetisches erschließen: Ironie, Haltungen und Beziehungen der Sprechenden, die Wirkung filmischer Mittel wie Kameraperspektive, Schnitt, Musik und Off-Kommentar (siehe D3).
 - Frankophone Varietäten als Normalfall behandeln, nicht als "schweren Akzent": Französisch aus Québec, der Schweiz, Belgien, Afrika und dem Maghreb, verbunden mit sprachreflexiven Fragen wie *Wie verändern sich Aussprache und Wortschatz? Welche Vorurteile gibt es gegenüber Varietäten?* (siehe D5).
 - Notizen und Prüfungsformate trainieren: Stichwortnotizen (*prise de notes*), zweimaliges Hören unter Prüfungsbedingungen, angelehnt an die Aufgaben des IQB-Pools (siehe F4), und der Übergang in Sprechen, Schreiben und Sprachmittlung (siehe B5). Das Prüfungsformat kennen, aber nicht jede Hörphase zur Prüfungssimulation machen.
@@ -246,7 +246,7 @@ Montero Perez, Van Den Noortgate und Desmet (2013) werteten 18 Studien zu gleich
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C3 Aussprache und Intonation, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, F6 Schülerleistungen vergleichen und fördern, A9 Sprachlernkompetenz
+A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C3 Aussprache und Intonation, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, F6 Schülerleistungen vergleichen und fördern, A9 Sprachlernkompetenz, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten
 
 ## Bibliografie
 

@@ -10,7 +10,7 @@ Drei Lernende nennen die richtige Uhrzeit. Eine hat eine Korrektur gehört, eine
 
 **So lässt sich der Beitrag im Seminar einsetzen**
 
-Unter „Best Practice Französisch“ stehen die Aufträge und die 24 Beispiele. Nur den gewünschten Fall austeilen. Die begründeten Einschätzungen in „Beobachten und beraten“ erst nach der eigenen Entscheidung öffnen. Für längere Oberstufentexte siehe F1.
+Unter „Best Practice Französisch“ stehen die Aufträge und die 24 Beispiele. Nur den gewünschten Fall austeilen. Die begründeten Einschätzungen in „Beobachten und beraten“ erst nach der eigenen Entscheidung öffnen. Für längere Oberstufentexte siehe F1. Wer den Hörfall zur Busabfahrt für die eigene Klassenarbeit umarbeiten möchte, findet [drei Aufträge](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f7-praxis-1) und eine [zweite Durchsage mit denselben Zeiten](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f7-praxis-3) in der Aufgabenwerkstatt (siehe F7).
 
 Alle 24 Antworten sind konstruierte Fälle. Sie schärfen den Blick für einzelne Merkmale. Ein Anker für die Vergabe einer bestimmten Punktzahl oder GeR-Stufe braucht darüber hinaus einen vollständigen Auftrag, dokumentierte Bedingungen und ein nachvollziehbar abgestimmtes Referenzurteil.
 
@@ -243,7 +243,7 @@ Galaczi (2014) untersucht die gemeinsame Gestaltung von Paarprüfungen, unter an
 
 ## Querverweise
 
-B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, E1 Differenzierung und Inklusion, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, H3 Beratung und Nachbesprechung, H6 Fachseminardidaktik
+B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, E1 Differenzierung und Inklusion, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, H3 Beratung und Nachbesprechung, H6 Fachseminardidaktik, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten
 
 
 ## Bibliografie

@@ -38,7 +38,7 @@ Leistungsfeststellung umfasst alle Verfahren, mit denen fremdsprachliche Kompete
 **Für alle Lernjahre**
 
 - Klassenarbeiten von den Kompetenzzielen der Reihe her planen: geschlossene, halboffene und offene Aufgaben, möglichst in eine gemeinsame Situation eingebettet.
-- Die Aufgaben vorher selbst bearbeiten: Zeitbedarf prüfen, Erwartungshorizont schreiben, missverständliche Aufgabenstellungen klären.
+- Die Aufgaben vorher selbst bearbeiten: Zeitbedarf prüfen, Erwartungshorizont schreiben, missverständliche Aufgabenstellungen klären. Danach eine zweite Person [ohne Kenntnis des Schlüssels](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f7-handlung-6) lösen lassen und die Abweichungen am Wortlaut prüfen (siehe F7).
 - Lern- und Leistungsphasen sichtbar machen, mit einem festen Signal oder einer klaren Ansage (*Phase d'entraînement : ici, on a le droit de faire des erreurs.* oder *Situation d'évaluation : maintenant, je note.*), und früh sagen, welche Produkte und Phasen in die Bewertung eingehen.
 - Mit Bewertungsrastern arbeiten (siehe B3, B4) und sie im Unterricht vorher an Beispieltexten erproben.
 - Neue Prüfungsformate vorher ohne Note erproben, etwa in einem *contrôle blanc* oder einer Übungsrunde zur mündlichen Prüfung.
@@ -240,7 +240,7 @@ Eine gemeinsame Grenzbeschreibung formulieren. Dann unabhängig eine zweite Lös
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C4 Orthografie, C5 Pragmatik und Gesprächsstrategien, D1 Inter- und transkulturelle Kompetenz, D2 Literatur, D6 Austausch und Begegnung, D8 Erinnerungskultur und deutsch-französische Beziehungen, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E10 Projektunterricht und Lernen durch Lehren, F2 Diagnose, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern
+A1 Kompetenzorientierung, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C4 Orthografie, C5 Pragmatik und Gesprächsstrategien, D1 Inter- und transkulturelle Kompetenz, D2 Literatur, D6 Austausch und Begegnung, D8 Erinnerungskultur und deutsch-französische Beziehungen, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E10 Projektunterricht und Lernen durch Lehren, F2 Diagnose, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten
 
 ## Bibliografie
 
