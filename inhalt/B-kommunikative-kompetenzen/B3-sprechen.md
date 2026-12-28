@@ -220,7 +220,7 @@ Für eine weitere Beobachtung die Information auf zwei Rollen verteilen. Nur ein
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A8 Demokratiebildung und Nachhaltigkeit, B1 Hör- und Hör-Sehverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, B9 Französisch als Arbeitssprache der Lernenden, C3 Aussprache und Intonation, C5 Pragmatik und Gesprächsstrategien, C6 Klassenraum-Französisch, D4 Chansons, Musik und Slam, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, E9 Szenisches Lernen und Theater, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern
+A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A8 Demokratiebildung und Nachhaltigkeit, B1 Hör- und Hör-Sehverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, B9 Französisch als Arbeitssprache der Lernenden, C3 Aussprache und Intonation, C5 Pragmatik und Gesprächsstrategien, C6 Klassenraum-Französisch, D4 Chansons, Musik und Slam, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, E9 Szenisches Lernen und Theater, E12 Ergebnissicherung und Weiterarbeit mit Schülerprodukten, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern
 
 ## Bibliografie
 

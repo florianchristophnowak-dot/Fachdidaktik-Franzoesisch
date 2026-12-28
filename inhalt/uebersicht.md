@@ -12,6 +12,7 @@ Diese Enzyklopädie bündelt für die Französisch-Fachleitung zentrale Themen d
 - **Kommunikationsformen vergleichen.** Eine Sprechabsicht durch verschiedene Zeiten und Situationen verfolgen (siehe B7). Die Auswahl umfasst 120 Situationen von der Geste am Tisch bis zum Aushandeln einer Entscheidung mit einem KI-Assistenten.
 - **Redemittel nach Niveaustufen auswählen.** Für 18 Anlässe vom Kennenlernen bis zur Korrektur einer KI-Antwort stehen jeweils zehn kurze Dialoge mit passenden Wortverbindungen und Satzmustern bereit. Die Entwicklung lässt sich von A1.1 bis C2 verfolgen (siehe B8).
 - **Im Klassenraum Französisch sprechen.** Wie erklärt die Lehrkraft den Rollenwechsel, wie regelt ihn ein Paar selbst? Für zwölf Situationen lassen sich die Formulierungen der Lehrkraft und die Dialoge der Lernenden ab A1.1 vergleichen (siehe C6 und B9).
+- **Ergebnisse sichern.** Wie arbeiten die Zuhörenden nach einer Präsentation an ihrer eigenen Lösung weiter? Sechs Unterrichtsfälle, drei Tafelbilder und ein Beobachtungsprotokoll ergänzen die [Auswahl nach Kompetenz](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e12-handlung-2) und die [Vorschläge bei Zeitknappheit](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e12-handlung-6) (siehe E12).
 - **Leistungen vergleichen.** Acht Aufträge mit 24 konstruierten Beispielen und kommentierten Förderentscheidungen stehen in der Vergleichssammlung (siehe F6), drei längere Texte in der Schreibwerkstatt (siehe F1). Den Ablauf für eine Seminarsitzung und Hilfen für die einzelnen Fälle bieten die Beiträge zur Fachseminardidaktik und Differenzierung (siehe H6 und E1).
 - **Thüringen.** Die Lehrplanverweise im Bestand folgen der Erprobungsfassung Französisch für das Gymnasium 2026, meist Kapitel 3 für die zweite Fremdsprache. Ihre Geltung für einzelne Jahrgänge und die Staffelung konnten hier nicht unabhängig bestätigt werden. Für Planung, Leistungsnachweise, BLF und Abitur die Übersicht mit den jeweils geprüften Fundstellen nutzen (siehe F5).
 - **Bibliografie:** Quellen aus den Deep-Research-Berichten werden vor der Übernahme per Websuche geprüft. Was sich nicht bestätigen ließ, steht mit dem Vermerk "nicht verifiziert" da. Bei Entwürfen ist die Quellenprüfung im jeweiligen Eintrag ausgewiesen, sofern sie bereits erfolgt ist. Einträge mit dem Stand „Entwurf Claude mit eigener Recherche“ hat Claude ohne Deep-Research-Bericht selbst recherchiert; am Ende jedes dieser Einträge steht, welche Quellen einzeln geprüft wurden.
@@ -41,7 +42,7 @@ Jeder Eintrag hat dieselben elf Rubriken. Leere Rubriken bleiben stehen, damit L
 
 ## Systematik
 
-62 Einträge in acht Bereichen. Das Kürzel dient als Querverweis, der Status kennzeichnet die bisherige Einarbeitung von Rechercheberichten. Der Stand im jeweiligen Artikel gibt Auskunft über spätere Ergänzungen.
+63 Einträge in acht Bereichen. Das Kürzel dient als Querverweis, der Status kennzeichnet die bisherige Einarbeitung von Rechercheberichten. Der Stand im jeweiligen Artikel gibt Auskunft über spätere Ergänzungen.
 
 | Kürzel | Eintrag | Bereich | Status |
 | --- | --- | --- | --- |
@@ -91,6 +92,7 @@ Jeder Eintrag hat dieselben elf Rubriken. Leere Rubriken bleiben stehen, damit L
 | E9 | Szenisches Lernen und Theater | Methoden und Lernprozesse | Deep Research eingearbeitet |
 | E10 | Projektunterricht und Lernen durch Lehren | Methoden und Lernprozesse | Entwurf Claude mit eigener Recherche |
 | E11 | Klassenführung im Französischunterricht | Methoden und Lernprozesse | Entwurf mit Quellenprüfung (Dezember 2026) |
+| E12 | Ergebnissicherung und Weiterarbeit mit Schülerprodukten | Methoden und Lernprozesse | Entwurf mit Quellenprüfung (Dezember 2026) |
 | F1 | Leistungsfeststellung und Bewertung | Leistung | Deep Research eingearbeitet |
 | F2 | Diagnose | Leistung | Deep Research eingearbeitet |
 | F3 | DELF scolaire und Zertifikate | Leistung | Deep Research eingearbeitet |
@@ -160,6 +162,7 @@ Für einen Unterrichtsbesuch vorab zwei mögliche Deutungen eines Schülerbeitra
 | E9 · Szenisches Lernen und Theater | [Dieselbe Szene zweimal, mit einer unbekannten Wendung](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e9-praxis-1) | [Forschung E9](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e9-forschung) |
 | E10 · Projektunterricht und Lernen durch Lehren | [Eine Erklärung muss eine Fehlvorstellung überstehen](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e10-praxis-1) | [Forschung E10](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e10-forschung) |
 | E11 · Klassenführung im Französischunterricht | [Welche Hilfe braucht ein Paar, bevor die Lehrkraft eingreift?](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e11-handlung-4) | [Forschung E11](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e11-forschung) |
+| E12 · Ergebnissicherung und Weiterarbeit mit Schülerprodukten | [Drei Abschlüsse für dieselben fünf Minuten](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e12-beobachten-2) | [Forschung E12](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e12-forschung) |
 | F1 · Leistungsfeststellung und Bewertung | [Gleiche Punktzahl, verschiedene Urteile](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f1-beobachten-4) | [Forschung F1](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f1-forschung) |
 | F2 · Diagnose | [Ein falsches Kreuz und drei plausible Erklärungen](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f2-handlung-7) | [Forschung F2](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f2-forschung) |
 | F3 · DELF scolaire und Zertifikate | [A2 mündlich · Was darf vorbereitet werden?](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f3-handlung-2) | [Forschung F3](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f3-forschung) |
@@ -242,6 +245,12 @@ Die Suche auf der Website findet neben dem eingegebenen Wort auch die gleichbede
 | Hörverstehen | Hör-Sehverstehen |
 | Vokabeln | Wortschatz, vocabulaire |
 | Feedback | Rückmeldung |
+| Ergebnissicherung | Sicherungsphase, Ergebnisse sichern, Sicherung von Lernergebnissen |
+| Zwischensicherung | Zwischenbilanz, Zwischenergebnisse sichern |
+| Hefteintrag | trace écrite, Heftnotiz |
+| Tafelbild | Tafelanschrieb |
+| Zuhörauftrag | Zuhöraufträge, Beobachtungsauftrag für das Publikum |
+| Schülerprodukte | Schülerprodukt, Lernprodukte, Lernprodukt |
 | Fehlerkorrektur | Korrektur |
 | Notengebung | Noten, Benotung, Leistungsbewertung |
 | Klassenarbeit | Klausur |

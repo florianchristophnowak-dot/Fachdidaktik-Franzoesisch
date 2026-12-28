@@ -142,7 +142,7 @@ Bei einer langen Pause kurz anstoßen, das Modell bei Bedarf geben und später i
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, B5 Sprachmittlung, C1 Wortschatzarbeit, C2 Grammatikvermittlung, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E6 Gamification und Lernspiele, E7 Anfangsunterricht, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, G1 Digitale Medien, G3 Erklärvideos und Flipped Classroom, A9 Sprachlernkompetenz
+A2 Aufgabenorientierung und Lernaufgaben, B5 Sprachmittlung, C1 Wortschatzarbeit, C2 Grammatikvermittlung, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E6 Gamification und Lernspiele, E7 Anfangsunterricht, E12 Ergebnissicherung und Weiterarbeit mit Schülerprodukten, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, G1 Digitale Medien, G3 Erklärvideos und Flipped Classroom, A9 Sprachlernkompetenz
 
 ## Bibliografie
 

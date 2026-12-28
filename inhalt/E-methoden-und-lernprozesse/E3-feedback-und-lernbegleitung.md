@@ -170,7 +170,7 @@ Die neue Fassung geht ohne mündliche Erläuterung an eine Person ohne eigenes R
 
 ## Querverweise
 
-A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, B3 Sprechen, B4 Schreiben, C4 Orthografie, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz
+A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, B3 Sprechen, B4 Schreiben, C4 Orthografie, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, E12 Ergebnissicherung und Weiterarbeit mit Schülerprodukten, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz
 
 ## Bibliografie
 
