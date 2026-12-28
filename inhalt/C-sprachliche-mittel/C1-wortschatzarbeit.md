@@ -75,6 +75,8 @@ Im zweiten Lernjahr ordnen Lernende [*J’ai raté le bus.*]{fr} einem von drei 
 
 **Sprechabsichten über mehrere Lernjahre wieder aufnehmen**
 
+Eine nach GeR-Niveaustufen geordnete Auswahl von Wortverbindungen und Satzmustern für 18 Kommunikationsanlässe beginnt bei A1.1 (siehe B8).
+
 Die Tabelle bündelt Wortschatz, Grammatik, Lautung, Schrift und pragmatische Angemessenheit für eine Austauschgruppe. Ausgangspunkt ist die Entscheidung, die das Gegenüber treffen soll. Lernjahre markieren mögliche Einsatzzeitpunkte. Mehrteilige Wendungen können schon vor der vollständigen Systematisierung vorkommen.
 
 | Absicht und Anlass | Sprachliches Angebot | Was in einer neuen Situation gelingen soll |
@@ -206,7 +208,7 @@ Für einen verzögerten Abruf eine Jacke und eine andere Zielperson verwenden. I
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B2 Leseverstehen, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, D5 Frankophonie und Varietäten, E2 Fehlerkultur und Korrektur, E6 Gamification und Lernspiele, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz
+A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B2 Leseverstehen, B6 Kommunikationskonstellationen im Wandel, B8 Kommunikationsanlässe und sprachliche Mittel nach GeR-Niveaustufen, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, D5 Frankophonie und Varietäten, E2 Fehlerkultur und Korrektur, E6 Gamification und Lernspiele, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz
 
 ## Bibliografie
 

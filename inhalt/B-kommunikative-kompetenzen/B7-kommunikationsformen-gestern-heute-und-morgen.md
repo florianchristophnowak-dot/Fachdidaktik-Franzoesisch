@@ -27,6 +27,8 @@ Für eine Stunde zwei Situationen auswählen, in denen jemand dasselbe erreichen
 
 **Direkt in den Unterricht.** [Zwei freie Plätze](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b7-praxis-1), [Kassettenbrief](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b7-praxis-2), [KI-Chat](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b7-praxis-3), [Sprachchat im Spiel](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b7-praxis-4), [das letzte Telegramm](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b7-praxis-5) und [eine Verhandlung im Fachseminar](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b7-praxis-6) sind ohne private Accounts durchführbar.
 
+**Die passenden Redemittel finden.** Für 18 wiederkehrende Anlässe stehen Dialoge und Satzmuster von A1.1 bis C2 im eigenen Beitrag zu den sprachlichen Mitteln (siehe B8).
+
 **Was genau ordnen wir?**
 
 Eine Einladung kann am Küchentisch ausgesprochen, als Brief verschickt, in einer Story veröffentlicht oder über einen Kalender zugestellt werden. Und ein einziger Gruppenchat kann Einladung, Streit, Abstimmung und private Entschuldigung anbahnen. Für einen Unterrichtsentwurf helfen folgende Unterscheidungen in Anlehnung an Dürscheid (2005) und Herring (2007).
@@ -596,7 +598,7 @@ Auch die technischen Quellen haben begrenzte Aussagekraft. Die IWSLT-Aufgabe zur
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C3 Aussprache und Intonation, C5 Pragmatik und Gesprächsstrategien, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, E1 Differenzierung und Inklusion, E7 Anfangsunterricht, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, G1 Digitale Medien, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H6 Fachseminardidaktik
+A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, B8 Kommunikationsanlässe und sprachliche Mittel nach GeR-Niveaustufen, C1 Wortschatzarbeit, C3 Aussprache und Intonation, C5 Pragmatik und Gesprächsstrategien, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, E1 Differenzierung und Inklusion, E7 Anfangsunterricht, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, G1 Digitale Medien, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H6 Fachseminardidaktik
 
 
 ## Bibliografie

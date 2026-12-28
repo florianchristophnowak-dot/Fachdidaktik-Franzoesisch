@@ -1,16 +1,17 @@
 # Enzyklopädie Fachdidaktik Französisch
 
-Arbeitsgrundlage der Französisch-Fachleitung für Fachseminare, Unterrichtsbesuche und Beratungsgespräche: 59 Einträge in acht Bereichen, jeder nach derselben Vorlage mit elf Rubriken und mit Querverweisen untereinander.
+Arbeitsgrundlage der Französisch-Fachleitung für Fachseminare, Unterrichtsbesuche und Beratungsgespräche: 60 Einträge in acht Bereichen, jeder nach derselben Vorlage mit elf Rubriken und mit Querverweisen untereinander.
 
 **Website:** https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/ (dort auch die Offline-Fassung zum Herunterladen)
 
-[Unterrichts- und Beratungsfälle zu allen 59 Einträgen](inhalt/uebersicht.md#fallverzeichnis) lassen sich von der Übersicht aus direkt in der Enzyklopädie öffnen. Die Quellen und Hinweise zur Übertragbarkeit stehen jeweils unter „Forschungslage“.
+[Unterrichts- und Beratungsfälle zu allen 60 Einträgen](inhalt/uebersicht.md#fallverzeichnis) lassen sich von der Übersicht aus direkt in der Enzyklopädie öffnen. Die Quellen und Hinweise zur Übertragbarkeit stehen jeweils unter „Forschungslage“.
 
 ## Einstieg für Unterrichtsbesuch und Fachseminar
 
 - [F5 Thüringen](inhalt/F-leistung-und-bewertung/F5-thueringen-lehrplan-und-pruefungen.md) unterscheidet Sprachenfolge und Bewertungsanlass. Grundlage ist die Lesefassung der ThürSchulO ab August 2025. Die Geltung der Erprobungsfassung des Französischlehrplans für den einzelnen Jahrgang bleibt gesondert zu klären.
 - [B6 Kommunikationskonstellationen](inhalt/B-kommunikative-kompetenzen/B6-kommunikationskonstellationen-im-wandel.md) zeigt acht Entwicklungsverläufe und eine Museumsaufgabe mit Chat, Sprachnachricht und Sprachmittlung.
 - [B7 Kommunikationsformen gestern, heute und morgen](inhalt/B-kommunikative-kompetenzen/B7-kommunikationsformen-gestern-heute-und-morgen.md) ordnet 120 Situationen in zwölf Gruppen. Der [Schnelleinstieg](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b7-blick-1) führt zu den Beispielen, historischen Vergleichen, Zukunftsszenarien und sechs Praxisfällen.
+- [B8 Kommunikationsanlässe und sprachliche Mittel nach GeR-Niveaustufen](inhalt/B-kommunikative-kompetenzen/B8-kommunikationsanlaesse-und-sprachliche-mittel-nach-ger-niveaustufen.md) bietet jeweils 18 Anlässe von [A1.1](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b8-handlung-2) bis C2. Die [Übersicht](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#b8-blick-1) führt zu 180 kurzen Dialogen, Satzmustern und Varianten.
 - [F6 Schülerleistungen vergleichen](inhalt/F-leistung-und-bewertung/F6-schuelerleistungen-vergleichen.md) enthält acht Aufträge, 24 konstruierte Beispiele und getrennte Förderkommentare. [F1 Leistungsfeststellung und Bewertung](inhalt/F-leistung-und-bewertung/F1-leistungsfeststellung-und-bewertung.md) ergänzt drei längere Oberstufentexte.
 - Das Fallbeispiel zur verspäteten Chatnachricht verbindet die Jahres- und Reihenplanung in H1 mit dem Protokoll in H2 und der Beratung in H3. A9, A10, A11 und E11 vertiefen Sprachlernkompetenz, Sprachbewusstheit, kognitive Aktivierung und Klassenführung.
 
