@@ -125,7 +125,7 @@ In der nächsten Runde bietet das Gegenüber [*On peut se tutoyer.*]{fr} an. Die
 
 ## Querverweise
 
-A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, D1 Inter- und transkulturelle Kompetenz, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, E4 Kooperatives Lernen und Unterrichtsgespräch, E6 Gamification und Lernspiele, E7 Anfangsunterricht, E9 Szenisches Lernen und Theater, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, C1 Wortschatzarbeit, A10 Sprachbewusstheit
+A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, B8 Kommunikationsanlässe und sprachliche Mittel nach GeR-Niveaustufen, D1 Inter- und transkulturelle Kompetenz, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, E4 Kooperatives Lernen und Unterrichtsgespräch, E6 Gamification und Lernspiele, E7 Anfangsunterricht, E9 Szenisches Lernen und Theater, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, C1 Wortschatzarbeit, A10 Sprachbewusstheit
 
 ## Bibliografie
 

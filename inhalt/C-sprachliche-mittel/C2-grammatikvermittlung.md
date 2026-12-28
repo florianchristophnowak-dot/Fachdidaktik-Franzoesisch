@@ -199,7 +199,7 @@ In einer zweiten Aufgabe entscheidet ein Tandem anhand von Preiszetteln, was es 
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C4 Orthografie, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, G2 Künstliche Intelligenz, G3 Erklärvideos und Flipped Classroom
+A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B6 Kommunikationskonstellationen im Wandel, B8 Kommunikationsanlässe und sprachliche Mittel nach GeR-Niveaustufen, C1 Wortschatzarbeit, C4 Orthografie, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, G2 Künstliche Intelligenz, G3 Erklärvideos und Flipped Classroom
 
 ## Bibliografie
 
