@@ -100,7 +100,7 @@ Zwei Personen schreiben eine gemeinsame Antwort an die Partnerschule. Die eine s
 | Keine Wartezeit | Nach weniger als einer Sekunde formuliert die Lehrkraft um, vereinfacht, nimmt die Schnellsten dran oder antwortet selbst. | Schweigen wird als Scheitern erlebt, die Planungszeit in der zweiten Fremdsprache unterschätzt. |
 | Arbeitsauftrag als Monolog | Lange, verschachtelte Erklärungen auf Französisch, danach Rückfragen auf Deutsch ("*Was sollen wir nochmal machen?*"). Gruppen sitzen ratlos oder arbeiten an etwas anderem. | Die *consigne* ist weder zerlegt noch visualisiert, das Verstehen wird vor Arbeitsbeginn nicht geprüft. |
 | Methodenfeuerwerk | Umräumen und Rollenwechsel kosten 15 Minuten für ein Übungsziel, das ein Partnerdialog von vier Minuten erreicht hätte. | Äußere Aktivität wie Bewegung oder ein Methodenname wird mit gedanklicher und sprachlicher Aktivierung verwechselt. |
-| Verpuffende Sicherung | Auf *Qui veut présenter ?* melden sich immer dieselben zwei, die anderen hören nicht zu; alle Gruppen lesen nacheinander fast dasselbe vor. | Kein Zuhörauftrag für das Plenum, keine individuelle Verantwortlichkeit. |
+| Verpuffende Sicherung | Auf *Qui veut présenter ?* melden sich immer dieselben zwei, die anderen hören nicht zu; alle Gruppen lesen nacheinander fast dasselbe vor. | Kein Zuhörauftrag für das Plenum, keine individuelle Verantwortlichkeit (siehe E12). |
 
 ## Beobachten und beraten
 
@@ -178,7 +178,7 @@ Für die Wiederholung soll jede Person zuerst die Wirkung des fremden Vorschlags
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A8 Demokratiebildung und Nachhaltigkeit, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B9 Französisch als Arbeitssprache der Lernenden, C5 Pragmatik und Gesprächsstrategien, C6 Klassenraum-Französisch, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E10 Projektunterricht und Lernen durch Lehren, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, E11 Klassenführung im Französischunterricht
+A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A8 Demokratiebildung und Nachhaltigkeit, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B9 Französisch als Arbeitssprache der Lernenden, C5 Pragmatik und Gesprächsstrategien, C6 Klassenraum-Französisch, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E10 Projektunterricht und Lernen durch Lehren, E12 Ergebnissicherung und Weiterarbeit mit Schülerprodukten, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, E11 Klassenführung im Französischunterricht
 
 ## Bibliografie
 
