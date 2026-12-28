@@ -165,7 +165,7 @@ Nun nur die Person wechseln. [Elle a mis deux assiettes…]{fr} Der Text bleibt 
 
 ## Querverweise
 
-A1 Kompetenzorientierung, B2 Leseverstehen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, D1 Inter- und transkulturelle Kompetenz, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D7 Bande dessinée, E1 Differenzierung und Inklusion, E9 Szenisches Lernen und Theater, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz
+A1 Kompetenzorientierung, B2 Leseverstehen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, D1 Inter- und transkulturelle Kompetenz, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D7 Bande dessinée, E1 Differenzierung und Inklusion, E9 Szenisches Lernen und Theater, E13 Unterrichtseinstiege und Übergänge zur Lernaufgabe, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz
 
 ## Bibliografie
 

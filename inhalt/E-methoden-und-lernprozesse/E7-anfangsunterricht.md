@@ -55,7 +55,7 @@ In Klasse 6 hören alle zwei kurze Begegnungen. Eine Person stellt sich vor, in 
 
 Wer die Formeln kennt, übernimmt eine neue Aufgabe. In einer Dreiergruppe stellt die Person jemanden vor, dessen gewählter Rollenname ihr erst beim Spiel gezeigt wird. Wer den Unterschied beim Hören erkennt, aber noch schweigt, kann den Namen einsetzen, während das Gegenüber die Wendung anbietet. Wer flüssig nachspricht, ordnet bei vertauschten Namen erneut zu.
 
-Am Ende der ersten und der dritten Woche dieselbe kurze Frage stellen. „*Was konntest du heute ohne Vorsagen?*“ Den Rückblick mit einem neuen Hörbeispiel verbinden. Zutrauen und beobachtetes Können dürfen sich unterschiedlich entwickeln.
+Am Ende der ersten und der dritten Woche dieselbe kurze Frage stellen. „*Was konntest du heute ohne Vorsagen?*“ Den Rückblick mit einem neuen Hörbeispiel verbinden. Zutrauen und beobachtetes Können dürfen sich unterschiedlich entwickeln. Für den Wechsel vom Ritual zur ersten eigenen Frage siehe E13.
 
 
 ## Best Practice Französisch
@@ -141,7 +141,7 @@ Am Ende der ersten und der dritten Woche dieselbe kurze Frage stellen. „*Was k
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B9 Französisch als Arbeitssprache der Lernenden, C1 Wortschatzarbeit, C3 Aussprache und Intonation, C4 Orthografie, C6 Klassenraum-Französisch, D4 Chansons, Musik und Slam, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E5 Lehrwerk und Materialauswahl, E6 Gamification und Lernspiele, E8 Üben und Wiederholen, F1 Leistungsfeststellung und Bewertung, H1 Unterrichtsplanung, H5 Sprachenwahl und Fachprofil, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, B6 Kommunikationskonstellationen im Wandel
+A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B9 Französisch als Arbeitssprache der Lernenden, C1 Wortschatzarbeit, C3 Aussprache und Intonation, C4 Orthografie, C6 Klassenraum-Französisch, D4 Chansons, Musik und Slam, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E5 Lehrwerk und Materialauswahl, E6 Gamification und Lernspiele, E8 Üben und Wiederholen, E13 Unterrichtseinstiege und Übergänge zur Lernaufgabe, F1 Leistungsfeststellung und Bewertung, H1 Unterrichtsplanung, H5 Sprachenwahl und Fachprofil, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, B6 Kommunikationskonstellationen im Wandel
 
 ## Bibliografie
 
