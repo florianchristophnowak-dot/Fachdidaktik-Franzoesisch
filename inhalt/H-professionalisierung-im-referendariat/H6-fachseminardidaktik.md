@@ -97,6 +97,8 @@ Dreiergruppen erhalten die Situation „Treffpunkt klären“ aus der Lernaufgab
 
 Die Gruppe vergleicht, wann eine Zeigegeste genügte, wann die Ortsangabe ausdrücklich benannt werden musste und welche Rückfrage nötig wurde (5 Minuten). Nun verändert sie an einer eigenen Lehrwerkaufgabe genau eine Bedingung und formuliert ein passendes Beobachtungskriterium (8 Minuten). Zum Abschluss tauschen zwei Gruppen ihre Aufträge und prüfen, ob man die Aufgabe auch ohne die angestrebte Handlung lösen kann (3 Minuten).
 
+**Vergleich zweier Lerngruppen.** In der [Werkstatt zum Anfangsunterricht](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e14-beobachten-1) spielen zwei Gruppen mit derselben französischen Frage eine Aufgabe für Klasse 6 und eine für Klasse 11. Sie vergleichen, welche Entscheidung die Lernenden verantworten und welche Hilfe ihnen diese Entscheidung abnehmen würde.
+
 **35 Minuten · Dasselbe Material, verschiedene Urteile**
 
 - Minuten 0–5. Jeder Zweiergruppe einen Fall aus „Best Practice Französisch“ geben (siehe F6). Auftrag lesen und zwei entscheidende Merkmale formulieren. Die Lösung bleibt geschlossen.
@@ -212,7 +214,7 @@ Eine Person liest in der Hospitationsszene nur die mittlere Protokollspalte (sie
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, D1 Inter- und transkulturelle Kompetenz, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, F1 Leistungsfeststellung und Bewertung, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, H4 Professionelle Identität, F6 Schülerleistungen vergleichen und fördern, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten, H7 Sachanalyse und didaktische Reduktion im Französischunterricht
+A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, D1 Inter- und transkulturelle Kompetenz, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, F1 Leistungsfeststellung und Bewertung, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, H4 Professionelle Identität, F6 Schülerleistungen vergleichen und fördern, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten, H7 Sachanalyse und didaktische Reduktion im Französischunterricht, E14 Neu einsetzendes Französisch in der Oberstufe
 
 ## Bibliografie
 

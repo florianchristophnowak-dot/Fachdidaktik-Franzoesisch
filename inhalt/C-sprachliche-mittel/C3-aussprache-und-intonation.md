@@ -79,6 +79,8 @@ Ein Tandem nimmt den Weg vom Bahnhof zum Treffpunkt auf. Zwei andere Personen ze
 
 Eine Person nennt [*deux heures*]{fr} oder [*douze heures*]{fr} im Satz. Die andere stellt die Uhr und fragt bei Unsicherheit nach. Bei beiden ist zwischen dem ersten Vokal und [heures]{fr} ein stimmhaftes /z/ hörbar. Bei [deux heures]{fr} entsteht es durch die Liaison, bei [douze]{fr} gehört es schon zum Wort. Den Unterschied der Vokale /ø/ und /u/ an wechselnden Beispielen hören, dann selbst verständlich machen. Weitere Sprechabsichten nach Lernjahren siehe C1.
 
+Im neu einsetzenden Französisch der Oberstufe verbindet eine [dreiminütige Hörübung](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e14-handlung-3) die unterschiedliche Aussprache von [dix]{fr} in [dix heures dix]{fr} mit einer Entscheidung am Fahrplan.
+
 **[Roue]{fr} oder [rue]{fr} – wo beginnt die Verwechslung?**
 
 Zwei Bildkarten für Rad und Straße liegen bereit. Zuerst klären, ob beide Wörter bekannt sind. Dann ohne sichtbares Mundbild in zufälliger Folge kurze Aufnahmen von [roue]{fr} und [rue]{fr} abspielen. Die Lernenden zeigen verdeckt auf ein Bild. Mit einer zweiten Stimme und anschließend mit [tout]{fr} und [tu]{fr} prüfen, ob der Unterschied auch in anderer Umgebung hörbar bleibt.
@@ -201,7 +203,7 @@ Erst jetzt die Schreibungen einblenden. Treten Fehler erst beim Vorlesen auf, ge
 
 ## Querverweise
 
-B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C4 Orthografie, D4 Chansons, Musik und Slam, D5 Frankophonie und Varietäten, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E7 Anfangsunterricht, E9 Szenisches Lernen und Theater, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz
+B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C4 Orthografie, D4 Chansons, Musik und Slam, D5 Frankophonie und Varietäten, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E7 Anfangsunterricht, E9 Szenisches Lernen und Theater, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, E14 Neu einsetzendes Französisch in der Oberstufe
 
 ## Bibliografie
 

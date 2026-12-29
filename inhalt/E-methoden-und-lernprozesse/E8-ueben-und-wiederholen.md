@@ -41,6 +41,7 @@ Ohne Üben keine Sprachkompetenz: Wörter, Formen und Wendungen müssen so oft a
 - **Lernstrategien vermitteln:** zeigen, wie man allein übt: abfragen statt lesen, laut sprechen, Beispielsätze bilden, verteilt lernen. Den Unterschied zwischen "*Ich habe es gelesen*" und "*Ich kann es abrufen*" bewusst machen.
 - **Digitale Werkzeuge:** Lernapps mit Wiederholungsplan und Selbsttests unterstützen das Üben, wenn die Inhalte zur Stunde passen und der Datenschutz geklärt ist (siehe G1). Nur schulisch freigegebene Dienste nutzen, keine privaten Konten voraussetzen und eine Papierkartei als gleichwertige Alternative zulassen. Prüfen, ob die App die Lösung erst nach der Antwort zeigt und ob Genus, Aussprache und Beispielsätze stimmen. Dass ein bestimmtes Wiederholungsprogramm wirkt, gilt nicht für jede App (Lindsey et al. 2014).
 - **Sek II: Redemittel nach Funktionen wiederholen:** Diskursmittel nach ihrer Funktion ordnen (*concéder, nuancer, reformuler*), in neuen Texten wiederfinden und in neuen Debatten oder Sprachmittlungen verwenden. Musteraufsätze nicht als Ersatz für eigenes Argumentieren auswendig lernen lassen.
+- **Wiederholen im ersten Lernjahr der Oberstufe.** Zuerst eine Uhrzeit erfragen, später auf eine veränderte Ankunft reagieren. Die [zweite Lernstandsprobe](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e14-praxis-4) greift eine bekannte Mitteilung auf und wechselt dann die Rollen.
 
 **Genauer oder flüssiger mit y?**
 
@@ -142,7 +143,7 @@ Bei einer langen Pause kurz anstoßen, das Modell bei Bedarf geben und später i
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, B5 Sprachmittlung, C1 Wortschatzarbeit, C2 Grammatikvermittlung, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E6 Gamification und Lernspiele, E7 Anfangsunterricht, E12 Ergebnissicherung und Weiterarbeit mit Schülerprodukten, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, G1 Digitale Medien, G3 Erklärvideos und Flipped Classroom, A9 Sprachlernkompetenz
+A2 Aufgabenorientierung und Lernaufgaben, B5 Sprachmittlung, C1 Wortschatzarbeit, C2 Grammatikvermittlung, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E6 Gamification und Lernspiele, E7 Anfangsunterricht, E12 Ergebnissicherung und Weiterarbeit mit Schülerprodukten, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, G1 Digitale Medien, G3 Erklärvideos und Flipped Classroom, A9 Sprachlernkompetenz, E14 Neu einsetzendes Französisch in der Oberstufe
 
 ## Bibliografie
 

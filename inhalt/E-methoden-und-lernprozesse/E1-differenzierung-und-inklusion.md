@@ -66,6 +66,7 @@ Differenzierung heißt, Lernangebote begründet so zu variieren, dass Lernende m
 - **Makro- und Mikro-Scaffolding:** Analyse, Kommentar, Erörterung und Sprachmittlung mit Makro-Scaffolding stützen (Phasen des Schreibprozesses, kurze Modelltexte der Textsorte, Kriterienraster, Überarbeitungsschritte) und mit Mikro-Scaffolding auf Abruf (*connecteurs logiques*, Wendungen für die Analyse, annotierte Textstellen).
 - **Hilfen bis zum Abitur abbauen:** Zu Beginn der Qualifikationsphase stehen *boîtes à outils* und *fiches méthode* frei zur Verfügung; im weiteren Verlauf werden sie gezielt auf individuelle Checklisten und Strategien für das einsprachige Wörterbuch reduziert.
 - **Unterschiedliche Ausgangsniveaus:** etwa fortgeführtes und neu einsetzendes Französisch oder Austauschschülerinnen und Austauschschüler in der Gruppe. Dafür eignen sich ein Gruppenpuzzle mit Texten unterschiedlicher Länge und Dichte zur selben Leitfrage (*Les relations franco-allemandes*, *La francophonie*) und freiwillige Vertiefungen (*Pour aller plus loin*: Perspektivwechsel, stilistische Feinanalyse, Gegenposition).
+- Für eine [gemeinsame Aufgabe am Empfang](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e14-handlung-4) erhält eine lesesichere Person eine geänderte Hörnachricht. Wer im Sprechen schon sicher ist, prüft und präzisiert zwei schriftliche Aushänge.
 - **Nachteilsausgleich in Klausuren früh klären:** welche Ausgleiche in Klausuren und mündlichen Prüfungen greifen, etwa Zeitverlängerung bei LRS, eine digitale Rechtschreibprüfung nur, wenn das Landesrecht sie erlaubt, und eine klare Trennung von Inhalts- und Darstellungsleistung (siehe F1, F4).
 
 **Lese-Rechtschreib-Schwierigkeiten und Förderbedarf**
@@ -214,7 +215,7 @@ Im Gespräch mit der Lerngruppe herausfinden, welche Unterstützung nur die Bedi
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C3 Aussprache und Intonation, C4 Orthografie, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H3 Beratung und Nachbesprechung, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern, E11 Klassenführung im Französischunterricht
+A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C3 Aussprache und Intonation, C4 Orthografie, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H3 Beratung und Nachbesprechung, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern, E11 Klassenführung im Französischunterricht, E14 Neu einsetzendes Französisch in der Oberstufe
 
 ## Bibliografie
 

@@ -4,6 +4,8 @@
 
 Die ersten Wochen geben Gelegenheit, Hörgewohnheiten, Erwartungen und Lernwege kennenzulernen. Wer anfangs wenig spricht, kann bereits viel verstehen. Erste Eindrücke bleiben korrigierbar. Am Gymnasium in Thüringen beginnt Französisch als zweite Fremdsprache in der Regel in Klasse 6; die Lernenden sind etwa elf Jahre alt und bringen Englisch, Deutsch und oft weitere Sprachen mit, für manche ist Französisch schon die dritte oder vierte Sprache. Typisch für das Französische ist der große Abstand zwischen Lautbild und Schriftbild: stumme Endungen, Nasalvokale, Buchstabengruppen wie *eau* oder *oi* und die Bindung zwischen Wörtern. Die Frage ist deshalb nicht, ob die Schrift gezeigt wird, sondern bei welchen Wörtern und in welcher Reihenfolge Hören und Lesen helfen. Guter Anfangsunterricht verbindet Hören, Sprechen und Schreiben bewusst, arbeitet mit Ritualen und festen Wendungen, lässt von der ersten Stunde an sprachlich handeln und sorgt für frühe Erfolgserlebnisse. Ziel ist eine verständliche Aussprache, nicht die akzentfreie Nachahmung einer einzigen Varietät.
 
+Wer Französisch erst in der Oberstufe beginnt, bringt andere Erfahrungen und Interessen mit. E14 bietet einen [Plan für die ersten sechs Wochen](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e14-handlung-2). Am Beispiel eines Schulfests lässt sich [dieselbe Frage in Klasse 6 und Klasse 11](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e14-praxis-7) erproben.
+
 | Bereich | Typische Herausforderung | Antwort im Unterricht |
 | --- | --- | --- |
 | Laut und Schrift | stumme Buchstaben (*petit, ils parlent*), *eau / au / o*, *ou*, *oi* | erst hören und sprechen, dann das Schriftbild zeigen und Laut-Buchstaben-Beziehungen ausdrücklich erarbeiten |
@@ -141,7 +143,7 @@ Am Ende der ersten und der dritten Woche dieselbe kurze Frage stellen. „*Was k
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B9 Französisch als Arbeitssprache der Lernenden, C1 Wortschatzarbeit, C3 Aussprache und Intonation, C4 Orthografie, C6 Klassenraum-Französisch, D4 Chansons, Musik und Slam, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E5 Lehrwerk und Materialauswahl, E6 Gamification und Lernspiele, E8 Üben und Wiederholen, E13 Unterrichtseinstiege und Übergänge zur Lernaufgabe, F1 Leistungsfeststellung und Bewertung, H1 Unterrichtsplanung, H5 Sprachenwahl und Fachprofil, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, B6 Kommunikationskonstellationen im Wandel
+A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B9 Französisch als Arbeitssprache der Lernenden, C1 Wortschatzarbeit, C3 Aussprache und Intonation, C4 Orthografie, C6 Klassenraum-Französisch, D4 Chansons, Musik und Slam, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E5 Lehrwerk und Materialauswahl, E6 Gamification und Lernspiele, E8 Üben und Wiederholen, E13 Unterrichtseinstiege und Übergänge zur Lernaufgabe, F1 Leistungsfeststellung und Bewertung, H1 Unterrichtsplanung, H5 Sprachenwahl und Fachprofil, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, B6 Kommunikationskonstellationen im Wandel, E14 Neu einsetzendes Französisch in der Oberstufe
 
 ## Bibliografie
 
