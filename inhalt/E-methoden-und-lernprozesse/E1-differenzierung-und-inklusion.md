@@ -169,6 +169,8 @@ Im Gespräch mit der Lerngruppe herausfinden, welche Unterstützung nur die Bedi
 - **Entwicklungsziel:** Als Entwicklungsziel eignet sich ein überprüfbarer nächster Versuch, etwa bei drei Lernenden zu beobachten, welche Hilfe sie nutzen und welchen eigenen Beitrag sie danach formulieren.
 - **Leitfrage:** "*Woran haben Sie gesehen, dass die schwächsten und die stärksten Lernenden heute etwas dazugelernt haben?*"
 
+**Hilfen vergleichen.** Im [Fall zum Schulradio](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h8-praxis-3) wird derselbe Zeitkonflikt einmal durch eine Frage und einmal mit einer Zeitleiste bearbeitet. Welche Äußerung gab den Ausschlag für die jeweilige Hilfe?
+
 ## Reflexionsfragen
 
 - Für wen habe ich diese Stunde eigentlich geplant?
@@ -215,7 +217,7 @@ Im Gespräch mit der Lerngruppe herausfinden, welche Unterstützung nur die Bedi
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C3 Aussprache und Intonation, C4 Orthografie, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H3 Beratung und Nachbesprechung, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern, E11 Klassenführung im Französischunterricht, E14 Neu einsetzendes Französisch in der Oberstufe
+A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C3 Aussprache und Intonation, C4 Orthografie, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E5 Lehrwerk und Materialauswahl, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H3 Beratung und Nachbesprechung, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern, E11 Klassenführung im Französischunterricht, E14 Neu einsetzendes Französisch in der Oberstufe, H8 Professionelle Entwicklung über mehrere Unterrichtsbesuche beurteilen
 
 ## Bibliografie
 

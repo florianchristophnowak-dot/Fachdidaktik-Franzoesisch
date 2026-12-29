@@ -202,6 +202,8 @@ Für die nächste Probe einen anderen Clip mit bereits genannter Endzeit einsetz
 - Authentizität: "*Welche Merkmale gesprochenen Französischs kamen im Material vor, und wie bauen Sie für diese Gruppe die Brücke vom Lehrwerkstext zu echten Stimmen?*"
 - Leitfrage: "*Was können Ihre Lernenden nach dieser Stunde beim nächsten unbekannten Hörtext besser?*"
 
+**Wenn die Trefferquote sinkt.** Im [Vergleich dreier Hörstunden](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h8-praxis-4) fällt die Wahl der richtigen Abbildung zunächst schwerer. Woran lässt sich trotzdem erkennen, dass der Lehrer die Hörschwierigkeit genauer erfasst?
+
 ## Reflexionsfragen
 
 - Habe ich Hören gelehrt oder nur geprüft? Enthält meine Stunde mindestens ein Element, durch das die Lernenden erfahren, wie sie beim nächsten Mal besser hören, etwa eine Strategie, einen Partnerabgleich oder eine Mikro-Hörübung?
@@ -247,7 +249,7 @@ Montero Perez, Van Den Noortgate und Desmet (2013) werteten 18 Studien zu gleich
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C3 Aussprache und Intonation, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, F6 Schülerleistungen vergleichen und fördern, A9 Sprachlernkompetenz, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten, H7 Sachanalyse und didaktische Reduktion im Französischunterricht
+A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C3 Aussprache und Intonation, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, F6 Schülerleistungen vergleichen und fördern, A9 Sprachlernkompetenz, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten, H7 Sachanalyse und didaktische Reduktion im Französischunterricht, H8 Professionelle Entwicklung über mehrere Unterrichtsbesuche beurteilen
 
 ## Bibliografie
 

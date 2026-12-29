@@ -137,6 +137,8 @@ Zuerst Erwartung, beobachtete Folge und fachliche Verantwortung trennen. Wer erw
 Zwei Wege erproben. Im flüssigen Austausch den Einwand aufnehmen und die Form für eine kurze Rückkehr nach der Entscheidung notieren. In einer Übungsphase zur Bedingung unmittelbar den Satzanfang anbieten und denselben Gedanken fortsetzen lassen. Anschließend beide Ziele prüfen. Ist die Position des Schülers in die Entscheidung eingegangen? Kam die Form für alle noch einmal hörbar vor?
 
 
+**Urteile über die Person überprüfen.** Was genau hat die Lehrkraft getan, die als „beratungsoffen“ beschrieben wird? Die [Formulierungshilfe für die Beurteilung](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h8-handlung-5) zeigt, welche Unterrichtsentscheidungen eine solche Einschätzung stützen können.
+
 ## Reflexionsfragen
 
 - Was hat mich zum Französischen gebracht, und trägt das noch?
@@ -205,7 +207,7 @@ Zwei Ebenen sind zu unterscheiden: Bildungsstandards und Lehrpläne beschreiben 
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, A6 Bilingualer Sachfachunterricht, B3 Sprechen, C3 Aussprache und Intonation, D1 Inter- und transkulturelle Kompetenz, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, H5 Sprachenwahl und Fachprofil
+A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, A6 Bilingualer Sachfachunterricht, B3 Sprechen, C3 Aussprache und Intonation, D1 Inter- und transkulturelle Kompetenz, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, H5 Sprachenwahl und Fachprofil, H8 Professionelle Entwicklung über mehrere Unterrichtsbesuche beurteilen
 
 ## Bibliografie
 

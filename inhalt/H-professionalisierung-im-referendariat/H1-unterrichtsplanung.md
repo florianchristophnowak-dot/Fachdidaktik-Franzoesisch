@@ -261,6 +261,8 @@ Die Tabelle beschreibt typische Muster, keine empirisch gesicherte Rangfolge.
 - **Entwürfe besprechen:** prüfen, ob Entscheidungen nur benannt, auch begründet oder mit Lernvoraussetzungen, Ziel und Aufgabe verknüpft sind (siehe Handlungshinweise, Der schriftliche Entwurf). Das EPOSA eignet sich für eine gemeinsame Standortbestimmung, nicht als Benotungscheckliste.
 - **Leitfrage:** "*Was sollten die Lernenden am Ende der Stunde können, was sie am Anfang noch nicht konnten, und woran haben wir es gesehen?*"
 
+**Vom Entwurf zur Beobachtung.** Im [Protokoll für einen Unterrichtsbesuch](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h8-handlung-2) eine erwartete Schülerreaktion neben den tatsächlichen Wortlaut stellen. Was hat die Lehrkraft daraufhin beibehalten, was kurzfristig verändert?
+
 ## Reflexionsfragen
 
 - Kann ich das Ziel meiner Stunde in einem Satz sagen? Was sollen die Lernenden danach besser können oder verstehen?
@@ -330,7 +332,7 @@ Standards und Lehrpläne begründen Zielrichtungen und Anforderungen. Eine besti
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A6 Bilingualer Sachfachunterricht, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, D3 Film und Bildmedien, D4 Chansons, Musik und Slam, E1 Differenzierung und Inklusion, E3 Feedback und Lernbegleitung, E5 Lehrwerk und Materialauswahl, E10 Projektunterricht und Lernen durch Lehren, E12 Ergebnissicherung und Weiterarbeit mit Schülerprodukten, E13 Unterrichtseinstiege und Übergänge zur Lernaufgabe, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, A11 Kognitive Aktivierung im Französischunterricht, E11 Klassenführung im Französischunterricht, H7 Sachanalyse und didaktische Reduktion im Französischunterricht, E14 Neu einsetzendes Französisch in der Oberstufe
+A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A6 Bilingualer Sachfachunterricht, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, D3 Film und Bildmedien, D4 Chansons, Musik und Slam, E1 Differenzierung und Inklusion, E3 Feedback und Lernbegleitung, E5 Lehrwerk und Materialauswahl, E10 Projektunterricht und Lernen durch Lehren, E12 Ergebnissicherung und Weiterarbeit mit Schülerprodukten, E13 Unterrichtseinstiege und Übergänge zur Lernaufgabe, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, A11 Kognitive Aktivierung im Französischunterricht, E11 Klassenführung im Französischunterricht, H7 Sachanalyse und didaktische Reduktion im Französischunterricht, E14 Neu einsetzendes Französisch in der Oberstufe, H8 Professionelle Entwicklung über mehrere Unterrichtsbesuche beurteilen
 
 ## Bibliografie
 

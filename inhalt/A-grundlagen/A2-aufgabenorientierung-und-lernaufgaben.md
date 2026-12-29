@@ -134,6 +134,8 @@ Probe auf Abkürzungen vor der Stunde. Gibt es auf nur einem Plan überhaupt ein
 - **Präsentation:** *Was haben die Zuhörenden während der Präsentationen gedanklich und sprachlich getan, und wie könnten die Produkte weiterverarbeitet werden?*
 - **Leitfrage:** "*Was hätten Ihre Lernenden von der Aufgabe gehabt, wenn sie sie auf Deutsch gelöst hätten?*"
 
+**Was bleibt zu entscheiden?** Dieselbe Aufforderung, sich zu verabreden, kann eine Wiederholung oder ein echtes Aushandeln auslösen. In den [drei Besuchsprotokollen](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h8-praxis-1) lässt sich markieren, welche Information der jeweils anderen Person fehlt.
+
 ## Reflexionsfragen
 
 - Was war das außersprachliche Ergebnis, für wen war es relevant, und hätten die Lernenden es ohne Verstehen der Inhalte erreichen können?
@@ -171,7 +173,7 @@ Probe auf Abkürzungen vor der Stunde. Gibt es auf nur einem Plan überhaupt ein
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B3 Sprechen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, D6 Austausch und Begegnung, E1 Differenzierung und Inklusion, E4 Kooperatives Lernen und Unterrichtsgespräch, E5 Lehrwerk und Materialauswahl, E7 Anfangsunterricht, E8 Üben und Wiederholen, E10 Projektunterricht und Lernen durch Lehren, E13 Unterrichtseinstiege und Übergänge zur Lernaufgabe, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, A11 Kognitive Aktivierung im Französischunterricht
+A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B3 Sprechen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, D6 Austausch und Begegnung, E1 Differenzierung und Inklusion, E4 Kooperatives Lernen und Unterrichtsgespräch, E5 Lehrwerk und Materialauswahl, E7 Anfangsunterricht, E8 Üben und Wiederholen, E10 Projektunterricht und Lernen durch Lehren, E13 Unterrichtseinstiege und Übergänge zur Lernaufgabe, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, A11 Kognitive Aktivierung im Französischunterricht, H8 Professionelle Entwicklung über mehrere Unterrichtsbesuche beurteilen
 
 ## Bibliografie
 

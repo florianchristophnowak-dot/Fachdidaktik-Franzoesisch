@@ -341,6 +341,8 @@ Der Vergleich mit der Meldung zum Schulschluss zeigt einen nahen Transfer unter 
 
 **Bei der Fabel.** „*Eine Gruppe hört Spott, eine andere einen nützlichen Rat. An welcher Stelle hätten beide ihre Deutung noch vertreten können, wenn Sie den Text wie ursprünglich geplant gekürzt hätten?*“ Anschließend die beiden Fassungen und die tatsächlichen Regienotizen nebeneinanderlegen. Die Vereinbarung für die Folgestunde benennt die Textstelle, die Frage und den erwarteten Beleg (siehe H3 und H6).
 
+**Eine Analyse weiterverfolgen.** Wie verändert der Lehrer die Hörvorlage, nachdem das Bild die richtige Antwort verraten hat? In [drei Unterrichtsausschnitten](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h8-praxis-4) lässt sich die gemeinsame Analyse im Seminar mit einer später eigenständig entwickelten Aufgabe vergleichen.
+
 ## Reflexionsfragen
 
 1. Welche Aussage in meiner Sachanalyse könnte eine Kollegin mit dem vorliegenden Material prüfen? Wo müsste sie eine weitere Quelle heranziehen?
@@ -389,7 +391,7 @@ Die UNESCO-Quellen belegen Gegenstand und Jahr der Eintragungen. Der Zeitungsbei
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A10 Sprachbewusstheit, A11 Kognitive Aktivierung im Französischunterricht, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B5 Sprachmittlung, B8 Kommunikationsanlässe und sprachliche Mittel nach GeR-Niveaustufen, C2 Grammatikvermittlung, D1 Inter- und transkulturelle Kompetenz, D2 Literatur, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D9 Diversität und Repräsentation, E1 Differenzierung und Inklusion, E5 Lehrwerk und Materialauswahl, E7 Anfangsunterricht, E12 Ergebnissicherung und Weiterarbeit mit Schülerprodukten, E13 Unterrichtseinstiege und Übergänge zur Lernaufgabe, F2 Diagnose, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten, G4 Nachrichten und Desinformation, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, H6 Fachseminardidaktik
+A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A10 Sprachbewusstheit, A11 Kognitive Aktivierung im Französischunterricht, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B5 Sprachmittlung, B8 Kommunikationsanlässe und sprachliche Mittel nach GeR-Niveaustufen, C2 Grammatikvermittlung, D1 Inter- und transkulturelle Kompetenz, D2 Literatur, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D9 Diversität und Repräsentation, E1 Differenzierung und Inklusion, E5 Lehrwerk und Materialauswahl, E7 Anfangsunterricht, E12 Ergebnissicherung und Weiterarbeit mit Schülerprodukten, E13 Unterrichtseinstiege und Übergänge zur Lernaufgabe, F2 Diagnose, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten, G4 Nachrichten und Desinformation, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, H6 Fachseminardidaktik, H8 Professionelle Entwicklung über mehrere Unterrichtsbesuche beurteilen
 
 ## Bibliografie
 

@@ -159,6 +159,8 @@ Ein Lernender notiert „9.15 Uhr am Treffpunkt, 9.00 Uhr Abfahrt“ (Fall 1, si
 Ein richtiges Ergebnis nach einer Hilfe erlaubt eine Aussage über die Nutzung der Hilfe. Erst eine neue Aufgabe mit vergleichbarer Schwierigkeit zeigt, was ohne sie verfügbar ist.
 
 
+**Diagnostisches Handeln der Lehrkraft beobachten.** Beim [Vergleich mehrerer Hörstunden](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h8-praxis-4) lässt sich verfolgen, wie ein Lehrer eine Vermutung über falsche Antworten prüft und die nächste Aufgabe daran ausrichtet.
+
 ## Reflexionsfragen
 
 - Was weiß ich über einzelne Lernende jenseits ihrer Note?
@@ -205,7 +207,7 @@ Ein richtiges Ergebnis nach einer Hilfe erlaubt eine Aussage über die Nutzung d
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern, A9 Sprachlernkompetenz, A11 Kognitive Aktivierung im Französischunterricht, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten, E14 Neu einsetzendes Französisch in der Oberstufe
+A3 Mehrsprachigkeitsdidaktik, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern, A9 Sprachlernkompetenz, A11 Kognitive Aktivierung im Französischunterricht, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten, E14 Neu einsetzendes Französisch in der Oberstufe, H8 Professionelle Entwicklung über mehrere Unterrichtsbesuche beurteilen
 
 ## Bibliografie
 

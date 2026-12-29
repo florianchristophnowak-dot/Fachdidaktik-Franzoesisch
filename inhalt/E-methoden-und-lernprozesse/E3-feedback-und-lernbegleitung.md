@@ -126,6 +126,8 @@ Die neue Fassung geht ohne mündliche Erläuterung an eine Person ohne eigenes R
 - **Diagnose:** "*Was wissen Sie nach dieser Stunde über den Lernstand der Klasse, und wie verändert das Ihre Planung der Folgestunde?*"
 - **Lernen und Leisten:** "*Wie haben die Lernenden diese Phase erlebt, als geschützten Übungsraum oder als Bewertungssituation?*"
 
+**Rückmeldung über mehrere Stunden verfolgen.** Im [Fall zum Überarbeiten eines Kommentars](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h8-praxis-5) die Stelle suchen, an der die Lehrerin ihre Rückfrage nach der ersten Schülerantwort verändert. Welche Zwischenschritte müsste man beim nächsten Text sehen, um die Selbständigkeit einschätzen zu können?
+
 ## Reflexionsfragen
 
 - Welche zwei bis drei Kriterien sollen die Lernenden am Ende der Stunde oder Reihe selbst überprüfen können, und wie mache ich sie vorher sichtbar?
@@ -170,7 +172,7 @@ Die neue Fassung geht ohne mündliche Erläuterung an eine Person ohne eigenes R
 
 ## Querverweise
 
-A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, B3 Sprechen, B4 Schreiben, C4 Orthografie, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, E12 Ergebnissicherung und Weiterarbeit mit Schülerprodukten, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz
+A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, B3 Sprechen, B4 Schreiben, C4 Orthografie, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, E12 Ergebnissicherung und Weiterarbeit mit Schülerprodukten, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, H8 Professionelle Entwicklung über mehrere Unterrichtsbesuche beurteilen
 
 ## Bibliografie
 

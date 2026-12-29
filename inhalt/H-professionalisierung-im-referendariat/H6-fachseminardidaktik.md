@@ -165,6 +165,8 @@ Hier geht es um die Auswertung von Seminarsitzungen: durch die Fachleitung selbs
 Eine Person liest in der Hospitationsszene nur die mittlere Protokollspalte (siehe H2). Die zweite vertritt die Unterrichtsplanung und erklärt, welche Leistung der Auftrag auslösen sollte. Die dritte führt die Beratung und darf vor dem ersten Vorschlag nur Beobachtungen benennen oder Alternativerklärungen erfragen. Rollen wechseln, sobald zwei plausible Deutungen vorliegen. Die Gruppe vergleicht ihre Vereinbarung mit der Folgebeobachtung im Beratungsfall (siehe H3).
 
 
+**Zwei Urteile am selben Material prüfen.** In der [45-minütigen Seminarwerkstatt](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h8-beobachten-1) verfassen zwei Personen unabhängig voneinander eine kurze Einschätzung. Erst danach vergleichen sie, welche Szene, welches Kriterium oder welche Gewichtung den Unterschied erklärt.
+
 ## Reflexionsfragen
 
 **Für Referendarinnen und Referendare**
@@ -214,7 +216,7 @@ Eine Person liest in der Hospitationsszene nur die mittlere Protokollspalte (sie
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, D1 Inter- und transkulturelle Kompetenz, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, F1 Leistungsfeststellung und Bewertung, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, H4 Professionelle Identität, F6 Schülerleistungen vergleichen und fördern, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten, H7 Sachanalyse und didaktische Reduktion im Französischunterricht, E14 Neu einsetzendes Französisch in der Oberstufe
+A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, D1 Inter- und transkulturelle Kompetenz, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, F1 Leistungsfeststellung und Bewertung, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, H4 Professionelle Identität, F6 Schülerleistungen vergleichen und fördern, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten, H7 Sachanalyse und didaktische Reduktion im Französischunterricht, E14 Neu einsetzendes Französisch in der Oberstufe, H8 Professionelle Entwicklung über mehrere Unterrichtsbesuche beurteilen
 
 ## Bibliografie
 
