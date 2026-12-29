@@ -64,6 +64,7 @@ Interkulturelle kommunikative Kompetenz ist die Fähigkeit und Bereitschaft, in 
 **Sek II**
 
 - Vom Vergleich zur Diskursanalyse: *laïcité*, koloniales Erbe in der Frankophonie, *banlieue*-Diskurse, Sprachpolitik in Québec oder Westafrika, Migration und Identität, deutsch-französische Erinnerungskultur (siehe D8). Die Lernenden untersuchen, wer aus welcher Position spricht und welche Deutungsmuster ein Text wiederholt oder bricht. Deutsche und französische Presseberichte zum selben Ereignis lassen sich vergleichen (*regards croisés*).
+- **Reichweite einer Aussage prüfen.** Für eine Ausstellung vergleichen die Lernenden eine UNESCO-Beschreibung mit einer Familienerinnerung aus Haiti. [Zwei Quellen zur Suppe am Unabhängigkeitstag](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h7-praxis-6) helfen, einen Widerspruch von einer unbelegten Verallgemeinerung zu unterscheiden (siehe H7).
 - Transkulturelle Literatur und Filme nutzen: Romane, Kurzgeschichten, *bandes dessinées*, Chansons und Filme frankophoner Autorinnen und Autoren mit transnationalen Biografien, etwa zu Migration, Mehrsprachigkeit und dem *entre-deux*. Innerer Monolog, Perspektivwechsel und das Füllen von Leerstellen fördern den Wechsel zwischen Innen- und Außenperspektive (siehe D2 und D3).
 - Varietäten rezeptiv erschließen: *français québécois*, belgische und schweizerische Lexik, westafrikanisches Französisch und jugendsprachliche Register im Hör- und Hörsehverstehen, ohne sie produktiv zu verlangen (siehe D5).
 - Längere Begegnungsformate: Projekte mit gemeinsamem Produkt, Drittortbegegnungen, bei denen niemand Gäste aufnehmen muss, das Voltaire-Programm und Online-Debatten über eTwinning oder Tele-Tandem mit verpflichtender Reflexion im Lernjournal oder Portfolio (siehe D6).
@@ -166,7 +167,7 @@ Für die Beratung Erstdeutung und Revision nebeneinanderlegen. Ein Fortschritt l
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A8 Demokratiebildung und Nachhaltigkeit, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C5 Pragmatik und Gesprächsstrategien, D2 Literatur, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, D8 Erinnerungskultur und deutsch-französische Beziehungen, D9 Diversität und Repräsentation, E5 Lehrwerk und Materialauswahl, G1 Digitale Medien, G2 Künstliche Intelligenz
+A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A8 Demokratiebildung und Nachhaltigkeit, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C5 Pragmatik und Gesprächsstrategien, D2 Literatur, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D6 Austausch und Begegnung, D8 Erinnerungskultur und deutsch-französische Beziehungen, D9 Diversität und Repräsentation, E5 Lehrwerk und Materialauswahl, G1 Digitale Medien, G2 Künstliche Intelligenz, H7 Sachanalyse und didaktische Reduktion im Französischunterricht
 
 ## Bibliografie
 

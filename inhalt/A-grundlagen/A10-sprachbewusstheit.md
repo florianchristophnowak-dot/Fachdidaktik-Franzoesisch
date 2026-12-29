@@ -27,6 +27,7 @@ Sprachbewusstheit umfasst die Aufmerksamkeit für Formen, Bedeutungen, Varietät
 | --- | --- | --- |
 | Anfang | [*Tu viens ?*]{fr} neben [*Tu viens !*]{fr} | Zwei Lesarten sprechen und eine passende Antwort auswählen. |
 | Mittlere Sek I | [*J’ai quinze ans.*]{fr} neben „*Ich bin fünfzehn.*“ und einer weiteren freiwillig gewählten Sprache | Die Wendung als Ganzes vergleichen und anschließend nach einem anderen Alter fragen. |
+| Mittlere Sek I | [*Elle vient de Lyon.*]{fr} – [*Elle vient de quitter Lyon.*]{fr} | Welche Wörter braucht die Gastfamilie, um von einer kürzlich erfolgten Abfahrt zu erfahren? Die erste Vermutung an einer [weiteren Nachricht](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h7-praxis-2) prüfen (siehe H7). |
 | Späte Sek I | [*On se voit demain.*]{fr} in einer am Montag geschriebenen und am Dienstag weitergeleiteten Nachricht | Den Bezug von [demain]{fr} begründen und für die Weiterleitung ein Datum einsetzen. |
 | Sek II | [La ville ferme le foyer.]{fr} neben [Le foyer serait fermé.]{fr} | Handlungsverantwortung und Grad der Gewissheit getrennt untersuchen. Für eine belastbare Meldung Quelle und Kontext ergänzen. |
 
@@ -107,7 +108,7 @@ Swain und Lapkin (1998) untersuchten Gesprächsepisoden von zwei Jugendlichen in
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A9 Sprachlernkompetenz, A11 Kognitive Aktivierung im Französischunterricht, B4 Schreiben, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, C5 Pragmatik und Gesprächsstrategien, D5 Frankophonie und Varietäten, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, G2 Künstliche Intelligenz
+A1 Kompetenzorientierung, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A9 Sprachlernkompetenz, A11 Kognitive Aktivierung im Französischunterricht, B4 Schreiben, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, C5 Pragmatik und Gesprächsstrategien, D5 Frankophonie und Varietäten, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, G2 Künstliche Intelligenz, H7 Sachanalyse und didaktische Reduktion im Französischunterricht
 
 
 ## Bibliografie

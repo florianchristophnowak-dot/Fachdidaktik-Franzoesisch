@@ -85,6 +85,8 @@ Für einen Besuch genügt ein Schwerpunkt, wenn das erhobene Material eine begr�
 
 Nach dem Satz „*Ich musste ins Deutsche wechseln*“ wählt die Fachleitung eine konkrete Stelle aus der Mitschrift. [*Mettez-vous d’accord.*]{fr} Danach schrieben drei Lernende getrennte Listen. Was hatten sie über das gemeinsame Ergebnis verstanden? Die Lehrkraft in Ausbildung entwirft eine veränderte Fassung, etwa [*Choisissez ensemble une seule activité et notez vos deux raisons.*]{fr} Beide vereinbaren für die nächste Stunde, woran die Wirkung erkennbar wäre. Eine gemeinsame Wahl mit zwei begründeten Beiträgen wäre ein Indiz. Ein stiller Arbeitsbeginn allein reicht dafür nicht.
 
+Auch eine gelungene sprachliche Überarbeitung kann eine fachliche Frage offenlassen. Eine Gruppe ersetzt [tous]{fr} durch [presque tous]{fr}. Welche Aussage über den Anteil der Bevölkerung erlaubt die Quelle überhaupt? Im [Beratungsgespräch am Ausstellungsschild](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h7-beobachten-3) entwickelt die Lehrkraft daraus eine Rückfrage an die Gruppe (siehe H7).
+
 ## Best Practice Französisch
 
 **Unterrichtsbesuch: "Trois questions pour commencer".** Die Fachleitung eröffnet mit drei festen Fragen: *Was ist gelungen? Wo waren Sie unzufrieden? Worüber möchten Sie heute sprechen?* Erst danach bringt sie eigene Beobachtungen ein.
@@ -267,7 +269,7 @@ Für den nächsten Besuch ein Paar auswählen und den ersten Beitrag vor der Hil
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B5 Sprachmittlung, C2 Grammatikvermittlung, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H4 Professionelle Identität, H6 Fachseminardidaktik, E11 Klassenführung im Französischunterricht, F6 Schülerleistungen vergleichen und fördern
+A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B5 Sprachmittlung, C2 Grammatikvermittlung, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H4 Professionelle Identität, H6 Fachseminardidaktik, E11 Klassenführung im Französischunterricht, F6 Schülerleistungen vergleichen und fördern, H7 Sachanalyse und didaktische Reduktion im Französischunterricht
 
 ## Bibliografie
 
