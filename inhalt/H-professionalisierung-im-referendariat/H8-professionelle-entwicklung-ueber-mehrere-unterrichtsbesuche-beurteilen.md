@@ -484,7 +484,7 @@ A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, B1 
 - Schultes, P., Kruse, C. & Rothland, M. (2025). [Ein:e Lehramtsanwärter:in – dreifach beurteilt. Fach- und Schulleitungsgutachten im Vergleich](https://doi.org/10.3262/ZSE2501023). Zeitschrift für Soziologie der Erziehung und Sozialisation 45(1), 23–40.
 - Kruse, C. (2026). [Die Beurteilung von Lehrer*innen im Vorbereitungsdienst](https://doi.org/10.1007/978-3-658-50449-6). Rekonstruktive Bildungsforschung 53. Springer VS. Herangezogen wurde die [Darstellung der Untersuchung durch die Universität Münster](https://www.uni-muenster.de/EW/aktuelles/2026/vorbereitungsdienst.html).
 - Blömeke, S., Gustafsson, J.-E. & Shavelson, R. J. (2015). [Beyond dichotomies. Competence viewed as a continuum](https://doi.org/10.1027/2151-2604/a000194). Zeitschrift für Psychologie 223(1), 3–13.
-- Clarke, D. & Hollingsworth, H. (2002). [Elaborating a model of teacher professional growth](https://doi.org/10.1016/S0742-051X(02)00053-7). Teaching and Teacher Education 18(8), 947–967.
+- Clarke, D. & Hollingsworth, H. (2002). [Elaborating a model of teacher professional growth](https://doi.org/10.1016/S0742-051X%2802%2900053-7). Teaching and Teacher Education 18(8), 947–967.
 - Hobson, A. J. & Malderez, A. (2013). [Judgementoring and other threats to realizing the potential of school-based mentoring in teacher education](https://doi.org/10.1108/IJMCE-03-2013-0019). International Journal of Mentoring and Coaching in Education 2(2), 89–108.
 
 **Beobachtungsdauer, Urteilsbildung und Veränderungsmessung**
