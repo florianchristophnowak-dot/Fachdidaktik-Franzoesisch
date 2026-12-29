@@ -50,6 +50,7 @@ Das Lehrwerk ist im Französischunterricht der Sekundarstufe I, vor allem in Fra
 
 - **Übergang zur Dossier- und Themenarbeit gestalten:** Zum Ende der Sek I löst sich der Unterricht vom Lehrwerk, unterstützt durch Übergangsbände wie *Découvertes 5* mit frei kombinierbaren Modulen. In der Qualifikationsphase treten thematische Dossiers, Ganzschriften, Spielfilme und aktuelle authentische Medien an seine Stelle.
 - **Authentische Dokumente didaktisieren** (*analyse pré-pédagogique*), mit drei Fragen: Welcher Kommunikations- und Erkenntniswert rechtfertigt das Dokument? Welche Hürden wie Tempo, *français parlé* oder kulturelle Anspielungen brauchen Vorentlastung und Hör- oder Lesestrategien, ohne den Text mit Vokabelangaben zu überfrachten? Welche gestuften Aufgaben (global, selektiv, detailliert, deutend und kritisch) ermöglichen auch Schwächeren Erfolg?
+- **Die Bearbeitung mit der Quelle vergleichen.** Welche Schlussfolgerung wird durch eine Kürzung schwerer zu begründen? Welche Verallgemeinerung kommt ungewollt hinzu? [Vier Fragen vor der Bearbeitung](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h7-handlung-3) und [zwei Ausstellungsschilder](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h7-praxis-6) zeigen das Vorgehen (siehe H7).
 - **Varietäten einbeziehen:** authentische Gesprächskorpora wie das französische Projekt FLEURON für mündliche Alltagsinteraktion, Radiobeiträge von RFI und Videos aus der ganzen Frankophonie (TV5MONDE) nutzen. So lernen die Lernenden reale Sprechgeschwindigkeit, Registerwechsel und regionale Varietäten kennen, wie es die Abiturstandards verlangen (siehe D5, F4).
 - **Digitale Lesekompetenz schulen:** Bei Webseiten, Social Media und Online-Presse nicht nur Lesestrategien für Gedrucktes übertragen, sondern Navigation, Quellenprüfung und Überfliegen ausdrücklich üben (Franke & Lachmund 2025; siehe B2).
 
@@ -200,7 +201,7 @@ Für jede Lernphase getrennt berichten, bei wie vielen Interaktionsaufträgen ei
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, D1 Inter- und transkulturelle Kompetenz, D5 Frankophonie und Varietäten, D9 Diversität und Repräsentation, E1 Differenzierung und Inklusion, E4 Kooperatives Lernen und Unterrichtsgespräch, E9 Szenisches Lernen und Theater, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung
+A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, D1 Inter- und transkulturelle Kompetenz, D5 Frankophonie und Varietäten, D9 Diversität und Repräsentation, E1 Differenzierung und Inklusion, E4 Kooperatives Lernen und Unterrichtsgespräch, E9 Szenisches Lernen und Theater, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H7 Sachanalyse und didaktische Reduktion im Französischunterricht
 
 ## Bibliografie
 

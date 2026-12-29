@@ -107,6 +107,8 @@ Die Gruppe vergleicht, wann eine Zeigegeste genügte, wann die Ortsangabe ausdr�
 
 Nach dem nächsten Unterrichtsbesuch anonymisierte Beobachtungsnotizen mitbringen. Welches Merkmal war im tatsächlichen Verlauf beobachtbar? Eine zunächst ungeklärte Abweichung ist ein sinnvoller Ausgangspunkt für die nächste Sitzung. Wer den Fall aus der Perspektive der Aufgabenentwicklung weiterführen möchte, kann die [35-minütige Werkstatt zur Busdurchsage](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f7-beobachten-1) anschließen (siehe F7).
 
+**Variante für die Entwurfsarbeit.** In der [35-minütigen Werkstatt zur Sachanalyse](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h7-beobachten-1) plant ein Paar einen Hörauftrag für eine Gastfamilie. Ein zweites Paar prüft den Auftrag mit einer neuen Sprachnachricht. Beide ändern anschließend den Aufgabentext und die dazugehörige Begründung im Entwurf (siehe H7).
+
 **Fachseminar · Die nächste Replik unter veränderten Bedingungen**
 
 In Dreiergruppen den Fall aus H1 vorbereiten. Nur die Lehrkraft kennt das Ziel, Abfahrt und Treffzeit sprachlich zu unterscheiden. Die Schülerrolle erhält verdeckt eine von zwei Erklärungen für [*À huit heures.*]{fr} Entweder hält sie 8 Uhr für den Treffpunkt oder sie kennt die Abfahrt und versteht [vingt minutes avant]{fr} noch nicht. Die Beobachtungsperson erhält beide Karten.
@@ -210,7 +212,7 @@ Eine Person liest in der Hospitationsszene nur die mittlere Protokollspalte (sie
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, D1 Inter- und transkulturelle Kompetenz, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, F1 Leistungsfeststellung und Bewertung, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, H4 Professionelle Identität, F6 Schülerleistungen vergleichen und fördern, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten
+A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, D1 Inter- und transkulturelle Kompetenz, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, F1 Leistungsfeststellung und Bewertung, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, H4 Professionelle Identität, F6 Schülerleistungen vergleichen und fördern, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten, H7 Sachanalyse und didaktische Reduktion im Französischunterricht
 
 ## Bibliografie
 

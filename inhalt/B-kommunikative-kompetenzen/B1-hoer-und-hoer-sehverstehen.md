@@ -48,6 +48,7 @@ Hör-Sehverstehen (audiovisuelles Verstehen) verarbeitet zusätzlich Bild, Mimik
 - **Video in Kanäle zerlegen:** erst stumm ansehen (*silent viewing*) und Hypothesen bilden, dann nur den Ton hören (*sound only*) und auf Akustik und Prosodie achten, Standbilder (*freeze frame*) zu Mimik, Raum und Kameraeinstellung besprechen, dann vollständig ansehen. So wird sichtbar, welche Information aus welcher Quelle stammt. Aufgaben zur Beziehung von Bild und Ton gehören dazu.
 - **Nach dem Hören oder Sehen (*après l'écoute / le visionnage*):** Das Gehörte in einem sinnvollen Anschluss nutzen, etwa Stellung nehmen, weitererzählen, sprachmitteln oder ein Rollenspiel. Nicht nur Lösungen vergleichen, sondern fragen: *Woran hast du das erkannt? Wo hat es gehakt?*
 - **Mikro-Hörfokus:** Eine knifflige Stelle von zehn bis fünfzehn Sekunden gezielt noch einmal abspielen, gegebenenfalls mit Transkriptausschnitt, um liaison, Reduktionen oder Intonation hörbar zu machen, und kurz besprechen, welche Strategie geholfen hat. Transkripte erst nach einem eigenen Hörversuch einsetzen.
+- **Eine Vermutung zum Hören prüfen.** Bei [*Elle vient de quitter Lyon*]{fr} kann ein Lernender allein an [quitter]{fr} die Abfahrt erkennen. Erst im [Vergleich mit einer zweiten Abfahrtsmeldung](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h7-praxis-2) zeigt sich, ob er auch die zeitliche Nähe zur Aufnahme heraushört (siehe H7).
 - **Kurz, häufig, prozessorientiert:** lieber mehrmals pro Woche fünf Minuten als einmal im Monat eine Hörstunde.
 
 **Sek I**
@@ -246,7 +247,7 @@ Montero Perez, Van Den Noortgate und Desmet (2013) werteten 18 Studien zu gleich
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C3 Aussprache und Intonation, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, F6 Schülerleistungen vergleichen und fördern, A9 Sprachlernkompetenz, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten
+A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C3 Aussprache und Intonation, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, E1 Differenzierung und Inklusion, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, F6 Schülerleistungen vergleichen und fördern, A9 Sprachlernkompetenz, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten, H7 Sachanalyse und didaktische Reduktion im Französischunterricht
 
 ## Bibliografie
 

@@ -39,6 +39,7 @@ Literarische Texte sind im Französischunterricht mehr als Sprechanlass: Sie erm
 **In beiden Stufen**
 
 - **Textauswahl:** sprachlich zugänglich, thematisch relevant, mit Leerstellen und echtem Deutungspotenzial, aus der ganzen Frankophonie (siehe D5). Jugendliteratur, Chansons und BD in Sek I, erste Ganzschriften etwa ab dem 3. oder 4. Lernjahr, in Sek II nach den Abiturvorgaben.
+- **Kürzungen am Deutungsauftrag prüfen.** Bei La Fontaine bleibt die Warnung vor Schmeichelei auch ohne Vers 16 verständlich. Wie der Fuchs den Käse als Gegenwert für seine Lektion darstellt, lässt sich an der [vollständigen Schlussrede](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h7-praxis-4) genauer diskutieren (siehe H7).
 - **Vor, während und nach dem Lesen:** Vor dem Lesen Erwartungen über Titel, Cover, ersten Satz oder ein Bild wecken und sprachliche Hürden vorentlasten, ohne die Pointe vorwegzunehmen. Während des Lesens global, selektiv und an Schlüsselstellen genau lesen, mit Lesestrategien statt Wort-für-Wort-Übersetzung: Lesetagebuch, Leerstellen füllen, Figurenkonstellation, Hypothesen zum Fortgang. Vorlesen durch die Lehrkraft und Hörbücher erleichtern den Zugang. Nach dem Lesen persönlich Stellung nehmen, analytisch vertiefen und kreativ umgestalten.
 - **Leseprozess steuern statt abfragen:** keine Verständnisfragen Kapitel für Kapitel im Gleichschritt. Schlüsselstellen (*passages clés*) intensiv bearbeiten, Übergänge kursorisch (*lecture cursive*), arbeitsteilig, in Expertengruppen oder mit Hörbuch erschließen; nicht jede Seite gemeinsam behandeln.
 - **Produktionsorientiert:** Brief oder Tagebucheintrag einer Figur, innerer Monolog, Szene umschreiben, Fortsetzung, Paralleltext, Standbild, *Hot Seat* (*chaise chaude*), eine Szene als BD gestalten (siehe E9). Zu jedem kreativen Auftrag gehören Kriterien, die den Textbezug sichtbar machen, und eine Auswertung, in der die Klasse vergleicht, welche Textsignale die jeweilige Gestaltung stützen.
@@ -165,7 +166,7 @@ Nun nur die Person wechseln. [Elle a mis deux assiettes…]{fr} Der Text bleibt 
 
 ## Querverweise
 
-A1 Kompetenzorientierung, B2 Leseverstehen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, D1 Inter- und transkulturelle Kompetenz, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D7 Bande dessinée, E1 Differenzierung und Inklusion, E9 Szenisches Lernen und Theater, E13 Unterrichtseinstiege und Übergänge zur Lernaufgabe, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz
+A1 Kompetenzorientierung, B2 Leseverstehen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, D1 Inter- und transkulturelle Kompetenz, D3 Film und Bildmedien, D5 Frankophonie und Varietäten, D7 Bande dessinée, E1 Differenzierung und Inklusion, E9 Szenisches Lernen und Theater, E13 Unterrichtseinstiege und Übergänge zur Lernaufgabe, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H7 Sachanalyse und didaktische Reduktion im Französischunterricht
 
 ## Bibliografie
 
