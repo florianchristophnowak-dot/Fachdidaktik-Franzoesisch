@@ -15,8 +15,8 @@ Darf ein französisches Partnergespräch die Klausur ersetzen? Die Antwort häng
 | Thüringen, Gymnasium, Schuljahr 2026/27 | Die Paragraphen unten beziehen sich auf die [amtliche Lesefassung ab 1. August 2025](https://schulamt.thueringen.de/fileadmin/ministerium/publikationen/thueringer_schulordnung.pdf#page=1). Vor einer Entscheidung spätere Änderungen, Übergangsvorschriften (§ 155), jahrgangsbezogene Hinweise und Beschlüsse der Fachkonferenz abgleichen. |
 | Lehrplan Französisch 2026 | Die Enzyklopädie nutzt die Erprobungsfassung als Bezugsrahmen. Die früher vermerkte Staffelung von 2026/27 bis 2029/30 ließ sich hier nicht anhand einer amtlichen Einführungsvorschrift absichern. Kapitelverweise kennzeichnen die verwendete Fassung. Für die eigene Lerngruppe den Titel, die Sprachenfolge und den Geltungsvermerk des Originaldokuments festhalten. |
 | Französisch als zweite Fremdsprache ab Klasse 6 | Die KMK-Standards 2023 für ESA und MSA betreffen die erste Fremdsprache. Die Kompetenzbeschreibungen können einen Vergleich anregen. Für den konkreten Lernstand sind Sprachenfolge und Lernzeit entscheidend. |
-| Fortgeführt oder neu einsetzend | Die KMK-Standards 2012 zur allgemeinen Hochschulreife beziehen sich auf die fortgeführte Fremdsprache. Bei einem Neubeginn in der Oberstufe Belegung, Lehrplanziele und Prüfungswahl getrennt klären. |
-| Regelschule, Gemeinschaftsschule, berufliches Gymnasium | Bildungsgang, Abschluss und einschlägige Ordnung zuerst bestimmen. Die folgenden Beispiele zur BLF und zur Qualifikationsphase am Gymnasium sind dafür keine pauschale Vorlage. |
+| Fortgeführt oder neu einsetzend | Die KMK-Standards 2012 zur allgemeinen Hochschulreife beziehen sich auf die fortgeführte Fremdsprache. Bei einem Neubeginn in der Oberstufe Belegung, Lehrplanziele und Prüfungswahl getrennt klären. Für Klasse 10 und 11 S erläutert E14 die [Sprachenfolge und Stundentafeln am Gymnasium](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e14-bezuege-1). |
+| Regelschule, Gemeinschaftsschule, berufliches Gymnasium | Bildungsgang, Abschluss und einschlägige Ordnung zuerst bestimmen. Die folgenden Beispiele zur BLF und zur Qualifikationsphase am Gymnasium sind dafür keine pauschale Vorlage. Zum Neubeginn ab Klasse 11 siehe die [Regelungen für das berufliche Gymnasium](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e14-bezuege-2). |
 
 
 ## Haltung
@@ -113,7 +113,7 @@ Die Schulordnung gibt Auskunft über den Rahmen einer Leistung. Aus diesem Rahme
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A9 Sprachlernkompetenz, A10 Sprachbewusstheit, B3 Sprechen, C4 Orthografie, E1 Differenzierung und Inklusion, E7 Anfangsunterricht, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, F6 Schülerleistungen vergleichen und fördern, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, H1 Unterrichtsplanung, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten
+A1 Kompetenzorientierung, A9 Sprachlernkompetenz, A10 Sprachbewusstheit, B3 Sprechen, C4 Orthografie, E1 Differenzierung und Inklusion, E7 Anfangsunterricht, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F4 Oberstufe und Abitur, F6 Schülerleistungen vergleichen und fördern, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, H1 Unterrichtsplanung, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten, E14 Neu einsetzendes Französisch in der Oberstufe
 
 
 ## Bibliografie

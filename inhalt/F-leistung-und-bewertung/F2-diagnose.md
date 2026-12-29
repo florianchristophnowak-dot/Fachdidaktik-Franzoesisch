@@ -77,6 +77,7 @@ Diagnose erhebt, was Lernende schon können und wo sie stehen, um Unterricht und
 - Beim Überarbeiten einen konkreten Schwerpunkt setzen. In Übungsklausuren zwei oder drei wiederkehrende Muster markieren; die Lernenden führen eine *fiche d'erreurs personnelles*, die vor jeder Klausur als Checkliste dient (siehe E2).
 - Mündlichkeit gezielt diagnostizieren: Weil das Unterrichtsgespräch kaum genaue Einzeldiagnosen erlaubt, eignen sich kurze Audio- oder Videoabgaben von 90 bis 120 Sekunden, etwa ein *commentaire oral* zu einer Karikatur. Getrennt beurteilt werden Inhalt, Flüssigkeit (Sprechtempo, Pausen, Selbstkorrekturen; Tavakoli, Nakatsuhara & Hunter 2020), Aussprache und Verständlichkeit sowie Diskursmittel (siehe B3, C3).
 - Abiturraster und DELF B1/B2 als Anker zur Selbststeuerung nutzen: die Raster in schülernahe Checklisten für Selbst- und Peer-Einschätzung übertragen, etwa "Habe ich bei der Sprachmittlung Adressatenbezug und Textsortenkonventionen beachtet, statt wörtlich zu übersetzen?" (siehe F3, F4).
+- Für neu einsetzendes Französisch verbinden die [ersten zwölf Minuten](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e14-handlung-1) einen kurzen Lernversuch mit einer Beobachtung. Die [erste Lernstandsprobe in Woche 2](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e14-praxis-1) und [die zweite in Woche 5](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e14-praxis-4) zeigen, wie aus einem falschen Eintrag unterschiedliche Förderentscheidungen folgen.
 
 **Eine Bedingung ändern und die erste Vermutung prüfen**
 
@@ -204,7 +205,7 @@ Ein richtiges Ergebnis nach einer Hilfe erlaubt eine Aussage über die Nutzung d
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern, A9 Sprachlernkompetenz, A11 Kognitive Aktivierung im Französischunterricht, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten
+A3 Mehrsprachigkeitsdidaktik, A7 Spracherwerb und Lernersprache, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, C3 Aussprache und Intonation, C4 Orthografie, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G1 Digitale Medien, G2 Künstliche Intelligenz, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern, A9 Sprachlernkompetenz, A11 Kognitive Aktivierung im Französischunterricht, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten, E14 Neu einsetzendes Französisch in der Oberstufe
 
 ## Bibliografie
 

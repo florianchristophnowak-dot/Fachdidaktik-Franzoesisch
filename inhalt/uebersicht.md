@@ -14,6 +14,7 @@ Diese Enzyklopädie bündelt für die Französisch-Fachleitung zentrale Themen d
 - **Redemittel nach Niveaustufen auswählen.** Für 18 Anlässe vom Kennenlernen bis zur Korrektur einer KI-Antwort stehen jeweils zehn kurze Dialoge mit passenden Wortverbindungen und Satzmustern bereit. Die Entwicklung lässt sich von A1.1 bis C2 verfolgen (siehe B8).
 - **Im Klassenraum Französisch sprechen.** Wie erklärt die Lehrkraft den Rollenwechsel, wie regelt ihn ein Paar selbst? Für zwölf Situationen lassen sich die Formulierungen der Lehrkraft und die Dialoge der Lernenden ab A1.1 vergleichen (siehe C6 und B9).
 - **Eine Stunde beginnen.** Was tun, wenn die Klasse die Lösung sofort vermutet? Drei Anfänge für denselben Chat, [eine Auswahl nach Funktion](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e13-handlung-1) und ein [Beobachtungsprotokoll](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e13-beobachten-1) zeigen den Übergang zur Lernaufgabe (siehe E13).
+- **Französisch in der Oberstufe neu beginnen.** Welche Vorerfahrungen helfen beim ersten Gespräch? Die [Sechswochenplanung](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e14-handlung-2) führt von der [Eingangsdiagnose](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e14-handlung-1) zu einer Absprache am Tag der offenen Tür. Die Hinweise für das [allgemeinbildende](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e14-bezuege-1) und das [berufliche Gymnasium](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e14-bezuege-2) erläutern die unterschiedlichen Ausgangslagen (siehe E14).
 - **Ergebnisse sichern.** Wie arbeiten die Zuhörenden nach einer Präsentation an ihrer eigenen Lösung weiter? Sechs Unterrichtsfälle, drei Tafelbilder und ein Beobachtungsprotokoll ergänzen die [Auswahl nach Kompetenz](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e12-handlung-2) und die [Vorschläge bei Zeitknappheit](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e12-handlung-6) (siehe E12).
 - **Leistungen vergleichen.** Acht Aufträge mit 24 konstruierten Beispielen und kommentierten Förderentscheidungen stehen in der Vergleichssammlung (siehe F6), drei längere Texte in der Schreibwerkstatt (siehe F1). Den Ablauf für eine Seminarsitzung und Hilfen für die einzelnen Fälle bieten die Beiträge zur Fachseminardidaktik und Differenzierung (siehe H6 und E1).
 - **Prüfungsaufgaben entwickeln.** Welche richtige Antwort lässt sich schon ohne Hörtext finden? Mit [Planungsblatt](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f7-handlung-1), [Gegenprobe](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f7-praxis-3) und [Revisionsprotokoll](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f7-beobachten-3) die eigene Aufgabe prüfen. Zu Hören, Lesen und Schreiben gibt es jeweils zwei Fassungen und Entscheidungen zu Grenzfällen (siehe F7).
@@ -45,7 +46,7 @@ Jeder Eintrag hat dieselben elf Rubriken. Leere Rubriken bleiben stehen, damit L
 
 ## Systematik
 
-66 Einträge in acht Bereichen. Das Kürzel dient als Querverweis, der Status kennzeichnet die bisherige Einarbeitung von Rechercheberichten. Der Stand im jeweiligen Artikel gibt Auskunft über spätere Ergänzungen.
+67 Einträge in acht Bereichen. Das Kürzel dient als Querverweis, der Status kennzeichnet die bisherige Einarbeitung von Rechercheberichten. Der Stand im jeweiligen Artikel gibt Auskunft über spätere Ergänzungen.
 
 | Kürzel | Eintrag | Bereich | Status |
 | --- | --- | --- | --- |
@@ -97,6 +98,7 @@ Jeder Eintrag hat dieselben elf Rubriken. Leere Rubriken bleiben stehen, damit L
 | E11 | Klassenführung im Französischunterricht | Methoden und Lernprozesse | Entwurf mit Quellenprüfung (Dezember 2026) |
 | E12 | Ergebnissicherung und Weiterarbeit mit Schülerprodukten | Methoden und Lernprozesse | Entwurf mit Quellenprüfung (Dezember 2026) |
 | E13 | Unterrichtseinstiege und Übergänge zur Lernaufgabe | Methoden und Lernprozesse | Entwurf mit Quellenprüfung (Dezember 2026) |
+| E14 | Neu einsetzendes Französisch in der Oberstufe | Methoden und Lernprozesse | Entwurf mit Quellenprüfung (Dezember 2026) |
 | F1 | Leistungsfeststellung und Bewertung | Leistung | Deep Research eingearbeitet |
 | F2 | Diagnose | Leistung | Deep Research eingearbeitet |
 | F3 | DELF scolaire und Zertifikate | Leistung | Deep Research eingearbeitet |
@@ -170,6 +172,7 @@ Für einen Unterrichtsbesuch vorab zwei mögliche Deutungen eines Schülerbeitra
 | E11 · Klassenführung im Französischunterricht | [Welche Hilfe braucht ein Paar, bevor die Lehrkraft eingreift?](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e11-handlung-4) | [Forschung E11](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e11-forschung) |
 | E12 · Ergebnissicherung und Weiterarbeit mit Schülerprodukten | [Drei Abschlüsse für dieselben fünf Minuten](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e12-beobachten-2) | [Forschung E12](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e12-forschung) |
 | E13 · Unterrichtseinstiege und Übergänge zur Lernaufgabe | [Foto, Wortschatzspiel oder Chatnachricht? Drei Anfänge für dasselbe Lernziel](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e13-praxis-1) | [Forschung E13](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e13-forschung) |
+| E14 · Neu einsetzendes Französisch in der Oberstufe | [Tag der offenen Tür · Wer übernimmt nach der Absage den Stand um zehn Uhr?](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e14-praxis-5) | [Forschung E14](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e14-forschung) |
 | F1 · Leistungsfeststellung und Bewertung | [Gleiche Punktzahl, verschiedene Urteile](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f1-beobachten-4) | [Forschung F1](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f1-forschung) |
 | F2 · Diagnose | [Ein falsches Kreuz und drei plausible Erklärungen](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f2-handlung-7) | [Forschung F2](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f2-forschung) |
 | F3 · DELF scolaire und Zertifikate | [A2 mündlich · Was darf vorbereitet werden?](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f3-handlung-2) | [Forschung F3](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f3-forschung) |
@@ -232,6 +235,9 @@ Die Suche auf der Website findet neben dem eingegebenen Wort auch die gleichbede
 | UB | Unterrichtsbesuch |
 | LAA | Lehramtsanwärter, Referendar, Referendariat, Vorbereitungsdienst |
 | GeR | Gemeinsamer europäischer Referenzrahmen, CECRL, CEFR |
+| Neu einsetzendes Französisch | spät beginnendes Französisch, neu beginnendes Französisch |
+| 11 S | 11S |
+| Tag der offenen Tür | journée portes ouvertes |
 | Sprachmittlung | Mediation |
 | Kommunikationskonstellationen | Kommunikationskonstellation, Gesprächskonstellation |
 | Kommunikationsformen | Kommunikationsform, Kommunikationsarten, Kommunikationsart, Arten der Kommunikation, formes de communication |

@@ -56,6 +56,7 @@ Mehrsprachigkeitsdidaktik nutzt die Sprachen, die Lernende schon mitbringen, sys
 - Sprachkontakt und Varietäten reflektieren: Anglizismen in Frankreich und Québec, *camfranglais* in Kamerun, Kreolsprachen, Wörter arabischer Herkunft im *français des jeunes* wie *kiffer* oder *avoir le seum*, *verlan* (siehe D5). Lernende mit Arabischkenntnissen können hier Expertise einbringen, wenn sie wollen, ohne zu Vertretern einer Kultur gemacht zu werden.
 - Bildungssprache vergleichend aufbauen: Konnektoren und abstrakten Wortschatz über Englisch, Latein und Deutsch erschließen (*cependant – however*, *néanmoins – nevertheless*, Wortfamilien wie *conclure, conclusion, concluant*).
 - Sprachmittlung mit mehrsprachigen Ausgangsmaterialien, auch in Klausur- und Projektformaten (siehe B5 und F4).
+- Im neu einsetzenden Französisch kann [le car]{fr} eine Vermutung aus dem Englischen auslösen. In der [Anfahrtskizze einer Partnerschule](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e14-handlung-4) lässt sich diese an einem zweiten Hinweis prüfen.
 
 **Mehrsprachige Spuren in einem Austausch nutzen**
 
@@ -165,7 +166,7 @@ Beim Transfer auf [la librairie]{fr} auch eine korrekte Vermutung gegen eine Alt
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, A6 Bilingualer Sachfachunterricht, A7 Spracherwerb und Lernersprache, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, D1 Inter- und transkulturelle Kompetenz, D5 Frankophonie und Varietäten, D9 Diversität und Repräsentation, E2 Fehlerkultur und Korrektur, H5 Sprachenwahl und Fachprofil, A10 Sprachbewusstheit
+A1 Kompetenzorientierung, A4 Einsprachigkeit und Sprachwahl, A5 Motivation und Lernerautonomie, A6 Bilingualer Sachfachunterricht, A7 Spracherwerb und Lernersprache, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C3 Aussprache und Intonation, D1 Inter- und transkulturelle Kompetenz, D5 Frankophonie und Varietäten, D9 Diversität und Repräsentation, E2 Fehlerkultur und Korrektur, H5 Sprachenwahl und Fachprofil, A10 Sprachbewusstheit, E14 Neu einsetzendes Französisch in der Oberstufe
 
 ## Bibliografie
 

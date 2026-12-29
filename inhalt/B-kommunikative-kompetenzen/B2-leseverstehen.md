@@ -66,6 +66,7 @@ In der zweiten Fremdsprache sind auch basale Prozesse wie Worterkennung und Laut
 - **Gegen oberflächliches Bildschirmlesen:** Bei anspruchsvollen Sachtexten bewusst entschleunigen: digital annotieren, Zwischenüberschriften für Absätze formulieren, aus dem Gedächtnis zusammenfassen.
 - **Wörterbücher und Übersetzungswerkzeuge:** statt pauschal zu verbieten üben, wann ein Werkzeug hilft, etwa bei Redewendungen oder fachsprachlichen Schlüsselbegriffen, und wie man Vorschläge im Kontext prüft (siehe G2).
 - Längere authentische oder adaptierte Werke frei oder teilgesteuert lesen. Ein Lesetagebuch soll Reaktionen sammeln, nicht kontrollieren (siehe D2).
+- Für einen Oberstufenkurs im ersten Lernjahr führt die Lektüre von einem [Schulprogramm aus Versailles](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e14-praxis-2) zu einer [längeren Mail](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#e14-praxis-3). Welche Zeit gehört noch zum Besuch, welche zur Reservierung einer anderen Klasse?
 
 **Gesprächsfäden lesen und Quellen zeitlich einordnen**
 
@@ -223,7 +224,7 @@ Zu Quelle und Weiterleitung siehe Fall 3 mit Auftrag, drei konstruierten Leistun
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, B1 Hör- und Hör-Sehverstehen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C3 Aussprache und Intonation, D2 Literatur, E1 Differenzierung und Inklusion, E7 Anfangsunterricht, E13 Unterrichtseinstiege und Übergänge zur Lernaufgabe, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, F6 Schülerleistungen vergleichen und fördern, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten
+A3 Mehrsprachigkeitsdidaktik, B1 Hör- und Hör-Sehverstehen, B4 Schreiben, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C1 Wortschatzarbeit, C3 Aussprache und Intonation, D2 Literatur, E1 Differenzierung und Inklusion, E7 Anfangsunterricht, E13 Unterrichtseinstiege und Übergänge zur Lernaufgabe, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, G4 Nachrichten und Desinformation, F6 Schülerleistungen vergleichen und fördern, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten, E14 Neu einsetzendes Französisch in der Oberstufe
 
 ## Bibliografie
 
