@@ -210,6 +210,8 @@ Die Lehrkraft begründet Szene A aus H2 mit Zeitdruck und dem sprachlichen Stund
 Für den nächsten Besuch ein Paar auswählen und den ersten Beitrag vor der Hilfe sowie den ersten selbstständigen Beitrag danach protokollieren. In der Folgeberatung zuerst klären, ob sich die ursprüngliche Vermutung bestätigt hat.
 
 
+**Vom einzelnen Gespräch zum Ausbildungsstand.** Welche der früheren Vereinbarungen hat die Lehrkraft in einer neuen Situation selbständig umgesetzt? Für das [Gespräch zum Ausbildungsstand](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h8-beobachten-2) Belege für eine Veränderung und eine noch ungeklärte Beobachtung mitbringen.
+
 ## Reflexionsfragen
 
 **Für Lehramtsanwärterinnen und Lehramtsanwärter**
@@ -269,7 +271,7 @@ Für den nächsten Besuch ein Paar auswählen und den ersten Beitrag vor der Hil
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B5 Sprachmittlung, C2 Grammatikvermittlung, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H4 Professionelle Identität, H6 Fachseminardidaktik, E11 Klassenführung im Französischunterricht, F6 Schülerleistungen vergleichen und fördern, H7 Sachanalyse und didaktische Reduktion im Französischunterricht
+A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, B1 Hör- und Hör-Sehverstehen, B3 Sprechen, B5 Sprachmittlung, C2 Grammatikvermittlung, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, G2 Künstliche Intelligenz, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H4 Professionelle Identität, H6 Fachseminardidaktik, E11 Klassenführung im Französischunterricht, F6 Schülerleistungen vergleichen und fördern, H7 Sachanalyse und didaktische Reduktion im Französischunterricht, H8 Professionelle Entwicklung über mehrere Unterrichtsbesuche beurteilen
 
 ## Bibliografie
 

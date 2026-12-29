@@ -180,6 +180,8 @@ Im zweiten Fall hat B durch eine knappe Frage den Geltungsbereich der Sperrung g
 Für eine weitere Beobachtung die Information auf zwei Rollen verteilen. Nur eine kennt die Einschränkung, die andere kennt das Verkehrsmittel. Nach dem Wechsel eine neue Einschränkung einsetzen. Wenn jemand die gesamte Lösung vorwegnimmt, den anderen Beitrag als noch unbeobachtet markieren und später erneut prüfen.
 
 
+**Weniger Redezeit der Lehrkraft.** Für die [Auswertung dreier Partnerphasen](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h8-praxis-2) neben der Stoppuhr die Rollenkarten heranziehen. Bei welcher Rückfrage mussten die Jugendlichen selbst auf das eben Gehörte reagieren?
+
 ## Reflexionsfragen
 
 - Welches kommunikative Problem ließ sich heute nur auf Französisch lösen?
@@ -221,7 +223,7 @@ Für eine weitere Beobachtung die Information auf zwei Rollen verteilen. Nur ein
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A8 Demokratiebildung und Nachhaltigkeit, B1 Hör- und Hör-Sehverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, B9 Französisch als Arbeitssprache der Lernenden, C3 Aussprache und Intonation, C5 Pragmatik und Gesprächsstrategien, C6 Klassenraum-Französisch, D4 Chansons, Musik und Slam, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, E9 Szenisches Lernen und Theater, E12 Ergebnissicherung und Weiterarbeit mit Schülerprodukten, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern, E14 Neu einsetzendes Französisch in der Oberstufe
+A2 Aufgabenorientierung und Lernaufgaben, A4 Einsprachigkeit und Sprachwahl, A8 Demokratiebildung und Nachhaltigkeit, B1 Hör- und Hör-Sehverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, B9 Französisch als Arbeitssprache der Lernenden, C3 Aussprache und Intonation, C5 Pragmatik und Gesprächsstrategien, C6 Klassenraum-Französisch, D4 Chansons, Musik und Slam, E2 Fehlerkultur und Korrektur, E4 Kooperatives Lernen und Unterrichtsgespräch, E9 Szenisches Lernen und Theater, E12 Ergebnissicherung und Weiterarbeit mit Schülerprodukten, F1 Leistungsfeststellung und Bewertung, F3 DELF scolaire und Zertifikate, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern, E14 Neu einsetzendes Französisch in der Oberstufe, H8 Professionelle Entwicklung über mehrere Unterrichtsbesuche beurteilen
 
 ## Bibliografie
 

@@ -1,10 +1,10 @@
 # Enzyklopädie Fachdidaktik Französisch
 
-Arbeitsgrundlage der Französisch-Fachleitung für Fachseminare, Unterrichtsbesuche und Beratungsgespräche: 67 Einträge in acht Bereichen, jeder nach derselben Vorlage mit elf Rubriken und mit Querverweisen untereinander.
+Arbeitsgrundlage der Französisch-Fachleitung für Fachseminare, Unterrichtsbesuche und Beratungsgespräche: 68 Einträge in acht Bereichen, jeder nach derselben Vorlage mit elf Rubriken und mit Querverweisen untereinander.
 
 **Website:** https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/ (dort auch die Offline-Fassung zum Herunterladen)
 
-[Unterrichts- und Beratungsfälle zu allen 67 Einträgen](inhalt/uebersicht.md#fallverzeichnis) lassen sich von der Übersicht aus direkt in der Enzyklopädie öffnen. Die Quellen und Hinweise zur Übertragbarkeit stehen jeweils unter „Forschungslage“.
+[Unterrichts- und Beratungsfälle zu allen 68 Einträgen](inhalt/uebersicht.md#fallverzeichnis) lassen sich von der Übersicht aus direkt in der Enzyklopädie öffnen. Die Quellen und Hinweise zur Übertragbarkeit stehen jeweils unter „Forschungslage“.
 
 ## Einstieg für Unterrichtsbesuch und Fachseminar
 
@@ -19,6 +19,7 @@ Arbeitsgrundlage der Französisch-Fachleitung für Fachseminare, Unterrichtsbesu
 - [F6 Schülerleistungen vergleichen](inhalt/F-leistung-und-bewertung/F6-schuelerleistungen-vergleichen.md) enthält acht Aufträge, 24 konstruierte Beispiele und getrennte Förderkommentare. [F1 Leistungsfeststellung und Bewertung](inhalt/F-leistung-und-bewertung/F1-leistungsfeststellung-und-bewertung.md) ergänzt drei längere Oberstufentexte.
 - [F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten](inhalt/F-leistung-und-bewertung/F7-pruefungsaufgaben-entwickeln-erproben-und-ueberarbeiten.md) vergleicht [Höraufträge zur Busabfahrt](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f7-praxis-1), [zwei Lesefassungen zum Radiostudio](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f7-praxis-4) und [Schreibaufträge zum Streit um den Pausenraum](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f7-praxis-6). In der [Aufgabenwerkstatt](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#f7-beobachten-1) erproben die Teilnehmenden fremde Entwürfe ohne Lösungsschlüssel.
 - [H7 Sachanalyse und didaktische Reduktion im Französischunterricht](inhalt/H-professionalisierung-im-referendariat/H7-sachanalyse-und-didaktische-reduktion-im-franzoesischunterricht.md) zeigt an [fünf Sprachnachrichten](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h7-praxis-2), [einem Vers von La Fontaine](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h7-praxis-4) und [zwei Ausstellungstexten](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h7-praxis-6), wie die Analyse Entscheidungen im Unterricht verändert. Die [35-minütige Werkstatt](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h7-beobachten-1) lässt sich mit zwei Paaren durchführen.
+- [H8 Professionelle Entwicklung über mehrere Unterrichtsbesuche beurteilen](inhalt/H-professionalisierung-im-referendariat/H8-professionelle-entwicklung-ueber-mehrere-unterrichtsbesuche-beurteilen.md) verfolgt in [drei Besuchsprotokollen](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h8-praxis-1), wer im Gespräch die Lösung findet. Eine [Verlaufstabelle](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h8-handlung-3), eine [Formulierungshilfe](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h8-handlung-5) und eine [45-minütige Seminarwerkstatt](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h8-beobachten-1) unterstützen die Beurteilung.
 - Das Fallbeispiel zur verspäteten Chatnachricht verbindet die Jahres- und Reihenplanung in H1 mit dem Protokoll in H2 und der Beratung in H3. A9, A10, A11 und E11 vertiefen Sprachlernkompetenz, Sprachbewusstheit, kognitive Aktivierung und Klassenführung.
 
 ## Aufbau

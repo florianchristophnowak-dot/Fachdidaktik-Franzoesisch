@@ -200,6 +200,8 @@ Im ersten Durchlauf korrigiert eine Partnerin eine Einladung. Im zweiten setzt d
 Zur öffentlichen Mitteilung und zur Chatantwort siehe die Fälle 6 und 7 mit Auftrag, drei konstruierten Leistungen und kommentierten Fördervorschlägen (siehe F6).
 
 
+**Was zeigt die letzte Fassung?** Im [Oberstufenfall zum Schreiben](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h8-praxis-5) lässt sich an zwei Fassungen eines Satzes prüfen, wer die Reichweite einer Behauptung erkannt und verändert hat.
+
 ## Reflexionsfragen
 
 - Enthält meine Schreibaufgabe einen echten kommunikativen Grund zum Schreiben, oder hätte sie genauso gut eine isolierte Grammatikübung sein können? Für wen schreiben meine Lernenden?
@@ -242,7 +244,7 @@ Zur öffentlichen Mitteilung und zur Chatantwort siehe die Fälle 6 und 7 mit Au
 
 ## Querverweise
 
-A3 Mehrsprachigkeitsdidaktik, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, C4 Orthografie, D2 Literatur, D6 Austausch und Begegnung, D7 Bande dessinée, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, F6 Schülerleistungen vergleichen und fördern, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten
+A3 Mehrsprachigkeitsdidaktik, B2 Leseverstehen, B5 Sprachmittlung, B6 Kommunikationskonstellationen im Wandel, C2 Grammatikvermittlung, C4 Orthografie, D2 Literatur, D6 Austausch und Begegnung, D7 Bande dessinée, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, F1 Leistungsfeststellung und Bewertung, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, F6 Schülerleistungen vergleichen und fördern, F7 Prüfungsaufgaben entwickeln, erproben und überarbeiten, H8 Professionelle Entwicklung über mehrere Unterrichtsbesuche beurteilen
 
 ## Bibliografie
 

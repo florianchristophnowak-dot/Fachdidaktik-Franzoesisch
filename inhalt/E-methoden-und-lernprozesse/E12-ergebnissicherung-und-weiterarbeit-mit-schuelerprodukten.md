@@ -276,6 +276,8 @@ Die Seminargruppe erhält die beiden Kinodialoge aus Fall 1 und denselben Arbeit
 
 **Vereinbarung für den nächsten Besuch.** Die Lehrkraft wählt zwei kurze Schülerlösungen aus und stellt vor dem Vorlesen eine Vergleichsfrage. Während der anschließenden Partnerarbeit protokolliert die Fachleitung die erste Reaktion von zwei Personen, die vorher zugehört haben. In der Nachbesprechung wird an diesen beiden Äußerungen geprüft, ob der Unterschied aus dem Plenum erneut eine Rolle spielte. Für eine andere Lerngruppe kann eine andere Sicherung zweckmäßig sein (siehe H2 und H3).
 
+**Was das Endprodukt offenlässt.** Im [Vergleich der Textfassungen](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h8-praxis-5) prüfen, welche Änderung auf eine eigene Entscheidung der schreibenden Person zurückgeht. Erst danach die Begleitung durch die Lehrkraft einschätzen.
+
 ## Reflexionsfragen
 
 - Welche Frage könnte eine heute fehlende Schülerin morgen mithilfe des Hefteintrags einer Mitschülerin beantworten?
@@ -350,7 +352,7 @@ Nach Black und Wiliam (2009, S. 9) kommt es darauf an, ob erhobene und gedeutete
 
 ## Querverweise
 
-A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A9 Sprachlernkompetenz, A10 Sprachbewusstheit, A11 Kognitive Aktivierung im Französischunterricht, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B9 Französisch als Arbeitssprache der Lernenden, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C6 Klassenraum-Französisch, D2 Literatur, D3 Film und Bildmedien, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E8 Üben und Wiederholen, E11 Klassenführung im Französischunterricht, E13 Unterrichtseinstiege und Übergänge zur Lernaufgabe, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, H6 Fachseminardidaktik
+A1 Kompetenzorientierung, A2 Aufgabenorientierung und Lernaufgaben, A9 Sprachlernkompetenz, A10 Sprachbewusstheit, A11 Kognitive Aktivierung im Französischunterricht, B1 Hör- und Hör-Sehverstehen, B2 Leseverstehen, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B9 Französisch als Arbeitssprache der Lernenden, C1 Wortschatzarbeit, C2 Grammatikvermittlung, C6 Klassenraum-Französisch, D2 Literatur, D3 Film und Bildmedien, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E4 Kooperatives Lernen und Unterrichtsgespräch, E8 Üben und Wiederholen, E11 Klassenführung im Französischunterricht, E13 Unterrichtseinstiege und Übergänge zur Lernaufgabe, F1 Leistungsfeststellung und Bewertung, F2 Diagnose, F5 Thüringen · Lehrplan, Leistungsnachweise und Prüfungen, F6 Schülerleistungen vergleichen und fördern, H1 Unterrichtsplanung, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, H6 Fachseminardidaktik, H8 Professionelle Entwicklung über mehrere Unterrichtsbesuche beurteilen
 
 ## Bibliografie
 

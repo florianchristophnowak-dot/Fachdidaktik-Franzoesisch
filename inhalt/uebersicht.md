@@ -9,6 +9,7 @@ Diese Enzyklopädie bündelt für die Französisch-Fachleitung zentrale Themen d
 - **Aufbau:** Diese Datei erklärt Vorlage, Systematik und Tags. Jeder Bereich (A bis H) hat einen eigenen Ordner mit einer Datei je Eintrag.
 - **Unterricht planen und beraten.** Eine Jahresplanung mit einer Folge von sechs Stunden verbindet Planung, Hospitation und Nachbesprechung (siehe H1, H2 und H3). Für Klassenführung und kognitive Aktivierung siehe E11 und A11. Für Lernstrategien und Sprachreflexion siehe A9 und A10.
 - **Sachanalyse schreiben.** Welches Gegenbeispiel fehlt der Höraufgabe? Warum verändert ein einzelner Vers die Lesart? Das [Planungsblatt](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h7-handlung-1), [zwei Fassungen einer Begründung](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h7-handlung-4) und eine [Werkstatt für zwei Gruppen](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h7-beobachten-1) helfen bei der Vorbereitung eines Unterrichtsbesuchs (siehe H7).
+- **Entwicklung beurteilen.** Die Lehrerin spricht immer kürzer. Führen die Lernenden inzwischen selbständig ein Gespräch? Die [drei Protokolle](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h8-praxis-1) in die [Verlaufstabelle](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h8-handlung-3) eintragen und die eigene Einschätzung mit dem [Beurteilungsbeispiel](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h8-praxis-2) vergleichen.
 - **Kommunikation über die Lernjahre.** Vom ersten Austausch bis zur Moderation einer Gruppe zeigen acht Entwicklungsverläufe, welche sprachliche Handlung hinzukommt (siehe B6). Dazu passen die Sprechabsichten nach Lernjahren (siehe C1) und die Analyse von sechs veröffentlichten Aufgaben (siehe E5).
 - **Kommunikationsformen vergleichen.** Eine Sprechabsicht durch verschiedene Zeiten und Situationen verfolgen (siehe B7). Die Auswahl umfasst 120 Situationen von der Geste am Tisch bis zum Aushandeln einer Entscheidung mit einem KI-Assistenten.
 - **Redemittel nach Niveaustufen auswählen.** Für 18 Anlässe vom Kennenlernen bis zur Korrektur einer KI-Antwort stehen jeweils zehn kurze Dialoge mit passenden Wortverbindungen und Satzmustern bereit. Die Entwicklung lässt sich von A1.1 bis C2 verfolgen (siehe B8).
@@ -46,7 +47,7 @@ Jeder Eintrag hat dieselben elf Rubriken. Leere Rubriken bleiben stehen, damit L
 
 ## Systematik
 
-67 Einträge in acht Bereichen. Das Kürzel dient als Querverweis, der Status kennzeichnet die bisherige Einarbeitung von Rechercheberichten. Der Stand im jeweiligen Artikel gibt Auskunft über spätere Ergänzungen.
+68 Einträge in acht Bereichen. Das Kürzel dient als Querverweis, der Status kennzeichnet die bisherige Einarbeitung von Rechercheberichten. Der Stand im jeweiligen Artikel gibt Auskunft über spätere Ergänzungen.
 
 | Kürzel | Eintrag | Bereich | Status |
 | --- | --- | --- | --- |
@@ -117,6 +118,7 @@ Jeder Eintrag hat dieselben elf Rubriken. Leere Rubriken bleiben stehen, damit L
 | H5 | Sprachenwahl und Fachprofil | Professionalisierung | Deep Research eingearbeitet |
 | H6 | Fachseminardidaktik | Professionalisierung | Entwurf Claude mit eigener Recherche |
 | H7 | Sachanalyse und didaktische Reduktion im Französischunterricht | Professionalisierung | Entwurf mit Quellenprüfung (Dezember 2026) |
+| H8 | Professionelle Entwicklung über mehrere Unterrichtsbesuche beurteilen | Professionalisierung | Entwurf mit Quellenprüfung (Dezember 2026) |
 
 ## Fallverzeichnis
 
@@ -191,6 +193,7 @@ Für einen Unterrichtsbesuch vorab zwei mögliche Deutungen eines Schülerbeitra
 | H5 · Sprachenwahl und Fachprofil | [Wen erreicht die Fachschaft mit ihrer Befragung?](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h5-handlung-2) | [Forschung H5](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h5-forschung) |
 | H6 · Fachseminardidaktik | [Fachseminar · Die nächste Replik unter veränderten Bedingungen](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h6-praxis-3) | [Forschung H6](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h6-forschung) |
 | H7 · Sachanalyse und didaktische Reduktion im Französischunterricht | [Was weiß die Gastfamilie über die Abfahrt aus Lyon?](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h7-praxis-1) | [Forschung H7](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h7-forschung) |
+| H8 · Professionelle Entwicklung über mehrere Unterrichtsbesuche beurteilen | [Weniger Redezeit der Lehrerin, mehr selbständiges Sprechen?](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h8-praxis-1) | [Forschung H8](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h8-forschung) |
 
 ## Vorschläge für neue Unterkapitel
 
@@ -233,6 +236,8 @@ Die Suche auf der Website findet neben dem eingegebenen Wort auch die gleichbede
 | --- | --- |
 | KI | künstliche Intelligenz |
 | UB | Unterrichtsbesuch |
+| Fachleiterbeurteilung | Fachleitergutachten, Beurteilung im Vorbereitungsdienst, Beurteilung im Referendariat |
+| Verlaufsbeobachtung | Beobachtung über mehrere Unterrichtsbesuche |
 | LAA | Lehramtsanwärter, Referendar, Referendariat, Vorbereitungsdienst |
 | GeR | Gemeinsamer europäischer Referenzrahmen, CECRL, CEFR |
 | Neu einsetzendes Französisch | spät beginnendes Französisch, neu beginnendes Französisch |

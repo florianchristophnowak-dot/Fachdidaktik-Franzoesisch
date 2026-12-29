@@ -135,6 +135,8 @@ Bei der Hospitation eine für den Text wichtige Entscheidung verfolgen. Wer brin
 Für die Wiederholung soll jede Person zuerst die Wirkung des fremden Vorschlags erläutern und danach eine gemeinsame Fassung begründen. Zum Abschluss schreibt jede für einen neuen Anlass einen eigenen Satz. Die Paarlösung und der individuelle Gebrauch bleiben getrennt sichtbar.
 
 
+**Die Entscheidung im Paar belassen.** In [zwei Fortsetzungen desselben Gesprächs](https://florianchristophnowak-dot.github.io/Fachdidaktik-Franzoesisch/#h8-praxis-3) steht zuletzt dieselbe Nachricht an die Redaktion. Der Vergleich der beiden vorherigen Gesprächsbeiträge zeigt, wer die Lösung gefunden hat.
+
 ## Reflexionsfragen
 
 - Welchen fremdsprachlichen Mehrwert hat die gewählte Methode: Müssen die Lernenden auf Französisch miteinander sprechen, um das Ziel zu erreichen?
@@ -178,7 +180,7 @@ Für die Wiederholung soll jede Person zuerst die Wirkung des fremden Vorschlags
 
 ## Querverweise
 
-A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A8 Demokratiebildung und Nachhaltigkeit, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B9 Französisch als Arbeitssprache der Lernenden, C5 Pragmatik und Gesprächsstrategien, C6 Klassenraum-Französisch, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E10 Projektunterricht und Lernen durch Lehren, E12 Ergebnissicherung und Weiterarbeit mit Schülerprodukten, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, E11 Klassenführung im Französischunterricht
+A2 Aufgabenorientierung und Lernaufgaben, A3 Mehrsprachigkeitsdidaktik, A4 Einsprachigkeit und Sprachwahl, A8 Demokratiebildung und Nachhaltigkeit, B3 Sprechen, B4 Schreiben, B5 Sprachmittlung, B9 Französisch als Arbeitssprache der Lernenden, C5 Pragmatik und Gesprächsstrategien, C6 Klassenraum-Französisch, E1 Differenzierung und Inklusion, E2 Fehlerkultur und Korrektur, E3 Feedback und Lernbegleitung, E10 Projektunterricht und Lernen durch Lehren, E12 Ergebnissicherung und Weiterarbeit mit Schülerprodukten, F4 Oberstufe und Abitur, G2 Künstliche Intelligenz, H2 Unterrichtsqualität und Beobachtung, H3 Beratung und Nachbesprechung, E11 Klassenführung im Französischunterricht, H8 Professionelle Entwicklung über mehrere Unterrichtsbesuche beurteilen
 
 ## Bibliografie
 
